@@ -1,0 +1,103 @@
+{
+  "overheard": {
+    "first": "They’re awake.",
+    "leader": [
+      "Good. Who’s got my pack?",
+      "Leave them be. They’ll want some peace.",
+      "Ha! Who said they’d never wake?",
+      "I’m not carrying them again.",
+      "Already? Should they be up?",
+      "They’re favouring one leg.",
+      "They stood alone up there.",
+      "What if it comes looking for them?"
+    ],
+    "friend": [
+      "You carried them all that way. Say hello first.",
+      "You’ve asked after them twice this morning.",
+      "You did. Quietly, for once.",
+      "You wouldn’t let me take a turn.",
+      "Go and ask, before you wear through the floor.",
+      "Try hello first.",
+      "You’ve saved them a seat. Tell them.",
+      "Then we’d best stick together."
+    ]
+  },
+  "desk": {
+    "greets": "You’re early. The healer said I had another week to get the blood out of that stretcher.",
+    "money": "I need money.",
+    "work": "Sign the register and you can take a job. Report back here when you’re done. That’s when I pay you.",
+    "notAlone": "I’d take someone along. You’ve been leaning on my desk since you got here.",
+    "whoCarried": "Who carried me in?",
+    "carried": "See the company at the map table? They carried you in. They keep asking if you’re up.",
+    "what": "What is this place?",
+    "place": "Wayfarers’ Hall. Folk post jobs on that board. I keep the register and pay out the coin.",
+    "interrupt": "I have.",
+    "bell": "The little bell on the desk rings. Nobody touched it.",
+    "bellSaid": "It’s old. It does that."
+  },
+  "leader": {
+    "howAre": [
+      "There’s colour in your face again. Let’s see you keep it.",
+      "I wasn’t sure you’d wake.",
+      "There you are! I’ve still got your blood on my boots.",
+      "Don’t straighten up on my account. I know what stitches cost.",
+      "How’s the arm? Can you feel your fingers? All of them?",
+      "You sleep with your hand closed. As if you had hold of somebody.",
+      "I wish we’d got there sooner.",
+      "You’re not bleeding, are you? Good. I can’t look at it."
+    ],
+    "thank": "Thank you for carrying me.",
+    "thanked": [
+      "Next time, you take the heavy end.",
+      "It was on our way.",
+      "I had the easy end of the stretcher. Don’t tell the others.",
+      "You were still breathing. What else was I to do?",
+      "Don’t thank me yet. You’re as white as the wall.",
+      "You had a good grip on my sleeve. I wasn’t going far.",
+      "I’d have liked a hand myself, up there.",
+      "I said we should run. The others wouldn’t. I’m glad."
+    ],
+    "name": "I’m {leader}. Good to meet you with your eyes open.",
+    "saw": "What did you see up there?",
+    "sawHill": "You, face down in the ash, holding on to nothing. Nobody else.",
+    "sawRoad": "Only you, on the road. Nobody else for a mile.",
+    "tracks": "There were tracks down the far side. People, running. We lost them at the stream.",
+    "weapon": "Where’s my own weapon?",
+    "gone": "Gone. Something dragged it off. It left you lying there.",
+    "needWork": "I need work.",
+    "asksFor": "This one needs work, {leader}."
+  },
+  "offer": {
+    "asks": [
+      "We leave now. If you can stand, you can come.",
+      "There’s room for one more.",
+      "Come along! We’ll split one.",
+      "Come with us.",
+      "Come with us? Are the stitches holding?",
+      "You keep eyeing the door.",
+      "Come with us. If your legs go, lean on me.",
+      "Come with us?"
+    ],
+    "then": [
+      "",
+      "If you’re up to it.",
+      "Fair shares.",
+      "On your own feet this time.",
+      "",
+      "Coming with us?",
+      "",
+      "Stay close."
+    ],
+    "friendThen": [
+      "",
+      "",
+      "",
+      "",
+      "Let them decide.",
+      "",
+      "",
+      ""
+    ],
+    "smallJob": "Or there’s something small, here in town. The lamp at the {side} gate wants oil before dark."
+  }
+}
