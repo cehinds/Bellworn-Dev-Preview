@@ -1,19 +1,19 @@
 {
   "channel": "dev",
-  "source": "9b9a385a129a3c90b4d28de92770b24900924c95",
-  "branch": "chore/trial-1453",
-  "version": "0.1.11.183",
-  "lifetimeBuild": 1453,
-  "id": "459ffe92848a473277a4",
-  "staged": "2026-12-30T17:10:33.720Z",
+  "source": "177cf74b309d26062b779d7805c3bbc798d72ce3",
+  "branch": "chore/trial-1454",
+  "version": "0.1.11.184",
+  "lifetimeBuild": 1454,
+  "id": "7b207d9c077330e305a3",
+  "staged": "2026-12-30T17:48:35.725Z",
   "downloads": [],
-  "whereToLook": "Cast your first concentration spell for a short picture guide. Click your hero in a fight to inspect your gear and portrait.",
+  "whereToLook": "Check the date beside the version on the title screen. In the ward, ask your rescuer what you said.",
   "whatsNew": [
-    "Your journal now records who set out to find Mother Vesper and the day you chose, even if you arrived late.",
-    "Your boots stay in view at the armory. Shop signs face the street, the bank has its own map icon, and shop doors close for the night.",
-    "For a held spell, the right bumper switches between Extend and Let go. Extend restores Concentration and shows its cost before you confirm.",
-    "Tap B to go back in a fight. Hold it to end your turn. If you switch End Turn to Y, a short press still opens Inspect.",
-    "Before you move, check the damage and cover for that spot. When you cover a friend, they keep their place.",
-    "When Exertion fills, a spell draws on mana, then stamina if your mana is spent. Physical effort draws on stamina alone."
+    "Ask if anyone else was found. After feeding the families at the kitchen door, listen for news of their lanterns on the road.",
+    "The Warrior’s cloak has an ochre border. The pack leader’s muzzle stays visible when it bites. Fewer houses fade as you pass.",
+    "The new Exertion sign and one-page guide show what drains Concentration, including mana spent on an interrupted spell.",
+    "Hold Bulwark to keep Block between turns. Upgrade Determination for extra damage each turn. Passive cards show opening Block.",
+    "To reach rank seven, find a master, complete the quest and pass the trial.",
+    "See when this build was made on the title, Settings and Controls screens. Download it from Dev tools on the temporary site."
   ]
 }

@@ -1,0 +1,18 @@
+{
+  "note": "What friends do by themselves in a house while the hero sees to something (Combat/Indoors.cs, Docs/PartyWalk.md). things: what they stand at, by the names in buildings.json and guildhouse.json. sits: on a free seat. at: only in an inn (inn), a guild hall (hall), a shop (shop) or a home (home); empty anywhere. from, until: hours.",
+  "doings": [
+    { "id": "eat", "sits": true, "at": ["inn", "hall"], "from": 6, "until": 10, "weight": 4, "manner": "drink", "says": ["I’m having breakfast.", "I’m getting something to eat."] },
+    { "id": "lunch", "sits": true, "at": ["inn", "hall"], "from": 11, "until": 14, "weight": 4, "manner": "drink", "says": ["I’m getting something to eat.", "I’m having a bowl of whatever that is."] },
+    { "id": "drink", "sits": true, "at": ["inn", "hall"], "from": 12, "until": 24, "weight": 5, "manner": "drink", "says": ["I’m having a drink for a while.", "I’m getting myself a drink."] },
+    { "id": "sit", "sits": true, "at": [], "from": 0, "until": 24, "weight": 2, "says": ["I’m sitting down for a while.", "I’m resting my feet for a bit."] },
+    { "id": "fire", "things": ["Fire", "Round hearth", "Hearth", "Guild_Hearth", "Guild_Longfire"], "from": 0, "until": 24, "weight": 4, "says": ["I’m by the fire for a while.", "I’ll be by the fire."] },
+    { "id": "read", "things": ["Bookcase", "Book wall"], "from": 0, "until": 24, "weight": 3, "says": ["I’ll look at the books for a while.", "I’ll see what they have to read."] },
+    { "id": "board", "things": ["Guild_Board"], "from": 0, "until": 24, "weight": 3, "says": ["I’m reading the board for a while.", "I’ll see what’s new on the board."] },
+    { "id": "wares", "things": ["Wares display", "Bread shelf", "Arms display", "Armour", "Weapon rack"], "at": ["shop"], "from": 0, "until": 24, "weight": 6, "says": ["I’m having a look around for a while.", "I’ll see what they have."] },
+    { "id": "arms", "things": ["Weapon_Rack", "Weapon rack"], "at": ["inn", "hall", "home"], "from": 0, "until": 24, "weight": 2, "says": ["I’m having a look at the blades.", "I want a look at that rack."] },
+    { "id": "pray", "things": ["Altar", "Shrine"], "from": 0, "until": 24, "weight": 5, "says": ["I’ll have a quiet moment here."] }
+  ],
+  "wash": ["I need a wash as well.", "Good idea. I’m washing up too."],
+  "endings": ["Shout when we’re off.", "Come and find me when you’re going.", "Let me know when you’re heading out.", "I’ll be here when you’re done.", "Don’t go without me.", "Call me when you’re finished.", "Take your time.", "Tell me before you leave."],
+  "leaving": ["Heading out? I’m coming.", "Right behind you.", "Off already? Coming.", "There you are. Let’s go.", "Wait for me.", "Good. I’m done here.", "Ready when you are.", "I have everything. Let’s go."]
+}

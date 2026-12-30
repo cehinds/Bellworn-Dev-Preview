@@ -1,0 +1,174 @@
+{
+  "loader": "tri1454.loader.js",
+  "framework": "tri1454.framework.js.unityweb",
+  "wasm": "tri1454.wasm.unityweb",
+  "version": "0.1.11.184",
+  "lifetimeBuild": 1454,
+  "data": "tri1454.data.unityweb",
+  "dataBytes": 403570271,
+  "parts": [
+    "tri1454.data.unityweb.000.bin",
+    "tri1454.data.unityweb.001.bin",
+    "tri1454.data.unityweb.002.bin",
+    "tri1454.data.unityweb.003.bin",
+    "tri1454.data.unityweb.004.bin",
+    "tri1454.data.unityweb.005.bin",
+    "tri1454.data.unityweb.006.bin",
+    "tri1454.data.unityweb.007.bin",
+    "tri1454.data.unityweb.008.bin",
+    "tri1454.data.unityweb.009.bin",
+    "tri1454.data.unityweb.010.bin",
+    "tri1454.data.unityweb.011.bin",
+    "tri1454.data.unityweb.012.bin",
+    "tri1454.data.unityweb.013.bin",
+    "tri1454.data.unityweb.014.bin",
+    "tri1454.data.unityweb.015.bin",
+    "tri1454.data.unityweb.016.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    917087
+  ],
+  "partSha256": [
+    "8fcd770195be3aecdd1d52c4b94dbb8fc843afe08137a7e18cb8d073622262c5",
+    "cc2f4259ad99bbf42b79ac98289ddb915fcafaf54eab862f6ee5e85fac2393c8",
+    "0de7f5681465548c4f1fb8ae886e2f6f659a2271e4b71fee65eecb71e9e14f22",
+    "82fd95276c52ca99a1f49e78ff284e4b18edac03dd6cc2b5471eb0b9b5de1465",
+    "baa0b87092a9e1843fbdac17d1996aba39467af83d06df72cba69d06a919631e",
+    "61fed0d3e84a18b3767d7efdf8af67497088046abb8fee53153d516ef3b0f167",
+    "f55f6296c073ff14de3c5460ab8e2fd05d9e2a3088e430a16e1c94a06112bf2a",
+    "4c0e58614cf6d19030f3372c59d339c40e32a1ea9aa068f9537da98c77e9111d",
+    "e450eed41f24dc0cc6550e9144213501aa87c5c7d9c34d12aadf1ffe0c1040b2",
+    "31a970b7face7cce2e97cee73525c5816771a99ebd75096ebaf01aca21afc02a",
+    "cdb38700f8e20c1e9bdccca5cc6591689bc110df97e22ea8f04789a8fc46da59",
+    "e51d81216b9a32cead86565368558b171f28d64a333be92a40f3af2b0cbe1b80",
+    "33719fa6200b9d1ff81935cfdf2a18b5c712a857b6d4a25564e812d6a7a6f3c6",
+    "afb576182ad8509dadeca914b70e99c7f962e2caca06fde3c6c445f78b48d81e",
+    "c51c7d427236225a63cd849bef15269081d7e05c4e28701f164fd29f29ef0e57",
+    "494fb4660bb71bf42dba4e3787c9e24b92f9dc7def1f9e26d84f62cdc81bba3a",
+    "5214558bb07e9a1d34f3c7a48b4da0521270a9405789f4f2288ff8e76ccc2f75"
+  ],
+  "id": "7b207d9c077330e305a3",
+  "channel": "dev",
+  "source": "177cf74b309d26062b779d7805c3bbc798d72ce3",
+  "branch": "chore/trial-1454",
+  "staged": "2026-12-30T17:48:35.725Z",
+  "downloads": [],
+  "whereToLook": "Check the date beside the version on the title screen. In the ward, ask your rescuer what you said.",
+  "whatsNew": [
+    "Ask if anyone else was found. After feeding the families at the kitchen door, listen for news of their lanterns on the road.",
+    "The Warrior’s cloak has an ochre border. The pack leader’s muzzle stays visible when it bites. Fewer houses fade as you pass.",
+    "The new Exertion sign and one-page guide show what drains Concentration, including mana spent on an interrupted spell.",
+    "Hold Bulwark to keep Block between turns. Upgrade Determination for extra damage each turn. Passive cards show opening Block.",
+    "To reach rank seven, find a master, complete the quest and pass the trial.",
+    "See when this build was made on the title, Settings and Controls screens. Download it from Dev tools on the temporary site."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "7b207d9c077330e305a3",
+    "rawSha256": "072f364fc83269924ea05f28ade9edcea085e4908bd8d1e744873001707cf132",
+    "dataBytes": 403570271,
+    "parts": [
+      {
+        "sha256": "8fcd770195be3aecdd1d52c4b94dbb8fc843afe08137a7e18cb8d073622262c5",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "cc2f4259ad99bbf42b79ac98289ddb915fcafaf54eab862f6ee5e85fac2393c8",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "0de7f5681465548c4f1fb8ae886e2f6f659a2271e4b71fee65eecb71e9e14f22",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "82fd95276c52ca99a1f49e78ff284e4b18edac03dd6cc2b5471eb0b9b5de1465",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "baa0b87092a9e1843fbdac17d1996aba39467af83d06df72cba69d06a919631e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "61fed0d3e84a18b3767d7efdf8af67497088046abb8fee53153d516ef3b0f167",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f55f6296c073ff14de3c5460ab8e2fd05d9e2a3088e430a16e1c94a06112bf2a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "4c0e58614cf6d19030f3372c59d339c40e32a1ea9aa068f9537da98c77e9111d",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e450eed41f24dc0cc6550e9144213501aa87c5c7d9c34d12aadf1ffe0c1040b2",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "31a970b7face7cce2e97cee73525c5816771a99ebd75096ebaf01aca21afc02a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "cdb38700f8e20c1e9bdccca5cc6591689bc110df97e22ea8f04789a8fc46da59",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e51d81216b9a32cead86565368558b171f28d64a333be92a40f3af2b0cbe1b80",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "33719fa6200b9d1ff81935cfdf2a18b5c712a857b6d4a25564e812d6a7a6f3c6",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "afb576182ad8509dadeca914b70e99c7f962e2caca06fde3c6c445f78b48d81e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c51c7d427236225a63cd849bef15269081d7e05c4e28701f164fd29f29ef0e57",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "494fb4660bb71bf42dba4e3787c9e24b92f9dc7def1f9e26d84f62cdc81bba3a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "5214558bb07e9a1d34f3c7a48b4da0521270a9405789f4f2288ff8e76ccc2f75",
+        "bytes": 917087,
+        "shared": false
+      }
+    ]
+  }
+}

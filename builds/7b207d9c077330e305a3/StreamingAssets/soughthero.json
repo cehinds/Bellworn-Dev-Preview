@@ -1,0 +1,139 @@
+{
+  "about": "People by the road who can tell that the hero has a piece of the star with them (Docs/SoughtHero.md). They think it is a thing in a bag, and no line may say otherwise. tells: near, where, what. level, wary: from when they come. rank: how high they stand, so whether their land has a method. town: comes in the street and not by the road. gains: what they pay to look. hunted: only in lands where bandits look for pieces. {friend}, {nation}, {coins}. An empty answer isn't offered. tools: what people call each way of magic-sense.json; {tool} is that word. how the way looks follows on `seen` by itself. tells soul: they see what the hero is. They never say what they saw, always give another reason, and no line may hint that there is more. hand: a splinter the hero carries. finds: what a search says when a splinter is in the bag; they keep it if they have an answer to `hand`. again: how they open when they met the hero before, by how it ended (SoughtHero.End); an empty how is any other end. on turns it off.",
+  "on": true, "firstDay": 3, "gapMost": 14, "gapLeast": 5, "gapSpread": 4, "waryMost": 5,
+  "tools": [
+    { "method": "smokedLens", "word": "glass" },
+    { "method": "threadedNeedle", "word": "needle" },
+    { "method": "roll", "word": "register" },
+    { "method": "openPalm", "word": "hand" },
+    { "method": "stillWater", "word": "bowl", "street": true },
+    { "method": "childrenOnTheWall", "word": "little cousin", "street": true },
+    { "method": "vigil", "word": "old brother", "street": true }
+  ],
+  "folk": [
+    {
+      "id": "tinker", "tells": "near", "title": "Tinker", "trade": "Carter", "years": 58, "woman": true,
+      "seen": "A tinker is resting ahead. One of the bells on her pack has started to ring.",
+      "opens": [ "“That one only rings for thunder.” The tinker looks up. “No. No clouds.”", "“Hush, you.” The tinker holds the bell still. It rings in her hand." ],
+      "again": [ {"how": "", "line": "“Good, it’s you.” The tinker puts a hand on the bell. “I thought it was thunder this time.”"} ],
+      "ask": "What kind of bell is that?", "askSaid": "“My gran’s. It hung over the stove. It never liked visitors.”",
+      "deny": "It isn’t me.", "denyYes": "“Course not. Nobody said it was.” The bell doesn’t stop.", "denyNo": "“Did I say it was?” She takes a small step back.",
+      "leave": "Good luck on the road."
+    },
+    {
+      "id": "collector", "tells": "where", "title": "Collector", "trade": "Merchant", "years": 46, "level": 2, "weight": 3,
+      "seen": "Somebody ahead holds up a stone on a thread. It swings your way, and stays there.",
+      "opens": [ "“Stand still, would you? There.” The stone leans towards you. “I’ll pay well for it.”", "“You have it. I don’t mind how you got it.” The stone on his thread points at you." ],
+      "again": [ {"how": "Handed", "line": "“That little one was lovely. Now, the other one.” The stone points at you."}, {"how": "Searched", "line": "“Did it come out yet?” The collector looks at your belly."}, {"how": "", "line": "“You again. I’ve asked my bank, I can pay more.” The stone finds you by itself."} ],
+      "ask": "What are you looking for?", "askSaid": "“Something old, and always warm. People keep them in a sock. Is it in a sock?”",
+      "deny": "I’m not carrying anything.", "denyYes": "“Then the thread’s broken.” He looks at it. “It’s never been broken before.”", "denyNo": "“No? You’d be surprised how many people say that.”",
+      "search": "Look for yourself.", "finds": "He turns out every pocket. “Ha!” He keeps the splinter, and the stone still looks at you.", "searchSaid": "He turns out every pocket. The stone still points at you. “Did you swallow it?”",
+      "hand": "This is all I have.", "handSaid": "“Ha! I knew it.” He holds it to the stone on his thread. The stone still looks at you.",
+      "leave": "Not for sale."
+    },
+    {
+      "id": "pilgrim", "tells": "where", "title": "Pilgrim", "trade": "Healer", "years": 63, "woman": true, "level": 2, "weight": 2,
+      "seen": "An old woman walks from side to side on the road with her palms out. She stops when they face you.",
+      "opens": [ "“Oh, it’s you. I’ve been walking after you since the bridge.” She is out of breath. “May I see it?”" ],
+      "again": [ {"how": "Handed", "line": "“We put yours with the others. It’s warmer in there now.” She still holds her palms out."}, {"how": "", "line": "“There you are. My feet found you again.” She sits down on the wall."} ],
+      "ask": "See what?", "askSaid": "“The piece. We’re putting them back together. Everybody who’s gone will be in it.”",
+      "deny": "I have nothing like that.", "denyYes": "“You believe that.” She pats your arm. “Well. We’ll ask again.”", "denyNo": "“It’s all right. My sister hid hers too.”",
+      "search": "Here, look.", "finds": "She finds the splinter and closes your hand over it again. Her palms are still warm.", "searchSaid": "She looks through your bag and folds everything again. Her palms are still warm.",
+      "leave": "I have to go."
+    },
+    {
+      "id": "hunters", "tells": "where", "title": "Stone hunter", "trade": "Visitor", "years": 34, "second": "Stone hunter", "secondTrade": "Artisan", "secondYears": 26, "secondWoman": true,
+      "level": 3, "hunted": true, "weight": 4, "coins": 60,
+      "seen": "Two people wait by the road ahead. One holds up a stone on a thread. It points at you.",
+      "opens": [ "“There it is. Don’t be clever. Bag on the ground.”", "“Told you. It’s this one.” They step apart. “Hand it over, and everybody goes home.”" ],
+      "again": [ {"how": "Fought", "line": "“That’s the one who hit me!” He doesn’t come any closer. “Bag on the ground. Please.”"}, {"how": "Paid", "line": "“Look who’s back. You pay on time, we like that.”"}, {"how": "Searched", "line": "“We thought about it all week. Show us your shoes.”"}, {"how": "Ran", "line": "“No running today. My knee still hurts.”"}, {"how": "", "line": "“You. We talked about turnips for a week.”"} ],
+      "deny": "That stone points north.", "denyYes": "They begin to argue about where north is. You walk on.", "denyNo": "“Nice try.” The thread doesn’t move.",
+      "friend": "Let {friend} do the talking", "friendYes": "“We’re carrying turnips,” says {friend}. “Want some?” They look at each other and wave you on.", "friendNo": "“Turnips?” says {friend}. Nobody laughs.",
+      "hand": "Throw them a small one", "handSaid": "They both grab for it. You leave while they argue about whose it is.",
+      "search": "Search me.", "finds": "They find the splinter in your bag and run off with it. One of them looks back at you.", "searchSaid": "They shake out your bag twice. “Nothing. And it still points at you.” They back away.",
+      "pay": "Pay them {coins} gold", "payYes": "“That’ll do for today. Tell people we were nice.”", "payShort": "“That’s not even dinner.”",
+      "run": "Run", "runYes": "You don’t look back until the shouting stops.", "runNo": "“Not so fast!”",
+      "fight": "Draw your weapon", "fightSaid": "“Watch the bag! Don’t break it!”"
+    },
+    {
+      "id": "officer", "tells": "what", "title": "Crown officer", "trade": "Warden", "years": 44, "level": 3, "rank": 3, "weight": 3, "coins": 180, "arrests": true,
+      "seen": "An officer by the road ahead stops everybody.",
+      "opens": [ "“One moment. {nation} asks about things like that.” The officer looks at your bag. “You know what I mean.”", "“You’re carrying a star stone. In {nation} you need leave for that.”" ],
+      "again": [ {"how": "Paid", "line": "“Your leave ran out.” The officer looks sorry. “They’re short. I don’t make them.”"}, {"how": "Ran", "line": "“I bought better boots.” The officer lifts one foot to show you."}, {"how": "Handed", "line": "“I sent yours in. And now this.” The officer holds up the {tool}."}, {"how": "", "line": "“Morning. It’s us again, me and my {tool}.”"} ],
+      "known": "You know my name.", "knownYes": "“I do. That’s why I’m asking and not the other five.” The officer waves you on.",
+      "deny": "I’m not carrying anything.", "denyYes": "“Then my {tool} is wrong, and I have to write that down.” The officer sighs. “Go on.”", "denyNo": "“My {tool} is never wrong. Shall we walk?”",
+      "friend": "Let {friend} vouch for you", "friendYes": "“I’ve seen this one’s bag,” says {friend}. “It’s mostly socks.” The officer lets you go.", "friendNo": "“And who vouches for you?” the officer asks {friend}.",
+      "pay": "Pay {coins} gold for the leave", "payYes": "“There. Now you’re allowed to carry what you’re not carrying.”", "payShort": "“That isn’t enough for the paper.”",
+      "hand": "Is it this one?", "handSaid": "“So that’s all it was.” The officer wraps it in a cloth and signs a paper for you.",
+      "come": "Go along", "finds": "The officer finds the splinter in your bag. “And what’s this?”", "caught": "“Hold still, please.” The officer searches you and finds nothing. That doesn’t help you.",
+      "run": "Run", "runYes": "The officer has boots for standing. You don’t.", "runNo": ""
+    },
+    {
+      "id": "soldiers", "tells": "what", "title": "Soldier", "trade": "Warden", "years": 36, "second": "Soldier", "secondTrade": "Warden", "secondYears": 29, "level": 4, "wary": 3, "rank": 1, "weight": 5, "arrests": true,
+      "seen": "Two soldiers sit by the road ahead. One of them gets up.",
+      "opens": [ "“Orders say to bring the stone.” The soldier looks unhappy. “They don’t say anything about you.”" ],
+      "again": [ {"how": "Fought", "line": "“You’re the one from last time.” The soldier keeps his distance. “My friend is still in bed.”"}, {"how": "Ran", "line": "“Please don’t run again. We had to write four pages.”"}, {"how": "", "line": "“Same orders, sorry.” The soldier shows you the paper. “Look, they even drew you.”"} ],
+      "known": "You know my name.", "knownYes": "“We never saw you.” They sit down again.",
+      "deny": "There is no stone.", "denyYes": "“That’s what the last three said.” They look at each other. “Go. Quickly.”", "denyNo": "“They told us you’d say that.”",
+      "friend": "Let {friend} talk to them", "friendYes": "“You’ve been out here since morning?” {friend} hands them bread. They let you pass.", "friendNo": "“Keep out of this,” they tell {friend}.",
+      "hand": "This stone?", "handSaid": "“That’s it? It’s tiny.” They look very relieved.",
+      "come": "Go along", "finds": "They find the splinter in your bag. “The captain will like this,” says one of them.", "caught": "They search you and find nothing. “The captain won’t like this,” says one of them.",
+      "run": "Run", "runYes": "You hear them for a while. Then only the crows.", 
+      "fights": "crownSoldiers", "fight": "Draw your weapon", "fightSaid": "“I didn’t want this,” says the soldier."
+    },
+    {
+      "id": "lamp", "tells": "what", "title": "Gate sergeant", "trade": "Warden", "years": 51, "woman": true, "town": true, "level": 3, "wary": 1, "rank": 2, "weight": 3, "coins": 180, "arrests": true,
+      "seen": "A sergeant of the gate stands in the street and lets nobody by.",
+      "opens": [ "“That happens for two kinds of people. You’re not a priest.” The sergeant comes closer.", "“Good day. My {tool} doesn’t like your bag.” The sergeant doesn’t either." ],
+      "again": [ {"how": "Paid", "line": "“The paper says a month. You know they count feast days?”"}, {"how": "Ran", "line": "“Three corners. I counted.” The sergeant has two men with her today, both out of breath already."}, {"how": "Handed", "line": "“The tin box is quiet. You aren’t.”"}, {"how": "", "line": "“My {tool} knew you before I did.” The sergeant doesn’t even get up."} ],
+      "known": "You know my name.", "knownYes": "“I do.” She steps aside. “So did the last sergeant, and she kept her job.”",
+      "deny": "It’s a mistake.", "denyYes": "“Could be. It’s been a long day for my {tool}.” She yawns. “For me too. Go on.”", "denyNo": "“My {tool} doesn’t make them.”",
+      "friend": "Let {friend} vouch for you", "friendYes": "“That one’s with me,” says {friend}. The sergeant looks at both of you, and nods.", "friendNo": "“You smell of it too, a little,” she tells {friend}. “From standing close.”",
+      "pay": "Pay {coins} gold for the leave", "payYes": "“Keep the paper dry. And yourself away from my {tool}.”", "payShort": "“For that I can only look away for a minute.”",
+      "hand": "You mean this?", "handSaid": "“Now that’s sensible.” She drops it into a tin box and locks it twice.",
+      "come": "Go along", "finds": "She finds the splinter in your boot. “Clever,” she says.", "caught": "She searches your bag and your boots, and finds nothing. “Clever,” she says.",
+      "run": "Run", "runYes": "You are three corners away before anybody shouts."
+    },
+    {
+      "id": "envoy", "tells": "what", "title": "House servant", "trade": "Steward", "years": 38, "town": true, "level": 3, "rank": 4, "weight": 3, "gains": 140,
+      "seen": "A servant in good shoes is waiting in the street. A lady stands at a window behind him.",
+      "opens": [ "“My lady saw you from her window. She doesn’t come to the window for many.” He bows. “She’d pay to look closer.”" ],
+      "again": [ {"how": "Studied", "line": "“My lady read her three pages again. She has one more question.” He bows."}, {"how": "", "line": "“She sent me again.” The servant’s good shoes have a hole now."} ],
+      "ask": "What did she see?", "askSaid": "“She didn’t say. She sat down, and that’s not like her.”",
+      "look": "Let her look, for {coins} gold", "lookSaid": "She looks for an hour and writes three pages. “Don’t stay in one place too long,” she says.",
+      "deny": "She saw somebody else.", "denyYes": "“I’ll tell her so.” He sighs. “She’ll send me again.”", "denyNo": "“My lady is never wrong. It’s hard on all of us.”",
+      "leave": "No, thank you."
+    },
+    {
+      "id": "kneels", "tells": "soul", "title": "Old judge", "trade": "Steward", "years": 71, "woman": true, "level": 5, "rank": 3, "kneels": true, "once": true, "spares": true, "weight": 2,
+      "seen": "An old judge is walking the road alone.",
+      "opens": [ "The judge goes down on one knee in the mud. “My shoe,” she says. Her shoe has no laces." ],
+      "ask": "Are you all right?", "askSaid": "“It’s the cold. My eyes run when it’s cold.” It’s a warm day.",
+      "leave": "Let me help you up.", "leaveSaid": "She holds your hand a moment too long. “Nobody needs to know I fell,” she says. “I won’t tell either.”"
+    },
+    {
+      "id": "leaves", "tells": "soul", "title": "Scholar", "trade": "Merchant", "years": 49, "town": true, "level": 5, "rank": 3, "once": true, "weight": 2,
+      "seen": "A scholar stops in the middle of the street.",
+      "opens": [ "“I left a pot on the fire.” The scholar is already walking backwards. “A big one.”" ],
+      "ask": "What did you see?", "askSaid": "“Smoke! From my pot. I just told you.” He bumps into a wall and says sorry to it.",
+      "leave": "Go and see to it, then.", "leaveSaid": "He runs. In the evening his house is shut, and a neighbor feeds the cat."
+    },
+    {
+      "id": "hood", "tells": "soul", "title": "Washerwoman", "trade": "Baker", "years": 57, "woman": true, "town": true, "level": 5, "wary": 2, "rank": 3, "once": true, "spares": true, "weight": 3,
+      "seen": "A washerwoman puts down her basket.",
+      "opens": [ "“Put this on. Don’t argue.” She throws a wet cloak over you. “Now carry the basket.”" ],
+      "ask": "Why are you helping me?", "askSaid": "“You’ve got my nephew’s ears.” She doesn’t look at your ears.",
+      "leave": "Carry the basket", "leaveSaid": "You walk past two guards with an armful of sheets. At the corner she takes the basket back and is gone."
+    },
+    {
+      "id": "captain", "tells": "soul", "title": "Old captain", "trade": "Warden", "years": 62, "level": 6, "rank": 3, "once": true, "weight": 2,
+      "seen": "An old captain is standing by the road.",
+      "opens": [ "The captain turns round slowly. There’s a knife in his hand. “I’m sorry. You seem nice.”" ],
+      "ask": "What have I done?", "askSaid": "“You walked on my road.” It isn’t his road, and he knows it.",
+      "deny": "Put that away.", "denyYes": "The knife shakes. “My wife would have liked you,” he says, and turns away.", "denyNo": "“I’ve been telling myself that all morning.”",
+      "friend": "Step behind {friend}", "friendYes": "“You’ll have to go through me,” says {friend}. The captain looks at the knife as if somebody else had brought it.", "friendNo": "“Then I’m sorry twice,” he tells {friend}.",
+      "run": "Run", "runYes": "He doesn’t run after you. When you look back, he’s still standing there.", "runNo": "“Please don’t make me run. My knees.” He’s faster than his knees.",
+      "fights": "oldCaptain", "fight": "Draw your weapon", "fightSaid": "“Good,” says the captain. “That makes it easier.”"
+    }
+  ]
+}
