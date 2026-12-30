@@ -1,0 +1,174 @@
+{
+  "loader": "tri1457.loader.js",
+  "framework": "tri1457.framework.js.unityweb",
+  "wasm": "tri1457.wasm.unityweb",
+  "version": "0.1.11.187",
+  "lifetimeBuild": 1457,
+  "data": "tri1457.data.unityweb",
+  "dataBytes": 407755548,
+  "parts": [
+    "tri1457.data.unityweb.000.bin",
+    "tri1457.data.unityweb.001.bin",
+    "tri1457.data.unityweb.002.bin",
+    "tri1457.data.unityweb.003.bin",
+    "tri1457.data.unityweb.004.bin",
+    "tri1457.data.unityweb.005.bin",
+    "tri1457.data.unityweb.006.bin",
+    "tri1457.data.unityweb.007.bin",
+    "tri1457.data.unityweb.008.bin",
+    "tri1457.data.unityweb.009.bin",
+    "tri1457.data.unityweb.010.bin",
+    "tri1457.data.unityweb.011.bin",
+    "tri1457.data.unityweb.012.bin",
+    "tri1457.data.unityweb.013.bin",
+    "tri1457.data.unityweb.014.bin",
+    "tri1457.data.unityweb.015.bin",
+    "tri1457.data.unityweb.016.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    5102364
+  ],
+  "partSha256": [
+    "1e6ba49aede383edeaaec90145e331451db679ab168f093494eb45d7e02a701f",
+    "bdb0d688e3f4d227101cc953d3e3d0419a88825a0f83430333096445a44d7c18",
+    "e8f2bc327a18eb62d6d5384505e1eea254a2b33663d5768af9f7699d937d5d6b",
+    "d78ab9ba9e5bf3014341724dd27d4bfa6b82894c852fa05c6cdab064ec4fb0c6",
+    "00732595df9381faab078f76e7cec204bdd906555e67e413f10dca143608d967",
+    "db07ed490cf994b5a4ef255945beb41deca4dbf9949789c7c58c3b5fb8c0abbb",
+    "93111b77a12187c097153f58fbae8490819b32338cd9bb912af54cacbbf0f6e6",
+    "2503d6050fc92abe5661a3422955d28bd5e6fde3e37efb904fb0cf4047a49267",
+    "9512dc569f7ac3a7932f4bc983fbe247782e7a36f94d6ebf843f1d4efeac1654",
+    "ba35c966b492051e3313773899a16c62e3f89de2c01ec333abc38b4051f8d884",
+    "010b293277aa0a4418bc0cce536bd78d086ff9b9f11c59d0c2be154cb1155ae1",
+    "c69e07fcd6f9b79fcf2cfff0c099ec847f69ce3f9746dfbdf06bad0872bfd460",
+    "ea6dc7b139dbb07c2c3a119657866a25c3cb57a17670c099d0755522d6f142b3",
+    "2a77f18b04858b725f0ba8712a06e069daa60b92ca13697a095c9fc5b361e133",
+    "38e02ee6de0b4ed02ba8edfaf891dd4a6db4c3d0320f30c497a6789f9a0dba47",
+    "263d85202d069a61b137b89a9240179c0b232932c258d9fa08ede04d2efa4a5d",
+    "0f170201f62b3f6da545d146cd1ae6c27b2f9e4029f646d47b9baae90b4b25ae"
+  ],
+  "id": "d6dfaf1541178c062a00",
+  "channel": "dev",
+  "source": "5220be56d3647d30dac02d1d50142bb0cab14045",
+  "branch": "chore/trial-1457",
+  "staged": "2026-12-30T19:03:21.961Z",
+  "downloads": [],
+  "whereToLook": "Visit a guild and ask the steward about your card. Check your rank after a job, then see who else wants the next one.",
+  "whatsNew": [
+    "Guild ranks now have three steps. A letter invites you to the desk, where you pay for your new rank card.",
+    "Rival guilds bid for contracts. Their fortunes rise and fall as their companies finish jobs or come up short.",
+    "Channel trades stamina for mana and raises Exertion. Running out of mana and stamina alone no longer breaks your hold.",
+    "Siphon draws on the weather and terrain. Mana stones and star fragments can ease Exertion and restore Concentration.",
+    "Picture guides now cover towns, trades, quests, sneaking and controls. You can replay tips from Dev tools.",
+    "The training guide explains the master’s trial for the last skill rank."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "d6dfaf1541178c062a00",
+    "rawSha256": "b6953ec6c7bfbd14237a61d96bd6474df4782901bd14b3a10d439b656f8d7f27",
+    "dataBytes": 407755548,
+    "parts": [
+      {
+        "sha256": "1e6ba49aede383edeaaec90145e331451db679ab168f093494eb45d7e02a701f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "bdb0d688e3f4d227101cc953d3e3d0419a88825a0f83430333096445a44d7c18",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e8f2bc327a18eb62d6d5384505e1eea254a2b33663d5768af9f7699d937d5d6b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d78ab9ba9e5bf3014341724dd27d4bfa6b82894c852fa05c6cdab064ec4fb0c6",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "00732595df9381faab078f76e7cec204bdd906555e67e413f10dca143608d967",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "db07ed490cf994b5a4ef255945beb41deca4dbf9949789c7c58c3b5fb8c0abbb",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "93111b77a12187c097153f58fbae8490819b32338cd9bb912af54cacbbf0f6e6",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "2503d6050fc92abe5661a3422955d28bd5e6fde3e37efb904fb0cf4047a49267",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "9512dc569f7ac3a7932f4bc983fbe247782e7a36f94d6ebf843f1d4efeac1654",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ba35c966b492051e3313773899a16c62e3f89de2c01ec333abc38b4051f8d884",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "010b293277aa0a4418bc0cce536bd78d086ff9b9f11c59d0c2be154cb1155ae1",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c69e07fcd6f9b79fcf2cfff0c099ec847f69ce3f9746dfbdf06bad0872bfd460",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ea6dc7b139dbb07c2c3a119657866a25c3cb57a17670c099d0755522d6f142b3",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "2a77f18b04858b725f0ba8712a06e069daa60b92ca13697a095c9fc5b361e133",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "38e02ee6de0b4ed02ba8edfaf891dd4a6db4c3d0320f30c497a6789f9a0dba47",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "263d85202d069a61b137b89a9240179c0b232932c258d9fa08ede04d2efa4a5d",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "0f170201f62b3f6da545d146cd1ae6c27b2f9e4029f646d47b9baae90b4b25ae",
+        "bytes": 5102364,
+        "shared": false
+      }
+    ]
+  }
+}

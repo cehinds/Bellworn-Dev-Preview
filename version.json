@@ -1,19 +1,19 @@
 {
   "channel": "dev",
-  "source": "10a56114471c4e775781e824bdc60b1cddc03e4f",
-  "branch": "chore/trial-1456",
-  "version": "0.1.11.186",
-  "lifetimeBuild": 1456,
-  "id": "0fb82e469934ea8163fb",
-  "staged": "2026-12-30T18:36:32.453Z",
+  "source": "5220be56d3647d30dac02d1d50142bb0cab14045",
+  "branch": "chore/trial-1457",
+  "version": "0.1.11.187",
+  "lifetimeBuild": 1457,
+  "id": "d6dfaf1541178c062a00",
+  "staged": "2026-12-30T19:03:21.961Z",
   "downloads": [],
-  "whereToLook": "Hold a spell until Exertion fills. Watch the gem fade, then check the cost of keeping your spell active.",
+  "whereToLook": "Visit a guild and ask the steward about your card. Check your rank after a job, then see who else wants the next one.",
   "whatsNew": [
-    "Full Exertion now drains Concentration as well as mana or stamina. A broken hold adds Exertion. Letting go adds none.",
-    "The warning and turn estimate now count the extra cost while you are Rattled.",
-    "New picture guides cover upgrading a card, fatigue, recovering lost experience, giving orders and moving cards out of reserve.",
-    "Choose Request Heal to ask a companion for help.",
-    "Aim at a foe to see damage after weaknesses and resistances. The fight log moves aside for reactions such as Dodge Roll.",
-    "Cast Evening Coat on the friend beside you to protect them. Casting it on the whole group now covers that friend too."
+    "Guild ranks now have three steps. A letter invites you to the desk, where you pay for your new rank card.",
+    "Rival guilds bid for contracts. Their fortunes rise and fall as their companies finish jobs or come up short.",
+    "Channel trades stamina for mana and raises Exertion. Running out of mana and stamina alone no longer breaks your hold.",
+    "Siphon draws on the weather and terrain. Mana stones and star fragments can ease Exertion and restore Concentration.",
+    "Picture guides now cover towns, trades, quests, sneaking and controls. You can replay tips from Dev tools.",
+    "The training guide explains the master’s trial for the last skill rank."
   ]
 }
