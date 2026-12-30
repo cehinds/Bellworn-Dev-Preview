@@ -2,6 +2,25 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "d6384faf5582e70398b33f4374ca9985cf5ff1db",
+      "branch": "chore/trial-1462",
+      "version": "0.1.11.192",
+      "lifetimeBuild": 1462,
+      "id": "45c7e23eb3c4d5dc3007",
+      "staged": "2026-12-30T22:43:53.436Z",
+      "downloads": [],
+      "whereToLook": "Open the skill map and pick a move. Choose Draw a line to try a link, or Read your notes to see where you learned it.",
+      "whatsNew": [
+        "Link two skills on the map. Only a wrong guess costs a thought. Attributes shows how many guesses you have left.",
+        "Your notes keep book titles. Scholars write books, towns set the price of reading, and some authors get it wrong.",
+        "Try Y near a fire, a cord or a stream. Mana stones now have different grades and traits, and you can mend them.",
+        "Companions can fight with moves you taught them and call out tactics during a fight.",
+        "Listen to your companions when you first meet them, then ask for a story by the fire.",
+        "Hair and cloth settle more naturally after a quick turn. Watch the smoke rise at different speeds above the rooftops."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "dc8a0b92cfebf875be448b3f9bb798fc772f88cd",
       "branch": "chore/trial-1461",
       "version": "0.1.11.191",
@@ -36,25 +55,6 @@
         "Mana stones dim with use. Drawing too hard can crack or break one. Use Keep safe in the pack to spare a stone.",
         "Check last month's accounts at a notice board. If the figures disagree, question the copyist or take the case to court.",
         "Watch your guild's letters. Rivals can close, merge or rebuild, and you can help your guild pay its debts."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "5ad970441ebdf4a6bfb62e075b77a65bfb8c413c",
-      "branch": "chore/trial-1459",
-      "version": "0.1.11.189",
-      "lifetimeBuild": 1459,
-      "id": "6c3cdc8ac56e0b89a922",
-      "staged": "2026-12-30T20:46:43.750Z",
-      "downloads": [],
-      "whereToLook": "On the road, press I, then S to open the skill map. Pick a move you know and follow its gold path back to Will.",
-      "whatsNew": [
-        "On a controller, press A to talk or use the object in front of you. Press Y for more actions.",
-        "Learn a skill's colors, picture, name and effect separately. Practice a new skill once before putting it in your deck.",
-        "Focus raises your Concentration limit as it grows. Drawing mana with a class action now costs stamina and adds strain.",
-        "Focus takes over from Extend. Older saved fights still remember the extensions you already paid for.",
-        "Check the notice board before the council votes. Look at who backs each candidate and what their policies cost.",
-        "A ruling hero can hear cases in court. Guilds pay for broken contracts from their own purses."
       ]
     }
   ]

@@ -1,0 +1,412 @@
+{
+ "spread": {
+   "seekerProves": 9,
+   "teachers": 45,
+   "foes": 30,
+   "stronger": 3,
+   "masterCoins": 120,
+   "ask": "What was that you were practicing?",
+   "shows": "{skill}. Everybody is trying it since they heard how it works. I’m one of three who can do it without falling over. {coins} gold, and I’ll show you.",
+   "showsHero": "{skill}. You ought to know, it comes from what you found. I only took it a little further. Come here, I’ll show you. No, keep your money.",
+   "learn": "Show me",
+   "poor": "That’s not enough. I fell over a great deal for this.",
+   "taught": "Like that. Now practice, and not near the windows.",
+   "no": "Not today",
+   "news": [
+     "{name} in {town} was right all along. People are trying things in their back yards now.",
+     "They say {name} has worked it out, in {town}. The fighters talk about nothing else, and some of them can do it already."
+   ]
+ },
+ "guestEvery": 16, "guestStays": 11, "firstDay": 4,
+ "hearEvery": 6,
+ "remarkEvery": 4,
+ "theftFirst": 20,
+ "theftEvery": 24,
+ "pay": 90,
+ "payNotes": 110,
+ "payFind": 60,
+ "payKnown": 25,
+ "payRoot": 900,
+ "guardCoins": 40,
+ "thanks": 50,
+ "pupilCoins": 150,
+ "shares": 2,
+ "crossDays": 7,
+ "wordAfter": 2,
+ "visitFirst": 3,
+ "visitEvery": 4,
+ "visits": 5,
+ "lore": 25,
+ "takerWaits": 2,
+ "landFrom": 30,
+ "landTo": 110,
+ "askBase": 30,
+ "talkBase": 34,
+ "runBase": 30,
+ "runPerPoint": 7,
+ "least": 10,
+ "most": 90,
+ "people": [
+  {
+   "id": "ledger",
+   "role": "Archivist",
+   "title": "Bookkeeper of blows",
+   "years": 61,
+   "greet": "Mind the papers. No, the other papers. I count how people hit each other. I’ve been at it for thirty years.",
+   "again": "Oh, good, somebody who knocks.",
+   "glad": "Read that again. Slowly. Ha! And they laughed at me in front of the whole school.",
+   "sad": "Not a word of it? Hm. Thirty years, and I was wrong since breakfast. Well. I have another idea.",
+   "beaten": "You? Found it? I have eleven chests of notes, and you just walked into it. Sit down. Tell me everything.",
+   "theories": [
+    {
+     "about": "action/strike",
+     "says": "There are nine hundred ways to hit somebody, and I say they were all one, once. Somebody hit first.",
+     "yes": "A carved figure lifts an arm. Under it stand nine hundred small scratches, and all of them point back at the arm.",
+     "no": "It’s a list of who owes whom a goat."
+    },
+    {
+     "about": "action/guard",
+     "says": "I used to think it starts with the blow. Now I think it starts with whoever didn’t want one.",
+     "yes": "Two carved figures. The older one, half worn away, only holds up its hands.",
+     "no": "Two carved figures. They’re dancing. There’s no doubt about it."
+    },
+    {
+     "about": "attr/might",
+     "says": "A smith and a swordsman get tired in the same place. Here. Nobody ever asks why.",
+     "yes": "A smith, a digger and a soldier, side by side. They all have the same back.",
+     "no": "A smith is shown here. Somebody has given him a mustache, later on."
+    }
+   ]
+  },
+  {
+   "id": "breath",
+   "role": "Healer",
+   "title": "Breath counter",
+   "years": 44,
+   "greet": "Don’t talk yet. Breathe. Eleven, twelve. You’re nervous. What do you want?",
+   "again": "You breathe better than last time.",
+   "glad": "I knew it. No, I didn’t. I hoped, and that’s much worse. Thank you.",
+   "sad": "Then it isn’t the breath. Give me a moment. All right. Moment’s over.",
+   "beaten": "You know it now, don’t you? You stand differently. What’s it like?",
+   "theories": [
+    {
+     "about": "action/endure",
+     "says": "People don’t get up again because they’re strong. I’ve seen the strong ones stay down. It’s something else, and I want to know what.",
+     "yes": "“Get up,” it says. The same two words, all the way down, and lower down the hand gets shaky.",
+     "no": "It says that sitting on the stone brings bad luck. You were about to."
+    },
+    {
+     "about": "action/focus",
+     "says": "Everybody says magic is in the hands. Tie their hands and watch them. It’s in the breath.",
+     "yes": "A face with closed eyes. All the lines on the stone run toward it and stop.",
+     "no": "A face with closed eyes. It says he was found asleep here, twice."
+    },
+    {
+     "about": "attr/constitution",
+     "says": "My grandmother had nine children and buried two husbands, and she never caught a cold. That’s not luck. That’s a skill, and somebody could learn it.",
+     "yes": "An old woman carries a man who carries a shield. She looks bored.",
+     "no": "It’s a recipe for soup. It does sound healthy."
+    }
+   ]
+  },
+  {
+   "id": "step",
+   "role": "Pathfinder",
+   "title": "Dancing teacher",
+   "years": 38,
+   "greet": "Walk to the door and back. Hm. You put your heel down like a farmer. No offense. My father was one.",
+   "again": "Better. Still a farmer.",
+   "glad": "So it’s true. I’ve been teaching it to children for years and told everybody it’s dancing.",
+   "sad": "Pity. It was such a nice idea. I’ll teach it anyway, it looks good.",
+   "beaten": "Show me. No, don’t tell me, show me. Oh. Oh, that’s how.",
+   "theories": [
+    {
+     "about": "action/move",
+     "says": "A dancer, a thief and somebody dodging a cart all do the same thing with their left foot. I can’t be the only one who’s seen it.",
+     "yes": "Footprints are cut into the stone, a whole circle of them. Yours fit.",
+     "no": "Footprints are cut into the stone. They belong to a goose."
+    },
+    {
+     "about": "action/sneak",
+     "says": "You can’t learn to be quiet. You can only stop being loud. I think somebody wrote down how.",
+     "yes": "The writing is so faint that you only see it when you look past it.",
+     "no": "“Quiet please.” There must have been a house here."
+    },
+    {
+     "about": "attr/agility",
+     "says": "Cats never practice. That bothers me.",
+     "yes": "A cat, a dancer and an archer, drawn with one line. The line never leaves the stone.",
+     "no": "It’s a grave for a cat. Her name was Button."
+    }
+   ]
+  },
+  {
+   "id": "listener",
+   "role": "Starseer",
+   "title": "Retired judge",
+   "years": 70,
+   "greet": "I listened to liars for forty years. You learn a lot about the truth that way. Go on, say something.",
+   "again": "Ah. You. Is it true this time?",
+   "glad": "So I was right. You have no idea how rarely a judge gets to hear that.",
+   "sad": "Overruled. It happens. Mostly to other people, but it happens.",
+   "beaten": "You’re not lying. Forty years, and now I wish you were. I wanted to be first.",
+   "theories": [
+    {
+     "about": "action/speak",
+     "says": "A good liar and a good singer pull the same string. I’d like to know who tied it.",
+     "yes": "Two people sit across from each other, and one line runs from mouth to mouth. It’s cut deeper than the faces.",
+     "no": "Two people are shouting at each other. It’s about a fence."
+    },
+    {
+     "about": "action/notice",
+     "says": "Witnesses all see the same thing, and one of them notices it. What does that one have?",
+     "yes": "A crowd without eyes. One figure at the edge has them, and looks at you.",
+     "no": "“Look behind you,” it says. There’s nothing there."
+    },
+    {
+     "about": "attr/mind",
+     "says": "A stubborn man and a clever one. I’ve sentenced both, and they were closer than they thought.",
+     "yes": "A head, cut open like a nut. Inside sits a small person, waiting.",
+     "no": "A head. The nose has been rubbed shiny. People must think it brings luck."
+    }
+   ]
+  },
+  {
+   "id": "hands",
+   "role": "Artisan",
+   "title": "Former bricklayer",
+   "years": 52,
+   "greet": "Everybody writes about swords. Nobody writes about bricks. Pass me that one. Thanks. What is it?",
+   "again": "Hello. Mind the wall, it’s fresh.",
+   "glad": "Ha! Bricks! I told them it was bricks!",
+   "sad": "Hm. Then it wasn’t the bricks. Don’t tell anybody yet.",
+   "beaten": "And how did you find it? By hand? Good. Good. That’s the right way.",
+   "theories": [
+    {
+     "about": "action/work",
+     "says": "People were building long before they were fighting. You fight about a wall. So first there’s a wall.",
+     "yes": "A row of hands passes a stone along. The first hand in the row has no arm.",
+     "no": "It’s a bill for forty stones. It was never paid."
+    },
+    {
+     "about": "action/guard",
+     "says": "A good wall doesn’t do anything. It stands there. That’s the whole trick, and people can do it too.",
+     "yes": "Somebody stands in a gap in a wall. If you step back you can’t see where the wall ends.",
+     "no": "Here stood a wall, it says. It doesn’t say why it stopped."
+    },
+    {
+     "about": "attr/might",
+     "says": "You lift with the legs, any child knows that. But what do the legs lift with?",
+     "yes": "A man lifts a stone, and the ground lifts the man. Somebody understood that.",
+     "no": "A man lifts a stone. Next to it, smaller, he’s holding his back."
+    }
+   ]
+  },
+  {
+   "id": "sleeper",
+   "role": "Arcanist",
+   "title": "Student in her twentieth year",
+   "years": 41,
+   "greet": "Is it morning? I’m working on something large. My professor gave up on me, and then he died, so it’s quiet now.",
+   "again": "You again. Good. I was talking to myself and losing.",
+   "glad": "I have to write that down. I have to write everything down. Where’s my pen? You’re holding it. Thank you.",
+   "sad": "Then it’s wrong. All right. That’s also a result. That’s what he always said, and I hated it.",
+   "beaten": "You did it without a single footnote. I’m not angry. I’m a little angry.",
+   "theories": [
+    {
+     "about": "will",
+     "says": "Here is a question nobody likes. When you can’t go on, and you do, who was that?",
+     "yes": "Nothing is carved here. The stone is worn down in the middle, by hands, by a great many hands, for a very long time.",
+     "no": "It says “no”. Just that. You turn it over. It says “no” there too."
+    },
+    {
+     "about": "action/focus",
+     "says": "You can hold one thought for about as long as you can hold a cat. The old masters could do it for a day. How?",
+     "yes": "One dot, in the middle of a very large stone. It’s hard to look away from.",
+     "no": "It’s a game with dots. Somebody was winning."
+    },
+    {
+     "about": "attr/mind",
+     "says": "I think thinking and wanting are the same thing, seen from two sides. My professor threw a book at me for that.",
+     "yes": "The same face twice. One is asking, and one already has it.",
+     "no": "The same face twice. The carver was practicing."
+    }
+   ]
+  },
+  {
+   "id": "doubter",
+   "role": "Fighter",
+   "title": "Old sergeant",
+   "years": 66,
+   "greet": "People will tell you there’s a secret to it. There’s no secret. There’s getting up early. I’m going to prove it. Been at it for ten years.",
+   "again": "Still rubbish. Come in.",
+   "glad": "Damn. So there is something to it. Don’t tell the others, they’d be unbearable.",
+   "sad": "Hah! Rubbish! I told them! Hm. I thought it would feel better.",
+   "beaten": "So it’s true. Ten years of my life, and you come along. No, no. I’m glad. Give me a minute.",
+   "theories": [
+    {
+     "about": "action/strike",
+     "says": "I trained four hundred recruits. Every one of them hit differently. If there was one right way, I’d have seen it. Go and look, and tell me there’s nothing.",
+     "yes": "A line of soldiers, all different, and all with the same shadow.",
+     "no": "A line of soldiers. One of them is picking his nose. That’s a recruit, all right."
+    },
+    {
+     "about": "action/endure",
+     "says": "They say you can learn not to give up. I say you can’t. You just don’t. Go and look.",
+     "yes": "Somebody walks up a hill. The hill goes round the whole stone, and there’s no top.",
+     "no": "It says “gone home”. Good for him."
+    },
+    {
+     "about": "will",
+     "says": "The mad ones say something is left when everything else is gone. They can’t even say what it’s called. Go on, prove me wrong.",
+     "yes": "The stone is warm. There’s no reason for that.",
+     "no": "A big hole. It’s where the inscription used to be, and somebody has sold it."
+    }
+   ]
+  }
+ ],
+ "words": {
+  "reading": "I’m here for the library. Two more shelves, and then I have to go home and be wrong there.",
+    "guests": [
+      "{name} has come to {town} for the library, with a trunk. It’s empty. I’d count the books.",
+      "{name} is reading in the library in {town}, from the first shelf to the last. The inn is delighted.",
+      "There’s a visitor in the library in {town}, {name}. Asked for a candle, then for six."
+    ],
+    "remarks": [
+   "There’s somebody in {town} who pays people for looking at old stones. {name}, I think.",
+   "My brother carried books for {name}, in {town}. Forty of them, and all about one question.",
+   "If you’re ever in {town}, look in on {name}. Harmless. Asks a lot of questions, though."
+  ],
+  "leadTitle": "{name}’s question",
+  "leadText": "{name} in {town} has been looking for something for years, and pays people who help.",
+  "leadGoal": "Talk to {name} in {town}",
+  "help": "Can I help?",
+  "askDig": "There’s an old stone out there, {where}. Somebody wrote on it, long before us. Go and read it for me. I’ll pay you, whatever it says.",
+  "askRaced": "There’s an old stone out there, {where}. {rival} knows about it too, and doesn’t go alone. Read it before they carry it off. I’ll pay you, whatever it says.",
+  "askNotes": "My notebook is gone. The window was open, and nothing else is missing. That’s {rival}, in {rivalTown}. Get it back for me. I don’t want to know how.",
+  "accept": "I’ll do it",
+  "notNow": "Not now",
+  "leave": "Goodbye",
+  "later": "Later",
+  "digTitle": "{name}’s old stone",
+  "digText": "{name} wants to know what is written on an old stone, {where}.",
+  "digGoal": "Read the old stone",
+  "backText": "You have what {name} asked for.",
+  "backGoal": "Go back to {name} in {town}",
+  "notesTitle": "{name}’s notebook",
+  "notesText": "{rival} in {rivalTown} has the notebook that was taken from {name}.",
+  "notesGoal": "Get the notebook from {rival} in {rivalTown}",
+  "stone": "Old stone",
+  "stoneSees": "Moss, and writing under it.",
+  "stoneClean": "Scrape off the moss",
+  "stoneCopy": "Copy it down",
+  "stoneLeave": "Leave it",
+  "copied": "You have it on paper, with moss on the edges.",
+  "guard": "Hired hand",
+  "guardOpens": "“Closed. The stone’s closed.” He thinks about that. “We’re moving it tomorrow.”",
+  "guardPay": "Give him {coins} gold for a look",
+  "guardPaid": "“For that you can marry it.” He turns around and looks at the view.",
+  "guardShort": "“That’s not {coins}. I can count that far.”",
+  "guardTalk": "It’s only a stone.",
+  "guardTalkYes": "“That’s what I keep saying!” He steps aside. “Go on. I didn’t see you.”",
+  "guardTalkNo": "“And I’m only a man who hits people.”",
+  "guardFight": "Push past him",
+  "guardFights": "“I was hoping you’d just leave.”",
+  "report": "I found your stone.",
+  "notesReport": "I have your notebook.",
+  "readIt": "Tell me when you’ve worked out more.",
+  "notesAsk": "{name} wants the notebook back.",
+  "notesAskYes": "“Oh, take it. I couldn’t read a word of it anyway. That handwriting!”",
+  "notesAskNo": "“What notebook?” It’s lying on the table. You’re both looking at it.",
+  "notesTake": "Take it when nobody’s looking",
+  "notesTook": "It’s in your bag. {rival} is still talking about the weather.",
+  "notesSeen": "“Put that down. Watch! Watch!”",
+  "notesTell": "{name} knows it was you.",
+  "notesTold": "“Then say I’m sorry. No. Say I’m not here.” You get the notebook, and something for your trouble.",
+  "notesPeek": "Read it on the way",
+  "notesPeeked": "It’s tiny writing, and half of it is about lunch. But the other half isn’t.",
+  "notesBack": "My notebook! And it’s got jam on it. {rival}’s jam. Here, take this.",
+  "notesBackRead": "My notebook! You read it, didn’t you? The ribbon’s in the wrong place. Well. Now there are two of us.",
+  "thief": "And you. I know what you took from my table. Out with you, I’ll be polite again next week.",
+  "tell": "I’ve noticed something about {a} and {b}.",
+  "tellRoot": "I know what you’re looking for.",
+  "tellPay": "For gold",
+  "tellTrade": "Tell me something in return",
+  "tellNo": "Forget it",
+  "told": "Wait. Say that again. {a} and {b}. That’s worth something to me.",
+  "toldOld": "{a} and {b}, yes. I’ve heard that before, but not from somebody who does it. I can still give you a little.",
+  "paid": "Here. And if you find more, come to me first.",
+  "traded": "Fair is fair. Sit, this takes a while.",
+  "tradedNone": "I’d tell you if I had anything you don’t know. I don’t. Take the gold.",
+  "rootPaid": "They won’t believe me. I don’t care. Take it, take all of it.",
+  "nothing": "I’m thinking. It looks like sleeping, but it isn’t.",
+  "theft": [
+   "Somebody broke into {name}’s room in {town}. The silver’s still there. Only paper is gone.",
+   "{name} in {town} has a new lock on the door. All because of a notebook."
+  ],
+  "found": [
+   "They say {hero} has found something the learned people have been after for years.",
+   "There’s talk about {hero}. Something about knowing how it all began. Don’t ask me."
+  ],
+  "letterFrom": "Letter",
+  "letter": "I heard about you in the market, from somebody selling onions. Is it true? Don’t write it down, they open letters. Come by. {name}",
+  "pupil": "Pupil",
+  "pupilOpens": [
+   "I walked four days to get here. Is it you? You’re the one who knows it?",
+   "My teacher sent me. He says you know something he doesn’t, and he’s never said that about anybody."
+  ],
+  "pupilTeach": "Sit down, I’ll show you",
+  "pupilTaught": "It takes all afternoon. In the end they get up without a word, and walk away differently.",
+  "pupilCharge": "That will be {coins} gold",
+  "pupilCharged": "They count it out in small coins. It takes all afternoon, but they leave happy.",
+  "pupilNo": "You walked here for nothing",
+  "pupilSent": "“Four days,” they say. “All right. Four days back, then.”",
+  "taker": "Stranger",
+  "takerSeen": "Somebody is standing in the road ahead, waiting for you.",
+  "takerOpens": [
+   "You’re the one they talk about. I’ve been paid to find out what you know. We can do this nicely.",
+   "There you are. My master wants to know how you do it. He doesn’t want to know whether you’d like to tell him."
+  ],
+  "takerTell": "All right, I’ll tell you",
+  "takerTold": "They write it all down and read it back to you. Twice. Then they’re gone, and by next week half the country will know.",
+  "takerTalk": "There’s nothing to know",
+  "takerTalkYes": "They look at you for a while. “You know, I thought so. Nobody who knows anything has shoes like that.”",
+  "takerTalkNo": "“That’s what people say who know something.”",
+  "takerRun": "Run",
+  "takerRunYes": "You’re faster. That’s part of it, but you don’t tell them that.",
+  "takerRunNo": "They’ve been paid well enough to run, too.",
+  "takerFight": "Come and get it",
+  "takerFights": "“Not nicely, then.”",
+  "unnamed": "somebody at the guild"
+ },
+ "wheres": [
+  {
+   "kind": "StoneRing",
+   "words": "in a ring of standing stones"
+  },
+  {
+   "kind": "RuinedTower",
+   "words": "by a ruined tower"
+  },
+  {
+   "kind": "GreatOak",
+   "words": "under a very big oak"
+  },
+  {
+   "kind": "DeadGrove",
+   "words": "where the trees are dead"
+  },
+  {
+   "kind": "FlowerMeadow",
+   "words": "in the middle of a meadow"
+  },
+  {
+   "kind": "Orchard",
+   "words": "in an old orchard"
+  },
+  {
+   "kind": "IslandLake",
+   "words": "by a round lake"
+  }
+ ]
+}
