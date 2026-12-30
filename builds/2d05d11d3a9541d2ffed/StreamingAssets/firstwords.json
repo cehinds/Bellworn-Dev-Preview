@@ -1,0 +1,26 @@
+{
+  "fight": {
+    "rescued": "You got me loose. Thank you. I was out of breath.",
+    "close": "Here, lean on me. I saw how close that was.",
+    "untouched": "You look fit to go again. Give me a breath first.",
+    "other": "My hands are shaking. Are yours?",
+    "alone": "You’re back. Sit. You tell it, I’ll write."
+  },
+  "night": {
+    "paid": "You paid the healer already? I’d been saving up to help.",
+    "lamp": "You took the lamp job. I’m glad you stayed close.",
+    "alone": "When you said you’d go alone, I nearly followed you.",
+    "with": "I’m glad you chose us. I’d been trying to find a way to ask."
+  },
+  "bread": {
+    "hurt": "There’s blood on this sack. Is it yours? Sit down.",
+    "shared": "Did the folk at the door eat? Good. That saves me asking.",
+    "all": "The whole lot? I’d only set out half the baskets.",
+    "paysAll": "The cook counts {pay} gold into your hand.",
+    "paysNothing": "The cook pays you nothing.",
+    "paysHalf": "The cook pays you half the reward, {pay} gold.",
+    "story": "He told me his name this evening. He said it twice.",
+    "truth": "She took him home. He held the door for her.",
+    "silence": "He ate his piece. He asked whether you’d got home."
+  }
+}

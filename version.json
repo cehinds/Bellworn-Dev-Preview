@@ -1,19 +1,16 @@
 {
   "channel": "dev",
-  "source": "0c8ccae46649b85cb171930fbeff192e7eb7e252",
-  "branch": "chore/trial-1463",
-  "version": "0.1.11.193",
-  "lifetimeBuild": 1463,
-  "id": "33de5af9fbf96d343040",
-  "staged": "2026-12-30T23:18:58.363Z",
+  "source": "210c50bda7db2e16512cc3eb7e08e03833de0e75",
+  "branch": "chore/trial-1464",
+  "version": "0.1.11.194",
+  "lifetimeBuild": 1464,
+  "id": "2d05d11d3a9541d2ffed",
+  "staged": "2026-12-30T23:40:55.586Z",
   "downloads": [],
-  "whereToLook": "Take a friend to the market and listen. Then ask two strangers for directions to the same place.",
+  "whereToLook": "Check the board in the town square for the next vote. Open the guild accounts and see if the sums add up.",
   "whatsNew": [
-    "Your companions have a few words about hats. Some locals might tell you why they won't mark your map.",
-    "Townsfolk still eat, sleep and change shifts while you rest. They'll pick up where they left off when you load a save.",
-    "Dark hair catches more light at the edges. Windows under deep eaves reflect less of the sky.",
-    "Sworn friends can step between you and a blow or strike with you. A sworn company can choose a name and a banner.",
-    "Look for mana stones in mines and caves. Pour spare mana into one at rest, or break it for a burst of power.",
-    "Scholars sell their own books. Check your skill notes to see which friend or scholar taught you a trick."
+    "The square now posts the council vote and the next court day.",
+    "Guild accounts have a page of their own. Read the full list, then take a closer look if something seems off.",
+    "A spell you’ve made your own keeps its original shape and effect when you cast it or hold it."
   ]
 }

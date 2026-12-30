@@ -2,6 +2,22 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "210c50bda7db2e16512cc3eb7e08e03833de0e75",
+      "branch": "chore/trial-1464",
+      "version": "0.1.11.194",
+      "lifetimeBuild": 1464,
+      "id": "2d05d11d3a9541d2ffed",
+      "staged": "2026-12-30T23:40:55.586Z",
+      "downloads": [],
+      "whereToLook": "Check the board in the town square for the next vote. Open the guild accounts and see if the sums add up.",
+      "whatsNew": [
+        "The square now posts the council vote and the next court day.",
+        "Guild accounts have a page of their own. Read the full list, then take a closer look if something seems off.",
+        "A spell you’ve made your own keeps its original shape and effect when you cast it or hold it."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "0c8ccae46649b85cb171930fbeff192e7eb7e252",
       "branch": "chore/trial-1463",
       "version": "0.1.11.193",
@@ -36,25 +52,6 @@
         "Companions can fight with moves you taught them and call out tactics during a fight.",
         "Listen to your companions when you first meet them, then ask for a story by the fire.",
         "Hair and cloth settle more naturally after a quick turn. Watch the smoke rise at different speeds above the rooftops."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "dc8a0b92cfebf875be448b3f9bb798fc772f88cd",
-      "branch": "chore/trial-1461",
-      "version": "0.1.11.191",
-      "lifetimeBuild": 1461,
-      "id": "92ebcfa8a1bb6c9b42f4",
-      "staged": "2026-12-30T22:00:53.001Z",
-      "downloads": [],
-      "whereToLook": "Open Character, then press S. Choose a skill and press V to see what you know and what a friend could teach you.",
-      "whatsNew": [
-        "The skill map starts with the moves you know. Practice, clues and conversations reveal new connections.",
-        "A friend can show you a move. Return the favor by teaching a companion one of yours.",
-        "Books open across two pages. Follow colored clues to a teacher or town, and watch for authors who get things wrong.",
-        "Ask a companion at the fire what she won for ringing a bell with her head. Travelers have new stories about the giants, too.",
-        "Town fountains spill over the rim in separate streams. Watch the water hit the basin or catch a blink during conversation.",
-        "Use Y to listen at a door, look for traps or follow someone. You can also aim combat cards at portraits."
       ]
     }
   ]
