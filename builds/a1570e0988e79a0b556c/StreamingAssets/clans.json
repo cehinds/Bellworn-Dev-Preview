@@ -1,0 +1,191 @@
+{
+  "unnamed": [{ "id": "eye", "odds": 7 }, { "id": "breath", "odds": 5 }],
+  "clans": [
+    { "id": "varrow", "name": "Varrow", "does": "You notice things other people miss.", "talent": 4,
+      "story": "The Varrows kept the hill beacons. They watched for riders long after there was anyone to warn.",
+      "rumor": "Shepherds say a Varrow never needed the beacon to see who was coming.",
+      "traits": [{ "id": "eye", "odds": 26 }, { "id": "breath", "odds": 4 }] },
+    { "id": "tolm", "name": "Tolm", "does": "You hold on when others let go.", "talent": 2,
+      "story": "The Tolms hauled salt over the pass, winter and summer. Most of them are buried beside the road.",
+      "rumor": "They say one of them walked for nine days, and only sat down when somebody asked.",
+      "traits": [{ "id": "breath", "odds": 24 }, { "id": "eye", "odds": 4 }] },
+    { "id": "sabrel", "name": "Sabrel", "does": "Your hands are quick.", "talent": 1,
+      "story": "The Sabrels taught dancing and fencing in the same room. The money was in the dancing.",
+      "rumor": "People close their shutters when a Sabrel stares. Nobody will say why.",
+      "traits": [{ "id": "eye", "odds": 18 }] },
+    { "id": "orrin", "name": "Orrin", "does": "People listen when you talk.", "talent": 5,
+      "story": "The Orrins settled other people’s quarrels. In the end nobody was left to settle theirs.",
+      "rumor": "Their hearth is said to burn without wood. It’s been cold for years.",
+      "traits": [{ "id": "eye", "odds": 22 }] }
+  ],
+  "eye": {
+    "wound": "strainedEyes",
+    "lowHealth": 25, "momentsMost": 3,
+    "seeCost": 6, "wayCost": 11,
+    "seenPercent": 150, "readPercent": 50,
+    "strainSight": 1, "strainWay": 2, "strainWarn": 4, "strainHurt": 7, "nightEase": 4,
+    "tearsLeast": 2, "tearsMost": 3,
+    "bossLearns": 2, "bossNudge": 20,
+    "growth": [6, 16], "growthSight": 1, "growthBoss": 2,
+    "sleepTurns": 2, "dreadHealth": 30, "bindVulnerable": 1, "turnMark": 2,
+    "wakes": "Everything slows. For a moment you see exactly what it’s going to do.",
+    "warns": "Your sight swims",
+    "hurts": "Something burns behind your eyes",
+    "tears": "Something tears behind your eyes, and it’s quiet",
+    "shrugs": "won’t meet your eyes",
+    "learned": "has learned not to look at you",
+    "changing": "Your eyes are changing", "page": "Behind your eyes", "picture": "eyeOpens",
+    "sight": { "id": "sight", "name": "The Long Look", "does": "You see where it’s open, and where its next blow will go", "hurtDoes": "It hurts to look. Rest, or you could lose this" },
+    "ways": [
+      { "id": "forget", "name": "Lost Thought", "does": "It forgets the move it was about to make", "price": "Your guard drops while you look.", "told": "forgets what it was doing" },
+      { "id": "turn", "name": "Wrong Friend", "does": "It strikes one of its own instead", "price": "The others see you do it, and hit you harder.", "told": "looks at its own side" },
+      { "id": "dread", "name": "Old Fear", "does": "If it’s badly hurt, it sees what it fears most and runs", "price": "You see it too. Your next blow is softer.", "told": "sees something behind you, and runs" },
+      { "id": "sleep", "name": "Heavy Lids", "does": "It sleeps until somebody strikes it", "price": "Your own arms get heavy.", "told": "falls asleep on its feet" },
+      { "id": "bind", "name": "Hold Still", "does": "It can’t move or guard itself", "price": "Neither can your legs.", "told": "can’t move" }
+    ]
+  },
+  "breath": {
+    "wound": "rawLungs",
+    "lowHealth": 25, "momentsMost": 3,
+    "strainWarn": 5, "strainHurt": 8, "nightEase": 4,
+    "tearsLeast": 2, "tearsMost": 3,
+    "growth": [6, 18],
+    "ebbTurns": 1,
+    "ribsGuard": 4, "ribsEbb": 1, "furyHarder": 25, "longTurns": 1, "longHunger": 180, "rushCost": 150, "rushDraw": 1,
+    "runs": 60, "eats": 35,
+    "wakes": "Your lungs open, all the way down. You didn’t know there was that much of you.",
+    "warns": "Your ribs ache",
+    "hurts": "Something gives in your chest",
+    "tears": "Something tears in your chest, and a breath is only a breath again",
+    "leaves": "It leaves you. Your arms are like lead",
+    "emptied": "You could eat the table",
+    "changing": "Your breath is deeper", "page": "Under your ribs", "picture": "breathOpens",
+    "hurtDoes": "It hurts to breathe in. Rest, or you could lose this",
+    "limits": [
+      { "name": "Deep Breath", "does": "You’re stronger for a few turns. Then your arms give out", "told": "breathes in, and in",
+        "turns": 3, "sp": 1, "harder": 0, "openCost": 6, "turnCost": 2, "strain": 1, "hunger": 90, "tires": 30 },
+      { "name": "Past the Burn", "does": "You hit harder and tire less. It costs more, too", "told": "stops feeling it",
+        "turns": 3, "sp": 2, "harder": 15, "openCost": 8, "turnCost": 4, "strain": 2, "hunger": 180, "tires": 60 },
+      { "name": "Nothing Held Back", "does": "Everything you have, for a moment. Win before it ends", "told": "lets go of all of it",
+        "turns": 2, "sp": 3, "harder": 35, "openCost": 12, "turnCost": 6, "strain": 3, "hunger": 300, "tires": 110 }
+    ],
+    "ways": [
+      { "id": "ribs", "name": "Iron Ribs", "does": "Your chest locks, and blows glance off it", "price": "Your arms stay heavy for longer afterwards." },
+      { "id": "fury", "name": "Hot Blood", "does": "Your blows land harder while it lasts", "price": "You don’t guard yourself as well." },
+      { "id": "slow", "name": "Slow Heart", "does": "Once you’ve breathed in, holding it doesn’t hurt", "price": "You stay calm, and hit no harder than usual." },
+      { "id": "long", "name": "Long Wind", "does": "It lasts longer", "price": "You’ll be starving afterwards." },
+      { "id": "rush", "name": "Racing Heart", "does": "You always see one more move", "price": "Every breath hurts more." }
+    ]
+  },
+  "blood": {
+    "wound": "hotVeins", "lowHealth": 25, "momentsMost": 2,
+    "strainWarn": 3, "strainHurt": 5, "nightEase": 2, "tearsLeast": 2, "tearsMost": 3, "growth": [4, 12],
+    "cost": 5, "strainUse": 1, "growthUse": 1, "rests": 0,
+    "heat": 2, "most": 90, "embersKeep": 50, "embersBurn": 2, "bankedMends": 50, "bankedHeat": 60, "spreadBurn": 3, "spiteWounds": 50, "spiteCost": 180,
+    "card": "Let It Burn", "art": "flameToBlade",
+    "does": "Until the fight is over, every wound makes your next blow hotter. None of them will close",
+    "hurtDoes": "Your blood is still burning from last time. Rest, or you could lose this",
+    "told": "goes red to the fingertips",
+    "over": "It cools",
+    "wakes": "It hurts, and then it’s only hot. You look at your hands and they’re steaming.",
+    "warns": "Your blood pounds in your ears", "hurts": "It burns all the way up your arms",
+    "tears": "Something goes out inside you, and a wound is only a wound again",
+    "changing": "Your blood runs hotter", "page": "In your blood", "picture": "breathOpens",
+    "ways": [
+      { "id": "embers", "name": "Embers", "does": "Some of the heat stays after a blow", "price": "It burns you a little every turn." },
+      { "id": "banked", "name": "Banked Fire", "does": "Healing still works a little", "price": "You don’t get as hot." },
+      { "id": "spread", "name": "Catching", "does": "Whoever you hit while you’re hot catches fire", "price": "You drop your guard to do it." },
+      { "id": "spite", "name": "Old Wounds", "does": "The wounds you already have count too", "price": "Letting it burn hurts a lot more." }
+    ]
+  },
+  "stone": {
+    "wound": "stiffJoints", "lowHealth": 25, "momentsMost": 2,
+    "strainWarn": 4, "strainHurt": 7, "nightEase": 3, "tearsLeast": 2, "tearsMost": 3, "growth": [5, 14],
+    "cost": 4, "strainUse": 1, "growthUse": 1, "rests": 4,
+    "turns": 2, "guard": 27, "softer": 25, "late": 50,
+    "longTurns": 1, "longLate": 65, "shards": 10, "shardGuard": 75, "mend": 8, "mendSofter": 15, "friends": 12, "friendGuard": 75,
+    "card": "Stand Like Stone", "art": "holdLine",
+    "does": "Your skin turns to stone for two turns. You can’t leave your place, you hit softer, and afterwards you’re slow",
+    "hurtDoes": "Your joints haven’t come loose yet. Rest, or you could lose this",
+    "told": "goes gray and stops moving",
+    "over": "The stone flakes off you. You can hardly bend your arms",
+    "wakes": "The blow lands, and nothing gives. There’s gray creeping over your knuckles.",
+    "warns": "It takes a while to come off", "hurts": "Your joints grind when you move",
+    "tears": "It cracks, right through, and skin is only skin again",
+    "changing": "Your skin remembers the stone", "page": "Under your skin", "picture": "frostRing",
+    "ways": [
+      { "id": "long", "name": "Winter Stone", "does": "It lasts a turn longer", "price": "You’re even slower afterwards." },
+      { "id": "shards", "name": "Shards", "does": "When it comes off, it flies at every foe", "price": "The stone is thinner." },
+      { "id": "mend", "name": "Closed Over", "does": "Your wounds close under it", "price": "You hit softer still." },
+      { "id": "friends", "name": "Wall", "does": "It covers your friends too", "price": "There’s less of it for you." }
+    ]
+  },
+  "quick": {
+    "wound": "shakingHands", "lowHealth": 25, "momentsMost": 2,
+    "strainWarn": 5, "strainHurt": 8, "nightEase": 3, "tearsLeast": 2, "tearsMost": 3, "growth": [6, 16],
+    "cost": 6, "strainUse": 1, "growthUse": 1, "rests": 3,
+    "sp": 2, "cards": 3, "shakes": 1, "tired": 1,
+    "steadyCost": 180, "hardFirst": 40, "hardCards": 1, "awayGuard": 10, "awayTired": 1, "nudge": 12, "nudgeStrain": 1,
+    "card": "And Again", "art": "riposte",
+    "does": "You go again before anyone can blink. Next turn your hands shake, and you drop a card",
+    "hurtDoes": "Your hands haven’t stopped shaking. Rest, or you could lose this",
+    "told": "is already moving again",
+    "over": "Your hands shake",
+    "wakes": "Everyone has slowed down. It takes you a moment to see that it’s you.",
+    "warns": "Your fingers tremble", "hurts": "Your hands cramp shut",
+    "tears": "Something snaps in your wrists, and your hands are only as fast as anyone’s",
+    "changing": "Your hands are ahead of you", "page": "In your fingers", "picture": "breathOpens",
+    "ways": [
+      { "id": "steady", "name": "Steady Fingers", "does": "Your hands don’t shake afterwards", "price": "It costs you a lot more health." },
+      { "id": "hard", "name": "First One Lands", "does": "The first blow of it hits harder", "price": "You get one card less out of it." },
+      { "id": "away", "name": "Gone Already", "does": "You’re out of the way before they answer", "price": "You’re more tired next turn." },
+      { "id": "blur", "name": "Blur", "does": "They lose track of you, and need longer for their turn", "price": "It’s harder on your hands." }
+    ]
+  },
+  "trial": {
+    "pieces": 2, "level": 8, "nights": 3, "again": 2, "weaker": 15, "easier": 10, "health": 55, "stands": 7,
+    "left": [ { "hero": "reaver", "health": 82 }, { "hero": "rogue", "health": 47 }, { "hero": "starseer", "health": 35 } ],
+    "signs": [
+      "You slept badly. Your hands won’t get warm.",
+      "You dropped your cup this morning. You looked at it for a while before you picked it up.",
+      "You’re tired, and the day hasn’t started yet. The mark in your right palm itches.",
+      "You had to sit down twice while you were getting dressed."
+    ],
+    "before": ["You’re on the hill again.", "You’re so tired. You can hardly lift your arms.", "Something is coming up, the way it did before."],
+    "opens": "Your right palm is hot. The rest of you is cold.",
+    "stood": ["You’re still on your feet.", "The mark in your palm burns. Then it stops, and you’re awake."],
+    "fell": ["You wake up on the floor, next to your blanket.", "You’re cold, and you’re still tired."],
+    "leave": "Next time you wake where you lay down to sleep.",
+    "calls": [
+      { "trait": "eye", "tags": ["subject:keen", "damage:piercing", "accent:keen", "subject:binding", "subject:hiddenStep"] },
+      { "trait": "breath", "tags": ["technique:greatsword", "technique:unarmed", "motion:unarmed", "motion:grapple", "subject:sweep"] },
+      { "trait": "hand", "tags": ["school:arcane", "spirit", "construct", "subject:counter"] },
+      { "trait": "blood", "tags": ["fire", "recipe:fire", "accent:kindled", "subject:emberInk"] },
+      { "trait": "stone", "tags": ["recipe:guard", "subject:guard", "subject:stout", "ward", "technique:swordShield"] },
+      { "trait": "quick", "tags": ["technique:twinDaggers", "basic", "subject:strike"] }
+    ]
+  },
+  "hand": {
+    "wound": "strainedEyes",
+    "lowHealth": 25, "momentsMost": 1,
+    "looks": 2, "cost": 5, "dearer": 160,
+    "strength": 160, "rough": 80, "better": 50, "most": 45,
+    "strainUse": 1, "strainWarn": 4, "strainHurt": 7, "nightEase": 4,
+    "tearsLeast": 2, "tearsMost": 3,
+    "nudge": 15, "upsetMark": 2,
+    "growth": [6, 16], "growthUse": 1, "growthBoss": 2,
+    "wakes": "You’ve seen that before. Your hands move before you’ve made up your mind.",
+    "warns": "Your sight swims",
+    "hurts": "Something burns behind your eyes",
+    "tears": "Something tears behind your eyes, and your hands are only your own again",
+    "changing": "Your hands know more than you do", "page": "In your hands", "picture": "frostRing",
+    "does": "You had this from {foe}. Next turn you hold a card less",
+    "hurtDoes": "It hurts to look. Rest, or you could lose this",
+    "ways": [
+      { "id": "quick", "name": "Once Is Enough", "does": "You only have to see a move once", "price": "It costs you more health, and it lands softer than theirs did." },
+      { "id": "again", "name": "By Heart", "does": "You can make each move twice", "price": "Your own moves come slowly for two turns." },
+      { "id": "better", "name": "Better Than Theirs", "does": "It lands harder than theirs did", "price": "You drop your guard to do it." },
+      { "id": "upset", "name": "That’s Mine", "does": "Whoever you hit with it needs a moment", "price": "It makes them angry. The next blow at you is harder." }
+    ]
+  }
+}

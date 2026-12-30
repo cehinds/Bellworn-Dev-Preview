@@ -2,6 +2,25 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "3094c678e94dbc6158db700357fbe4f44994e293",
+      "branch": "chore/trial-1458",
+      "version": "0.1.11.188",
+      "lifetimeBuild": 1458,
+      "id": "a1570e0988e79a0b556c",
+      "staged": "2026-12-30T20:02:18.492Z",
+      "downloads": [],
+      "whereToLook": "Raise a held spell, then reload the fight. Check its level and the effects on your party before playing the next card.",
+      "whatsNew": [
+        "On a held spell, LB and RB preview levels. Press A to confirm, B to undo or Y to inspect. Hold X to let go.",
+        "Focus replaces Channel. Spend stamina to recover Concentration. The longer option also restores mana.",
+        "Overcharge can boost your attributes for the rest of a fight when a card restores health, mana or Concentration.",
+        "Check the monthly guild lists, sign another register and see your share of a job before taking it.",
+        "Couriers deliver winning bids. A lost dispatch can delay a contract. Check the calendar for court hearings.",
+        "Visit the mines that supply Bellhaven. A closure can leave the shelves bare or send traders farther afield."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "5220be56d3647d30dac02d1d50142bb0cab14045",
       "branch": "chore/trial-1457",
       "version": "0.1.11.187",

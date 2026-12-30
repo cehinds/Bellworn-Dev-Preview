@@ -1,0 +1,12 @@
+{
+  "guilds": [
+    {"id": "wayfarers", "name": "The Wayfarers", "town": "town", "place": "atlas.guild", "main": true, "weight": 6, "tier": 3, "purse": 2400, "about": "The old guild of Bellhaven. They take most kinds of work and look after their own.", "price": 94, "share": 10, "likes": -1},
+    {"id": "openhand", "name": "The Open Hand", "town": "town", "place": "atlas.homeInn", "weight": 4, "tier": 1, "purse": 900, "about": "Three clerks and a table at the inn. They keep little for themselves and are proud of it.", "price": 86, "share": 6, "likes": 0},
+    {"id": "highwater", "name": "The Highwater Guild", "town": "atlas.town", "place": "atlas.riverGuild", "main": true, "weight": 5, "tier": 4, "purse": 3600, "about": "The city’s own guild, with a hall of its own and a long memory.", "price": 96, "share": 11, "likes": -1},
+    {"id": "compass", "name": "The Gilt Compass", "town": "atlas.town", "place": "atlas.inn", "weight": 3, "tier": 3, "purse": 3000, "about": "They go after dangerous work and charge the town for it. Their clerk wears a better coat than you do.", "price": 100, "share": 15, "likes": 1},
+    {"id": "ferry", "name": "The Ferry Guild", "town": "atlas.town", "place": "atlas.market", "weight": 3, "tier": 2, "purse": 1500, "about": "They began as ferrymen carrying letters. Letters are still what they do best.", "price": 90, "share": 9, "likes": 2}
+  ],
+  "signedTwice": 35,
+  "office": {"officeCut": 10, "guildCutMost": 20, "license": 1, "outsiders": false, "usualShare": 10, "usualPrice": 94, "lowest": 75, "cheap": 84, "greener": 2, "cheaper": 4, "hungry": 6, "loaded": 3, "load": 2, "wobble": 3, "surety": 25, "penalty": 15, "strictAbove": 1, "usualAbove": 2, "looseAbove": 4, "forRank": 3, "forRecord": 20, "forgiven": 4, "luck": 5, "raise": 20, "mostRaises": 3, "moreDays": 6},
+  "month": {"wages": 45, "wagePerCompany": 14, "wagePerRank": 18, "goodsPerCompany": 8, "upkeepHall": 60, "upkeepTable": 20, "repairOdds": 25, "repairLeast": 40, "repairMost": 160, "feePerMark": 1, "tax": 10, "perMark": 3, "goldPerPoint": 4, "kept": 2, "ranks": [0, 35, 60, 90, 125, 165, 215], "slack": 6, "lastMonths": 12}
+}
