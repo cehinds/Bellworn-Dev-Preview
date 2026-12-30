@@ -1,0 +1,42 @@
+{
+  "card": "Feel for Magic",
+  "alwaysFrom": 5, "reachFirst": 24, "reachPerLevel": 8, "whatFrom": 3, "someGround": 20, "richGround": 45, "stronger": 8,
+  "load": {
+    "near": 12, "minor": 1, "major": 3,
+    "steps": [
+      { "from": 0 },
+      { "from": 3, "levels": 2, "learn": 15, "wear": 85, "gift": 10, "signs": [
+        "Your breath shows, though it isn’t cold.", "A dog gets up as you come near, and lies down farther off.", "Your pack is warm against your back." ] },
+      { "from": 9, "levels": 4, "learn": 35, "wear": 60, "gift": 30, "effects": 1, "signs": [
+        "The frost has melted around the place where you slept.", "There are no birds where you walk.", "The ground hums under your feet, very low.", "The fire leans toward you, whatever the wind does." ] },
+      { "from": 18, "levels": 8, "learn": 60, "wear": 25, "gift": 75, "effects": 2, "signs": [
+        "The shadows fall toward you, all of them.", "The water in your flask trembles while you stand still.", "Everything that has legs is running from you, for as far as you can see.", "The ground shakes, and stops when you hold your breath." ] }
+    ]
+  },
+  "methods": [
+    {"id": "hearthBell", "name": "Hearth bell", "branch": "society", "how": "always", "tells": "near", "reach": 8, "rank": 0,
+      "looks": "A small brass bell on the desk rings, and nobody has touched it."},
+    {"id": "listeningPrayer", "name": "Listening prayer", "branch": "faith", "how": "hand", "tells": "near", "reach": 20, "rank": 1,
+      "looks": "They close their eyes, say something under their breath, and wait for an answer."},
+    {"id": "threadedNeedle", "name": "Needle on a thread", "branch": "technology", "how": "hand", "tells": "where", "reach": 12, "rank": 1,
+      "looks": "They hold up a needle on a thread. It swings, slows, and stays pointing."},
+    {"id": "stillWater", "name": "Bowl of still water", "branch": "magic", "how": "hand", "tells": "where", "reach": 25, "rank": 1,
+      "looks": "They set a bowl of water on the table and watch the light in it lean to one side."},
+    {"id": "roll", "name": "The roll of the gifted", "branch": "society", "how": "hand", "tells": "what", "reach": 4, "rank": 2,
+      "looks": "They turn the pages of a thick register, look at you, and turn back a page."},
+    {"id": "smokedLens", "name": "Smoked lens", "branch": "technology", "how": "hand", "tells": "what", "reach": 15, "rank": 2,
+      "looks": "They raise a dark lens to one eye and look you over from head to foot."},
+    {"id": "openPalm", "name": "Open palm", "branch": "magic", "how": "always", "tells": "where", "reach": 30, "rank": 3,
+      "looks": "Their hand turns over by itself, palm up, toward you."},
+    {"id": "gateLamp", "name": "Gate lamp", "branch": "technology", "how": "always", "tells": "what", "reach": 40, "rank": 3,
+      "looks": "The lamp over the gate burns white as you come up to it."},
+    {"id": "vigil", "name": "The long vigil", "branch": "faith", "how": "always", "tells": "what", "reach": 60, "rank": 3,
+      "looks": "One of them has been awake for days, and stands up as you come in."},
+    {"id": "childrenOnTheWall", "name": "Eyes in every street", "branch": "society", "how": "always", "tells": "what", "reach": 50, "rank": 3,
+      "looks": "A child on a wall looks at you, jumps down and runs."},
+    {"id": "longQuestion", "name": "The long question", "branch": "magic", "how": "hand", "tells": "soul", "reach": 2, "rank": 4,
+      "looks": "They take your hand, turn it over, and ask you your name three times."},
+    {"id": "soulGlass", "name": "Soul glass", "branch": "technology", "how": "hand", "tells": "soul", "reach": 3, "rank": 4,
+      "looks": "They hold a clear pane between you and the light, and look at what doesn’t throw a shadow."}
+  ]
+}

@@ -1,19 +1,16 @@
 {
   "channel": "dev",
-  "source": "177cf74b309d26062b779d7805c3bbc798d72ce3",
-  "branch": "chore/trial-1454",
-  "version": "0.1.11.184",
-  "lifetimeBuild": 1454,
-  "id": "7b207d9c077330e305a3",
-  "staged": "2026-12-30T17:48:35.725Z",
+  "source": "addadceea81aa318f5a3708eae30e4b4fb64ac38",
+  "branch": "chore/trial-1455",
+  "version": "0.1.11.185",
+  "lifetimeBuild": 1455,
+  "id": "0c8d9522454475219b9d",
+  "staged": "2026-12-30T18:11:32.720Z",
   "downloads": [],
-  "whereToLook": "Check the date beside the version on the title screen. In the ward, ask your rescuer what you said.",
+  "whereToLook": "Hold a spell in a fight. Use the arrows or controller bumpers to see what can break your Concentration.",
   "whatsNew": [
-    "Ask if anyone else was found. After feeding the families at the kitchen door, listen for news of their lanterns on the road.",
-    "The Warrior’s cloak has an ochre border. The pack leader’s muzzle stays visible when it bites. Fewer houses fade as you pass.",
-    "The new Exertion sign and one-page guide show what drains Concentration, including mana spent on an interrupted spell.",
-    "Hold Bulwark to keep Block between turns. Upgrade Determination for extra damage each turn. Passive cards show opening Block.",
-    "To reach rank seven, find a master, complete the quest and pass the trial.",
-    "See when this build was made on the title, Settings and Controls screens. Download it from Dev tools on the temporary site."
+    "Two illustrated pages show how casting and taking a hit affect Concentration, and what happens when Exertion fills up.",
+    "Picture tutorials wait until you finish talking in the hospital. After one opens, you get at least 15 minutes of play before another.",
+    "Inspect the Stamina gem on the road to see how much breath you have for training and field skills. Rest to refill it."
   ]
 }

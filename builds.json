@@ -2,6 +2,22 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "addadceea81aa318f5a3708eae30e4b4fb64ac38",
+      "branch": "chore/trial-1455",
+      "version": "0.1.11.185",
+      "lifetimeBuild": 1455,
+      "id": "0c8d9522454475219b9d",
+      "staged": "2026-12-30T18:11:32.720Z",
+      "downloads": [],
+      "whereToLook": "Hold a spell in a fight. Use the arrows or controller bumpers to see what can break your Concentration.",
+      "whatsNew": [
+        "Two illustrated pages show how casting and taking a hit affect Concentration, and what happens when Exertion fills up.",
+        "Picture tutorials wait until you finish talking in the hospital. After one opens, you get at least 15 minutes of play before another.",
+        "Inspect the Stamina gem on the road to see how much breath you have for training and field skills. Rest to refill it."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "177cf74b309d26062b779d7805c3bbc798d72ce3",
       "branch": "chore/trial-1454",
       "version": "0.1.11.184",

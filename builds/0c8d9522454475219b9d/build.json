@@ -1,0 +1,171 @@
+{
+  "loader": "tri1455.loader.js",
+  "framework": "tri1455.framework.js.unityweb",
+  "wasm": "tri1455.wasm.unityweb",
+  "version": "0.1.11.185",
+  "lifetimeBuild": 1455,
+  "data": "tri1455.data.unityweb",
+  "dataBytes": 404109254,
+  "parts": [
+    "tri1455.data.unityweb.000.bin",
+    "tri1455.data.unityweb.001.bin",
+    "tri1455.data.unityweb.002.bin",
+    "tri1455.data.unityweb.003.bin",
+    "tri1455.data.unityweb.004.bin",
+    "tri1455.data.unityweb.005.bin",
+    "tri1455.data.unityweb.006.bin",
+    "tri1455.data.unityweb.007.bin",
+    "tri1455.data.unityweb.008.bin",
+    "tri1455.data.unityweb.009.bin",
+    "tri1455.data.unityweb.010.bin",
+    "tri1455.data.unityweb.011.bin",
+    "tri1455.data.unityweb.012.bin",
+    "tri1455.data.unityweb.013.bin",
+    "tri1455.data.unityweb.014.bin",
+    "tri1455.data.unityweb.015.bin",
+    "tri1455.data.unityweb.016.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    1456070
+  ],
+  "partSha256": [
+    "b92f57121fb69506e2d897eeba1602d9a1151d249d62709e5c367f9296bf2896",
+    "aa67604320217a33bf558a4228b1d01278407c8e36296a66c66c2a9c07336d3e",
+    "4152e3aee51a22f0abc84434dedc94c815dd5fde6e46b50b974c853d3c62a146",
+    "7b5720e52d2f72e7c2bb9ffc9ad2b5ca22a96d4f15546366a428e3c034ae15ed",
+    "99f43650b9402f1a03376f8d61f7303888442263d72b89c6802137c7f0cf128a",
+    "22d8cb637421ee5fc77234700f951f3f3781215189fa012792595f4354183bc0",
+    "e8be1e1261d43c954ba20e9736b1141183a25345024313ce86abf25ae5704eeb",
+    "3d3de637787995354c446d6e37b7de1eb5b41aa194ebdec9ba7e132d5c9dc958",
+    "822e2b129a37ae0237ba0938fb60e23b212adebe3e4ad0ec64448927e889f5a3",
+    "579796e2e429434c0c31b384d66a6141fbceb990d11bbc0520c789c34faa483e",
+    "a70e347510637e4b90d92bf77d53205022f9233f5271136394330c1777341b46",
+    "65c4bcd915cc98ddd0e348254121d93212beb89cdce127c8978729597d6393c2",
+    "b052ff3302060390f80ee9e1a769d5520d00b82545bdd04dba072fd03971ab00",
+    "b8b98380ca2ffdd8c90cc54dc92d50117f77c2029d9654ba2f99ee596cbe73ea",
+    "58afc7aaf10e0fd445ff19113291be6c6098fda48e958d2d8fbfeeac62bc70d0",
+    "845140261738328576de53913af303ff48313e5976ad70797c286da49e01f4db",
+    "09cf8d172d61eeb79dd08c5519c68fd0c5e6fd7295345395e000d9b3b483d3eb"
+  ],
+  "id": "0c8d9522454475219b9d",
+  "channel": "dev",
+  "source": "addadceea81aa318f5a3708eae30e4b4fb64ac38",
+  "branch": "chore/trial-1455",
+  "staged": "2026-12-30T18:11:32.720Z",
+  "downloads": [],
+  "whereToLook": "Hold a spell in a fight. Use the arrows or controller bumpers to see what can break your Concentration.",
+  "whatsNew": [
+    "Two illustrated pages show how casting and taking a hit affect Concentration, and what happens when Exertion fills up.",
+    "Picture tutorials wait until you finish talking in the hospital. After one opens, you get at least 15 minutes of play before another.",
+    "Inspect the Stamina gem on the road to see how much breath you have for training and field skills. Rest to refill it."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "0c8d9522454475219b9d",
+    "rawSha256": "e38effa2a52c426882313b5d46d4e1447e6c0eb09d1f06000fbcf1333f00f61e",
+    "dataBytes": 404109254,
+    "parts": [
+      {
+        "sha256": "b92f57121fb69506e2d897eeba1602d9a1151d249d62709e5c367f9296bf2896",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "aa67604320217a33bf558a4228b1d01278407c8e36296a66c66c2a9c07336d3e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "4152e3aee51a22f0abc84434dedc94c815dd5fde6e46b50b974c853d3c62a146",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "7b5720e52d2f72e7c2bb9ffc9ad2b5ca22a96d4f15546366a428e3c034ae15ed",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "99f43650b9402f1a03376f8d61f7303888442263d72b89c6802137c7f0cf128a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "22d8cb637421ee5fc77234700f951f3f3781215189fa012792595f4354183bc0",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e8be1e1261d43c954ba20e9736b1141183a25345024313ce86abf25ae5704eeb",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "3d3de637787995354c446d6e37b7de1eb5b41aa194ebdec9ba7e132d5c9dc958",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "822e2b129a37ae0237ba0938fb60e23b212adebe3e4ad0ec64448927e889f5a3",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "579796e2e429434c0c31b384d66a6141fbceb990d11bbc0520c789c34faa483e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "a70e347510637e4b90d92bf77d53205022f9233f5271136394330c1777341b46",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "65c4bcd915cc98ddd0e348254121d93212beb89cdce127c8978729597d6393c2",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b052ff3302060390f80ee9e1a769d5520d00b82545bdd04dba072fd03971ab00",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b8b98380ca2ffdd8c90cc54dc92d50117f77c2029d9654ba2f99ee596cbe73ea",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "58afc7aaf10e0fd445ff19113291be6c6098fda48e958d2d8fbfeeac62bc70d0",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "845140261738328576de53913af303ff48313e5976ad70797c286da49e01f4db",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "09cf8d172d61eeb79dd08c5519c68fd0c5e6fd7295345395e000d9b3b483d3eb",
+        "bytes": 1456070,
+        "shared": false
+      }
+    ]
+  }
+}

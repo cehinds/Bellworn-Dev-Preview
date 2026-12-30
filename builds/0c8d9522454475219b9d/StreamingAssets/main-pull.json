@@ -1,0 +1,337 @@
+{
+  "rules": {
+    "opens": 15,
+    "quiet": 7,
+    "again": 30,
+    "patience": 2,
+    "signGap": 1,
+    "strikeAfter": 2,
+    "lasts": 2,
+    "offers": 3,
+    "price": 40,
+    "onTheWay": 20
+  },
+  "words": {
+    "after": "{town} talks about nothing else, {since}. But whoever comes through has other news too, and it’s all from somewhere else.",
+    "none": "{town} talks about nothing else, {since}.",
+    "going": "I’ll go to {to}",
+    "stay": "I’ll stay here for now",
+    "leave": "Step back",
+    "news": "What people say",
+    "journal": "Whatever it was that came to {town}, sitting here won’t explain it."
+  },
+  "milestones": [
+    {
+      "id": "city",
+      "days": 30,
+      "mayPass": false,
+      "goals": [
+        "city"
+      ]
+    },
+    {
+      "id": "arrive",
+      "days": 40,
+      "mayPass": false,
+      "goals": [
+        "city"
+      ]
+    },
+    {
+      "id": "home",
+      "days": 45,
+      "mayPass": true,
+      "goals": [
+        "archive"
+      ]
+    },
+    {
+      "id": "piece",
+      "days": 45,
+      "mayPass": true,
+      "goals": []
+    },
+    {
+      "id": "three",
+      "days": 60,
+      "mayPass": true,
+      "goals": []
+    }
+  ],
+  "kinds": [
+    {
+      "id": "tide",
+      "title": "What came up out of the hill",
+      "signs": [
+        "The old hole under the hill at {town} is breathing. Warm air, all day, and a smell of wet fur.",
+        "Nobody’s sheep will go near the hill at {town}. Last night something knocked over the lanterns on that side, one after the other."
+      ],
+      "scene": "It’s open. Whatever lived under the hill is coming up the road into {town}, and it isn’t stopping to eat. It’s running from something, or toward something. A cart lies across the street, and people are climbing it.",
+      "ways": [
+        {
+          "id": "fight",
+          "say": "Stand in the street",
+          "said": "You stand where the street is narrowest. They break on you, and go round, and by evening the hill is quiet.",
+          "cost": "",
+          "minutes": 0,
+          "warmth": 1
+        },
+        {
+          "id": "doors",
+          "say": "Get everybody indoors",
+          "said": "You go from door to door. They run through {town} like water through a gate, and out at the other end. They never looked at a single house. They looked at you.",
+          "cost": "",
+          "minutes": 30,
+          "warmth": 1
+        },
+        {
+          "id": "lead",
+          "say": "Walk out, and see if they follow",
+          "said": "They do. All of them. You walk for an hour with that behind you, and at the river you lie flat, and they go on over.",
+          "cost": "",
+          "minutes": 90,
+          "warmth": 1
+        }
+      ],
+      "lost": "You come round under the cart. They’ve gone through, and out at the other end. The baker’s door is in the baker’s kitchen.",
+      "absent": "It came up out of the hill while you were away, and ran straight through {town}. One of them stood outside your door for a long time, somebody says.",
+      "since": "since the hill opened"
+    },
+    {
+      "id": "raid",
+      "title": "Smoke on three sides",
+      "signs": [
+        "There’s smoke on the hills on three sides of {town}. That’s a lot of people having supper.",
+        "Somebody has cut the bell rope in {town}. It was a clean cut, with a good knife."
+      ],
+      "scene": "They come at dusk, forty or so, with sacks. They aren’t in a hurry. The one in front calls out that nobody needs to be hurt, and that they’d like the grain, the horses, and whatever it is that {town} has suddenly got so lucky with.",
+      "ways": [
+        {
+          "id": "fight",
+          "say": "Stand in the gate",
+          "said": "They’d been told there was nobody here who could fight. The one in front would like a word with whoever told them that.",
+          "cost": "",
+          "minutes": 0,
+          "warmth": 1
+        },
+        {
+          "id": "pay",
+          "say": "Throw them {price} gold",
+          "said": "It’s counted by torchlight, twice. “A pleasure,” says the one in front. “We’ll tell people how reasonable you are.”",
+          "cost": "gold",
+          "minutes": 0,
+          "warmth": 1
+        },
+        {
+          "id": "talk",
+          "say": "Ask what they’ve heard",
+          "said": "“That things grow here,” says the one in front. “That nobody’s ill. That’s not usual, this year.” In the end they take half the grain, and leave the horses.",
+          "cost": "",
+          "minutes": 60,
+          "warmth": 1
+        },
+        {
+          "id": "cellar",
+          "say": "Get people into the cellars",
+          "said": "They take everything that was above ground, and find nobody who was. It’s a very quiet robbery.",
+          "cost": "",
+          "minutes": 0,
+          "warmth": 0
+        }
+      ],
+      "lost": "They step over you. They take the grain and the horses, and somebody puts a sack under your head, which is almost worse.",
+      "absent": "They came with sacks while you were away. {town} has no horses now, and a new bell rope.",
+      "since": "since the sacks"
+    },
+    {
+      "id": "blight",
+      "title": "The grey field",
+      "signs": [
+        "There’s a grey patch in the far field at {town}. It’s the size of a tablecloth. Nobody spilled anything.",
+        "The grey patch at {town} is as big as a barn. The crows walk round it."
+      ],
+      "scene": "In the morning it’s at the first houses. The grass is grey, and so is the fence, and so is a cat, which is sitting quite still. It has come up the hill, against the wind, in a straight line. If you draw that line on, it ends at the bed you slept in.",
+      "ways": [
+        {
+          "id": "burn",
+          "say": "Burn a strip in front of it",
+          "said": "Everybody carries straw. It burns until noon, and the grey stops at the black, like somebody at a doorstep. For now, they say.",
+          "cost": "",
+          "minutes": 120,
+          "warmth": 1
+        },
+        {
+          "id": "salt",
+          "say": "Pay {price} gold for all the salt there is",
+          "said": "You lay a white line across the whole field. It holds. Nobody can say why, and nobody’s soup tastes of anything for a month.",
+          "cost": "gold",
+          "minutes": 0,
+          "warmth": 1
+        },
+        {
+          "id": "move",
+          "say": "Help them carry things out",
+          "said": "Four houses are empty by evening. The grey takes the first, and the second, and then stands there, as if it had lost the thread.",
+          "cost": "",
+          "minutes": 120,
+          "warmth": 1
+        },
+        {
+          "id": "sleep",
+          "say": "Sleep somewhere else tonight",
+          "said": "You lie down in a barn on the other side. In the morning the line has a bend in it. You don’t tell anybody.",
+          "cost": "",
+          "minutes": 0,
+          "warmth": 0
+        }
+      ],
+      "lost": "",
+      "absent": "It came as far as the fourth house while you were away. Then it stopped, they say, on the evening that you left.",
+      "since": "since the field went grey"
+    },
+    {
+      "id": "plenty",
+      "title": "Too good a year",
+      "signs": [
+        "The mill at {town} has run for nine nights. There’s nowhere left to put the flour.",
+        "There are strangers at the inn in {town} who ask what a field costs. One of them has a soldier’s boots on."
+      ],
+      "scene": "There’s wheat in the church. The woodpile has grown past the roof, and children sell blue stones by the road that are warm in the hand. Now there are tents out there too, two lots of them, in two colors, and each has sent somebody very polite to ask who {town} belongs to.",
+      "ways": [
+        {
+          "id": "share",
+          "say": "Have it all carted out and shared",
+          "said": "It takes the whole day. By the evening {town} is an ordinary place with an ordinary barn, and the tents look foolish.",
+          "cost": "",
+          "minutes": 180,
+          "warmth": 1
+        },
+        {
+          "id": "both",
+          "say": "Tell each about the other",
+          "said": "They hadn’t counted each other. They do it now, twice, and by morning both have moved their tents back one hill.",
+          "cost": "",
+          "minutes": 30,
+          "warmth": 1
+        },
+        {
+          "id": "sell",
+          "say": "Sell to both",
+          "said": "Everybody has a little gold and a great many questions. The tents stay.",
+          "cost": "",
+          "minutes": 0,
+          "warmth": 0
+        }
+      ],
+      "lost": "",
+      "absent": "While you were away {town} was asked by two polite people whom it belongs to. Somebody said a name to make them go. It was yours.",
+      "since": "since the good year"
+    },
+    {
+      "id": "found",
+      "title": "What they dug up",
+      "signs": [
+        "Somebody at {town} has dug up a stone that hums. They’ve put it in a bucket. The bucket hums.",
+        "Riders have been asking for the way to {town}. Not the same riders. Not in the same coats."
+      ],
+      "scene": "It’s only a warm stone in a bucket, as far as anybody can see. All the same there are three camps round {town} this morning, and a line of people who’d like to be told that it’s theirs. The finder has begun to cry.",
+      "ways": [
+        {
+          "id": "river",
+          "say": "Carry the bucket to the river",
+          "said": "You do it at noon, where everybody can see. It hisses. Three camps watch it sink, and then there’s nothing to be here for.",
+          "cost": "",
+          "minutes": 60,
+          "warmth": 1
+        },
+        {
+          "id": "give",
+          "say": "Give it to whoever has the fewest swords",
+          "said": "They hadn’t expected to be given it. They’re gone before the others have their boots on, and the others go after them.",
+          "cost": "",
+          "minutes": 30,
+          "warmth": 1
+        },
+        {
+          "id": "ask",
+          "say": "Ask them what they think it is",
+          "said": "You get three answers. A weapon. A medicine. A relic. All three have a map with crosses on it, and none of the maps are the same.",
+          "cost": "",
+          "minutes": 60,
+          "warmth": 1
+        }
+      ],
+      "lost": "",
+      "absent": "They fought over a bucket while you were away. Nobody at {town} can say who has it now, and nobody wants it back.",
+      "since": "since the bucket"
+    }
+  ],
+  "goals": [
+    {
+      "id": "city",
+      "quest": "",
+      "say": "“If anybody can say where {place} is, they’re in {city},” says the carter. “I’d go before the road gets worse.”",
+      "journal": "Somebody in {city} may know where {place} is."
+    },
+    {
+      "id": "archive",
+      "quest": "",
+      "say": "“They write everything down in {city},” says the carter. “Even where a place like {place} used to be.”",
+      "journal": "Ask in {city} until somebody finds {place} on a map."
+    },
+    {
+      "id": "blade",
+      "quest": "blade",
+      "say": "“My cousin’s in the guard at {to},” says a tinker. “There’s one there who cut a hand on a sword nine weeks ago, and it won’t close. They’d pay for an idea.”",
+      "journal": "A guard in {to} has a cut that won’t close."
+    },
+    {
+      "id": "bell",
+      "quest": "bell",
+      "say": "“The bell in {to} rings by itself,” says a woman with a crate of hens. “It rang when I went past. I’m not ill. I’ve asked.”",
+      "journal": "The bell in {to} rings by itself."
+    },
+    {
+      "id": "beast",
+      "quest": "beast",
+      "say": "“They’ve killed the same beast four times in {to},” says a hunter. “It’s polite about it. Somebody should have a look who isn’t from there.”",
+      "journal": "In {to} there’s a beast that has been killed four times."
+    },
+    {
+      "id": "scholar",
+      "quest": "scholar",
+      "say": "“There’s a scholar in {to} who asks everybody about one night,” says the bookseller’s boy. “It’s hundreds of years ago. You’d think it was last week.”",
+      "journal": "Somebody in {to} is asking about one night, a long time ago."
+    },
+    {
+      "id": "cart",
+      "quest": "cart",
+      "say": "“There’s a cart in {to} that doesn’t stop,” says a peddler. “Round the square, day and night, with forty people behind it. They asked me along. I nearly went.”",
+      "journal": "In {to} forty people walk behind a covered cart, and never stop."
+    },
+    {
+      "id": "shares",
+      "quest": "shares",
+      "say": "“There’s a stone in {to} that belongs to forty people,” says a clerk with a sore back. “I carried the page about it once. I’d sooner carry the stone.”",
+      "journal": "In {to} forty people own one stone, and none of them can sleep."
+    },
+    {
+      "id": "heir",
+      "quest": "heir",
+      "say": "“There’s a child in {to} with a crown and no shoes,” says a woman with a basket of socks. “Thirty of them in a cellar. And it’s warm down there. I put my hand on the wall.”",
+      "journal": "In {to} a child from a lost kingdom won’t let go of a marble."
+    },
+    {
+      "id": "village",
+      "quest": "village",
+      "say": "“I had the best bread of my life in {to},” says a carter, “and I couldn’t tell you where. There was a lane. It isn’t on my map. I’ve looked four times.”",
+      "journal": "In {to} there’s a lane that stands on no map."
+    },
+    {
+      "id": "hill",
+      "quest": "hill",
+      "say": "“They’ve had to move the milestone again, in {to},” says a road mender. “It isn’t the milestone. It’s the hill. It’s coming this way.”",
+      "journal": "A hill is walking toward {to}."
+    }
+  ]
+}
