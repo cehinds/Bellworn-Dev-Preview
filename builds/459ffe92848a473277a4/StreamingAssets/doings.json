@@ -1,0 +1,976 @@
+{
+  "doings": [
+    {
+      "id": "fiddle",
+      "when": [
+        "fiddle",
+        "Singing",
+        "Dancing"
+      ],
+      "ask": "What’s that tune?",
+      "then": "Will you teach me?",
+      "voices": [
+        {
+          "voice": "kitchen",
+          "say": [
+            "My mother hummed it over the washing. I never learned the words.",
+            "It hasn’t got a name. We just call it the slow one."
+          ],
+          "after": "Come by some evening. You’ll have it by the second cup."
+        },
+        {
+          "voice": "market",
+          "say": [
+            "The one that fills the hat. The sad ones fill it faster.",
+            "A harbor song. I cleaned it up a bit."
+          ],
+          "after": "For a drink, gladly. For two, I’ll be patient about it."
+        },
+        {
+          "voice": "country",
+          "say": [
+            "It’s older than the bridge. Every singer loses a verse.",
+            "A reaping song. You swing on the long notes."
+          ],
+          "after": "Listen to it three winters. Then you won’t need teaching."
+        },
+        {
+          "voice": "child",
+          "say": [
+            "I made it up! Mostly."
+          ],
+          "after": "You have to clap. I do the rest."
+        }
+      ]
+    },
+    {
+      "id": "forge",
+      "when": [
+        "the forge"
+      ],
+      "ask": "What’s on the anvil?",
+      "then": "Is it hard work?",
+      "voices": [
+        {
+          "voice": "kitchen",
+          "say": [
+            "Hinges. There’s always somebody’s door hanging by one nail.",
+            "A pot with a hole in it. Third time I’ve seen this pot."
+          ],
+          "after": "My arms say yes. Then I sit down to supper and forget it."
+        },
+        {
+          "voice": "market",
+          "say": [
+            "Nails. Nobody praises a nail, but everybody buys them.",
+            "A plow blade. He hit the same rock as last year."
+          ],
+          "after": "The work’s fine. Getting paid for it is the hard part."
+        },
+        {
+          "voice": "country",
+          "say": [
+            "A scythe. Grass doesn’t wait for iron.",
+            "An old gate latch. It’s good iron, from before the ash."
+          ],
+          "after": "Iron tells you when it’s ready. The hard part is listening."
+        }
+      ]
+    },
+    {
+      "id": "stall",
+      "when": [
+        "the stall",
+        "the market",
+        "Crying wares",
+        "Trading at the market",
+        "odds and ends",
+        "Haggling",
+        "Selling",
+        "apples at the stall",
+        "Buying bread",
+        "a cloak"
+      ],
+      "ask": "How’s the market today?",
+      "then": "What do people ask for most?",
+      "voices": [
+        {
+          "voice": "kitchen",
+          "say": [
+            "Slow. People touch everything and buy an onion.",
+            "Busy enough. I’ve been on my feet since the first bell."
+          ],
+          "after": "Candles. Nobody likes the dark these days."
+        },
+        {
+          "voice": "market",
+          "say": [
+            "Everybody’s looking and nobody’s paying.",
+            "Good, if you sell bread. I don’t only sell bread."
+          ],
+          "after": "Salt, rope and a lower price. I’ve got two of those."
+        },
+        {
+          "voice": "country",
+          "say": [
+            "Thin. The carts come late when the roads are soft.",
+            "Like the river. Up one day, down the next."
+          ],
+          "after": "Seed. As long as they ask for seed, I sleep well."
+        },
+        {
+          "voice": "child",
+          "say": [
+            "Somebody dropped a whole pie!"
+          ],
+          "after": "Pie."
+        }
+      ]
+    },
+    {
+      "id": "garden",
+      "when": [
+        "garden",
+        "harvest",
+        "beside the field"
+      ],
+      "ask": "What’s growing?",
+      "then": "Does the ash hurt it?",
+      "voices": [
+        {
+          "voice": "kitchen",
+          "say": [
+            "Beans, and more beans. Take some, please.",
+            "Mint. I planted one, years ago. Never plant one."
+          ],
+          "after": "It does. I wipe the leaves with a wet cloth, one by one."
+        },
+        {
+          "voice": "market",
+          "say": [
+            "Onions. They keep, and so does the money.",
+            "Cabbages. The snails get a third, like the tax man."
+          ],
+          "after": "It costs me a row or two. I grumble and plant again."
+        },
+        {
+          "voice": "country",
+          "say": [
+            "Whatever the frost left me. It was kind this time.",
+            "Barley, if the crows agree."
+          ],
+          "after": "Ash on top is bad. Dug under, it feeds the roots."
+        },
+        {
+          "voice": "child",
+          "say": [
+            "A carrot. I pulled it up to look. Now it’s sad."
+          ],
+          "after": "I blow it off. Like this."
+        }
+      ]
+    },
+    {
+      "id": "cook",
+      "when": [
+        "Cooking",
+        "Preparing breakfast",
+        "Setting the table"
+      ],
+      "ask": "What smells so good?",
+      "then": "Who taught you to cook?",
+      "voices": [
+        {
+          "voice": "kitchen",
+          "say": [
+            "Onion soup. It’s mostly onion, but we don’t say so.",
+            "Yesterday’s stew. It’s always better the day after."
+          ],
+          "after": "My mother, and then a house full of hungry people."
+        },
+        {
+          "voice": "market",
+          "say": [
+            "Barley and a bit of bacon. The bacon is a very small bit.",
+            "Fresh bread. Don’t lean on the loaf."
+          ],
+          "after": "An innkeeper who shouted. It worked."
+        },
+        {
+          "voice": "country",
+          "say": [
+            "Mutton, since before sunup. You can’t hurry mutton.",
+            "Mushrooms, from under the birches. I know which ones."
+          ],
+          "after": "Hunger, in a bad winter. It’s a strict teacher."
+        }
+      ]
+    },
+    {
+      "id": "eat",
+      "when": [
+        "supper",
+        "Eating",
+        "Sharing lunch",
+        "Sharing a meal",
+        "late breakfast",
+        "over breakfast",
+        "At breakfast"
+      ],
+      "ask": "Is it any good?",
+      "then": "What’s your favorite?",
+      "voices": [
+        {
+          "voice": "kitchen",
+          "say": [
+            "It’s hot, and I didn’t have to make it. So yes.",
+            "It needs salt. Don’t tell anyone I said so."
+          ],
+          "after": "Apple cake. There’s never any left for the cook."
+        },
+        {
+          "voice": "market",
+          "say": [
+            "For the price? It’s wonderful.",
+            "It fills the hole. I’ve paid more for less."
+          ],
+          "after": "Whatever somebody else is paying for."
+        },
+        {
+          "voice": "country",
+          "say": [
+            "Plain food. It’s what I grew up on.",
+            "It’s good. The best part is sitting down."
+          ],
+          "after": "The first bread after harvest. Nothing comes near it."
+        },
+        {
+          "voice": "child",
+          "say": [
+            "I’m not eating the green bit."
+          ],
+          "after": "Honey! On anything!"
+        }
+      ]
+    },
+    {
+      "id": "play",
+      "when": [
+        "Playing",
+        "ball",
+        "in the park"
+      ],
+      "ask": "Who’s winning?",
+      "then": "Can I join in?",
+      "voices": [
+        {
+          "voice": "kitchen",
+          "say": [
+            "Not me. I only came to watch, and look at my knees.",
+            "We stopped counting. It’s nicer that way."
+          ],
+          "after": "If you don’t mind falling over."
+        },
+        {
+          "voice": "market",
+          "say": [
+            "The loud one, as usual.",
+            "I am. Ask anybody but them."
+          ],
+          "after": "Get in line. And no armor."
+        },
+        {
+          "voice": "country",
+          "say": [
+            "The young. They always do, in the end.",
+            "The wind. It’s taken the lead twice."
+          ],
+          "after": "Another day. Let these old bones have their turn."
+        },
+        {
+          "voice": "child",
+          "say": [
+            "Me! They say I’m not, but I am."
+          ],
+          "after": "You’re too big! You can be the troll."
+        }
+      ]
+    },
+    {
+      "id": "drink",
+      "when": [
+        "Drinking",
+        "Chatting at the inn",
+        "Gathering at the inn",
+        "Swapping tales",
+        "dice",
+        "cards",
+        "old stories",
+        "for company",
+        "round a table"
+      ],
+      "ask": "What are we drinking to?",
+      "then": "Do you come here often?",
+      "voices": [
+        {
+          "voice": "kitchen",
+          "say": [
+            "To the day being over. It was a long one.",
+            "To my sister. She’s not here, so I can say nice things."
+          ],
+          "after": "When the house gets too quiet. You know how it is."
+        },
+        {
+          "voice": "market",
+          "say": [
+            "To whoever pays next. You’ve got a kind face.",
+            "To a debt I finally got back."
+          ],
+          "after": "Often enough that they know my cup, and my tab."
+        },
+        {
+          "voice": "country",
+          "say": [
+            "To the ones who aren’t at the table.",
+            "To rain in spring and a dry autumn."
+          ],
+          "after": "Since before that beam had a crack in it."
+        }
+      ]
+    },
+    {
+      "id": "letters",
+      "when": [
+        "Carrying letters",
+        "Sorting letters",
+        "Writing letters"
+      ],
+      "ask": "Any good news in there?",
+      "then": "Is the road safe for them?",
+      "voices": [
+        {
+          "voice": "kitchen",
+          "say": [
+            "A baby, up north. I’m not supposed to know that.",
+            "I don’t read them. I can feel the sad ones, though."
+          ],
+          "after": "I sew the pocket shut. So far I’ve lost one."
+        },
+        {
+          "voice": "market",
+          "say": [
+            "Bills. You can tell by how neat the writing is.",
+            "Somebody’s getting married. The paper smells of roses."
+          ],
+          "after": "Safe enough. Thieves don’t steal what they can’t spend."
+        },
+        {
+          "voice": "country",
+          "say": [
+            "A letter’s like seed. You don’t know until it’s opened.",
+            "Fewer come each year from the east."
+          ],
+          "after": "The road is what it is. I walk early and I don’t whistle."
+        }
+      ]
+    },
+    {
+      "id": "study",
+      "when": [
+        "Studying letters",
+        "Practising letters",
+        "Reading at",
+        "Reading by",
+        "ledgers",
+        "maps",
+        "the bank’s books"
+      ],
+      "ask": "What are you reading?",
+      "then": "Anything I should know?",
+      "voices": [
+        {
+          "voice": "kitchen",
+          "say": [
+            "The same page as this morning. I keep getting interrupted.",
+            "A recipe, in somebody’s awful handwriting."
+          ],
+          "after": "Only that you should write things down while you remember."
+        },
+        {
+          "voice": "market",
+          "say": [
+            "Accounts. There’s a story in there, and it’s about theft.",
+            "A list of who owes what. It’s very exciting, if you’re on it."
+          ],
+          "after": "Yes. Read what you sign."
+        },
+        {
+          "voice": "country",
+          "say": [
+            "Old names of old places. Half of them are ponds now.",
+            "A dead man’s diary. He worried about the weather."
+          ],
+          "after": "That people were afraid then, too. And they still planted trees."
+        },
+        {
+          "voice": "child",
+          "say": [
+            "It has a dragon in it. I skip to the dragon."
+          ],
+          "after": "Dragons don’t like being poked."
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "when": [
+        "night watch",
+        "day watch",
+        "gate watch",
+        "Patrolling",
+        "the forest road",
+        "Minding the cells",
+        "Sweeping out the cells"
+      ],
+      "ask": "Has it been quiet?",
+      "then": "What are you watching for?",
+      "voices": [
+        {
+          "voice": "kitchen",
+          "say": [
+            "Quiet. I talk to the cat so I don’t fall asleep.",
+            "So far. My feet are the only ones complaining."
+          ],
+          "after": "Lanterns where there shouldn’t be any. And my relief."
+        },
+        {
+          "voice": "market",
+          "say": [
+            "Quiet’s what I’m paid for. Don’t spoil it.",
+            "One drunk, one goat. The goat was more trouble."
+          ],
+          "after": "Anybody walking slowly past a lock."
+        },
+        {
+          "voice": "country",
+          "say": [
+            "Too quiet. The owls have gone somewhere else.",
+            "Quiet, like before snow."
+          ],
+          "after": "The birds. They always know before we do."
+        }
+      ]
+    },
+    {
+      "id": "heal",
+      "when": [
+        "healer",
+        "the sick",
+        "herbs",
+        "Seeing patients"
+      ],
+      "ask": "Is somebody ill?",
+      "then": "Is there anything they need?",
+      "voices": [
+        {
+          "voice": "kitchen",
+          "say": [
+            "Just a cough, I hope. I’ve put the kettle on for them.",
+            "A bad fall. They’ll be up again, if they’d only lie down."
+          ],
+          "after": "Company, mostly. People forget to visit."
+        },
+        {
+          "voice": "market",
+          "say": [
+            "Somebody always is. This one at least does what I say.",
+            "A fever. The cheap soup didn’t help."
+          ],
+          "after": "Clean water and less noise."
+        },
+        {
+          "voice": "country",
+          "say": [
+            "The damp has got into somebody’s chest. It comes every year.",
+            "They’re old and tired. There’s no herb for that."
+          ],
+          "after": "Time. And a window open to the south."
+        }
+      ]
+    },
+    {
+      "id": "mend",
+      "when": [
+        "Mending",
+        "Stuffing straw",
+        "Carving",
+        "Hanging out the washing",
+        "Sweeping the step",
+        "the lamps",
+        "Seeing to the household"
+      ],
+      "ask": "Is there no end to it?",
+      "then": "Do you do it all alone?",
+      "voices": [
+        {
+          "voice": "kitchen",
+          "say": [
+            "None. I finish at one end and it’s broken at the other.",
+            "No, but I like it better than sitting still."
+          ],
+          "after": "My neighbor helps when I bake. So I bake."
+        },
+        {
+          "voice": "market",
+          "say": [
+            "Doing it myself is cheaper. It’s also why it breaks again.",
+            "It’ll hold until spring. It said that last spring too."
+          ],
+          "after": "Help costs money. My own hands only cost me sleep."
+        },
+        {
+          "voice": "country",
+          "say": [
+            "A house is like a field. You’re never done.",
+            "My father fixed the same spot. So did his."
+          ],
+          "after": "Alone, yes. Two people only argue about how."
+        }
+      ]
+    },
+    {
+      "id": "carry",
+      "when": [
+        "errands",
+        "Carrying sacks",
+        "Carrying things",
+        "Loading",
+        "firewood",
+        "timber",
+        "Fetching",
+        "Counting out the packs"
+      ],
+      "ask": "Where’s all that going?",
+      "then": "Is it heavy?",
+      "voices": [
+        {
+          "voice": "kitchen",
+          "say": [
+            "To an old lady at the end of the lane. She’ll make me stay for tea.",
+            "Home, if my arms hold out."
+          ],
+          "after": "Only for the last bit. The last bit is always the longest."
+        },
+        {
+          "voice": "market",
+          "say": [
+            "Wherever they pay me to put it down.",
+            "Across town. They’d carry it themselves if it was light."
+          ],
+          "after": "It was light when I agreed to it."
+        },
+        {
+          "voice": "country",
+          "say": [
+            "To the woodpile side of town. Winter’s never far.",
+            "Up the hill. It’s always up the hill."
+          ],
+          "after": "I’ve carried worse, and further. Mostly in the rain."
+        },
+        {
+          "voice": "child",
+          "say": [
+            "I’m not allowed to say. It’s a cake."
+          ],
+          "after": "No. I ate some."
+        }
+      ]
+    },
+    {
+      "id": "train",
+      "when": [
+        "Sparring",
+        "with a blade",
+        "Wrestling",
+        "lifting stone"
+      ],
+      "ask": "Who are you training against?",
+      "then": "Any advice?",
+      "voices": [
+        {
+          "voice": "kitchen",
+          "say": [
+            "A friend. We hit softly and complain loudly.",
+            "My own bad habits. They’re ahead."
+          ],
+          "after": "Look at their feet. Hands tell lies."
+        },
+        {
+          "voice": "market",
+          "say": [
+            "Whoever’s free. The post doesn’t hit back, so I get lazy.",
+            "Somebody better than me. It’s the only kind worth it."
+          ],
+          "after": "Buy good boots before you buy a good sword."
+        },
+        {
+          "voice": "country",
+          "say": [
+            "My younger self. I lose every time.",
+            "The same oak post my teacher used."
+          ],
+          "after": "Stop when you’re tired. Tired teaches you wrong."
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "when": [
+        "Seeking work",
+        "contract board",
+        "Waiting for travelers"
+      ],
+      "ask": "Found anything?",
+      "then": "What are you good at?",
+      "voices": [
+        {
+          "voice": "kitchen",
+          "say": [
+            "Not yet. I’d take anything with a roof over it.",
+            "One, but I’d have to leave the dog behind. So no."
+          ],
+          "after": "Getting on with people. It’s hard to put on a notice."
+        },
+        {
+          "voice": "market",
+          "say": [
+            "Plenty of work. Not much pay.",
+            "Two jobs. One’s boring and one’s deadly. Guess which pays."
+          ],
+          "after": "Counting, carrying and keeping my mouth shut."
+        },
+        {
+          "voice": "country",
+          "say": [
+            "Nothing today. The board’s like a pond. You wait.",
+            "Someone wants a well dug. The ground there is all stone."
+          ],
+          "after": "Walking. And knowing when to turn back."
+        }
+      ]
+    },
+    {
+      "id": "civic",
+      "when": [
+        "etition",
+        "court in",
+        "Hearing the town out",
+        "market dues",
+        "granary"
+      ],
+      "ask": "Are people unhappy?",
+      "then": "What would help?",
+      "voices": [
+        {
+          "voice": "kitchen",
+          "say": [
+            "Some are. They mostly want somebody to listen.",
+            "No more than usual. They’re worried about winter."
+          ],
+          "after": "A few good weeks. And somebody saying thank you."
+        },
+        {
+          "voice": "market",
+          "say": [
+            "They’re unhappy about paying. That’s normal.",
+            "Everybody wants a new roof, and nobody wants a new tax."
+          ],
+          "after": "Coin. It’s always coin."
+        },
+        {
+          "voice": "country",
+          "say": [
+            "They grumble like geese. I start to worry when they stop.",
+            "The town’s restless. It’s been a dry year for good news."
+          ],
+          "after": "A good harvest and a quiet road."
+        }
+      ]
+    },
+    {
+      "id": "bell",
+      "when": [
+        "the bell"
+      ],
+      "ask": "Do you come for the bell every time?",
+      "then": "What do you think about?",
+      "voices": [
+        {
+          "voice": "kitchen",
+          "say": [
+            "When I can. It’s the one time nobody asks me for anything.",
+            "Most weeks. I stand at the back and think about supper."
+          ],
+          "after": "People I miss. Then whether I left the fire on."
+        },
+        {
+          "voice": "market",
+          "say": [
+            "It’s free, and it lets me sit down.",
+            "I do. My father set his day by it, and I set mine."
+          ],
+          "after": "What I’ll say to somebody who owes me. It calms me down."
+        },
+        {
+          "voice": "country",
+          "say": [
+            "They named me under it. I’d know it anywhere.",
+            "Every time. One day it’ll ring for me."
+          ],
+          "after": "That it sounds a little lower than it used to."
+        }
+      ]
+    },
+    {
+      "id": "fish",
+      "when": [
+        "Fishing"
+      ],
+      "ask": "Anything biting?",
+      "then": "Do you mind the wait?",
+      "voices": [
+        {
+          "voice": "kitchen",
+          "say": [
+            "Only the midges.",
+            "A small one. I put it back, it looked surprised."
+          ],
+          "after": "I came for the wait. The fish is a bonus."
+        },
+        {
+          "voice": "market",
+          "say": [
+            "If I told you, you’d stand here too.",
+            "Not today. Fish don’t keep opening hours."
+          ],
+          "after": "I mind it when I’m hungry."
+        },
+        {
+          "voice": "country",
+          "say": [
+            "The water’s too clear. They can see me thinking.",
+            "One old pike. We’ve known each other for years."
+          ],
+          "after": "No. It’s the only place I hear myself."
+        },
+        {
+          "voice": "child",
+          "say": [
+            "Shh! You’re scaring them!"
+          ],
+          "after": "Yes. It’s so boring."
+        }
+      ]
+    },
+    {
+      "id": "teach",
+      "when": [
+        "Teaching",
+        "Tutoring"
+      ],
+      "ask": "Are they learning?",
+      "then": "Would you teach me?",
+      "voices": [
+        {
+          "voice": "kitchen",
+          "say": [
+            "Slowly. They’re kind to each other, and that counts for more.",
+            "One is. The other one is watching a beetle."
+          ],
+          "after": "Sit down. Nobody’s ever too old for it."
+        },
+        {
+          "voice": "market",
+          "say": [
+            "They’d better be. Their parents have paid.",
+            "Ask me after the first time it goes wrong."
+          ],
+          "after": "If you pay attention and pay on time."
+        },
+        {
+          "voice": "country",
+          "say": [
+            "They learn like grass grows. You can’t see it happen.",
+            "They nod a lot. I nodded a lot, too."
+          ],
+          "after": "Watch first. Then ask me something I can’t answer."
+        }
+      ]
+    },
+    {
+      "id": "inn",
+      "when": [
+        "Lending a hand at the inn"
+      ],
+      "ask": "Is it a long evening?",
+      "then": "What’s worth ordering?",
+      "voices": [
+        {
+          "voice": "kitchen",
+          "say": [
+            "Long, but I like the noise. Home’s too quiet.",
+            "My feet say so. The songs help."
+          ],
+          "after": "The soup. And say something nice about it."
+        },
+        {
+          "voice": "market",
+          "say": [
+            "It’s as long as they keep ordering.",
+            "Long and sticky. Somebody spilled the good cider."
+          ],
+          "after": "The pie. The stew’s from yesterday, but you didn’t hear it here."
+        },
+        {
+          "voice": "country",
+          "say": [
+            "They’re all long. You learn who’s lonely.",
+            "It goes on until the last candle."
+          ],
+          "after": "Plain bread and the dark ale. Same as ever."
+        }
+      ]
+    },
+    {
+      "id": "hearth",
+      "when": [
+        "the hearth"
+      ],
+      "ask": "Does that fire ever go out?",
+      "then": "What do you burn?",
+      "voices": [
+        {
+          "voice": "kitchen",
+          "say": [
+            "Not if I can help it. I bank it at night and say please.",
+            "Once. The whole house woke up to complain."
+          ],
+          "after": "Apple wood, when I have it. It smells like autumn."
+        },
+        {
+          "voice": "market",
+          "say": [
+            "No. Lighting a new one costs more than feeding this one.",
+            "Only when I forget the wood. So, last week."
+          ],
+          "after": "Whatever fell down by itself. That’s free."
+        },
+        {
+          "voice": "country",
+          "say": [
+            "It was lit from my grandmother’s, and hers from her mother’s.",
+            "Fires are like old dogs. Feed them and they stay."
+          ],
+          "after": "Oak for the night, birch for the morning."
+        }
+      ]
+    },
+    {
+      "id": "walk",
+      "when": [
+        "Walking with",
+        "Walking out",
+        "Walking around",
+        "long walk",
+        "Chatting in",
+        "Visiting neighbors",
+        "Calling on a friend",
+        "Visiting",
+        "the old well"
+      ],
+      "ask": "Are you out for the walk?",
+      "then": "Which way is nicest?",
+      "voices": [
+        {
+          "voice": "kitchen",
+          "say": [
+            "For the company. I’ve talked to more people than I’ve passed.",
+            "I am. The house was getting small."
+          ],
+          "after": "Past the baker’s, when the door’s open."
+        },
+        {
+          "voice": "market",
+          "say": [
+            "I’m looking at what others charge. Call it a walk.",
+            "I sit all day. My back sent me out."
+          ],
+          "after": "Any way without a stall on it. I’d stop."
+        },
+        {
+          "voice": "country",
+          "say": [
+            "I go the same way every day. It’s never the same.",
+            "To see if the first leaves have turned."
+          ],
+          "after": "Along the wall, with the sun going down."
+        },
+        {
+          "voice": "child",
+          "say": [
+            "I’m following a cat."
+          ],
+          "after": "Wherever the cat goes."
+        }
+      ]
+    },
+    {
+      "id": "rest",
+      "when": [
+        "Resting",
+        "Sitting",
+        "Enjoying the sun",
+        "Looking at nothing",
+        "Looking down the road",
+        "Listening to the birds",
+        "street go by",
+        "the stars"
+      ],
+      "ask": "Is this seat always yours?",
+      "then": "What do you see from here?",
+      "voices": [
+        {
+          "voice": "kitchen",
+          "say": [
+            "It is until somebody needs something. So, not for long.",
+            "I like it here. You can hear the whole street."
+          ],
+          "after": "Who’s in a hurry and who isn’t. It’s usually the wrong ones."
+        },
+        {
+          "voice": "market",
+          "say": [
+            "It’s the only thing here that costs nothing.",
+            "My feet picked it. I just came along."
+          ],
+          "after": "Who’s buying. Old habit."
+        },
+        {
+          "voice": "country",
+          "say": [
+            "It’s been mine longer than you’ve been walking.",
+            "I sit here and the day goes by on its own."
+          ],
+          "after": "The hills. They haven’t moved, so that’s good."
+        },
+        {
+          "voice": "child",
+          "say": [
+            "It’s my thinking spot."
+          ],
+          "after": "You."
+        }
+      ]
+    }
+  ]
+}

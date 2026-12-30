@@ -1,3 +1,23 @@
 {
-  "builds": []
+  "builds": [
+    {
+      "channel": "dev",
+      "source": "9b9a385a129a3c90b4d28de92770b24900924c95",
+      "branch": "chore/trial-1453",
+      "version": "0.1.11.183",
+      "lifetimeBuild": 1453,
+      "id": "459ffe92848a473277a4",
+      "staged": "2026-12-30T17:10:33.720Z",
+      "downloads": [],
+      "whereToLook": "Cast your first concentration spell for a short picture guide. Click your hero in a fight to inspect your gear and portrait.",
+      "whatsNew": [
+        "Your journal now records who set out to find Mother Vesper and the day you chose, even if you arrived late.",
+        "Your boots stay in view at the armory. Shop signs face the street, the bank has its own map icon, and shop doors close for the night.",
+        "For a held spell, the right bumper switches between Extend and Let go. Extend restores Concentration and shows its cost before you confirm.",
+        "Tap B to go back in a fight. Hold it to end your turn. If you switch End Turn to Y, a short press still opens Inspect.",
+        "Before you move, check the damage and cover for that spot. When you cover a friend, they keep their place.",
+        "When Exertion fills, a spell draws on mana, then stamina if your mana is spent. Physical effort draws on stamina alone."
+      ]
+    }
+  ]
 }

@@ -1,0 +1,7460 @@
+{
+  "baseAttack": 1,
+  "gearDropChance": 8,
+  "weaponTraits": {
+    "traits": [
+      {
+        "id": "bearsDown",
+        "name": "Bears Down",
+        "text": "A blocked blow still hurts",
+        "rule": "blockedHurts",
+        "amount": 2,
+        "style": "heavy",
+        "weakness": "quick foes that give ground",
+        "pairs": [
+          "Smash",
+          "posture",
+          "armored"
+        ],
+        "foeText": "Even a blow you stop hurts"
+      },
+      {
+        "id": "firstCut",
+        "name": "First Cut",
+        "text": "Your first cut at each foe goes deeper, most from the sheath",
+        "rule": "firstCut",
+        "amount": 2,
+        "style": "light",
+        "weakness": "one tough foe in a long fight",
+        "pairs": [
+          "bleed",
+          "sneak",
+          "many foes"
+        ],
+        "foeText": "Its first cut at you goes deepest",
+        "opening": 1,
+        "sheath": 1
+      },
+      {
+        "id": "steadyHand",
+        "name": "Steady Hand",
+        "text": "Unhurt, your first spell each turn hits harder",
+        "rule": "steadySpell",
+        "amount": 2,
+        "style": "arcane",
+        "weakness": "being hit",
+        "pairs": [
+          "ward",
+          "Guard",
+          "companions in front"
+        ],
+        "foeText": "Hurt it and its next spell weakens"
+      },
+      {
+        "id": "answeringEdge",
+        "name": "Answering Edge",
+        "text": "Stop a blow cold and your next strike hits harder",
+        "rule": "answerBlock",
+        "amount": 3,
+        "style": "guarded",
+        "weakness": "foes that break Block",
+        "pairs": [
+          "Guard",
+          "Counter",
+          "posture"
+        ],
+        "foeText": "Blows you waste on its Block come back harder"
+      },
+      {
+        "id": "carriesThrough",
+        "name": "Carries Through",
+        "text": "Your blows carry into a second foe",
+        "rule": "carryThrough",
+        "amount": 2,
+        "style": "heavy",
+        "weakness": "a foe that stands alone",
+        "pairs": [
+          "many foes",
+          "bleed",
+          "Smash"
+        ],
+        "foeText": "A blow at your friends carries into you"
+      },
+      {
+        "id": "cracksArmor",
+        "name": "Cracks Armor",
+        "text": "Your blows knock Block away and leave foes slower to act",
+        "rule": "crackGuard",
+        "amount": 3,
+        "style": "heavy",
+        "weakness": "foes that never Block",
+        "pairs": [
+          "posture",
+          "Smash",
+          "armored"
+        ],
+        "foeText": "It knocks your Block away",
+        "push": 15
+      },
+      {
+        "id": "longReach",
+        "name": "Long Reach",
+        "text": "Foes that rush in or wind up are hurt first",
+        "rule": "meetCharge",
+        "amount": 4,
+        "style": "reach",
+        "weakness": "foes already in close",
+        "pairs": [
+          "Guard",
+          "retreat",
+          "big foes"
+        ],
+        "foeText": "Run at it and it hurts you first"
+      },
+      {
+        "id": "farShot",
+        "name": "Far Shot",
+        "text": "Strong at the start and at foes who hang back",
+        "rule": "farShot",
+        "amount": 2,
+        "style": "ranged",
+        "weakness": "foes that reach you",
+        "pairs": [
+          "retreat",
+          "sneak",
+          "casters"
+        ],
+        "foeText": "Dangerous from afar, weaker once you close in",
+        "opening": 1
+      },
+      {
+        "id": "turnedPage",
+        "name": "Turned Page",
+        "text": "A spell unlike your last hits harder",
+        "rule": "turnPage",
+        "amount": 2,
+        "style": "arcane",
+        "weakness": "a deck of one element",
+        "pairs": [
+          "two elements",
+          "mana",
+          "burn",
+          "chill"
+        ]
+      },
+      {
+        "id": "thirdBlow",
+        "name": "Third Blow",
+        "text": "Your third blow each turn lands hardest",
+        "rule": "thirdBlow",
+        "amount": 4,
+        "style": "unarmed",
+        "weakness": "costly cards",
+        "pairs": [
+          "cheap Attacks",
+          "combo",
+          "draw"
+        ]
+      },
+      {
+        "id": "followThrough",
+        "name": "Follow Through",
+        "text": "Heavy blows roll on into a second foe",
+        "rule": "carryThrough",
+        "amount": 2,
+        "style": "heavy",
+        "weakness": "a foe that stands alone",
+        "pairs": [
+          "many foes",
+          "Smash"
+        ]
+      },
+      {
+        "id": "wideSwing",
+        "name": "Wide Swing",
+        "text": "The second foe feels far more of it",
+        "rule": "carryThrough",
+        "amount": 3,
+        "style": "heavy",
+        "weakness": "a foe that stands alone",
+        "pairs": [
+          "many foes",
+          "bleed"
+        ]
+      },
+      {
+        "id": "guardBreaker",
+        "name": "Guard Breaker",
+        "text": "Heavy blows knock Block away before they land",
+        "rule": "crackGuard",
+        "amount": 4,
+        "style": "heavy",
+        "weakness": "foes that never Block",
+        "pairs": [
+          "posture",
+          "armored"
+        ]
+      },
+      {
+        "id": "quickHands",
+        "name": "Quick Hands",
+        "text": "Your third cut each turn lands hardest",
+        "rule": "thirdBlow",
+        "amount": 2,
+        "style": "light",
+        "weakness": "costly cards",
+        "pairs": [
+          "cheap Attacks",
+          "combo"
+        ]
+      },
+      {
+        "id": "firstBlood",
+        "name": "First Blood",
+        "text": "Your first cut at each foe goes deeper still",
+        "rule": "firstCut",
+        "amount": 2,
+        "style": "light",
+        "weakness": "one tough foe in a long fight",
+        "pairs": [
+          "sneak",
+          "many foes"
+        ]
+      },
+      {
+        "id": "knifeStorm",
+        "name": "Knife Storm",
+        "text": "The third cut each turn bites far deeper",
+        "rule": "thirdBlow",
+        "amount": 3,
+        "style": "light",
+        "weakness": "costly cards",
+        "pairs": [
+          "cheap Attacks",
+          "draw"
+        ]
+      },
+      {
+        "id": "riposte",
+        "name": "Riposte",
+        "text": "A blow you stop cold is answered harder",
+        "rule": "answerBlock",
+        "amount": 2,
+        "style": "guarded",
+        "weakness": "foes that break Block",
+        "pairs": [
+          "Guard",
+          "Counter"
+        ]
+      },
+      {
+        "id": "patientEdge",
+        "name": "Patient Edge",
+        "text": "Wait, stop the blow and strike back hardest",
+        "rule": "answerBlock",
+        "amount": 3,
+        "style": "guarded",
+        "weakness": "foes that wait too",
+        "pairs": [
+          "Guard",
+          "Counter"
+        ]
+      },
+      {
+        "id": "shieldBash",
+        "name": "Shield Bash",
+        "text": "Your blows shove Block aside before they land",
+        "rule": "crackGuard",
+        "amount": 4,
+        "style": "guarded",
+        "weakness": "foes that never Block",
+        "pairs": [
+          "posture",
+          "armored"
+        ]
+      },
+      {
+        "id": "pin",
+        "name": "Pin",
+        "text": "The first foe to rush you is stopped in its tracks",
+        "rule": "pinCharge",
+        "amount": 1,
+        "style": "reach",
+        "weakness": "many foes at once",
+        "pairs": [
+          "big foes",
+          "Guard"
+        ]
+      },
+      {
+        "id": "holdLine",
+        "name": "Hold the Line",
+        "text": "Every foe that rushes in is hurt far more",
+        "rule": "meetCharge",
+        "amount": 4,
+        "style": "reach",
+        "weakness": "foes already in close",
+        "pairs": [
+          "many foes",
+          "retreat"
+        ]
+      },
+      {
+        "id": "skewer",
+        "name": "Skewer",
+        "text": "Your first thrust at each foe goes deep",
+        "rule": "firstCut",
+        "amount": 3,
+        "style": "reach",
+        "weakness": "a long fight",
+        "pairs": [
+          "big foes",
+          "Smash"
+        ]
+      },
+      {
+        "id": "sureShot",
+        "name": "Sure Shot",
+        "text": "Early and distant shots hit harder",
+        "rule": "farShot",
+        "amount": 2,
+        "style": "ranged",
+        "weakness": "foes that reach you",
+        "pairs": [
+          "retreat",
+          "casters"
+        ]
+      },
+      {
+        "id": "longDraw",
+        "name": "Long Draw",
+        "text": "The far shot is worth waiting for",
+        "rule": "farShot",
+        "amount": 3,
+        "style": "ranged",
+        "weakness": "foes that reach you",
+        "pairs": [
+          "retreat",
+          "sneak"
+        ]
+      },
+      {
+        "id": "pointBlank",
+        "name": "Point Blank",
+        "text": "Your first shot at each foe bites, however close",
+        "rule": "firstCut",
+        "amount": 3,
+        "style": "ranged",
+        "weakness": "a long fight",
+        "pairs": [
+          "many foes"
+        ]
+      },
+      {
+        "id": "calmMind",
+        "name": "Calm Mind",
+        "text": "Unhurt, your first spell each turn hits harder",
+        "rule": "steadySpell",
+        "amount": 1,
+        "style": "arcane",
+        "weakness": "being hit",
+        "pairs": [
+          "ward",
+          "Guard"
+        ]
+      },
+      {
+        "id": "unbroken",
+        "name": "Unbroken",
+        "text": "While nothing touches you, spells hit hardest",
+        "rule": "steadySpell",
+        "amount": 3,
+        "style": "arcane",
+        "weakness": "being hit",
+        "pairs": [
+          "ward",
+          "companions in front"
+        ]
+      },
+      {
+        "id": "wovenSpells",
+        "name": "Woven Spells",
+        "text": "Each change of element hits harder",
+        "rule": "turnPage",
+        "amount": 3,
+        "style": "arcane",
+        "weakness": "a deck of one element",
+        "pairs": [
+          "two elements",
+          "burn",
+          "chill"
+        ]
+      },
+      {
+        "id": "combination",
+        "name": "Combination",
+        "text": "Your third blow each turn lands harder",
+        "rule": "thirdBlow",
+        "amount": 2,
+        "style": "unarmed",
+        "weakness": "costly cards",
+        "pairs": [
+          "cheap Attacks",
+          "combo"
+        ]
+      },
+      {
+        "id": "ironFists",
+        "name": "Iron Fists",
+        "text": "Your fists knock Block away before they land",
+        "rule": "crackGuard",
+        "amount": 4,
+        "style": "unarmed",
+        "weakness": "foes that never Block",
+        "pairs": [
+          "posture",
+          "armored"
+        ]
+      },
+      {
+        "id": "whirlwind",
+        "name": "Whirlwind",
+        "text": "The third blow each turn lands hardest",
+        "rule": "thirdBlow",
+        "amount": 3,
+        "style": "unarmed",
+        "weakness": "costly cards",
+        "pairs": [
+          "cheap Attacks",
+          "draw"
+        ]
+      }
+    ],
+    "types": [
+      {
+        "type": "Greatsword", "damage": "slashing",
+        "traits": [
+          "bearsDown"
+        ]
+      },
+      {
+        "type": "Zweihander", "damage": "slashing",
+        "traits": [
+          "bearsDown"
+        ]
+      },
+      {
+        "type": "Claymore", "damage": "slashing",
+        "traits": [
+          "bearsDown"
+        ]
+      },
+      {
+        "type": "Broadsword", "damage": "slashing",
+        "traits": [
+          "bearsDown"
+        ]
+      },
+      {
+        "type": "Flamberge", "damage": "slashing",
+        "traits": [
+          "bearsDown"
+        ]
+      },
+      {
+        "type": "Twin daggers", "damage": "slashing",
+        "traits": [
+          "firstCut"
+        ]
+      },
+      {
+        "type": "Stilettos", "damage": "piercing",
+        "traits": [
+          "firstCut"
+        ]
+      },
+      {
+        "type": "Kris", "damage": "slashing",
+        "traits": [
+          "firstCut"
+        ]
+      },
+      {
+        "type": "Parry dagger", "damage": "slashing",
+        "traits": [
+          "firstCut"
+        ]
+      },
+      {
+        "type": "Knives", "damage": "slashing",
+        "traits": [
+          "firstCut"
+        ]
+      },
+      {
+        "type": "Staff", "damage": "blunt",
+        "traits": [
+          "steadyHand"
+        ]
+      },
+      {
+        "type": "Rod", "damage": "blunt",
+        "traits": [
+          "steadyHand"
+        ]
+      },
+      {
+        "type": "Sceptre", "damage": "blunt",
+        "traits": [
+          "steadyHand"
+        ]
+      },
+      {
+        "type": "Wand",
+        "traits": [
+          "steadyHand"
+        ]
+      },
+      {
+        "type": "Sword & shield", "damage": "slashing",
+        "traits": [
+          "answeringEdge"
+        ]
+      },
+      {
+        "type": "Round shield", "damage": "blunt",
+        "traits": [
+          "answeringEdge"
+        ]
+      },
+      {
+        "type": "Kite shield", "damage": "blunt",
+        "traits": [
+          "answeringEdge"
+        ]
+      },
+      {
+        "type": "Tower shield", "damage": "blunt",
+        "traits": [
+          "answeringEdge"
+        ]
+      },
+      {
+        "type": "Spiked shield", "damage": "blunt",
+        "traits": [
+          "answeringEdge"
+        ]
+      },
+      {
+        "type": "Katana", "damage": "slashing",
+        "traits": [
+          "answeringEdge"
+        ]
+      },
+      {
+        "type": "Dagger", "damage": "slashing",
+        "traits": [
+          "firstCut"
+        ]
+      },
+      {
+        "type": "Quarterstaff", "damage": "blunt",
+        "traits": [
+          "longReach"
+        ]
+      },
+      {
+        "type": "Rapier", "damage": "piercing",
+        "traits": [
+          "answeringEdge"
+        ]
+      },
+      {
+        "type": "Foil", "damage": "piercing",
+        "traits": [
+          "answeringEdge"
+        ]
+      },
+      {
+        "type": "Estoc", "damage": "piercing",
+        "traits": [
+          "answeringEdge"
+        ]
+      },
+      {
+        "type": "Sword", "damage": "slashing",
+        "traits": [
+          "answeringEdge"
+        ]
+      },
+      {
+        "type": "Battleaxe", "damage": "slashing",
+        "traits": [
+          "carriesThrough"
+        ]
+      },
+      {
+        "type": "Scythe", "damage": "slashing",
+        "traits": [
+          "carriesThrough"
+        ]
+      },
+      {
+        "type": "Axe & shield", "damage": "slashing",
+        "traits": [
+          "carriesThrough"
+        ]
+      },
+      {
+        "type": "Whip", "damage": "slashing",
+        "traits": [
+          "carriesThrough"
+        ]
+      },
+      {
+        "type": "Axe", "damage": "slashing",
+        "traits": [
+          "carriesThrough"
+        ]
+      },
+      {
+        "type": "Maul", "damage": "blunt",
+        "traits": [
+          "cracksArmor"
+        ]
+      },
+      {
+        "type": "Mallet", "damage": "blunt",
+        "traits": [
+          "cracksArmor"
+        ]
+      },
+      {
+        "type": "Hammer & shield", "damage": "blunt",
+        "traits": [
+          "cracksArmor"
+        ]
+      },
+      {
+        "type": "Mace & shield", "damage": "blunt",
+        "traits": [
+          "cracksArmor"
+        ]
+      },
+      {
+        "type": "Cestus", "damage": "blunt",
+        "traits": [
+          "cracksArmor"
+        ]
+      },
+      {
+        "type": "Gauntlets", "damage": "blunt",
+        "traits": [
+          "cracksArmor"
+        ]
+      },
+      {
+        "type": "Mace", "damage": "blunt",
+        "traits": [
+          "cracksArmor"
+        ]
+      },
+      {
+        "type": "Flail", "damage": "blunt",
+        "traits": [
+          "cracksArmor"
+        ]
+      },
+      {
+        "type": "Halberd", "damage": "slashing",
+        "traits": [
+          "longReach"
+        ]
+      },
+      {
+        "type": "Glaives", "damage": "slashing",
+        "traits": [
+          "longReach"
+        ]
+      },
+      {
+        "type": "Spear", "damage": "piercing",
+        "traits": [
+          "longReach"
+        ]
+      },
+      {
+        "type": "Glaive", "damage": "slashing",
+        "traits": [
+          "longReach"
+        ]
+      },
+      {
+        "type": "Arbalest", "damage": "piercing",
+        "traits": [
+          "farShot"
+        ]
+      },
+      {
+        "type": "Crossbow", "damage": "piercing",
+        "traits": [
+          "farShot"
+        ]
+      },
+      {
+        "type": "Bow", "damage": "piercing",
+        "traits": [
+          "farShot"
+        ]
+      },
+      {
+        "type": "Grimoire",
+        "traits": [
+          "turnedPage"
+        ]
+      },
+      {
+        "type": "Focus",
+        "traits": [
+          "turnedPage"
+        ]
+      },
+      {
+        "type": "Brand",
+        "traits": [
+          "turnedPage"
+        ]
+      },
+      {
+        "type": "Talisman",
+        "traits": [
+          "turnedPage"
+        ]
+      },
+      {
+        "type": "Chime",
+        "traits": [
+          "turnedPage"
+        ]
+      },
+      {
+        "type": "Lantern",
+        "traits": [
+          "turnedPage"
+        ]
+      },
+      {
+        "type": "Fists",
+        "traits": [
+          "thirdBlow"
+        ]
+      },
+      {
+        "type": "Wraps",
+        "traits": [
+          "thirdBlow"
+        ]
+      },
+      {
+        "type": "Knuckles", "damage": "blunt",
+        "traits": [
+          "thirdBlow"
+        ]
+      },
+      {
+        "type": "Claws", "damage": "slashing",
+        "traits": [
+          "thirdBlow"
+        ]
+      },
+      {
+        "type": "Twinblade", "damage": "slashing",
+        "traits": [
+          "thirdBlow"
+        ]
+      }
+    ],
+    "carriers": [
+      {
+        "who": "Fighter",
+        "weapon": "Sword & shield"
+      },
+      {
+        "who": "Healer",
+        "weapon": "Staff"
+      },
+      {
+        "who": "Rogue",
+        "weapon": "Twin daggers"
+      },
+      {
+        "who": "Reaver",
+        "weapon": "Greatsword"
+      },
+      {
+        "who": "Starseer",
+        "weapon": "Staff"
+      },
+      {
+        "who": "Warden",
+        "weapon": "Mace & shield"
+      },
+      {
+        "who": "Pathfinder",
+        "weapon": "Bow"
+      },
+      {
+        "who": "wanderingSoldier",
+        "weapon": "Sword & shield"
+      },
+      {
+        "who": "huskBrute",
+        "weapon": "Mace"
+      },
+      {
+        "who": "reedpipePoacher",
+        "weapon": "Bow"
+      },
+      {
+        "who": "tollgateHookman",
+        "weapon": "Halberd"
+      },
+      {
+        "who": "bellKeeper",
+        "weapon": "Maul"
+      },
+      {
+        "who": "eclipseCantor",
+        "weapon": "Staff"
+      },
+      {
+        "who": "alderMaskHarvester",
+        "weapon": "Scythe"
+      },
+      {
+        "who": "carrionHeadsman",
+        "weapon": "Battleaxe"
+      },
+      {
+        "who": "knellcapSentinel",
+        "weapon": "Mace & shield"
+      },
+      {
+        "who": "courtDuelist",
+        "weapon": "Rapier"
+      },
+      {
+        "who": "fellWarden",
+        "weapon": "Greatsword"
+      },
+      {
+        "who": "wyrmAspirant",
+        "weapon": "Halberd"
+      },
+      {
+        "who": "wyrmLord",
+        "weapon": "Halberd"
+      },
+      {
+        "who": "blightedValkyrie",
+        "weapon": "Spear"
+      },
+      {
+        "who": "ferrumVotary",
+        "weapon": "Maul"
+      },
+      {
+        "who": "hollowAstronomer",
+        "weapon": "Staff"
+      }
+    ]
+  },
+  "heft": {
+    "light": 16,
+    "heavy": 30,
+    "lightPerMight": 2,
+    "heavyPerMight": 3,
+    "armor": 10,
+    "accessory": 1,
+    "relic": 1,
+    "weapon": 6,
+    "weapons": [
+      {
+        "id": "Greatsword",
+        "heft": 12
+      },
+      {
+        "id": "Zweihander",
+        "heft": 16
+      },
+      {
+        "id": "Flamberge",
+        "heft": 13
+      },
+      {
+        "id": "Broadsword",
+        "heft": 10
+      },
+      {
+        "id": "Claymore",
+        "heft": 14
+      },
+      {
+        "id": "Scythe",
+        "heft": 10
+      },
+      {
+        "id": "Battleaxe",
+        "heft": 12
+      },
+      {
+        "id": "Halberd",
+        "heft": 14
+      },
+      {
+        "id": "Maul",
+        "heft": 18
+      },
+      {
+        "id": "Mallet",
+        "heft": 16
+      },
+      {
+        "id": "Arbalest",
+        "heft": 12
+      },
+      {
+        "id": "Sword & shield",
+        "heft": 14
+      },
+      {
+        "id": "Round shield",
+        "heft": 12
+      },
+      {
+        "id": "Spiked shield",
+        "heft": 13
+      },
+      {
+        "id": "Kite shield",
+        "heft": 14
+      },
+      {
+        "id": "Tower shield",
+        "heft": 20
+      },
+      {
+        "id": "Hammer & shield",
+        "heft": 18
+      },
+      {
+        "id": "Axe & shield",
+        "heft": 15
+      },
+      {
+        "id": "Mace & shield",
+        "heft": 16
+      },
+      {
+        "id": "Twin daggers",
+        "heft": 4
+      },
+      {
+        "id": "Stilettos",
+        "heft": 3
+      },
+      {
+        "id": "Kris",
+        "heft": 4
+      },
+      {
+        "id": "Parry dagger",
+        "heft": 4
+      },
+      {
+        "id": "Knives",
+        "heft": 3
+      },
+      {
+        "id": "Katana",
+        "heft": 6
+      },
+      {
+        "id": "Glaives",
+        "heft": 8
+      },
+      {
+        "id": "Rapier",
+        "heft": 5
+      },
+      {
+        "id": "Crossbow",
+        "heft": 9
+      },
+      {
+        "id": "Knuckles",
+        "heft": 3
+      },
+      {
+        "id": "Claws",
+        "heft": 4
+      },
+      {
+        "id": "Foil",
+        "heft": 4
+      },
+      {
+        "id": "Estoc",
+        "heft": 6
+      },
+      {
+        "id": "Whip",
+        "heft": 4
+      },
+      {
+        "id": "Twinblade",
+        "heft": 8
+      },
+      {
+        "id": "Staff",
+        "heft": 5
+      },
+      {
+        "id": "Rod",
+        "heft": 3
+      },
+      {
+        "id": "Sceptre",
+        "heft": 5
+      },
+      {
+        "id": "Wand",
+        "heft": 1
+      },
+      {
+        "id": "Lantern",
+        "heft": 4
+      },
+      {
+        "id": "Grimoire",
+        "heft": 3
+      },
+      {
+        "id": "Focus",
+        "heft": 2
+      },
+      {
+        "id": "Brand",
+        "heft": 3
+      },
+      {
+        "id": "Talisman",
+        "heft": 1
+      },
+      {
+        "id": "Chime",
+        "heft": 2
+      },
+      {
+        "id": "Fists",
+        "heft": 0
+      },
+      {
+        "id": "Wraps",
+        "heft": 1
+      },
+      {
+        "id": "Cestus",
+        "heft": 3
+      },
+      {
+        "id": "Gauntlets",
+        "heft": 5
+      }
+    ]
+  },
+  "smithing": {
+    "gold": [
+      30,
+      70,
+      140,
+      280,
+      420
+    ],
+    "restoreGold": 20,
+    "salePercent": 8,
+    "rankMaterial": [
+      "",
+      "",
+      "",
+      "deepsteel",
+      "emberheart"
+    ],
+    "rankMaterialCount": [
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "power": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "retuneGold": [
+      40,
+      80,
+      140,
+      240,
+      360
+    ],
+    "retuneStep": 60,
+    "jobs": {
+      "rankTicks": [
+        3,
+        6,
+        9,
+        12,
+        24
+      ],
+      "signatureTicks": 6,
+      "reforgeTicks": 6,
+      "courierGold": 10,
+      "courierTicks": 2,
+      "masterworkPercent": 15
+    },
+    "materials": [
+      {
+        "id": "deepsteel",
+        "name": "Deepsteel ingot",
+        "reach": 4,
+        "bossCount": 1,
+        "eliteChance": 40,
+        "text": "Iron that took the heat of a deep fight. A smith needs it for a fourth rank."
+      },
+      {
+        "id": "emberheart",
+        "name": "Emberheart",
+        "reach": 6,
+        "bossCount": 1,
+        "eliteChance": 20,
+        "text": "A coal that never cools, cut from the deepest foes. A smith needs it for a fifth rank."
+      }
+    ],
+    "wornPercent": 20,
+    "care": {
+        "warps": {
+          "weapon": 9,
+          "armor": 5,
+          "level": 3,
+          "settle": 12,
+          "heavy": 18,
+          "open": 112,
+          "gold": 40,
+          "goldSettled": 90,
+          "noEdge": [
+            "Quarterstaff",
+            "Maul",
+            "Mallet",
+            "Arbalest",
+            "Crossbow",
+            "Knuckles",
+            "Whip",
+            "Hammer & shield",
+            "Mace & shield"
+          ],
+          "offer": "Straighten your {0}",
+          "offerNote": "{0}: {1}",
+          "ask": "“{0}. I can take that out,” the smith says. “Some people get fond of a thing like that.”",
+          "askSettled": "“{0}.” The smith turns it over twice. “You’ve got used to this. I can make it plain again, and then you’d have to get used to that.”",
+          "leave": "Keep it",
+          "take": "Take it out",
+          "taken": "Your {0} is as straight as the day it was made.",
+          "list": [
+            {
+              "id": "notched",
+              "name": "Notched",
+              "slot": "weapon",
+              "from": [
+                "notch"
+              ],
+              "metal": true,
+              "edge": true,
+              "weight": 3,
+              "happens": "There’s a notch in your {0} you could hang a coat on. It bites less now. Other blades catch in it.",
+              "settles": "You’ve learned to catch a blade in the notch of your {0}, and to be quick after.",
+              "fresh": {
+                "strike": 94,
+                "wear": 100,
+                "trait": "answeringEdge",
+                "amount": 1,
+                "says": "bites a little less, and strikes harder right after you stop a blow cold"
+              },
+              "settled": {
+                "strike": 98,
+                "wear": 100,
+                "trait": "answeringEdge",
+                "amount": 2,
+                "says": "strikes harder right after you stop a blow cold"
+              }
+            },
+            {
+              "id": "rustBitten",
+              "name": "Rust-bitten",
+              "slot": "weapon",
+              "from": [
+                "notch"
+              ],
+              "metal": true,
+              "edge": true,
+              "happens": "The chip in your {0} has gone brown and rough by evening. No cloth gets it out. Whatever it cuts will fester.",
+              "settles": "You know the bad spot on your {0} by now, and you know where to put it.",
+              "fresh": {
+                "strike": 93,
+                "wear": 100,
+                "extras": [
+                  {
+                    "effect": "grammar",
+                    "amount": 1,
+                    "sentence": "Chain 3+ → Inflict Poison 1",
+                    "cards": "role:strike"
+                  }
+                ],
+                "says": "bites less, and a long flurry of blows ends in a wound that festers"
+              },
+              "settled": {
+                "strike": 97,
+                "wear": 100,
+                "extras": [
+                  {
+                    "effect": "grammar",
+                    "amount": 1,
+                    "sentence": "Chain 3+ → Inflict Poison 2",
+                    "cards": "role:strike"
+                  }
+                ],
+                "says": "a long flurry of blows ends in a wound that festers badly"
+              }
+            },
+            {
+              "id": "heatWarped",
+              "name": "Heat-warped",
+              "slot": "weapon",
+              "from": [
+                "scorch"
+              ],
+              "happens": "The heat has pulled your {0} a little out of true. It’s slow to come round. The scale on it keeps fire off your hands.",
+              "settles": "You’ve stopped fighting the twist in your {0}. It comes round nearly as fast as it used to.",
+              "fresh": {
+                "strike": 100,
+                "wear": 100,
+                "pace": -60,
+                "wards": [
+                  {
+                    "status": "burn",
+                    "amount": 2
+                  }
+                ],
+                "says": "slow to get going in a fight, and fire takes longer to catch on you"
+              },
+              "settled": {
+                "strike": 100,
+                "wear": 100,
+                "pace": -20,
+                "wards": [
+                  {
+                    "status": "burn",
+                    "amount": 3
+                  }
+                ],
+                "says": "a little slow to get going, and fire takes much longer to catch on you"
+              }
+            },
+            {
+              "id": "bent",
+              "name": "Bent",
+              "slot": "weapon",
+              "from": [
+                "notch",
+                "snag"
+              ],
+              "metal": true,
+              "happens": "Your {0} has a bend in it now. It lands softer, and then it swings on into whoever stands next.",
+              "settles": "You’ve found the swing in your bent {0}. Two at a time suits it.",
+              "fresh": {
+                "strike": 93,
+                "wear": 100,
+                "trait": "carriesThrough",
+                "amount": 1,
+                "says": "lands softer, and swings on into a second foe"
+              },
+              "settled": {
+                "strike": 97,
+                "wear": 100,
+                "trait": "carriesThrough",
+                "amount": 2,
+                "says": "swings on into a second foe"
+              }
+            },
+            {
+              "id": "dulled",
+              "name": "Dulled",
+              "slot": "weapon",
+              "from": [
+                "notch"
+              ],
+              "metal": true,
+              "edge": true,
+              "happens": "The edge of your {0} has rolled over. It won’t cut any more. It will still break things.",
+              "settles": "You’ve given up on the edge of your {0} and swing it like a hammer. Plate minds that.",
+              "fresh": {
+                "strike": 96,
+                "wear": 100,
+                "strikesAs": "blunt",
+                "says": "no longer cuts, it breaks: good on plate, shell and bone"
+              },
+              "settled": {
+                "strike": 100,
+                "wear": 100,
+                "strikesAs": "blunt",
+                "trait": "cracksArmor",
+                "amount": 1,
+                "says": "breaks instead of cutting, and knocks a guard aside"
+              }
+            },
+            {
+              "id": "looseGrip",
+              "name": "Loose in the grip",
+              "slot": "weapon",
+              "from": [
+                "snag",
+                "notch"
+              ],
+              "happens": "Something in the handle of your {0} has let go. It rattles when you guard. It also comes to hand very fast.",
+              "settles": "You’ve wound cord round the handle of your {0}. It still jumps into your hand.",
+              "fresh": {
+                "strike": 100,
+                "wear": 100,
+                "guard": -1,
+                "trait": "firstCut",
+                "amount": 1,
+                "sheath": 2,
+                "says": "guards worse, and the first blow goes deeper, most of all straight from the sheath"
+              },
+              "settled": {
+                "strike": 100,
+                "wear": 100,
+                "trait": "firstCut",
+                "amount": 1,
+                "sheath": 3,
+                "says": "the first blow goes deeper, most of all straight from the sheath"
+              }
+            },
+            {
+              "id": "frostBrittle",
+              "name": "Frost-brittle",
+              "slot": "weapon",
+              "from": [
+                "cold"
+              ],
+              "metal": true,
+              "happens": "The cold has got into the chip in your {0}. It rings high and thin now, and little flakes come off it. Cold things hate it.",
+              "settles": "You’ve learned not to lean on your {0}. Against something half frozen you don’t have to.",
+              "fresh": {
+                "strike": 100,
+                "wear": 170,
+                "extras": [
+                  {
+                    "effect": "grammar",
+                    "amount": 1,
+                    "sentence": "If target has Chill → Deal 1",
+                    "cards": "role:strike"
+                  }
+                ],
+                "says": "wears faster, and goes deeper into anything chilled"
+              },
+              "settled": {
+                "strike": 100,
+                "wear": 130,
+                "extras": [
+                  {
+                    "effect": "grammar",
+                    "amount": 1,
+                    "sentence": "If target has Chill → Deal 2",
+                    "cards": "role:strike"
+                  }
+                ],
+                "says": "wears a little faster, and goes much deeper into anything chilled"
+              }
+            },
+            {
+              "id": "workHardened",
+              "name": "Work-hardened",
+              "slot": "weapon",
+              "from": [
+                "notch"
+              ],
+              "metal": true,
+              "weight": 1,
+              "lucky": true,
+              "happens": "All that hammering has done your {0} good. It has gone hard. It will hardly wear now.",
+              "settles": "You can’t remember when you last had to look after your {0}.",
+              "fresh": {
+                "strike": 100,
+                "wear": 50,
+                "says": "hardly wears"
+              },
+              "settled": {
+                "strike": 100,
+                "wear": 30,
+                "says": "hardly wears at all"
+              }
+            },
+            {
+              "id": "fireBlued",
+              "name": "Fire-blued",
+              "slot": "weapon",
+              "from": [
+                "scorch"
+              ],
+              "metal": true,
+              "weight": 1,
+              "lucky": true,
+              "happens": "The heat has run blue and purple along your {0}. It hasn’t gone soft. There’s still something of the fire in it.",
+              "settles": "The blue on your {0} has gone deep. On a dark road you can see it glow.",
+              "fresh": {
+                "strike": 100,
+                "wear": 100,
+                "extras": [
+                  {
+                    "effect": "grammar",
+                    "amount": 1,
+                    "sentence": "Chain 3+ → Inflict Burn 1",
+                    "cards": "role:strike"
+                  }
+                ],
+                "says": "a long flurry of blows ends in fire"
+              },
+              "settled": {
+                "strike": 100,
+                "wear": 100,
+                "extras": [
+                  {
+                    "effect": "grammar",
+                    "amount": 1,
+                    "sentence": "Chain 3+ → Inflict Burn 2",
+                    "cards": "role:strike"
+                  }
+                ],
+                "says": "a long flurry of blows ends in a proper fire"
+              }
+            },
+            {
+              "id": "dented",
+              "name": "Dented",
+              "slot": "armor",
+              "from": [
+                "dent"
+              ],
+              "metal": true,
+              "weight": 3,
+              "happens": "There’s a dent in your {0}, and it digs into you when you brace. The next hammer will slide off it.",
+              "settles": "You’ve padded your {0} behind the dent. It sits well now.",
+              "fresh": {
+                "strike": 100,
+                "wear": 100,
+                "guard": -1,
+                "resist": [
+                  "blunt"
+                ],
+                "says": "guards worse, and blunt blows slide off it"
+              },
+              "settled": {
+                "strike": 100,
+                "wear": 100,
+                "resist": [
+                  "blunt"
+                ],
+                "says": "blunt blows slide off it"
+              }
+            },
+            {
+              "id": "gaping",
+              "name": "Gaping",
+              "slot": "armor",
+              "from": [
+                "hole"
+              ],
+              "weight": 3,
+              "happens": "Something has gone clean through your {0}. A point will find that hole again. You move easier, though.",
+              "settles": "You’ve cut your {0} back around the hole. Nothing pulls on you when you move.",
+              "fresh": {
+                "strike": 100,
+                "wear": 100,
+                "pace": 60,
+                "open": [
+                  "piercing"
+                ],
+                "says": "a point goes straight through, and you are quicker off the mark"
+              },
+              "settled": {
+                "strike": 100,
+                "wear": 100,
+                "pace": 120,
+                "open": [
+                  "piercing"
+                ],
+                "says": "a point goes straight through, and you are much quicker off the mark"
+              }
+            },
+            {
+              "id": "stiffened",
+              "name": "Stiffened",
+              "slot": "armor",
+              "from": [
+                "scorch",
+                "dent",
+                "notch"
+              ],
+              "soft": true,
+              "happens": "Your {0} has dried hard as a board. You creak when you turn. Blows notice it too.",
+              "settles": "You’ve worn your {0} soft where it has to bend, and left it hard where it counts.",
+              "fresh": {
+                "strike": 100,
+                "wear": 100,
+                "pace": -60,
+                "extras": [
+                  {
+                    "effect": "grammar",
+                    "amount": 1,
+                    "sentence": "First card each turn → Gain Block 1"
+                  }
+                ],
+                "says": "slow to get going in a fight, and it takes the edge off a blow each turn"
+              },
+              "settled": {
+                "strike": 100,
+                "wear": 100,
+                "pace": -20,
+                "extras": [
+                  {
+                    "effect": "grammar",
+                    "amount": 1,
+                    "sentence": "First card each turn → Gain Block 2"
+                  }
+                ],
+                "says": "takes the edge off a blow each turn"
+              }
+            }
+          ]
+        },
+        "weather": {
+          "rainFrom": 10,
+          "metal": 65,
+          "day": 390,
+          "storm": 150,
+          "soft": 33,
+          "sheathed": 10,
+          "cape": 10,
+          "idle": 15,
+          "bare": 15,
+          "grind": 10,
+          "grindMost": 60,
+          "oilMends": 1500,
+          "oilUses": 2,
+          "oilGold": 15,
+          "capeGold": 60,
+          "friendLeast": 60,
+          "friendMost": 420,
+          "friendSmith": 1500,
+          "foeGrind": 700,
+          "ahead": 3,
+          "firstRain": "Rain runs down your {0}. Wet metal rusts. A cape would keep it off, and so would a smith now and then.",
+          "capeOn": "You pull the oilcloth over your shoulders. The rain runs off it.",
+          "capeBuy": "Buy an oilcloth cape",
+          "capeNote": "You put it on when it rains. Your gear stays dry.",
+          "capeBought": "It smells of linseed. “It’ll creak for a week,” they say. “Then you’ll forget it’s there.”",
+          "oilBuy": "Buy oil and a whetstone",
+          "oilNote": "For camp. Takes out rust that a cloth leaves behind.",
+          "oilBought": "A small jar and a flat grey stone, tied together with string.",
+          "oil": "Oil your gear",
+          "oilOnce": "Oil your gear   ·   the last of the jar",
+          "oiled": "You work the oil in until the cloth comes away clean.",
+          "friends": "{0}’s things",
+          "gives": "The armor gives way, a blade gets through it now",
+          "poor": "Not enough gold.",
+          "wetSoon": "“Rain’s coming, my knee says. I’d not wear that mail out in it for long without a cape.”",
+          "wetToday": "“Wet day for mail. Mind the rust.”",
+          "drySoon": "",
+          "foes": [
+            {
+              "foes": [
+                "courtDuelist",
+                "courtSurgeon",
+                "waxsealBailiff",
+                "alderMaskHarvester",
+                "emberStarvedPilgrim",
+                "rimewheelPenitent"
+              ],
+              "metal": false,
+              "kept": [
+                8900,
+                6000,
+                3000,
+                3000
+              ],
+              "seen": "Their clothes are {0}."
+            },
+            {
+              "species": [
+                "knight"
+              ],
+              "foes": [
+                "wanderingSoldier",
+                "livingArmor",
+                "knellcapSentinel"
+              ],
+              "metal": true,
+              "kept": [
+                9200,
+                8900,
+                8900,
+                6000,
+                3000
+              ],
+              "seen": "Plate and mail, {0}.",
+              "warped": 18,
+              "warps": [
+                {
+                  "id": "gaping",
+                  "brief": "a hole in it",
+                  "seen": "There’s a hole under the arm, big enough for a point.",
+                  "takes": [
+                    { "kind": "piercing", "percent": 130, "says": "The point finds the hole in their armor." }
+                  ]
+                },
+                {
+                  "id": "dented",
+                  "brief": "the straps gone",
+                  "seen": "It’s dented all over and the straps have gone. A hammer slides off, a blade gets in at the side.",
+                  "takes": [
+                    { "kind": "slashing", "percent": 125, "says": "The blade gets in where the straps have gone." },
+                    { "kind": "blunt", "percent": 85, "says": "The blow slides off the dents." }
+                  ]
+                }
+              ]
+            },
+            {
+              "species": [
+                "undead"
+              ],
+              "metal": true,
+              "kept": [
+                3000,
+                900,
+                900,
+                500
+              ],
+              "seen": "What’s left of their mail is {0}.",
+              "warped": 18,
+              "warps": [
+                {
+                  "id": "gaping",
+                  "brief": "a hole in it",
+                  "seen": "There’s a hole under the arm, big enough for a point.",
+                  "takes": [
+                    { "kind": "piercing", "percent": 130, "says": "The point finds the hole in their armor." }
+                  ]
+                },
+                {
+                  "id": "dented",
+                  "brief": "the straps gone",
+                  "seen": "It’s dented all over and the straps have gone. A hammer slides off, a blade gets in at the side.",
+                  "takes": [
+                    { "kind": "slashing", "percent": 125, "says": "The blade gets in where the straps have gone." },
+                    { "kind": "blunt", "percent": 85, "says": "The blow slides off the dents." }
+                  ]
+                }
+              ]
+            },
+            {
+              "species": [
+                "humanoid"
+              ],
+              "metal": false,
+              "kept": [
+                8900,
+                6000,
+                3000,
+                3000
+              ],
+              "seen": "Their leathers are {0}.",
+              "warped": 18,
+              "warps": [
+                {
+                  "id": "gaping",
+                  "brief": "a hole in it",
+                  "seen": "There’s a hole in the side, big enough for a point.",
+                  "takes": [
+                    { "kind": "piercing", "percent": 130, "says": "The point finds the hole in their armor." }
+                  ]
+                },
+                {
+                  "id": "stiffened",
+                  "brief": "dried hard",
+                  "seen": "It has dried hard as a board. A blade skids on it, a spark would set it off.",
+                  "takes": [
+                    { "kind": "fire", "percent": 130, "says": "Dry leather catches at once." },
+                    { "kind": "slashing", "percent": 85, "says": "The blade skids on hard leather." }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+      "bands": [
+        {
+          "id": "gleaming",
+          "from": 9500,
+          "word": "Gleaming",
+          "plain": "Like new",
+          "strike": 115,
+          "guard": 2,
+          "worth": 2
+        },
+        {
+          "id": "keen",
+          "from": 9000,
+          "word": "Well kept",
+          "plain": "Well kept",
+          "strike": 107,
+          "guard": 1,
+          "worth": 1,
+          "sinks": "The shine has gone off your {0}. It’s still well kept."
+        },
+        {
+          "id": "good",
+          "from": 4000,
+          "word": "In good order",
+          "plain": "In good order",
+          "strike": 100,
+          "sinks": "Your {0} does its work, no more. A smith would bring it back up."
+        },
+        {
+          "id": "worn",
+          "from": 1000,
+          "word": "Worn",
+          "plain": "Worn",
+          "strike": 100,
+          "sinks": "Your {0} shows every fight it’s been in. A smith should see it."
+        },
+        {
+          "id": "rusted",
+          "from": 1,
+          "word": "Rusted",
+          "plain": "Cracked",
+          "strike": 85,
+          "guard": -1,
+          "sinks": "Your {0} has gone bad. It bites worse now, and it isn’t healthy for anybody."
+        },
+        {
+          "id": "broken",
+          "from": 0,
+          "word": "Broken",
+          "plain": "In pieces",
+          "strike": 60,
+          "guard": -2,
+          "sinks": "Your {0} has given out. What’s left of it needs a smith."
+        }
+      ],
+      "plain": 8900,
+      "salvaged": 800,
+      "fight": 40,
+      "wet": 20,
+      "harm": 30,
+      "deep": 40,
+      "night": 600,
+      "nightMost": 9400,
+      "metal": [
+        "greatsword",
+        "swordShield",
+        "twinDaggers"
+      ],
+      "foeIll": 12,
+      "foeWeak": 1,
+      "foePoison": 2,
+      "ownIll": 300,
+      "sickness": "lockjaw",
+      "gold": 10
+    },
+    "repairGold": 10,
+    "flaskPrice": 30,
+    "scrollPrice": 50,
+    "potPrice": 50,
+    "tomePrice": 120,
+    "studyChance": 35,
+    "studyGain": 20,
+    "studyLimit": 3,
+    "markets": [
+      {
+        "id": "town",
+        "tomes": [
+          "learned_coal",
+          "learned_rime"
+        ],
+        "inn": [
+          "@net",
+          "@hp"
+        ],
+        "merchant": [
+          "@net",
+          "@hp",
+          "@mp",
+          "@scroll",
+          "@firepot",
+          "wGiltPrimer",
+          "aSilverRing",
+          "rVerdantKey",
+          "wEmberbound",
+          "aWaycoat",
+          "aIronMail",
+          "wWanderer",
+          "wCinderIndex",
+          "aHawkBell",
+          "rSaltPouch"
+        ],
+        "smith": [
+          "@net",
+          "wPilgrim",
+          "wWayfarer",
+          "wRaven",
+          "aWaycoat",
+          "aIronMail",
+          "wIronwake",
+          "wStoneWatch",
+          "wKestrel",
+          "wRedVigil",
+          "aBoiledCoat",
+          "aRivetedCoat"
+        ]
+      },
+      {
+        "id": "outpost",
+        "tomes": [
+          "learned_coal",
+          "learned_omen"
+        ],
+        "inn": [
+          "@net",
+          "@firepot"
+        ],
+        "merchant": [
+          "@net",
+          "@hp",
+          "@firepot",
+          "wRaven",
+          "wGale",
+          "wBriar",
+          "aWolfFang",
+          "aKnucklebone",
+          "rLastLight",
+          "wNightfall",
+          "aIronMail",
+          "aLionsMarch",
+          "aHawkBell"
+        ],
+        "smith": [
+          "@net",
+          "wWayfarer",
+          "wPilgrim",
+          "aIronMail",
+          "aLionsMarch",
+          "wReedbank",
+          "wGatehouse",
+          "wRookbreaker",
+          "wCrownWard",
+          "aFarRoadCloak"
+        ]
+      },
+      {
+        "id": "highwater",
+        "tomes": [
+          "learned_rime",
+          "learned_veil",
+          "learned_omen"
+        ],
+        "inn": [
+          "@net",
+          "@mp",
+          "@scroll"
+        ],
+        "merchant": [
+          "@net",
+          "@mp",
+          "@scroll",
+          "wGiltPrimer",
+          "wWanderer",
+          "aAster",
+          "rWindward",
+          "aAetherEye",
+          "wUmbral",
+          "wStormglass",
+          "aStormMantle",
+          "aWaycoat",
+          "rSaltPouch"
+        ],
+        "smith": [
+          "@net",
+          "wWanderer",
+          "wGiltPrimer",
+          "wIronwake",
+          "aStormMantle",
+          "wHoarfrost",
+          "wEmberbound",
+          "wSkyglass",
+          "wPyreLeaves",
+          "wTwinMoons",
+          "aRivetedCoat"
+        ]
+      }
+    ],
+    "traits": [
+      {
+        "id": "edge",
+        "slot": "weapon",
+        "name": "Keen edge",
+        "effect": "strike",
+        "amount": 1
+      },
+      {
+        "id": "oath",
+        "slot": "weapon",
+        "name": "Oathbound",
+        "effect": "signature",
+        "amount": 1
+      },
+      {
+        "id": "barbs",
+        "slot": "weapon",
+        "name": "Briar teeth",
+        "effect": "bloodMark",
+        "amount": 1,
+        "kits": [
+          "greatsword",
+          "swordShield",
+          "twinDaggers"
+        ]
+      },
+      {
+        "id": "poise",
+        "slot": "weapon",
+        "name": "Crossguard",
+        "effect": "defend",
+        "amount": 1
+      },
+      {
+        "id": "rune",
+        "slot": "weapon",
+        "name": "Runesilver",
+        "effect": "starlight",
+        "amount": 1,
+        "kits": [
+          "stave",
+          "spellBook"
+        ]
+      },
+      {
+        "id": "lattice",
+        "slot": "armor",
+        "name": "Iron lattice",
+        "effect": "vitality",
+        "amount": 2
+      },
+      {
+        "id": "ward",
+        "slot": "armor",
+        "name": "Stone lining",
+        "effect": "shield",
+        "amount": 1
+      },
+      {
+        "id": "thread",
+        "slot": "armor",
+        "name": "Star thread",
+        "effect": "starlight",
+        "amount": 1
+      },
+      {
+        "id": "veil",
+        "slot": "armor",
+        "name": "Deep pockets",
+        "effect": "mana",
+        "amount": 1
+      },
+      {
+        "id": "coal",
+        "slot": "armor",
+        "name": "Ember weave",
+        "effect": "burn",
+        "amount": 1
+      }
+    ],
+    "books": [
+      {
+        "card": "learned_coal",
+        "price": 160
+      },
+      {
+        "card": "learned_veil",
+        "price": 220
+      },
+      {
+        "card": "learned_omen",
+        "price": 300
+      }
+    ]
+  },
+  "moments": {
+    "rest": 3,
+    "hurtPercent": 15,
+    "burning": 3,
+    "list": [
+      {
+        "id": "momentRiposte",
+        "name": "Riposte",
+        "art": "riposte",
+        "clip": "attack",
+        "kind": "Attack",
+        "stance": "Attack",
+        "text": "Their blow slid off your blade",
+        "when": [
+          "stopped"
+        ],
+        "types": [
+          "Rapier",
+          "Foil",
+          "Estoc",
+          "Parry dagger"
+        ],
+        "sp": 0,
+        "blow": 170,
+        "tags": [
+          "steel",
+          "school:martial",
+          "damage:piercing",
+          "subject:counter"
+        ]
+      },
+      {
+        "id": "momentBeatAside",
+        "name": "Beat It Aside",
+        "art": "crossCut",
+        "clip": "attack",
+        "kind": "Attack",
+        "stance": "Attack",
+        "text": "Your edge turned theirs",
+        "when": [
+          "stopped"
+        ],
+        "types": [
+          "Sword"
+        ],
+        "sp": 0,
+        "blow": 130,
+        "guard": 60,
+        "tags": [
+          "steel",
+          "school:martial",
+          "damage:slashing",
+          "subject:counter"
+        ]
+      },
+      {
+        "id": "momentSweep",
+        "name": "Sweep Their Legs",
+        "art": "guardCounter",
+        "clip": "attack",
+        "kind": "Attack",
+        "stance": "Attack",
+        "text": "They came too close to the staff",
+        "when": [
+          "stopped",
+          "hurt"
+        ],
+        "types": [
+          "Quarterstaff"
+        ],
+        "sp": 1,
+        "blow": 150,
+        "guard": 60,
+        "word": "Push 1",
+        "tags": [
+          "steel",
+          "school:martial",
+          "damage:blunt",
+          "subject:counter"
+        ]
+      },
+      {
+        "id": "momentPayBack",
+        "name": "Pay It Back",
+        "art": "kilnCleave",
+        "clip": "smash",
+        "kind": "Smash",
+        "stance": "Attack",
+        "text": "That one hurt",
+        "when": [
+          "hurt"
+        ],
+        "kits": [
+          "greatsword"
+        ],
+        "sp": 1,
+        "blow": 170,
+        "tags": [
+          "steel",
+          "school:martial",
+          "damage:slashing",
+          "recipe:smash"
+        ]
+      },
+      {
+        "id": "momentShieldRush",
+        "name": "Shield Rush",
+        "art": "guardCounter",
+        "clip": "attack",
+        "kind": "Attack",
+        "stance": "Guard",
+        "text": "The shield held",
+        "when": [
+          "stopped"
+        ],
+        "kits": [
+          "swordShield"
+        ],
+        "sp": 1,
+        "blow": 180,
+        "guard": 100,
+        "word": "Push 2",
+        "tags": [
+          "steel",
+          "school:martial",
+          "damage:blunt",
+          "subject:guard"
+        ]
+      },
+      {
+        "id": "momentFinish",
+        "name": "Finish It",
+        "art": "strike",
+        "clip": "attack",
+        "kind": "Attack",
+        "stance": "Attack",
+        "text": "Somebody is close to falling",
+        "when": [
+          "faltering"
+        ],
+        "kits": [
+          "twinDaggers"
+        ],
+        "sp": 1,
+        "blow": 200,
+        "tags": [
+          "steel",
+          "school:martial",
+          "damage:piercing",
+          "subject:keen"
+        ]
+      },
+      {
+        "id": "momentBreath",
+        "name": "Catch Your Breath",
+        "art": "frostVeil",
+        "clip": "block",
+        "kind": "Skill",
+        "stance": "Ready",
+        "text": "Your mana is spent",
+        "when": [
+          "dry"
+        ],
+        "kits": [
+          "stave"
+        ],
+        "sp": 1,
+        "guard": 60,
+        "restoreMp": 1,
+        "tags": [
+          "school:arcane",
+          "camp:spell",
+          "ward"
+        ]
+      },
+      {
+        "id": "momentReadBack",
+        "name": "Read It Back",
+        "art": "gorefireSlash",
+        "clip": "cast",
+        "kind": "Attack",
+        "stance": "Attack",
+        "text": "The page is still warm",
+        "when": [
+          "spell",
+          "burning"
+        ],
+        "kits": [
+          "spellBook"
+        ],
+        "sp": 1,
+        "blow": 230,
+        "tags": [
+          "school:arcane",
+          "camp:spell",
+          "subject:emberInk"
+        ]
+      },
+      {
+        "id": "momentStepInside",
+        "name": "Step Inside",
+        "art": "riposte",
+        "clip": "attack",
+        "kind": "Attack",
+        "stance": "Attack",
+        "text": "They reached too far",
+        "when": [
+          "stopped"
+        ],
+        "kits": [
+          "unarmed"
+        ],
+        "sp": 1,
+        "blow": 220,
+        "tags": [
+          "school:martial",
+          "damage:blunt",
+          "subject:counter"
+        ]
+      },
+      {
+        "id": "momentPushOff",
+        "name": "Push Them Off",
+        "art": "frostVeil",
+        "clip": "cast",
+        "kind": "Attack",
+        "stance": "Guard",
+        "text": "Your magic answers the blow",
+        "when": [
+          "hurt"
+        ],
+        "kits": [
+          "stave",
+          "spellBook"
+        ],
+        "second": true,
+        "sp": 1,
+        "blow": 80,
+        "guard": 90,
+        "word": "Push 1",
+        "tags": [
+          "school:arcane",
+          "camp:spell",
+          "ward"
+        ]
+      },
+      {
+        "id": "momentPress",
+        "name": "Press the Opening",
+        "art": "crossCut",
+        "clip": "attack",
+        "kind": "Attack",
+        "stance": "Attack",
+        "text": "Somebody has lost their footing",
+        "when": [
+          "open"
+        ],
+        "anyone": true,
+        "once": true,
+        "sp": 1,
+        "blow": 160,
+        "tags": [
+          "subject:keen"
+        ]
+      },
+      {
+        "id": "momentBrace",
+        "name": "Brace Yourself",
+        "art": "guard",
+        "clip": "block",
+        "kind": "Defend",
+        "stance": "Guard",
+        "text": "You see the heavy blow coming",
+        "when": [
+          "heavy"
+        ],
+        "anyone": true,
+        "once": true,
+        "sp": 1,
+        "guard": 170,
+        "tags": [
+          "school:martial",
+          "subject:guard"
+        ]
+      },
+      {
+        "id": "momentLastBreath",
+        "name": "Not Yet",
+        "art": "holdLine",
+        "clip": "block",
+        "kind": "Skill",
+        "stance": "Guard",
+        "text": "You are hurt, and you stay up",
+        "when": [
+          "cornered"
+        ],
+        "anyone": true,
+        "once": true,
+        "sp": 0,
+        "guard": 130,
+        "tags": [
+          "school:martial",
+          "subject:guard"
+        ]
+      },
+      {
+        "id": "momentStone",
+        "name": "Throw a Stone",
+        "art": "strike",
+        "clip": "attack",
+        "kind": "Attack",
+        "stance": "Ready",
+        "text": "The road is full of them",
+        "when": [
+          "stones"
+        ],
+        "anyone": true,
+        "once": true,
+        "thrown": true,
+        "sp": 0,
+        "blow": 60,
+        "tags": [
+          "school:martial",
+          "damage:blunt",
+          "shot:stone"
+        ]
+      }
+    ]
+  },
+  "gear": [
+    {
+      "id": "wWayfarer",
+      "gift": {
+        "talent": "strength",
+        "words": "It has made you strong."
+      },
+      "name": "Wayfarer",
+      "slot": "weapon",
+      "kit": "greatsword",
+      "starter": true,
+      "rarity": "common",
+      "price": 0,
+      "minimumWins": 0,
+      "weight": 0,
+      "icon": "LegacyGreatsword",
+      "twoHanded": true
+    },
+    {
+      "id": "wLongestRoad",
+      "name": "Longest Road",
+      "slot": "weapon",
+      "kit": "greatsword",
+      "starter": false,
+      "issued": true,
+      "rarity": "rare",
+      "price": 0,
+      "minimumWins": 0,
+      "weight": 0,
+      "icon": "WokenLongestRoad",
+      "twoHanded": true,
+      "weaponType": "Greatsword",
+      "effect": "defend",
+      "amount": 1,
+      "traits": [
+        "bearsDown",
+        "answeringEdge"
+      ]
+    },
+    {
+      "id": "wRoadsEnd",
+      "name": "Road’s End",
+      "slot": "weapon",
+      "kit": "greatsword",
+      "starter": false,
+      "issued": true,
+      "rarity": "rare",
+      "price": 0,
+      "minimumWins": 0,
+      "weight": 0,
+      "icon": "WokenRoadsEnd",
+      "twoHanded": true,
+      "weaponType": "Greatsword",
+      "effect": "strike",
+      "amount": 1,
+      "traits": [
+        "bearsDown",
+        "carriesThrough"
+      ]
+    },
+    {
+      "id": "wIronwake",
+      "name": "Ironwake",
+      "slot": "weapon",
+      "kit": "greatsword",
+      "starter": false,
+      "rarity": "uncommon",
+      "price": 160,
+      "minimumWins": 1,
+      "weight": 18,
+      "icon": "LegacyZweihander",
+      "twoHanded": true,
+      "weaponType": "Zweihander",
+      "effect": "strike",
+      "amount": 1,
+      "reach": 1,
+      "extras": [
+        {
+          "effect": "defend",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "wRedVigil",
+      "name": "Red Vigil",
+      "slot": "weapon",
+      "kit": "greatsword",
+      "starter": false,
+      "rarity": "uncommon",
+      "price": 270,
+      "minimumWins": 2,
+      "weight": 14,
+      "icon": "LegacyFlamberge",
+      "twoHanded": true,
+      "weaponType": "Flamberge",
+      "effect": "setup",
+      "amount": 1,
+      "reach": 2,
+      "extras": [
+        {
+          "effect": "payoff",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "wRookbreaker",
+      "name": "Rookbreaker",
+      "slot": "weapon",
+      "kit": "greatsword",
+      "starter": false,
+      "rarity": "rare",
+      "price": 430,
+      "minimumWins": 3,
+      "weight": 9,
+      "icon": "LegacyBroadsword",
+      "twoHanded": true,
+      "weaponType": "Broadsword",
+      "effect": "signature",
+      "amount": 3,
+      "reach": 4,
+      "extras": [
+        {
+          "effect": "grammar",
+          "amount": 1,
+          "sentence": "Strip Block 3",
+          "cards": "role:strike"
+        }
+      ]
+    },
+    {
+      "id": "wLastEmber",
+      "name": "Last Ember",
+      "slot": "weapon",
+      "kit": "greatsword",
+      "starter": false,
+      "rarity": "epic",
+      "price": 650,
+      "minimumWins": 5,
+      "weight": 4,
+      "icon": "LegacyAshenClaymore",
+      "twoHanded": true,
+      "weaponType": "Claymore",
+      "effect": "combo",
+      "amount": 2,
+      "reach": 6,
+      "extras": [
+        {
+          "effect": "extraSignature",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "wPilgrim",
+      "gift": {
+        "talent": "constitution",
+        "words": "You can stand there longer than most."
+      },
+      "name": "Pilgrim Set",
+      "slot": "weapon",
+      "kit": "swordShield",
+      "starter": true,
+      "rarity": "common",
+      "price": 0,
+      "minimumWins": 0,
+      "weight": 0,
+      "icon": "LegacyBuckler"
+    },
+    {
+      "id": "wStoneWatch",
+      "name": "Stonewatch",
+      "slot": "weapon",
+      "kit": "swordShield",
+      "starter": false,
+      "rarity": "uncommon",
+      "price": 160,
+      "minimumWins": 1,
+      "weight": 18,
+      "icon": "LegacyRoundShield",
+      "weaponType": "Round shield",
+      "effect": "defend",
+      "amount": 1,
+      "reach": 1
+    },
+    {
+      "id": "wOathkeeper",
+      "name": "Oathkeeper",
+      "slot": "weapon",
+      "kit": "swordShield",
+      "starter": false,
+      "rarity": "uncommon",
+      "price": 270,
+      "minimumWins": 2,
+      "weight": 14,
+      "icon": "LegacySpikedShield",
+      "weaponType": "Spiked shield",
+      "effect": "ward",
+      "amount": 1,
+      "reach": 2
+    },
+    {
+      "id": "wLionheart",
+      "name": "Lionheart",
+      "slot": "weapon",
+      "kit": "swordShield",
+      "starter": false,
+      "rarity": "rare",
+      "price": 430,
+      "minimumWins": 3,
+      "weight": 9,
+      "icon": "LegacyKiteShieldInventory2026",
+      "weaponType": "Kite shield",
+      "effect": "power",
+      "amount": 1,
+      "reach": 4,
+      "extras": [
+        {
+          "effect": "grammar",
+          "amount": 1,
+          "sentence": "If outnumbered → Deal 2",
+          "cards": "role:strike"
+        }
+      ]
+    },
+    {
+      "id": "wCrownWard",
+      "name": "Crown Ward",
+      "slot": "weapon",
+      "kit": "swordShield",
+      "starter": false,
+      "rarity": "epic",
+      "price": 650,
+      "minimumWins": 5,
+      "weight": 4,
+      "icon": "LegacyTowerShield",
+      "weaponType": "Tower shield",
+      "effect": "payoff",
+      "amount": 2,
+      "reach": 6
+    },
+    {
+      "id": "wRaven",
+      "gift": {
+        "talent": "dexterity",
+        "words": "It has made you quick."
+      },
+      "name": "Raven Pair",
+      "slot": "weapon",
+      "kit": "twinDaggers",
+      "starter": true,
+      "rarity": "common",
+      "price": 0,
+      "minimumWins": 0,
+      "weight": 0,
+      "pair": true
+    },
+    {
+      "id": "wBootKnife",
+      "gift": {
+        "talent": "dexterity",
+        "words": "It has made you quick."
+      },
+      "name": "Boot Knife",
+      "slot": "weapon",
+      "kit": "twinDaggers",
+      "issued": true,
+      "rarity": "common",
+      "price": 0,
+      "minimumWins": 0,
+      "weight": 0,
+      "icon": "LegacyDagger",
+      "weaponType": "Dagger",
+      "effect": "none",
+      "amount": 1
+    },
+    {
+      "id": "wRoadSword",
+      "gift": {
+        "talent": "strength",
+        "words": "It has made you strong."
+      },
+      "name": "Road Sword",
+      "slot": "weapon",
+      "kit": "twinDaggers",
+      "issued": true,
+      "rarity": "common",
+      "price": 0,
+      "minimumWins": 0,
+      "weight": 0,
+      "icon": "LegacyStraightSword",
+      "weaponType": "Sword",
+      "effect": "none",
+      "amount": 1
+    },
+    {
+      "id": "wOldRapier",
+      "gift": {
+        "talent": "dexterity",
+        "words": "It has made you quick."
+      },
+      "name": "Old Rapier",
+      "slot": "weapon",
+      "kit": "twinDaggers",
+      "issued": true,
+      "rarity": "common",
+      "price": 0,
+      "minimumWins": 0,
+      "weight": 0,
+      "icon": "LegacyRapier",
+      "weaponType": "Rapier",
+      "effect": "none",
+      "amount": 1
+    },
+    {
+      "id": "wWalkingStaff",
+      "gift": {
+        "talent": "wisdom",
+        "words": "You look twice, and see more."
+      },
+      "name": "Walking Staff",
+      "slot": "weapon",
+      "kit": "greatsword",
+      "issued": true,
+      "rarity": "common",
+      "price": 0,
+      "minimumWins": 0,
+      "weight": 0,
+      "icon": "LegacyAshStaff",
+      "weaponType": "Quarterstaff",
+      "twoHanded": true,
+      "effect": "none",
+      "amount": 1
+    },
+    {
+      "id": "wKestrel",
+      "name": "Kestrel Pair",
+      "slot": "weapon",
+      "kit": "twinDaggers",
+      "starter": false,
+      "rarity": "uncommon",
+      "price": 160,
+      "minimumWins": 1,
+      "weight": 18,
+      "icon": "LegacyStiletto",
+      "weaponType": "Stilettos",
+      "effect": "strike",
+      "amount": 1,
+      "reach": 1,
+      "pair": true
+    },
+    {
+      "id": "wRedThread",
+      "name": "Red Thread",
+      "slot": "weapon",
+      "kit": "twinDaggers",
+      "starter": false,
+      "rarity": "uncommon",
+      "price": 270,
+      "minimumWins": 2,
+      "weight": 14,
+      "icon": "LegacyKris",
+      "weaponType": "Kris",
+      "effect": "setup",
+      "amount": 1,
+      "reach": 2
+    },
+    {
+      "id": "wNightfall",
+      "name": "Nightfall",
+      "slot": "weapon",
+      "kit": "twinDaggers",
+      "starter": false,
+      "rarity": "rare",
+      "price": 430,
+      "minimumWins": 3,
+      "weight": 9,
+      "icon": "LegacyParryDagger",
+      "weaponType": "Parry dagger",
+      "effect": "payoff",
+      "amount": 2,
+      "reach": 4,
+      "traits": [
+        "firstCut",
+        "answeringEdge"
+      ],
+      "extras": [
+        {
+          "effect": "grammar",
+          "amount": 1,
+          "sentence": "On kill → Gain SP 1"
+        }
+      ]
+    },
+    {
+      "id": "wTwinMoons",
+      "name": "Twin Moons",
+      "slot": "weapon",
+      "kit": "twinDaggers",
+      "starter": false,
+      "rarity": "epic",
+      "price": 650,
+      "minimumWins": 5,
+      "weight": 4,
+      "icon": "LegacyDagger",
+      "effect": "signature",
+      "amount": 2,
+      "reach": 6,
+      "pair": true
+    },
+    {
+      "id": "wWanderer",
+      "gift": {
+        "talent": "wisdom",
+        "words": "You look twice, and see more."
+      },
+      "name": "Highland Ash",
+      "slot": "weapon",
+      "kit": "stave",
+      "starter": true,
+      "rarity": "common",
+      "price": 0,
+      "minimumWins": 0,
+      "weight": 0,
+      "icon": "LegacyAshStaff",
+      "twoHanded": true,
+      "extras": [
+        {
+          "effect": "starlight",
+          "amount": 1
+        }
+      ],
+      "focus": true
+    },
+    {
+      "id": "wHoarfrost",
+      "name": "Hoarfrost",
+      "slot": "weapon",
+      "kit": "stave",
+      "starter": false,
+      "rarity": "uncommon",
+      "price": 160,
+      "minimumWins": 1,
+      "weight": 18,
+      "icon": "LegacyStarstoneStaff",
+      "twoHanded": true,
+      "effect": "mana",
+      "amount": 1,
+      "reach": 1,
+      "extras": [
+        {
+          "effect": "starlight",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "id": "wWinterwood",
+      "name": "Winterwood",
+      "slot": "weapon",
+      "kit": "stave",
+      "starter": false,
+      "rarity": "uncommon",
+      "price": 270,
+      "minimumWins": 2,
+      "weight": 14,
+      "icon": "LegacyBlightRod",
+      "weaponType": "Rod",
+      "effect": "setup",
+      "amount": 1,
+      "reach": 2
+    },
+    {
+      "id": "wSkyglass",
+      "name": "Skyglass",
+      "slot": "weapon",
+      "kit": "stave",
+      "starter": false,
+      "rarity": "rare",
+      "price": 430,
+      "minimumWins": 3,
+      "weight": 9,
+      "icon": "LegacyWyrmhornStaff",
+      "twoHanded": true,
+      "effect": "combo",
+      "amount": 3,
+      "reach": 4,
+      "extras": [
+        {
+          "effect": "grammar",
+          "amount": 1,
+          "sentence": "Chain 3+ → Gain MP 1",
+          "cards": "role:strike"
+        }
+      ]
+    },
+    {
+      "id": "wOldGodSword",
+      "name": "Sword of the Old God",
+      "slot": "weapon",
+      "kit": "greatsword",
+      "starter": false,
+      "rarity": "epic",
+      "price": 999,
+      "minimumWins": 99,
+      "weight": 0,
+      "icon": "LegacyZweihander",
+      "twoHanded": true,
+      "weaponType": "Zweihander",
+      "effect": "combo",
+      "amount": 3,
+      "reach": 7,
+      "sockets": 4,
+      "matter": "star"
+    },
+    {
+      "id": "wOldGodShield",
+      "name": "Shield of the Old God",
+      "slot": "weapon",
+      "kit": "swordShield",
+      "starter": false,
+      "rarity": "epic",
+      "price": 999,
+      "minimumWins": 99,
+      "weight": 0,
+      "icon": "LegacySpikedShield",
+      "weaponType": "Tower shield",
+      "effect": "payoff",
+      "amount": 3,
+      "reach": 6,
+      "sockets": 4,
+      "matter": "star"
+    },
+    {
+      "id": "wEldritchStaff",
+      "name": "Staff of the Eldritch King",
+      "slot": "weapon",
+      "kit": "stave",
+      "starter": false,
+      "rarity": "epic",
+      "price": 999,
+      "minimumWins": 99,
+      "weight": 0,
+      "icon": "LegacyWyrmhornStaff",
+      "weaponType": "Staff",
+      "effect": "signature",
+      "amount": 3,
+      "reach": 7,
+      "focus": true,
+      "sockets": 9
+    },
+    {
+      "id": "wInfiniteTome",
+      "pages": 6,
+      "mind": 1,
+      "name": "Tome of Forgotten Infinities",
+      "slot": "weapon",
+      "kit": "spellBook",
+      "starter": false,
+      "rarity": "epic",
+      "price": 999,
+      "minimumWins": 99,
+      "weight": 0,
+      "icon": "LegacyHideBook",
+      "effect": "payoff",
+      "amount": 3,
+      "reach": 6,
+      "focus": true,
+      "sockets": 5
+    },
+    {
+      "id": "wCloudPiercer",
+      "name": "Cloudpiercer",
+      "slot": "weapon",
+      "kit": "stave",
+      "starter": false,
+      "rarity": "epic",
+      "price": 650,
+      "minimumWins": 5,
+      "weight": 4,
+      "icon": "LegacyStormSceptre",
+      "weaponType": "Sceptre",
+      "effect": "signature",
+      "amount": 2,
+      "reach": 6,
+      "focus": true
+    },
+    {
+      "id": "wGiltPrimer",
+      "gift": {
+        "talent": "intelligence",
+        "words": "You remember what you read."
+      },
+      "pages": 2,
+      "name": "Gilt Primer",
+      "slot": "weapon",
+      "kit": "spellBook",
+      "starter": true,
+      "rarity": "common",
+      "price": 0,
+      "minimumWins": 0,
+      "weight": 0,
+      "icon": "LegacyPrayerBook"
+    },
+    {
+      "id": "wCinderIndex",
+      "pages": 2,
+      "holds": ["ember"],
+      "name": "Cinder Index",
+      "slot": "weapon",
+      "kit": "spellBook",
+      "starter": false,
+      "rarity": "uncommon",
+      "price": 160,
+      "minimumWins": 1,
+      "weight": 18,
+      "icon": "LegacyHideBook",
+      "effect": "combo",
+      "amount": 1,
+      "reach": 1
+    },
+    {
+      "id": "wEmberbound",
+      "pages": 2,
+      "name": "Emberbound",
+      "slot": "weapon",
+      "kit": "spellBook",
+      "starter": false,
+      "rarity": "uncommon",
+      "price": 270,
+      "minimumWins": 2,
+      "weight": 14,
+      "icon": "LegacyGrimoire",
+      "effect": "mana",
+      "amount": 1,
+      "reach": 2
+    },
+    {
+      "id": "wPyreLeaves",
+      "pages": 3,
+      "mind": 1,
+      "holds": ["ember", "fire.harm.wide~1"],
+      "name": "Leaves of Fire",
+      "slot": "weapon",
+      "kit": "spellBook",
+      "starter": false,
+      "rarity": "rare",
+      "price": 430,
+      "minimumWins": 3,
+      "weight": 9,
+      "effect": "combo",
+      "amount": 2,
+      "reach": 4,
+      "extras": [
+        {
+          "effect": "grammar",
+          "amount": 1,
+          "sentence": "Chain 3+ → Inflict Burn 2",
+          "cards": "role:strike"
+        }
+      ]
+    },
+    {
+      "id": "wSunlessCodex",
+      "pages": 4,
+      "mind": 1,
+      "holds": ["blight", "grave.harm.weaken.wide~1"],
+      "name": "Sunless Codex",
+      "slot": "weapon",
+      "kit": "spellBook",
+      "starter": false,
+      "rarity": "epic",
+      "price": 650,
+      "minimumWins": 5,
+      "weight": 4,
+      "icon": "LegacyOnyxBook",
+      "effect": "payoff",
+      "amount": 2,
+      "reach": 6,
+      "extras": [
+        {
+          "effect": "setup",
+          "amount": 1
+        }
+      ],
+      "focus": true
+    },
+    {
+      "id": "aOldMail",
+      "metal": true,
+      "name": "Mended Mail",
+      "slot": "armor",
+      "outfit": "mail",
+      "kit": "",
+      "starter": false,
+      "rarity": "common",
+      "price": 0,
+      "minimumWins": 0,
+      "weight": 0,
+      "icon": "LegacyRingmailHauberk",
+      "effect": "defend",
+      "amount": 1,
+      "heft": 18,
+      "issued": true,
+      "resist": [
+        "slashing"
+      ],
+      "resistPercent": 75,
+      "wards": [
+        {
+          "status": "bleed",
+          "amount": 1
+        }
+      ],
+      "dress": {
+        "wears": "Torso_OwnMended",
+        "cloth": "#5a4c3d",
+        "accent": "#5e2420",
+        "leather": "#4e3626",
+        "trim": "#7c6a48",
+        "metal": "#7c7a76",
+        "boots": "#3e2f26",
+        "grown": [
+          "Hat_Cap",
+          "Hat_Coif",
+          "Hat_Helm"
+        ],
+        "becomes": "aReaverMail"
+      }
+    },
+    {
+      "id": "aLacedJerkin",
+      "name": "Laced Jerkin",
+      "slot": "armor",
+      "outfit": "leather",
+      "kit": "",
+      "starter": false,
+      "rarity": "common",
+      "price": 0,
+      "minimumWins": 0,
+      "weight": 0,
+      "icon": "LegacyGutterLeathers",
+      "effect": "defend",
+      "amount": 1,
+      "heft": 7,
+      "issued": true,
+      "resist": [
+        "blunt"
+      ],
+      "resistPercent": 75,
+      "wards": [
+        {
+          "status": "fear",
+          "amount": 1
+        }
+      ],
+      "dress": {
+        "wears": "Torso_OwnLaced",
+        "cloth": "#3f4a2c",
+        "accent": "#4a5230",
+        "leather": "#4e3424",
+        "trim": "#7c6a48",
+        "metal": "#7c7a76",
+        "boots": "#2e221b",
+        "grown": [
+          "Hat_Cap",
+          "Hat_Cowl"
+        ],
+        "becomes": "aRogueLeathers"
+      }
+    },
+    {
+      "id": "aWoolRobe",
+      "name": "Wool Robe",
+      "slot": "armor",
+      "outfit": "cloth",
+      "kit": "",
+      "starter": false,
+      "rarity": "common",
+      "price": 0,
+      "minimumWins": 0,
+      "weight": 0,
+      "icon": "LegacyRimeweave",
+      "effect": "grammar",
+      "amount": 1,
+      "heft": 4,
+      "issued": true,
+      "wards": [
+        {
+          "status": "chill",
+          "amount": 1
+        }
+      ],
+      "dress": {
+        "wears": "Torso_OwnWoolen",
+        "cloth": "#33405a",
+        "accent": "#3d4f70",
+        "leather": "#54392a",
+        "trim": "#8d8a84",
+        "metal": "#8d8a84",
+        "boots": "#33271f",
+        "grown": [
+          "Hat_Wrap",
+          "Hat_Cap"
+        ],
+        "becomes": "aSeerRobes"
+      },
+      "sentence": "Gain Decay 1 Ward 1",
+      "cards": "role:defend&camp:spell"
+    },
+    {
+      "id": "aPaddedCoat",
+      "name": "Padded Coat",
+      "slot": "armor",
+      "outfit": "leather",
+      "kit": "",
+      "starter": false,
+      "rarity": "common",
+      "price": 0,
+      "minimumWins": 0,
+      "weight": 0,
+      "icon": "LegacyGutterLeathers",
+      "effect": "vitality",
+      "amount": 2,
+      "heft": 10,
+      "issued": true,
+      "resist": [
+        "piercing"
+      ],
+      "resistPercent": 75,
+      "wards": [
+        {
+          "status": "chill",
+          "amount": 1
+        }
+      ],
+      "dress": {
+        "wears": "Torso_Gambeson Legs_Trousers Boots_Bound Gloves_Leather",
+        "cloth": "#6d5a45",
+        "accent": "#55483a",
+        "leather": "#6b4a33",
+        "trim": "#7c6a48",
+        "metal": "#7c7a76",
+        "boots": "#3e2f26",
+        "grown": [
+          "Shoulders_Leather",
+          "Boots_Cuffed",
+          "Cloak_Half"
+        ]
+      }
+    },
+    {
+      "id": "aTravelersCoat",
+      "name": "Traveler's Coat",
+      "slot": "armor",
+      "outfit": "leather",
+      "kit": "",
+      "starter": false,
+      "rarity": "common",
+      "price": 0,
+      "minimumWins": 0,
+      "weight": 0,
+      "icon": "LegacyGutterLeathers",
+      "effect": "vitality",
+      "amount": 2,
+      "heft": 5,
+      "issued": true,
+      "wards": [
+        {
+          "status": "blight",
+          "amount": 1
+        }
+      ],
+      "dress": {
+        "wears": "Torso_Wayfarer Legs_Trousers Boots_Rider",
+        "cloth": "#4d5a55",
+        "accent": "#7a6547",
+        "leather": "#6b4a33",
+        "trim": "#7c6a48",
+        "metal": "#7c7a76",
+        "boots": "#3e2f26",
+        "grown": [
+          "Collar_Scarf",
+          "Gloves_Leather",
+          "Cloak_Travel"
+        ]
+      }
+    },
+    {
+      "id": "aFadedVestment",
+      "name": "Faded Vestment",
+      "slot": "armor",
+      "outfit": "cloth",
+      "kit": "",
+      "starter": false,
+      "rarity": "common",
+      "price": 0,
+      "minimumWins": 0,
+      "weight": 0,
+      "icon": "LegacyRimeweave",
+      "effect": "mana",
+      "amount": 1,
+      "heft": 4,
+      "issued": true,
+      "wards": [
+        {
+          "status": "burn",
+          "amount": 1
+        }
+      ],
+      "dress": {
+        "wears": "Torso_Vestment Boots_Shoes",
+        "cloth": "#6e6a7c",
+        "accent": "#9a8a62",
+        "leather": "#6b4a33",
+        "trim": "#7c6a48",
+        "metal": "#7c7a76",
+        "boots": "#3e2f26",
+        "grown": [
+          "Collar_Band",
+          "Cloak_Stole",
+          "Hat_Circlet"
+        ]
+      }
+    },
+    {
+      "id": "aReaverMail",
+      "metal": true,
+      "name": "Reaver's Mail",
+      "slot": "armor",
+      "outfit": "mail",
+      "kit": "",
+      "starter": false,
+      "rarity": "common",
+      "price": 0,
+      "minimumWins": 0,
+      "weight": 0,
+      "icon": "LegacyRingmailHauberk",
+      "effect": "defend",
+      "amount": 1,
+      "heft": 20,
+      "issued": true,
+      "resist": [
+        "slashing",
+        "piercing"
+      ],
+      "resistPercent": 75,
+      "wards": [
+        {
+          "status": "bleed",
+          "amount": 2
+        },
+        {
+          "status": "posture",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "aRogueLeathers",
+      "name": "Rogue's Leathers",
+      "slot": "armor",
+      "outfit": "leather",
+      "kit": "",
+      "starter": false,
+      "rarity": "common",
+      "price": 0,
+      "minimumWins": 0,
+      "weight": 0,
+      "icon": "LegacyGutterLeathers",
+      "effect": "defend",
+      "amount": 1,
+      "heft": 8,
+      "issued": true,
+      "resist": [
+        "blunt",
+        "smash"
+      ],
+      "resistPercent": 75,
+      "wards": [
+        {
+          "status": "fear",
+          "amount": 2
+        },
+        {
+          "status": "blight",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "aSeerRobes",
+      "name": "Starseer's Robes",
+      "slot": "armor",
+      "outfit": "cloth",
+      "kit": "",
+      "starter": false,
+      "rarity": "common",
+      "price": 0,
+      "minimumWins": 0,
+      "weight": 0,
+      "icon": "LegacyRimeweave",
+      "effect": "grammar",
+      "amount": 1,
+      "heft": 4,
+      "issued": true,
+      "wards": [
+        {
+          "status": "burn",
+          "amount": 2
+        },
+        {
+          "status": "chill",
+          "amount": 2
+        }
+      ],
+      "sentence": "Gain Decay 1 Ward 1",
+      "cards": "role:defend&camp:spell"
+    },
+    {
+      "id": "aWaycoat",
+      "name": "Trail Coat",
+      "slot": "armor",
+      "outfit": "leather",
+      "kit": "",
+      "starter": false,
+      "rarity": "common",
+      "price": 140,
+      "minimumWins": 1,
+      "weight": 14,
+      "icon": "LegacyGutterLeathers",
+      "effect": "vitality",
+      "amount": 2,
+      "reach": 1,
+      "heft": 10,
+      "wards": [
+        {
+          "status": "chill",
+          "amount": 1
+        },
+        {
+          "status": "blight",
+          "amount": 1
+        }
+      ],
+      "dress": {
+        "wears": "Torso_Gambeson Legs_Trousers Boots_Rider",
+        "cloth": "#4d6755",
+        "accent": "#6f4a35",
+        "leather": "#6e472f",
+        "trim": "#a98a55",
+        "metal": "#7c7a76",
+        "boots": "#3e2f26",
+        "grown": [
+          "Collar_Scarf",
+          "Gloves_Leather",
+          "Hat_Cap"
+        ]
+      }
+    },
+    {
+      "id": "aIronMail",
+      "metal": true,
+      "name": "Iron Mail",
+      "slot": "armor",
+      "outfit": "mail",
+      "kit": "",
+      "starter": false,
+      "rarity": "uncommon",
+      "price": 240,
+      "minimumWins": 2,
+      "weight": 9,
+      "icon": "LegacyRingmailHauberk",
+      "effect": "defend",
+      "amount": 1,
+      "reach": 2,
+      "heft": 22,
+      "resist": [
+        "slashing"
+      ],
+      "resistPercent": 75,
+      "wards": [
+        {
+          "status": "bleed",
+          "amount": 3
+        },
+        {
+          "status": "posture",
+          "amount": 2
+        }
+      ],
+      "dress": {
+        "wears": "Torso_Mail Legs_Mail Boots_Bound",
+        "cloth": "#374c71",
+        "accent": "#374c71",
+        "leather": "#4f3a2c",
+        "trim": "#a3946c",
+        "metal": "#8b9396",
+        "boots": "#3e2f26",
+        "grown": [
+          "Hat_Coif",
+          "Shoulders_Leather",
+          "Hat_Helm"
+        ]
+      },
+      "extras": [
+        {
+          "effect": "vitality",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "id": "aLionsMarch",
+      "metal": true,
+      "name": "Lion Guard",
+      "slot": "armor",
+      "outfit": "mail",
+      "kit": "",
+      "starter": false,
+      "rarity": "rare",
+      "price": 400,
+      "minimumWins": 3,
+      "weight": 6,
+      "icon": "LegacyCinderforgedPlate",
+      "effect": "shield",
+      "amount": 1,
+      "reach": 4,
+      "extras": [
+        {
+          "effect": "vitality",
+          "amount": 2
+        }
+      ],
+      "heft": 18,
+      "resist": [
+        "slashing",
+        "piercing"
+      ],
+      "resistPercent": 75,
+      "wards": [
+        {
+          "status": "bleed",
+          "amount": 3
+        },
+        {
+          "status": "fear",
+          "amount": 2
+        }
+      ],
+      "immune": [
+        "stun"
+      ],
+      "dress": {
+        "wears": "Torso_Armor Legs_Greaves Boots_Plate Gloves_Plate Cloak_Noble",
+        "cloth": "#80302b",
+        "accent": "#80302b",
+        "leather": "#5a4032",
+        "trim": "#c9a25a",
+        "metal": "#98845d",
+        "boots": "#3e2f26",
+        "grown": [
+          "Hat_Coif",
+          "Shoulders_Plate",
+          "Hat_Helm"
+        ]
+      }
+    },
+    {
+      "id": "aStormMantle",
+      "name": "Storm Mantle",
+      "slot": "armor",
+      "outfit": "cloth",
+      "kit": "",
+      "starter": false,
+      "rarity": "epic",
+      "price": 580,
+      "minimumWins": 5,
+      "weight": 3,
+      "icon": "LegacyRimeweave",
+      "effect": "ward",
+      "amount": 2,
+      "reach": 6,
+      "extras": [
+        {
+          "effect": "vitality",
+          "amount": 2
+        },
+        {
+          "effect": "grammar",
+          "amount": 1,
+          "sentence": "When hit → Inflict Chill 2 → Attacker"
+        }
+      ],
+      "focus": true,
+      "heft": 6,
+      "wards": [
+        {
+          "status": "burn",
+          "amount": 3
+        },
+        {
+          "status": "weak",
+          "amount": 2
+        }
+      ],
+      "immune": [
+        "chill"
+      ],
+      "dress": {
+        "wears": "Torso_Vestment Collar_Band Cloak_Mantle Boots_Tall",
+        "cloth": "#4a3a63",
+        "accent": "#556581",
+        "leather": "#434458",
+        "trim": "#9fb6c4",
+        "metal": "#83b5c6",
+        "boots": "#2f2a33",
+        "grown": [
+          "Hat_Circlet"
+        ]
+      }
+    },
+    {
+      "id": "aBoiledCoat",
+      "name": "Boiled Leathers",
+      "slot": "armor",
+      "outfit": "leather",
+      "kit": "",
+      "starter": false,
+      "rarity": "uncommon",
+      "price": 220,
+      "minimumWins": 2,
+      "weight": 9,
+      "icon": "LegacyGutterLeathers",
+      "effect": "grammar",
+      "amount": 1,
+      "sentence": "When stance changes → Gain Block 2",
+      "reach": 2,
+      "heft": 9,
+      "resist": [
+        "blunt"
+      ],
+      "resistPercent": 75,
+      "wards": [
+        {
+          "status": "fear",
+          "amount": 1
+        },
+        {
+          "status": "bleed",
+          "amount": 1
+        }
+      ],
+      "dress": {
+        "wears": "Torso_Leather Legs_Leather Boots_Cuffed Gloves_Leather",
+        "cloth": "#4a4235",
+        "accent": "#5e2f26",
+        "leather": "#53361f",
+        "trim": "#7c6a48",
+        "metal": "#7c7a76",
+        "boots": "#2e221b",
+        "grown": [
+          "Collar_Scarf",
+          "Shoulders_Leather",
+          "Hat_Cap"
+        ]
+      }
+    },
+    {
+      "id": "aRivetedCoat",
+      "metal": true,
+      "name": "Riveted Coat",
+      "slot": "armor",
+      "outfit": "mail",
+      "kit": "",
+      "starter": false,
+      "rarity": "uncommon",
+      "price": 300,
+      "minimumWins": 2,
+      "weight": 8,
+      "icon": "LegacyRingmailHauberk",
+      "effect": "grammar",
+      "amount": 1,
+      "sentence": "When hit → Gain Lingering 2 Edge 2",
+      "reach": 3,
+      "extras": [
+        {
+          "effect": "defend",
+          "amount": 1
+        }
+      ],
+      "heft": 17,
+      "resist": [
+        "piercing"
+      ],
+      "resistPercent": 75,
+      "wards": [
+        {
+          "status": "bleed",
+          "amount": 2
+        },
+        {
+          "status": "posture",
+          "amount": 1
+        }
+      ],
+      "dress": {
+        "wears": "Torso_Vanguard Legs_Leather Boots_Cuffed Gloves_Bracers",
+        "cloth": "#3b434d",
+        "accent": "#8a6a34",
+        "leather": "#4a3222",
+        "trim": "#8b7a52",
+        "metal": "#8b9396",
+        "boots": "#33271f",
+        "grown": [
+          "Hat_Coif",
+          "Shoulders_Plate",
+          "Hat_Sallet"
+        ]
+      }
+    },
+    {
+      "id": "aQuietHabit",
+      "name": "Quiet Habit",
+      "slot": "armor",
+      "outfit": "cloth",
+      "kit": "",
+      "starter": false,
+      "rarity": "uncommon",
+      "price": 290,
+      "minimumWins": 2,
+      "weight": 8,
+      "icon": "LegacyRimeweave",
+      "effect": "mana",
+      "amount": 1,
+      "reach": 3,
+      "extras": [
+        {
+          "effect": "grammar",
+          "amount": 1,
+          "sentence": "Gain Decay 1 Ward 2",
+          "cards": "role:defend"
+        }
+      ],
+      "heft": 5,
+      "wards": [
+        {
+          "status": "fear",
+          "amount": 2
+        },
+        {
+          "status": "burn",
+          "amount": 1
+        }
+      ],
+      "dress": {
+        "wears": "Torso_WoolRobe Boots_Shoes",
+        "cloth": "#4b4438",
+        "accent": "#6d6250",
+        "leather": "#54392a",
+        "trim": "#8d8a84",
+        "metal": "#8d8a84",
+        "boots": "#33271f",
+        "grown": [
+          "Collar_Band",
+          "Hat_Circlet"
+        ]
+      }
+    },
+    {
+      "id": "aFarRoadCloak",
+      "name": "Far-Road Cloak",
+      "slot": "armor",
+      "outfit": "leather",
+      "kit": "",
+      "starter": false,
+      "rarity": "rare",
+      "price": 390,
+      "minimumWins": 3,
+      "weight": 6,
+      "icon": "LegacyGutterLeathers",
+      "effect": "vitality",
+      "amount": 3,
+      "reach": 4,
+      "extras": [
+        {
+          "effect": "grammar",
+          "amount": 1,
+          "sentence": "On kill → Gain SP 1"
+        }
+      ],
+      "heft": 8,
+      "resist": [
+        "blunt"
+      ],
+      "resistPercent": 75,
+      "wards": [
+        {
+          "status": "chill",
+          "amount": 2
+        },
+        {
+          "status": "blight",
+          "amount": 2
+        }
+      ],
+      "dress": {
+        "wears": "Torso_Strider Legs_Leather Boots_Rider Cloak_Travel Gloves_Leather",
+        "cloth": "#3f4a34",
+        "accent": "#7b4a2e",
+        "leather": "#5a3d28",
+        "trim": "#a98a55",
+        "metal": "#7c7a76",
+        "boots": "#2e221b",
+        "grown": [
+          "Collar_Scarf",
+          "Shoulders_Leather",
+          "Hat_Cap"
+        ]
+      },
+      "immune": [
+        "fear"
+      ]
+    },
+    {
+      "id": "aReadersRobe",
+      "name": "Reader’s Long Robe",
+      "slot": "armor",
+      "outfit": "cloth",
+      "kit": "",
+      "starter": false,
+      "rarity": "rare",
+      "price": 470,
+      "minimumWins": 3,
+      "weight": 6,
+      "icon": "LegacyRimeweave",
+      "effect": "starlight",
+      "amount": 1,
+      "reach": 5,
+      "extras": [
+        {
+          "effect": "grammar",
+          "amount": 1,
+          "sentence": "When fully blocked → Gain MP 1"
+        }
+      ],
+      "heft": 5,
+      "wards": [
+        {
+          "status": "weak",
+          "amount": 2
+        },
+        {
+          "status": "burn",
+          "amount": 2
+        }
+      ],
+      "dress": {
+        "wears": "Torso_Robe Boots_Shoes",
+        "cloth": "#2d3a4d",
+        "accent": "#8a6f3f",
+        "leather": "#54392a",
+        "trim": "#b09a62",
+        "metal": "#8d8a84",
+        "boots": "#33271f",
+        "grown": [
+          "Collar_Band",
+          "Hat_Circlet"
+        ]
+      },
+      "focus": true
+    },
+    {
+      "id": "aGuildSurcoat",
+      "metal": true,
+      "name": "Guild Surcoat",
+      "slot": "armor",
+      "outfit": "mail",
+      "kit": "",
+      "starter": false,
+      "rarity": "rare",
+      "price": 0,
+      "minimumWins": 0,
+      "weight": 0,
+      "icon": "LegacyRingmailHauberk",
+      "effect": "shield",
+      "amount": 1,
+      "issued": true,
+      "extras": [
+        {
+          "effect": "grammar",
+          "amount": 1,
+          "sentence": "When fully blocked → Gain Lingering 2 Edge 2"
+        }
+      ],
+      "heft": 16,
+      "resist": [
+        "slashing"
+      ],
+      "resistPercent": 75,
+      "wards": [
+        {
+          "status": "fear",
+          "amount": 2
+        },
+        {
+          "status": "posture",
+          "amount": 1
+        }
+      ],
+      "dress": {
+        "wears": "Torso_Warden Legs_Mail Boots_Warden Gloves_Warden Cloak_Warden",
+        "cloth": "#26405c",
+        "accent": "#b08d4a",
+        "leather": "#4f3a2c",
+        "trim": "#c9a25a",
+        "metal": "#8b9396",
+        "boots": "#33271f",
+        "grown": [
+          "Hat_Coif",
+          "Shoulders_Warden"
+        ]
+      }
+    },
+    {
+      "id": "aDrumshell",
+      "name": "Drumshell Harness",
+      "slot": "armor",
+      "outfit": "mail",
+      "kit": "",
+      "starter": false,
+      "rarity": "rare",
+      "price": 0,
+      "minimumWins": 0,
+      "weight": 0,
+      "icon": "LegacyCinderforgedPlate",
+      "effect": "shield",
+      "amount": 2,
+      "issued": true,
+      "extras": [
+        {
+          "effect": "grammar",
+          "amount": 1,
+          "sentence": "When fully blocked → Gain Unfading Edge 3"
+        }
+      ],
+      "heft": 22,
+      "resist": [
+        "piercing",
+        "slashing"
+      ],
+      "resistPercent": 75,
+      "wards": [
+        {
+          "status": "posture",
+          "amount": 3
+        }
+      ],
+      "dress": {
+        "wears": "Torso_Armor Hat_GreatHelm Cloak_Ragged Legs_Greaves Boots_Plate Gloves_Plate",
+        "cloth": "#2c2b2e",
+        "accent": "#5a2a1e",
+        "leather": "#3a2a20",
+        "trim": "#7a6236",
+        "metal": "#5c5a60",
+        "boots": "#241c18",
+        "grown": [
+          "Shoulders_Plate"
+        ]
+      },
+      "immune": [
+        "stun"
+      ]
+    },
+    {
+      "id": "aHuntingBow",
+      "name": "Hunting Bow",
+      "slot": "accessory",
+      "kit": "",
+      "starter": false,
+      "rarity": "common",
+      "price": 0,
+      "minimumWins": 0,
+      "weight": 0,
+      "icon": "LegacyArbalest",
+      "effect": "grammar",
+      "amount": 1,
+      "heft": 2,
+      "issued": true,
+      "sentence": "Inflict Bleed 1",
+      "cards": "shot:arrow"
+    },
+    {
+      "id": "aFirstBook",
+      "pages": 2,
+      "name": "First Spellbook",
+      "slot": "accessory",
+      "kit": "",
+      "starter": false,
+      "rarity": "common",
+      "price": 0,
+      "minimumWins": 0,
+      "weight": 0,
+      "icon": "LegacyPrayerBook",
+      "effect": "mana",
+      "amount": 1,
+      "heft": 1,
+      "issued": true
+    },
+    {
+      "id": "aSilverRing",
+      "name": "Silver Ring",
+      "slot": "accessory",
+      "kit": "",
+      "starter": false,
+      "rarity": "common",
+      "price": 140,
+      "minimumWins": 1,
+      "weight": 14,
+      "icon": "RelicRing",
+      "effect": "strike",
+      "amount": 1,
+      "reach": 1
+    },
+    {
+      "id": "aAster",
+      "name": "Aster Brooch",
+      "slot": "accessory",
+      "kit": "",
+      "starter": false,
+      "rarity": "uncommon",
+      "price": 240,
+      "minimumWins": 2,
+      "weight": 9,
+      "icon": "RelicBrooch",
+      "effect": "mana",
+      "amount": 1,
+      "reach": 2
+    },
+    {
+      "id": "aKnucklebone",
+      "name": "Knucklebone Charm",
+      "slot": "accessory",
+      "kit": "",
+      "starter": false,
+      "rarity": "uncommon",
+      "price": 260,
+      "minimumWins": 2,
+      "weight": 0,
+      "icon": "RelicRing",
+      "effect": "redraw",
+      "amount": 1,
+      "reach": 3
+    },
+    {
+      "id": "aWolfFang",
+      "name": "Wolf Fang",
+      "slot": "accessory",
+      "kit": "",
+      "starter": false,
+      "rarity": "rare",
+      "price": 400,
+      "minimumWins": 3,
+      "weight": 6,
+      "icon": "RelicFang",
+      "effect": "power",
+      "amount": 2,
+      "reach": 4
+    },
+    {
+      "id": "aAetherEye",
+      "name": "Azure Eye",
+      "slot": "accessory",
+      "kit": "",
+      "starter": false,
+      "rarity": "epic",
+      "price": 580,
+      "minimumWins": 5,
+      "weight": 3,
+      "icon": "RelicEye",
+      "effect": "ward",
+      "amount": 1,
+      "reach": 6,
+      "extras": [
+        {
+          "effect": "extraSignature",
+          "amount": 1
+        }
+      ],
+      "focus": true
+    },
+    {
+      "id": "aHawkBell",
+      "name": "Hawk’s Bell",
+      "slot": "accessory",
+      "kit": "",
+      "starter": false,
+      "rarity": "uncommon",
+      "price": 270,
+      "minimumWins": 2,
+      "weight": 8,
+      "icon": "RelicBell",
+      "effect": "grammar",
+      "amount": 1,
+      "sentence": "When stance changes → Gain Edge 2",
+      "reach": 3
+    },
+    {
+      "id": "aSerpentTorque",
+      "name": "Serpent Torque",
+      "slot": "accessory",
+      "kit": "",
+      "starter": false,
+      "rarity": "rare",
+      "price": 470,
+      "minimumWins": 3,
+      "weight": 6,
+      "icon": "RelicRing",
+      "effect": "grammar",
+      "amount": 1,
+      "sentence": "When hit → Inflict Poison 3 → Attacker",
+      "reach": 5
+    },
+    {
+      "id": "aThirdBeat",
+      "name": "The Third Beat",
+      "slot": "accessory",
+      "kit": "",
+      "starter": false,
+      "rarity": "rare",
+      "price": 0,
+      "minimumWins": 0,
+      "weight": 0,
+      "icon": "RelicMedal",
+      "effect": "grammar",
+      "amount": 1,
+      "sentence": "Chain 3+ → Deal 4",
+      "cards": "role:strike",
+      "issued": true
+    },
+    {
+      "id": "aThornBand",
+      "name": "Briar Band",
+      "slot": "accessory",
+      "kit": "",
+      "starter": false,
+      "rarity": "uncommon",
+      "price": 0,
+      "minimumWins": 0,
+      "weight": 0,
+      "icon": "RelicRing",
+      "effect": "grammar",
+      "amount": 1,
+      "sentence": "When hit → Inflict Bleed 2 → Attacker",
+      "issued": true
+    },
+    {
+      "id": "aFerryCoin",
+      "name": "Ferryman’s Coin",
+      "slot": "accessory",
+      "kit": "",
+      "starter": false,
+      "rarity": "uncommon",
+      "price": 0,
+      "minimumWins": 0,
+      "weight": 0,
+      "icon": "RelicMedal",
+      "effect": "grammar",
+      "amount": 1,
+      "sentence": "On kill → Draw Card 1",
+      "issued": true
+    },
+    {
+      "id": "aBellRim",
+      "name": "Rim of the Quiet Bell",
+      "slot": "accessory",
+      "kit": "",
+      "starter": false,
+      "issued": true,
+      "rarity": "epic",
+      "price": 0,
+      "minimumWins": 0,
+      "weight": 0,
+      "icon": "RelicBell",
+      "effect": "shield",
+      "amount": 2,
+      "extras": [
+        {
+          "effect": "combo",
+          "amount": 2
+        }
+      ],
+      "wards": [
+        {
+          "status": "weak",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "id": "forsakenMedallion",
+      "name": "Forsaken Medallion",
+      "slot": "relic",
+      "kit": "",
+      "starter": false,
+      "rarity": "common",
+      "price": 0,
+      "minimumWins": 0,
+      "weight": 0,
+      "icon": "RelicMedal",
+      "effect": "bloodMark",
+      "amount": 1,
+      "heirloom": true
+    },
+    {
+      "id": "cutpursesCoin",
+      "name": "Cutpurse’s Coin",
+      "slot": "relic",
+      "kit": "",
+      "starter": false,
+      "rarity": "common",
+      "price": 0,
+      "minimumWins": 0,
+      "weight": 0,
+      "icon": "RelicRing",
+      "effect": "flurry",
+      "amount": 1,
+      "heirloom": true
+    },
+    {
+      "id": "starstoneShard",
+      "name": "Starstone",
+      "slot": "relic",
+      "kit": "",
+      "starter": false,
+      "rarity": "common",
+      "price": 0,
+      "minimumWins": 0,
+      "weight": 0,
+      "icon": "LegacyOrb",
+      "effect": "starlight",
+      "amount": 1,
+      "heirloom": true
+    },
+    {
+      "id": "pCompanyMedal",
+      "name": "Company Medal",
+      "slot": "relic",
+      "kit": "",
+      "starter": false,
+      "rarity": "common",
+      "price": 0,
+      "minimumWins": 0,
+      "weight": 0,
+      "icon": "RelicMedal",
+      "effect": "strike",
+      "amount": 1,
+      "heirloom": true
+    },
+    {
+      "id": "pStarSplinter",
+      "name": "Star Splinter",
+      "slot": "relic",
+      "kit": "",
+      "starter": false,
+      "rarity": "common",
+      "price": 0,
+      "minimumWins": 0,
+      "weight": 0,
+      "icon": "LegacyOrb",
+      "effect": "defend",
+      "amount": 1,
+      "heirloom": true
+    },
+    {
+      "id": "pMinersLantern",
+      "name": "Miner’s Lantern",
+      "slot": "relic",
+      "kit": "",
+      "starter": false,
+      "rarity": "common",
+      "price": 0,
+      "minimumWins": 0,
+      "weight": 0,
+      "icon": "RelicLantern",
+      "effect": "vitality",
+      "amount": 3,
+      "heirloom": true
+    },
+    {
+      "id": "pBoneWhistle",
+      "name": "Bone Whistle",
+      "slot": "relic",
+      "kit": "",
+      "starter": false,
+      "rarity": "common",
+      "price": 0,
+      "minimumWins": 0,
+      "weight": 0,
+      "icon": "RelicReeds",
+      "effect": "signature",
+      "amount": 1,
+      "heirloom": true
+    },
+    {
+      "id": "pHandBell",
+      "name": "Cracked Hand Bell",
+      "slot": "relic",
+      "kit": "",
+      "starter": false,
+      "rarity": "common",
+      "price": 0,
+      "minimumWins": 0,
+      "weight": 0,
+      "icon": "RelicBell",
+      "effect": "redraw",
+      "amount": 1,
+      "heirloom": true
+    },
+    {
+      "id": "pPrayerBeads",
+      "name": "Prayer Beads",
+      "slot": "relic",
+      "kit": "",
+      "starter": false,
+      "rarity": "common",
+      "price": 0,
+      "minimumWins": 0,
+      "weight": 0,
+      "icon": "RelicChain",
+      "effect": "mana",
+      "amount": 1,
+      "heirloom": true
+    },
+    {
+      "id": "pKnottedCord",
+      "name": "Knotted Cord",
+      "slot": "relic",
+      "kit": "",
+      "starter": false,
+      "rarity": "common",
+      "price": 0,
+      "minimumWins": 0,
+      "weight": 0,
+      "icon": "RelicRing",
+      "effect": "combo",
+      "amount": 1,
+      "heirloom": true
+    },
+    {
+      "id": "rVerdantKey",
+      "name": "Verdant Key",
+      "slot": "relic",
+      "kit": "",
+      "starter": false,
+      "rarity": "common",
+      "price": 140,
+      "minimumWins": 1,
+      "weight": 14,
+      "icon": "RelicKey",
+      "effect": "signature",
+      "amount": 1,
+      "reach": 1
+    },
+    {
+      "id": "rLastLight",
+      "name": "Last Light",
+      "slot": "relic",
+      "kit": "",
+      "starter": false,
+      "rarity": "uncommon",
+      "price": 240,
+      "minimumWins": 2,
+      "weight": 9,
+      "icon": "RelicLantern",
+      "effect": "burn",
+      "amount": 1,
+      "reach": 2
+    },
+    {
+      "id": "rWindward",
+      "name": "Windward Quill",
+      "slot": "relic",
+      "kit": "",
+      "starter": false,
+      "rarity": "rare",
+      "price": 400,
+      "minimumWins": 3,
+      "weight": 6,
+      "icon": "RelicFeather",
+      "effect": "setup",
+      "amount": 2,
+      "reach": 4
+    },
+    {
+      "id": "rSaltPouch",
+      "name": "Salt Pouch",
+      "slot": "relic",
+      "kit": "",
+      "starter": false,
+      "rarity": "uncommon",
+      "price": 270,
+      "minimumWins": 2,
+      "weight": 8,
+      "icon": "RelicKey",
+      "effect": "grammar",
+      "amount": 1,
+      "sentence": "When hit → Gain Ward 1",
+      "reach": 3
+    },
+    {
+      "id": "rSands",
+      "name": "Sands of Dawn",
+      "slot": "relic",
+      "kit": "",
+      "starter": false,
+      "rarity": "epic",
+      "price": 580,
+      "minimumWins": 5,
+      "weight": 3,
+      "icon": "RelicHourglass",
+      "effect": "combo",
+      "amount": 2,
+      "reach": 6
+    },
+    {
+      "id": "rPocketWatch",
+      "name": "Wound Pocket Watch",
+      "slot": "relic",
+      "kit": "",
+      "starter": false,
+      "rarity": "uncommon",
+      "price": 300,
+      "minimumWins": 0,
+      "weight": 0,
+      "icon": "RelicMedal",
+      "effect": "clock",
+      "amount": 1
+    },
+    {
+      "id": "wReedbank",
+      "name": "Reedbank Scythe",
+      "slot": "weapon",
+      "kit": "greatsword",
+      "starter": false,
+      "rarity": "uncommon",
+      "price": 240,
+      "minimumWins": 1,
+      "weight": 16,
+      "icon": "Reaper",
+      "twoHanded": true,
+      "weaponType": "Scythe",
+      "effect": "longGuard",
+      "amount": 1,
+      "reach": 2,
+      "extras": [
+        {
+          "effect": "grammar",
+          "amount": 1,
+          "sentence": "Counter 1",
+          "cards": "role:defend"
+        }
+      ],
+      "attackArt": "Reaper"
+    },
+    {
+      "id": "wGatehouse",
+      "name": "Gatehouse Hammer",
+      "slot": "weapon",
+      "kit": "swordShield",
+      "starter": false,
+      "rarity": "uncommon",
+      "price": 260,
+      "minimumWins": 1,
+      "weight": 14,
+      "icon": "IronHammer",
+      "weaponType": "Hammer & shield",
+      "effect": "crush",
+      "amount": 2,
+      "reach": 2,
+      "attackArt": "IronHammer"
+    },
+    {
+      "id": "wBriar",
+      "name": "Briar Flamberge",
+      "slot": "weapon",
+      "kit": "greatsword",
+      "starter": false,
+      "rarity": "rare",
+      "price": 430,
+      "minimumWins": 3,
+      "weight": 9,
+      "icon": "LegacyFlamberge",
+      "twoHanded": true,
+      "weaponType": "Flamberge",
+      "effect": "carve",
+      "amount": 1,
+      "reach": 4,
+      "extras": [
+        {
+          "effect": "defend",
+          "amount": 1
+        },
+        {
+          "effect": "grammar",
+          "amount": 1,
+          "sentence": "When hit → Inflict Bleed 1 → Attacker"
+        }
+      ],
+      "attackArt": "LegacyFlamberge"
+    },
+    {
+      "id": "wGale",
+      "name": "Gale Knives",
+      "slot": "weapon",
+      "kit": "twinDaggers",
+      "starter": false,
+      "rarity": "uncommon",
+      "price": 210,
+      "minimumWins": 1,
+      "weight": 16,
+      "icon": "LegacyStiletto",
+      "weaponType": "Knives",
+      "effect": "throw",
+      "amount": 1,
+      "reach": 2,
+      "pair": true,
+      "attackArt": "LegacyStiletto"
+    },
+    {
+      "id": "wStormglass",
+      "name": "Stormglass Sceptre",
+      "slot": "weapon",
+      "kit": "stave",
+      "starter": false,
+      "rarity": "rare",
+      "price": 380,
+      "minimumWins": 2,
+      "weight": 10,
+      "icon": "LegacyStormSceptre",
+      "weaponType": "Sceptre",
+      "effect": "expose",
+      "amount": 1,
+      "reach": 3,
+      "attackArt": "LegacyStormSceptre",
+      "extras": [
+        {
+          "effect": "grammar",
+          "amount": 1,
+          "sentence": "Deal 1 → Adjacent",
+          "cards": "role:strike"
+        }
+      ]
+    },
+    {
+      "id": "wUmbral",
+      "name": "Umbral Focus",
+      "slot": "weapon",
+      "kit": "spellBook",
+      "starter": false,
+      "rarity": "rare",
+      "price": 390,
+      "minimumWins": 2,
+      "weight": 10,
+      "icon": "LegacyOrb",
+      "weaponType": "Focus",
+      "effect": "dread",
+      "amount": 1,
+      "reach": 3,
+      "focus": true,
+      "attackArt": "LegacyOrb",
+      "extras": [
+        {
+          "effect": "grammar",
+          "amount": 1,
+          "sentence": "When hit → Inflict Fear 1 → Attacker"
+        }
+      ]
+    },
+    {
+      "id": "wIronroot",
+      "name": "Ironroot Axe",
+      "slot": "weapon",
+      "kit": "greatsword",
+      "starter": false,
+      "rarity": "uncommon",
+      "price": 220,
+      "minimumWins": 1,
+      "weight": 10,
+      "icon": "LegacyBattleaxe",
+      "twoHanded": true,
+      "weaponType": "Battleaxe",
+      "effect": "carve",
+      "amount": 1,
+      "reach": 2,
+      "extras": [
+        {
+          "effect": "strike",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "wCoalheart",
+      "name": "Coalheart",
+      "slot": "weapon",
+      "kit": "greatsword",
+      "starter": false,
+      "rarity": "rare",
+      "price": 440,
+      "minimumWins": 3,
+      "weight": 6,
+      "icon": "LegacyCinderAxe",
+      "twoHanded": true,
+      "weaponType": "Battleaxe",
+      "effect": "carve",
+      "amount": 3,
+      "reach": 5,
+      "extras": [
+        {
+          "effect": "grammar",
+          "amount": 1,
+          "sentence": "Inflict Burn 1",
+          "cards": "role:strike"
+        }
+      ]
+    },
+    {
+      "id": "wMarchwarden",
+      "name": "Marchwarden",
+      "slot": "weapon",
+      "kit": "greatsword",
+      "starter": false,
+      "rarity": "rare",
+      "price": 510,
+      "minimumWins": 4,
+      "weight": 4,
+      "icon": "LegacyHalberd",
+      "twoHanded": true,
+      "weaponType": "Halberd",
+      "effect": "longGuard",
+      "amount": 3,
+      "reach": 5,
+      "extras": [
+        {
+          "effect": "grammar",
+          "amount": 1,
+          "sentence": "When fully blocked → Gain Lingering 2 Edge 2"
+        }
+      ]
+    },
+    {
+      "id": "wHollowMoon",
+      "name": "Hollow Moon",
+      "slot": "weapon",
+      "kit": "greatsword",
+      "starter": false,
+      "rarity": "uncommon",
+      "price": 280,
+      "minimumWins": 2,
+      "weight": 8,
+      "icon": "LegacyReapersCrescent",
+      "twoHanded": true,
+      "weaponType": "Scythe",
+      "effect": "signature",
+      "amount": 1,
+      "reach": 3,
+      "extras": [
+        {
+          "effect": "setup",
+          "amount": 1
+        },
+        {
+          "effect": "grammar",
+          "amount": 1,
+          "sentence": "When stance changes → Gain Edge 2"
+        }
+      ],
+      "traits": [
+        "carriesThrough",
+        "longReach"
+      ]
+    },
+    {
+      "id": "wAnvilfall",
+      "name": "Anvilfall",
+      "slot": "weapon",
+      "kit": "greatsword",
+      "starter": false,
+      "rarity": "uncommon",
+      "price": 260,
+      "minimumWins": 2,
+      "weight": 8,
+      "icon": "LegacyMaul",
+      "twoHanded": true,
+      "weaponType": "Maul",
+      "effect": "crush",
+      "amount": 1,
+      "reach": 2,
+      "extras": [
+        {
+          "effect": "strike",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "wStormpeal",
+      "name": "Stormpeal",
+      "slot": "weapon",
+      "kit": "greatsword",
+      "starter": false,
+      "rarity": "epic",
+      "price": 680,
+      "minimumWins": 5,
+      "weight": 3,
+      "icon": "LegacyThunderMallet",
+      "twoHanded": true,
+      "weaponType": "Mallet",
+      "effect": "crush",
+      "amount": 3,
+      "reach": 7,
+      "extras": [
+        {
+          "effect": "grammar",
+          "amount": 1,
+          "sentence": "Deal 2 → Adjacent",
+          "cards": "role:strike"
+        }
+      ],
+      "traits": [
+        "cracksArmor",
+        "bearsDown"
+      ]
+    },
+    {
+      "id": "wCragwatch",
+      "name": "Cragwatch",
+      "slot": "weapon",
+      "kit": "greatsword",
+      "starter": false,
+      "rarity": "rare",
+      "price": 370,
+      "minimumWins": 3,
+      "weight": 6,
+      "icon": "LegacyArbalest",
+      "twoHanded": true,
+      "weaponType": "Arbalest",
+      "effect": "throw",
+      "amount": 1,
+      "reach": 4,
+      "extras": [
+        {
+          "effect": "power",
+          "amount": 1
+        },
+        {
+          "effect": "grammar",
+          "amount": 1,
+          "sentence": "If outnumbered → Gain Block 2",
+          "cards": "role:strike"
+        }
+      ]
+    },
+    {
+      "id": "wLastHarvest",
+      "name": "Last Harvest",
+      "slot": "weapon",
+      "kit": "greatsword",
+      "starter": false,
+      "rarity": "rare",
+      "price": 520,
+      "minimumWins": 4,
+      "weight": 4,
+      "icon": "LegacyScythe",
+      "twoHanded": true,
+      "weaponType": "Scythe",
+      "effect": "defend",
+      "amount": 3,
+      "reach": 5,
+      "extras": [
+        {
+          "effect": "grammar",
+          "amount": 1,
+          "sentence": "On kill → Mend 5"
+        }
+      ]
+    },
+    {
+      "id": "wHarborGuard",
+      "name": "Harbor Guard",
+      "slot": "weapon",
+      "kit": "swordShield",
+      "starter": false,
+      "rarity": "uncommon",
+      "price": 280,
+      "minimumWins": 2,
+      "weight": 8,
+      "icon": "LegacyKiteShield",
+      "weaponType": "Kite shield",
+      "effect": "shield",
+      "amount": 1,
+      "reach": 3,
+      "extras": [
+        {
+          "effect": "grammar",
+          "amount": 1,
+          "sentence": "When fully blocked → Gain Lingering 2 Edge 1"
+        }
+      ]
+    },
+    {
+      "id": "wGreyfell",
+      "name": "Greyfell Set",
+      "slot": "weapon",
+      "kit": "swordShield",
+      "starter": false,
+      "rarity": "uncommon",
+      "price": 240,
+      "minimumWins": 1,
+      "weight": 10,
+      "icon": "LegacyBeardedAxe",
+      "weaponType": "Axe & shield",
+      "effect": "carve",
+      "amount": 1,
+      "reach": 2
+    },
+    {
+      "id": "wCitadel",
+      "name": "Citadel Set",
+      "slot": "weapon",
+      "kit": "swordShield",
+      "starter": false,
+      "rarity": "epic",
+      "price": 620,
+      "minimumWins": 5,
+      "weight": 3,
+      "icon": "LegacyMace",
+      "weaponType": "Mace & shield",
+      "effect": "crush",
+      "amount": 3,
+      "reach": 6
+    },
+    {
+      "id": "wCopperVow",
+      "name": "Copper Vow",
+      "slot": "weapon",
+      "kit": "swordShield",
+      "starter": false,
+      "rarity": "rare",
+      "price": 430,
+      "minimumWins": 3,
+      "weight": 6,
+      "icon": "LegacyStraightSword",
+      "weaponType": "Sword & shield",
+      "effect": "defend",
+      "amount": 2,
+      "reach": 4,
+      "extras": [
+        {
+          "effect": "grammar",
+          "amount": 1,
+          "sentence": "When fully blocked → Gain SP 1"
+        }
+      ]
+    },
+    {
+      "id": "wSilksteel",
+      "name": "Silksteel",
+      "slot": "weapon",
+      "kit": "twinDaggers",
+      "starter": false,
+      "rarity": "uncommon",
+      "price": 240,
+      "minimumWins": 2,
+      "weight": 8,
+      "icon": "LegacyKatana",
+      "twoHanded": true,
+      "weaponType": "Katana",
+      "effect": "carve",
+      "amount": 1,
+      "reach": 2,
+      "extras": [
+        {
+          "effect": "strike",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "wMoonshards",
+      "name": "Moonshards",
+      "slot": "weapon",
+      "kit": "twinDaggers",
+      "starter": false,
+      "rarity": "rare",
+      "price": 560,
+      "minimumWins": 4,
+      "weight": 4,
+      "icon": "LegacyMoonGlaives",
+      "weaponType": "Glaives",
+      "effect": "carve",
+      "amount": 2,
+      "reach": 5,
+      "pair": true,
+      "focus": true,
+      "extras": [
+        {
+          "effect": "grammar",
+          "amount": 1,
+          "sentence": "Deal 1 → Adjacent",
+          "cards": "role:strike"
+        }
+      ]
+    },
+    {
+      "id": "wSilverthorn",
+      "matter": "silver",
+      "name": "Silverthorn",
+      "slot": "weapon",
+      "kit": "twinDaggers",
+      "starter": false,
+      "rarity": "rare",
+      "price": 460,
+      "minimumWins": 3,
+      "weight": 6,
+      "icon": "LegacyRapier",
+      "weaponType": "Rapier",
+      "effect": "flurry",
+      "amount": 1,
+      "reach": 5,
+      "extras": [
+        {
+          "effect": "grammar",
+          "amount": 1,
+          "sentence": "Inflict Bleed 1",
+          "cards": "role:strike"
+        }
+      ]
+    },
+    {
+      "id": "wSwiftwing",
+      "name": "Swiftwing",
+      "slot": "weapon",
+      "kit": "twinDaggers",
+      "starter": false,
+      "rarity": "epic",
+      "price": 680,
+      "minimumWins": 5,
+      "weight": 3,
+      "icon": "LegacyHandCrossbow",
+      "weaponType": "Crossbow",
+      "effect": "throw",
+      "amount": 2,
+      "reach": 7
+    },
+    {
+      "id": "wPitIron",
+      "name": "Pit Iron",
+      "slot": "weapon",
+      "kit": "twinDaggers",
+      "starter": false,
+      "rarity": "uncommon",
+      "price": 310,
+      "minimumWins": 2,
+      "weight": 8,
+      "icon": "LegacyIronKnuckles",
+      "weaponType": "Knuckles",
+      "effect": "crush",
+      "amount": 2,
+      "reach": 3,
+      "pair": true,
+      "extras": [
+        {
+          "effect": "grammar",
+          "amount": 1,
+          "sentence": "If staggered → Deal 3",
+          "cards": "role:strike"
+        }
+      ]
+    },
+    {
+      "id": "wWildfang",
+      "name": "Wildfang",
+      "slot": "weapon",
+      "kit": "twinDaggers",
+      "starter": false,
+      "rarity": "uncommon",
+      "price": 190,
+      "minimumWins": 1,
+      "weight": 10,
+      "icon": "LegacyBeastClaws",
+      "weaponType": "Claws",
+      "effect": "bloodMark",
+      "amount": 1,
+      "reach": 1,
+      "pair": true
+    },
+    {
+      "id": "wCourtly",
+      "name": "Courtly Needle",
+      "slot": "weapon",
+      "kit": "twinDaggers",
+      "starter": false,
+      "rarity": "uncommon",
+      "price": 200,
+      "minimumWins": 1,
+      "weight": 10,
+      "icon": "LegacyDuelistsFoil",
+      "weaponType": "Foil",
+      "effect": "defend",
+      "amount": 1,
+      "reach": 1
+    },
+    {
+      "id": "wGlassneedle",
+      "name": "Glassneedle",
+      "slot": "weapon",
+      "kit": "twinDaggers",
+      "starter": false,
+      "rarity": "rare",
+      "price": 350,
+      "minimumWins": 3,
+      "weight": 6,
+      "icon": "LegacyEstoc",
+      "weaponType": "Estoc",
+      "effect": "expose",
+      "amount": 1,
+      "reach": 4,
+      "extras": [
+        {
+          "effect": "grammar",
+          "amount": 1,
+          "sentence": "If target has Vulnerable → Deal 1",
+          "cards": "role:strike"
+        }
+      ]
+    },
+    {
+      "id": "wSwitchvine",
+      "name": "Switchvine",
+      "slot": "weapon",
+      "kit": "twinDaggers",
+      "starter": false,
+      "rarity": "uncommon",
+      "price": 280,
+      "minimumWins": 2,
+      "weight": 8,
+      "icon": "LegacyLeatherWhip",
+      "weaponType": "Whip",
+      "effect": "longGuard",
+      "amount": 1,
+      "reach": 3,
+      "extras": [
+        {
+          "effect": "grammar",
+          "amount": 1,
+          "sentence": "When stance changes → Gain Edge 1"
+        }
+      ]
+    },
+    {
+      "id": "wStillAxis",
+      "name": "Still Axis",
+      "slot": "weapon",
+      "kit": "twinDaggers",
+      "starter": false,
+      "rarity": "rare",
+      "price": 490,
+      "minimumWins": 4,
+      "weight": 4,
+      "icon": "LegacyTwinblade",
+      "twoHanded": true,
+      "weaponType": "Twinblade",
+      "effect": "longGuard",
+      "amount": 2,
+      "reach": 5,
+      "extras": [
+        {
+          "effect": "extraSignature",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "wGoldbough",
+      "name": "Goldbough",
+      "slot": "weapon",
+      "kit": "stave",
+      "starter": false,
+      "rarity": "rare",
+      "price": 410,
+      "minimumWins": 3,
+      "weight": 6,
+      "icon": "LegacyGoldboughBranch",
+      "weaponType": "Wand",
+      "effect": "starlight",
+      "amount": 2,
+      "reach": 4,
+      "focus": true,
+      "extras": [
+        {
+          "effect": "grammar",
+          "amount": 1,
+          "sentence": "On kill → Gain Ward 3"
+        }
+      ]
+    },
+    {
+      "id": "wOssuary",
+      "name": "Ossuary Rod",
+      "slot": "weapon",
+      "kit": "stave",
+      "starter": false,
+      "rarity": "uncommon",
+      "price": 280,
+      "minimumWins": 2,
+      "weight": 8,
+      "icon": "LegacyBoneSceptre",
+      "weaponType": "Sceptre",
+      "effect": "dread",
+      "amount": 1,
+      "reach": 3,
+      "extras": [
+        {
+          "effect": "grammar",
+          "amount": 1,
+          "sentence": "On kill → Gain MP 1"
+        }
+      ]
+    },
+    {
+      "id": "wBeacon",
+      "name": "Beacon Rod",
+      "slot": "weapon",
+      "kit": "stave",
+      "starter": false,
+      "rarity": "rare",
+      "price": 530,
+      "minimumWins": 4,
+      "weight": 4,
+      "icon": "LegacyEmberlightSceptre",
+      "weaponType": "Sceptre",
+      "effect": "strike",
+      "amount": 2,
+      "reach": 5,
+      "extras": [
+        {
+          "effect": "grammar",
+          "amount": 1,
+          "sentence": "Inflict Burn 1",
+          "cards": "role:strike"
+        }
+      ]
+    },
+    {
+      "id": "wWaylight",
+      "name": "Waylight",
+      "slot": "weapon",
+      "kit": "stave",
+      "starter": false,
+      "rarity": "rare",
+      "price": 430,
+      "minimumWins": 3,
+      "weight": 6,
+      "icon": "LegacyLantern",
+      "weaponType": "Lantern",
+      "effect": "defend",
+      "amount": 2,
+      "reach": 4,
+      "extras": [
+        {
+          "effect": "grammar",
+          "amount": 1,
+          "sentence": "When hit → Gain Ward 1"
+        }
+      ]
+    },
+    {
+      "id": "wPyrebrand",
+      "name": "Pyrebrand",
+      "slot": "weapon",
+      "kit": "spellBook",
+      "starter": false,
+      "rarity": "uncommon",
+      "price": 250,
+      "minimumWins": 2,
+      "weight": 8,
+      "icon": "LegacyGorefireBrand",
+      "weaponType": "Brand",
+      "effect": "burn",
+      "amount": 1,
+      "reach": 2
+    },
+    {
+      "id": "wBoneScript",
+      "name": "Bone Script",
+      "slot": "weapon",
+      "kit": "spellBook",
+      "starter": false,
+      "rarity": "uncommon",
+      "price": 280,
+      "minimumWins": 2,
+      "weight": 8,
+      "icon": "LegacyBoneTalisman",
+      "weaponType": "Talisman",
+      "effect": "expose",
+      "amount": 1,
+      "reach": 3,
+      "extras": [
+        {
+          "effect": "grammar",
+          "amount": 1,
+          "sentence": "On kill → Draw Card 1"
+        }
+      ]
+    },
+    {
+      "id": "wGloaming",
+      "name": "Gloaming Chime",
+      "slot": "weapon",
+      "kit": "spellBook",
+      "starter": false,
+      "rarity": "epic",
+      "price": 690,
+      "minimumWins": 5,
+      "weight": 3,
+      "icon": "LegacyDuskChime",
+      "weaponType": "Chime",
+      "effect": "dread",
+      "amount": 2,
+      "reach": 7
+    },
+    {
+      "id": "wDaystar",
+      "name": "Daystar Seal",
+      "slot": "weapon",
+      "kit": "spellBook",
+      "starter": false,
+      "rarity": "rare",
+      "price": 450,
+      "minimumWins": 3,
+      "weight": 6,
+      "icon": "LegacySunTalisman",
+      "weaponType": "Talisman",
+      "effect": "starlight",
+      "amount": 1,
+      "reach": 5,
+      "focus": true,
+      "extras": [
+        {
+          "effect": "grammar",
+          "amount": 1,
+          "sentence": "First card each turn → Gain Ward 1"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "style": "Guard, then Strike to empower Smash.",
+      "id": "greatsword",
+      "name": "Greatsword",
+      "passive": "power",
+      "amount": 1,
+      "coreIds": [
+        "strike",
+        "guard",
+        "sweep"
+      ],
+      "techniques": [
+        {
+          "id": "openingCut",
+          "name": "Opening Cut",
+          "art": "strike",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 4,
+          "trigger": "First",
+          "bonusHit": 4,
+          "tags": [
+            "steel",
+            "recipe:strike",
+            "technique:greatsword",
+            "accent:keen",
+            "school:martial",
+            "damage:slashing",
+            "camp:physical"
+          ],
+          "group": "setup",
+          "bleed": 3
+        },
+        {
+          "id": "ironResolve",
+          "name": "Iron Resolve",
+          "art": "iron",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Guard",
+          "trigger": "Attack",
+          "tags": [
+            "steel",
+            "recipe:guard",
+            "accent:ward",
+            "technique:greatsword",
+            "subject:stout"
+          ],
+          "group": "setup",
+          "block": 6,
+          "bonusBlock": 5
+        },
+        {
+          "id": "checkStep",
+          "name": "Check Step",
+          "art": "riposte",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Counter",
+          "hit": 1,
+          "trigger": "Guard",
+          "tags": [
+            "steel",
+            "recipe:strike",
+            "backdrop:guard",
+            "technique:greatsword",
+            "subject:hiddenStep",
+            "school:martial",
+            "damage:blunt"
+          ],
+          "group": "setup",
+          "block": 2,
+          "bonusBlock": 3,
+          "grammar": [
+            "Inflict Stun 1"
+          ],
+          "weak": 2
+        },
+        {
+          "id": "halfGuard",
+          "name": "Half Guard",
+          "art": "iron",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Guard",
+          "trigger": "Counter",
+          "tags": [
+            "steel",
+            "recipe:guard",
+            "backdrop:counter",
+            "technique:greatsword",
+            "subject:sheltering"
+          ],
+          "group": "setup",
+          "block": 2,
+          "grammar": [
+            "Per Counter · Gain Block 1"
+          ],
+          "bonusSp": 1
+        },
+        {
+          "id": "executioner",
+          "name": "Executioner",
+          "art": "kilnCleave",
+          "clip": "smash",
+          "sp": 3,
+          "stance": "Smash",
+          "hit": 13,
+          "tags": [
+            "steel",
+            "recipe:smash",
+            "subject:strike",
+            "backdrop:sweep",
+            "technique:greatsword",
+            "accent:duress"
+          ],
+          "group": "payoff",
+          "grammar": [
+            "Per Vulnerable · Deal 2"
+          ],
+          "posture": 5
+        },
+        {
+          "id": "crossReturn",
+          "name": "Cross Return",
+          "art": "riposte",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Counter",
+          "hit": 5,
+          "trigger": "Attack>Guard",
+          "bonusHit": 6,
+          "tags": [
+            "steel",
+            "recipe:strike",
+            "subject:counter",
+            "accent:sweep",
+            "technique:greatsword",
+            "rear:moonSeal",
+            "reaction"
+          ],
+          "group": "payoff"
+        },
+        {
+          "id": "sweepingArc",
+          "name": "Wide Arc",
+          "art": "kilnCleave",
+          "clip": "sweep",
+          "sp": 2,
+          "stance": "Attack",
+          "hit": 9,
+          "trigger": "Guard",
+          "bonusHit": 3,
+          "tags": [
+            "steel",
+            "recipe:sweep",
+            "accent:counter",
+            "technique:greatsword"
+          ],
+          "group": "payoff",
+          "all": true
+        },
+        {
+          "id": "breakLine",
+          "name": "Break the Line",
+          "art": "strike",
+          "clip": "smash",
+          "sp": 2,
+          "stance": "Smash",
+          "hit": 11,
+          "trigger": "Counter",
+          "bonusHit": 3,
+          "tags": [
+            "steel",
+            "recipe:smash",
+            "subject:sweep",
+            "technique:greatsword",
+            "accent:kindled",
+            "school:martial",
+            "damage:blunt"
+          ],
+          "group": "payoff",
+          "posture": 3,
+          "fear": 2
+        },
+        {
+          "id": "firstGuard",
+          "name": "High Guard",
+          "art": "iron",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Guard",
+          "trigger": "First",
+          "tags": [
+            "steel",
+            "recipe:guard",
+            "subject:vanguard",
+            "accent:counter",
+            "technique:greatsword",
+            "reaction"
+          ],
+          "group": "setup",
+          "block": 4,
+          "bonusSp": 1,
+          "starterRevision": 1
+        },
+        {
+          "id": "vigilStrike",
+          "name": "Vigil Strike",
+          "art": "guardCounter",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 3,
+          "tags": [
+            "steel",
+            "recipe:strike",
+            "rear:duelist",
+            "accent:smash",
+            "technique:greatsword"
+          ],
+          "group": "payoff",
+          "grammar": [
+            "Per Counter · Deal 3"
+          ],
+          "starterRevision": 1
+        },
+        {
+          "id": "ironCadence",
+          "name": "Iron Cadence",
+          "art": "iron",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Ready",
+          "tags": [
+            "steel",
+            "school:martial",
+            "camp:physical",
+            "type:power",
+            "technique:greatsword"
+          ],
+          "group": "setup",
+          "starterRevision": 1,
+          "kind": "Power",
+          "exhaust": true,
+          "powerTrigger": "TurnStart",
+          "powerEffect": "block",
+          "powerAmount": 3
+        },
+        {
+          "id": "braceOrder",
+          "name": "Stance Mastery",
+          "art": "iron",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Guard",
+          "tags": [
+            "steel",
+            "school:martial",
+            "camp:physical",
+            "type:power",
+            "technique:greatsword"
+          ],
+          "group": "setup",
+          "starterRevision": 1,
+          "kind": "Power",
+          "exhaust": true,
+          "powerTrigger": "OnStanceChange",
+          "powerEffect": "block",
+          "powerAmount": 3
+        },
+        {
+          "id": "sunderFollow",
+          "name": "Crushing Follow",
+          "art": "strike",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 3,
+          "tags": [
+            "steel",
+            "school:martial",
+            "camp:physical",
+            "technique:greatsword"
+          ],
+          "group": "payoff",
+          "grammar": [
+            "Per Vulnerable · Deal 2"
+          ],
+          "starterRevision": 1
+        },
+        {
+          "id": "heavyBreach",
+          "name": "Vaulting Smash",
+          "art": "kilnCleave",
+          "clip": "smash",
+          "sp": 1,
+          "stance": "Smash",
+          "hit": 4,
+          "trigger": "Order:Defend>Attack",
+          "bonusHit": 5,
+          "tags": [
+            "steel",
+            "damage:blunt",
+            "school:martial",
+            "camp:physical",
+            "technique:greatsword"
+          ],
+          "group": "payoff",
+          "grammar": [
+            "Against weakness → Deal 3"
+          ],
+          "starterRevision": 1
+        },
+        {
+          "id": "shatterFlow",
+          "name": "Shatter Flow",
+          "art": "iron",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Smash",
+          "tags": [
+            "steel",
+            "school:martial",
+            "camp:physical",
+            "type:power",
+            "technique:greatsword"
+          ],
+          "group": "setup",
+          "starterRevision": 1,
+          "kind": "Power",
+          "exhaust": true,
+          "powerTrigger": "OnBreak",
+          "powerEffect": "draw",
+          "powerAmount": 1
+        }
+      ]
+    },
+    {
+      "style": "Build Block, then spend the turn defending or striking back.",
+      "id": "swordShield",
+      "name": "Sword & Shield",
+      "passive": "shield",
+      "amount": 1,
+      "techniques": [
+        {
+          "id": "shieldKnot",
+          "name": "Close Ranks",
+          "art": "iron",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Guard",
+          "trigger": "Blocked",
+          "tags": [
+            "steel",
+            "recipe:guard",
+            "accent:ward",
+            "technique:swordShield",
+            "subject:binding",
+            "reaction"
+          ],
+          "group": "setup",
+          "block": 6,
+          "bonusBlock": 5
+        },
+        {
+          "id": "wardStep",
+          "name": "Shield Step",
+          "art": "guardCounter",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Guard",
+          "hit": 3,
+          "trigger": "First",
+          "tags": [
+            "steel",
+            "recipe:strike",
+            "subject:guard",
+            "accent:counter",
+            "technique:swordShield",
+            "rear:hiddenStep"
+          ],
+          "group": "setup",
+          "block": 4,
+          "bonusBlock": 4
+        },
+        {
+          "id": "lockMail",
+          "name": "Lock Shields",
+          "art": "iron",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Counter",
+          "trigger": "Guard",
+          "tags": [
+            "steel",
+            "recipe:counter",
+            "accent:ward",
+            "technique:swordShield",
+            "subject:stout"
+          ],
+          "group": "setup",
+          "block": 6,
+          "bonusBlock": 5
+        },
+        {
+          "id": "standFast",
+          "name": "Stand Fast",
+          "art": "iron",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Guard",
+          "trigger": "Attack",
+          "tags": [
+            "steel",
+            "recipe:guard",
+            "backdrop:counter",
+            "technique:swordShield",
+            "accent:stout",
+            "reaction"
+          ],
+          "group": "setup",
+          "block": 5,
+          "bonusBlock": 4,
+          "grammar": [
+            "Carry Block"
+          ]
+        },
+        {
+          "id": "shieldBash",
+          "name": "Shield Bash",
+          "art": "guardCounter",
+          "clip": "smash",
+          "sp": 1,
+          "stance": "Smash",
+          "hit": 3,
+          "trigger": "Blocked",
+          "bonusHit": 6,
+          "tags": [
+            "steel",
+            "recipe:smash",
+            "technique:swordShield",
+            "subject:duress",
+            "school:martial",
+            "damage:blunt"
+          ],
+          "group": "payoff",
+          "grammar": [
+            "Inflict Stun 2"
+          ]
+        },
+        {
+          "id": "guardCounter",
+          "name": "Guard Counter",
+          "art": "riposte",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Counter",
+          "hit": 2,
+          "trigger": "Guard",
+          "bonusHit": 4,
+          "tags": [
+            "steel",
+            "recipe:strike",
+            "subject:counter",
+            "backdrop:guard",
+            "technique:swordShield",
+            "reaction"
+          ],
+          "group": "payoff",
+          "block": 2,
+          "grammar": [
+            "Against weakness → Deal 3"
+          ]
+        },
+        {
+          "id": "pressForward",
+          "name": "Shield Press",
+          "art": "guardCounter",
+          "clip": "attack",
+          "sp": 2,
+          "stance": "Attack",
+          "hit": 6,
+          "tags": [
+            "steel",
+            "recipe:strike",
+            "subject:guard",
+            "accent:sweep",
+            "technique:swordShield"
+          ],
+          "group": "payoff",
+          "block": 6,
+          "grammar": [
+            "Per Block · Deal 1"
+          ]
+        },
+        {
+          "id": "unbroken",
+          "name": "Unbroken",
+          "art": "iron",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Guard",
+          "hit": 3,
+          "tags": [
+            "steel",
+            "recipe:strike",
+            "accent:ward",
+            "technique:swordShield",
+            "subject:sheltering"
+          ],
+          "group": "payoff",
+          "block": 2,
+          "grammar": [
+            "Per Counter · Gain Block 2"
+          ]
+        },
+        {
+          "id": "fortify",
+          "name": "Set the Wall",
+          "art": "iron",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Counter",
+          "trigger": "Guard",
+          "tags": [
+            "steel",
+            "recipe:guard",
+            "subject:sheltering",
+            "accent:warded",
+            "technique:swordShield"
+          ],
+          "group": "setup",
+          "block": 4,
+          "bonusSp": 1,
+          "starterRevision": 1
+        },
+        {
+          "id": "ram",
+          "name": "Iron Advance",
+          "art": "guardCounter",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Guard",
+          "hit": 3,
+          "trigger": "Blocked",
+          "bonusHit": 3,
+          "tags": [
+            "steel",
+            "recipe:guard",
+            "rear:smash",
+            "accent:sweep",
+            "technique:swordShield"
+          ],
+          "group": "payoff",
+          "block": 2,
+          "grammar": [
+            "Inflict Stun 1"
+          ],
+          "starterRevision": 1
+        },
+        {
+          "id": "shieldTempo",
+          "name": "Bulwark Vow",
+          "art": "iron",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Guard",
+          "tags": [
+            "steel",
+            "school:martial",
+            "camp:physical",
+            "type:power",
+            "technique:swordShield"
+          ],
+          "group": "setup",
+          "starterRevision": 1,
+          "kind": "Power",
+          "exhaust": true,
+          "powerTrigger": "OnDefend",
+          "powerEffect": "hit",
+          "powerAmount": 3
+        },
+        {
+          "id": "pommelBreak",
+          "name": "Breaching Bash",
+          "art": "guardCounter",
+          "clip": "smash",
+          "sp": 1,
+          "stance": "Smash",
+          "hit": 4,
+          "trigger": "Defend",
+          "bonusHit": 4,
+          "tags": [
+            "steel",
+            "damage:blunt",
+            "school:martial",
+            "camp:physical",
+            "technique:swordShield"
+          ],
+          "group": "payoff",
+          "posture": 3,
+          "starterRevision": 1
+        },
+        {
+          "id": "breakerMark",
+          "name": "Breaker's Mark",
+          "art": "iron",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Ready",
+          "tags": [
+            "steel",
+            "school:martial",
+            "camp:physical",
+            "type:power",
+            "technique:swordShield"
+          ],
+          "group": "setup",
+          "starterRevision": 1,
+          "kind": "Power",
+          "exhaust": true,
+          "powerTrigger": "OnSmash",
+          "powerEffect": "vulnerable",
+          "powerAmount": 2
+        }
+      ],
+      "cards": [
+        {
+          "id": "wardStrike",
+          "name": "Bastion Cut",
+          "art": "strike",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Guard",
+          "hit": 3,
+          "tags": [
+            "basic",
+            "steel",
+            "subject:strike",
+            "backdrop:ward",
+            "school:martial",
+            "damage:slashing"
+          ]
+        },
+        {
+          "id": "wardGuard",
+          "name": "Brace",
+          "art": "iron",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Guard",
+          "tags": [
+            "basic",
+            "steel",
+            "recipe:guard",
+            "subject:stout"
+          ],
+          "block": 3
+        },
+        {
+          "id": "wardSig",
+          "name": "Last Bastion",
+          "art": "guardCounter",
+          "clip": "block",
+          "sp": 2,
+          "stance": "Counter",
+          "trigger": "Blocked",
+          "tags": [
+            "signature",
+            "accent:ward",
+            "backdrop:ward",
+            "subject:sheltering"
+          ],
+          "block": 14,
+          "bonusBlock": 4
+        }
+      ]
+    },
+    {
+      "style": "Chain quick plays. Save your strongest payoff for the third.",
+      "id": "twinDaggers",
+      "name": "Twin Daggers",
+      "passive": "third",
+      "amount": 1,
+      "techniques": [
+        {
+          "id": "quickFeint",
+          "name": "Feint",
+          "art": "riposte",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 4,
+          "trigger": "First",
+          "tags": [
+            "steel",
+            "recipe:strike",
+            "technique:twinDaggers",
+            "subject:keen"
+          ],
+          "group": "setup",
+          "bonusSp": 1
+        },
+        {
+          "id": "fadeStep",
+          "name": "Fade Step",
+          "art": "riposte",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Counter",
+          "trigger": "Second",
+          "tags": [
+            "steel",
+            "recipe:counter",
+            "technique:twinDaggers",
+            "subject:hiddenStep",
+            "reaction"
+          ],
+          "group": "setup",
+          "block": 4,
+          "bonusSp": 1
+        },
+        {
+          "id": "shortCut",
+          "name": "Quick Cut",
+          "art": "strike",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 4,
+          "trigger": "Second",
+          "tags": [
+            "steel",
+            "recipe:strike",
+            "technique:twinDaggers",
+            "accent:keen"
+          ],
+          "group": "setup",
+          "grammar": [
+            "Inflict Poison 1"
+          ],
+          "bonusSp": 1
+        },
+        {
+          "id": "pairGuard",
+          "name": "Blade Bind",
+          "art": "riposte",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Guard",
+          "hit": 2,
+          "trigger": "Second",
+          "tags": [
+            "steel",
+            "recipe:strike",
+            "technique:twinDaggers",
+            "subject:stout"
+          ],
+          "group": "setup",
+          "block": 4,
+          "bonusBlock": 5
+        },
+        {
+          "id": "doubleCross",
+          "name": "Double Cross",
+          "art": "riposte",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 2,
+          "tags": [
+            "steel",
+            "recipe:strike",
+            "subject:counter",
+            "technique:twinDaggers",
+            "accent:duress"
+          ],
+          "group": "payoff",
+          "grammar": [
+            "Inflict Poison 2",
+            "Per Card · Deal 3"
+          ]
+        },
+        {
+          "id": "whirlingEdge",
+          "name": "Whirling Edge",
+          "art": "riposte",
+          "clip": "sweep",
+          "sp": 2,
+          "stance": "Attack",
+          "hit": 7,
+          "tags": [
+            "steel",
+            "recipe:sweep",
+            "subject:counter",
+            "technique:twinDaggers",
+            "rear:hiddenStep"
+          ],
+          "group": "payoff",
+          "grammar": [
+            "Per Card · Deal 2 → All"
+          ],
+          "all": true
+        },
+        {
+          "id": "veilRiposte",
+          "name": "Veiled Riposte",
+          "art": "riposte",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Counter",
+          "hit": 4,
+          "trigger": "Third",
+          "tags": [
+            "steel",
+            "recipe:strike",
+            "technique:twinDaggers",
+            "subject:moonSeal",
+            "reaction"
+          ],
+          "group": "payoff",
+          "block": 2,
+          "bonusBlock": 4
+        },
+        {
+          "id": "needle",
+          "name": "Needle Point",
+          "art": "strike",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 3,
+          "trigger": "Second",
+          "bonusHit": 5,
+          "tags": [
+            "steel",
+            "recipe:strike",
+            "accent:counter",
+            "technique:twinDaggers"
+          ],
+          "group": "payoff",
+          "grammar": [
+            "Against weakness → Deal 4"
+          ]
+        },
+        {
+          "id": "sidestep",
+          "name": "Fade In",
+          "art": "riposte",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Guard",
+          "hit": 1,
+          "trigger": "First",
+          "tags": [
+            "steel",
+            "recipe:hiddenStep",
+            "subject:counter",
+            "accent:duelist",
+            "technique:twinDaggers"
+          ],
+          "group": "setup",
+          "block": 3,
+          "bonusSp": 1,
+          "starterRevision": 1
+        },
+        {
+          "id": "spiralTurn",
+          "name": "Spiral Turn",
+          "art": "strike",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 3,
+          "tags": [
+            "steel",
+            "recipe:counter",
+            "rear:assassin",
+            "accent:echoing",
+            "technique:twinDaggers"
+          ],
+          "group": "payoff",
+          "grammar": [
+            "Per Poison · Deal 2"
+          ],
+          "starterRevision": 1
+        },
+        {
+          "id": "twinRhythm",
+          "name": "Quickened Edge",
+          "art": "strike",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Attack",
+          "tags": [
+            "steel",
+            "school:martial",
+            "camp:physical",
+            "type:power",
+            "technique:twinDaggers"
+          ],
+          "group": "setup",
+          "starterRevision": 1,
+          "kind": "Power",
+          "exhaust": true,
+          "powerTrigger": "OnAttack",
+          "powerEffect": "bleed",
+          "powerAmount": 4
+        },
+        {
+          "id": "feintSmash",
+          "name": "Hamstring Smash",
+          "art": "kilnCleave",
+          "clip": "smash",
+          "sp": 1,
+          "stance": "Smash",
+          "hit": 5,
+          "trigger": "After:Skill",
+          "bonusHit": 4,
+          "tags": [
+            "steel",
+            "damage:blunt",
+            "school:martial",
+            "camp:physical",
+            "technique:twinDaggers"
+          ],
+          "group": "payoff",
+          "grammar": [
+            "Inflict Stun 1"
+          ],
+          "starterRevision": 1
+        }
+      ],
+      "cards": [
+        {
+          "id": "twinStrike",
+          "name": "First Fang",
+          "art": "riposte",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 3,
+          "tags": [
+            "basic",
+            "steel",
+            "subject:counter",
+            "school:martial",
+            "damage:piercing"
+          ]
+        },
+        {
+          "id": "twinGuard",
+          "name": "Cross Guard",
+          "art": "riposte",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Counter",
+          "tags": [
+            "basic",
+            "steel",
+            "recipe:counter"
+          ],
+          "block": 3
+        },
+        {
+          "id": "twinSig",
+          "name": "Nightfall",
+          "art": "riposte",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 3,
+          "trigger": "Third",
+          "bonusHit": 5,
+          "tags": [
+            "signature",
+            "subject:counter",
+            "accent:sweep",
+            "school:martial",
+            "damage:piercing"
+          ],
+          "bleed": 1,
+          "hits": 2
+        }
+      ]
+    },
+    {
+      "style": "Cast Arcane Bolt, then switch elements for a stronger Arcane Blast.",
+      "id": "stave",
+      "name": "Magic Stave",
+      "passive": "none",
+      "amount": 0,
+      "techniques": [
+        {
+          "id": "rimeTap",
+          "name": "Rime Touch",
+          "art": "frostNova",
+          "clip": "cast",
+          "sp": 1,
+          "stance": "Guard",
+          "hit": 5,
+          "trigger": "Switch",
+          "bonusHit": 2,
+          "tags": [
+            "frost",
+            "recipe:frost",
+            "technique:stave",
+            "subject:rime"
+          ],
+          "group": "setup",
+          "element": "Frost",
+          "chill": 2
+        },
+        {
+          "id": "snowVeil",
+          "name": "Snow Veil",
+          "art": "frostVeil",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Guard",
+          "tags": [
+            "born:arcane/frost",
+            "frost",
+            "recipe:ward",
+            "technique:stave",
+            "subject:hiddenStep",
+            "reaction"
+          ],
+          "group": "setup",
+          "block": 3,
+          "grammar": [
+            "Per Chill · Gain Block 2"
+          ],
+          "element": "Frost",
+          "chill": 1
+        },
+        {
+          "id": "mistBind",
+          "name": "Mist Bind",
+          "art": "frostNova",
+          "clip": "cast",
+          "sp": 1,
+          "stance": "Counter",
+          "hit": 3,
+          "trigger": "Switch",
+          "bonusHit": 2,
+          "tags": [
+            "frost",
+            "recipe:frost",
+            "technique:stave",
+            "subject:binding"
+          ],
+          "group": "setup",
+          "grammar": [
+            "Inflict Stun 1"
+          ],
+          "element": "Frost",
+          "chill": 1
+        },
+        {
+          "id": "iceShard",
+          "budgetBonus": 3.5,
+          "name": "Ice Shard",
+          "art": "frostNova",
+          "clip": "cast",
+          "stance": "Guard",
+          "hit": 5,
+          "trigger": "Switch",
+          "bonusHit": 9,
+          "tags": [
+            "works:slashing",
+            "frost",
+            "recipe:frost",
+            "technique:stave",
+            "subject:iceHeart"
+          ],
+          "group": "setup",
+          "element": "Frost",
+          "chill": 1,
+          "mp": 2
+        },
+        {
+          "id": "tempest",
+          "name": "Tempest",
+          "art": "starSlicer",
+          "clip": "cast",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 2,
+          "tags": [
+            "storm",
+            "recipe:storm",
+            "technique:stave",
+            "subject:stormMark"
+          ],
+          "group": "payoff",
+          "grammar": [
+            "Per Chill · Deal 2"
+          ],
+          "element": "Storm",
+          "chill": 1
+        },
+        {
+          "id": "splitSky",
+          "budgetBonus": 7.8,
+          "name": "Split Sky",
+          "art": "starSlicer",
+          "clip": "cast",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 12,
+          "trigger": "Switch",
+          "bonusHit": 6,
+          "tags": [
+            "works:slashing",
+            "storm",
+            "recipe:storm",
+            "technique:stave",
+            "subject:moonSeal"
+          ],
+          "group": "payoff",
+          "all": true,
+          "element": "Storm",
+          "mp": 2
+        },
+        {
+          "id": "blueFlash",
+          "budgetBonus": 3.5,
+          "name": "Blue Flash",
+          "art": "starSlicer",
+          "clip": "cast",
+          "stance": "Attack",
+          "hit": 6,
+          "trigger": "Chill",
+          "bonusHit": 9,
+          "tags": [
+            "storm",
+            "recipe:storm",
+            "technique:stave",
+            "accent:echoing"
+          ],
+          "group": "payoff",
+          "element": "Storm",
+          "mp": 2
+        },
+        {
+          "id": "stormShelter",
+          "name": "Storm Shelter",
+          "art": "frostVeil",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Counter",
+          "trigger": "Switch",
+          "tags": [
+            "born:arcane/storm",
+            "storm",
+            "recipe:vow",
+            "accent:storm",
+            "technique:stave",
+            "subject:warded",
+            "reaction"
+          ],
+          "group": "payoff",
+          "block": 6,
+          "bonusBlock": 4,
+          "element": "Storm"
+        },
+        {
+          "id": "stillAir",
+          "name": "Still Air",
+          "art": "frostVeil",
+          "clip": "cast",
+          "stance": "Guard",
+          "trigger": "Switch",
+          "tags": [
+            "frost",
+            "recipe:frost",
+            "subject:iceHeart",
+            "accent:mystic",
+            "technique:stave"
+          ],
+          "group": "setup",
+          "block": 3,
+          "bonusBlock": 8,
+          "starterRevision": 1,
+          "element": "Frost",
+          "mp": 2
+        },
+        {
+          "id": "stormLeap",
+          "name": "Storm Call",
+          "art": "starSlicer",
+          "clip": "cast",
+          "sp": 2,
+          "stance": "Attack",
+          "hit": 6,
+          "tags": [
+            "storm",
+            "recipe:storm",
+            "subject:stormMark",
+            "accent:invoker",
+            "technique:stave"
+          ],
+          "group": "payoff",
+          "grammar": [
+            "Inflict Stun 1",
+            "Per Chill · Deal 1 → All"
+          ],
+          "all": true,
+          "starterRevision": 1,
+          "element": "Storm"
+        },
+        {
+          "id": "starAura",
+          "name": "Astral Conduit",
+          "art": "starSlicer",
+          "clip": "cast",
+          "sp": 1,
+          "stance": "Ready",
+          "tags": [
+            "storm",
+            "school:arcane",
+            "camp:spell",
+            "type:power",
+            "technique:stave"
+          ],
+          "group": "setup",
+          "all": true,
+          "starterRevision": 1,
+          "kind": "Power",
+          "exhaust": true,
+          "powerTrigger": "TurnEnd",
+          "powerEffect": "hit",
+          "powerAmount": 3,
+          "element": "Storm",
+          "mp": 1
+        },
+        {
+          "id": "cometCrash",
+          "budgetBonus": 6,
+          "name": "Comet Crash",
+          "art": "astralCleave",
+          "clip": "cast",
+          "sp": 1,
+          "stance": "Smash",
+          "trigger": "After:Spell",
+          "bonusHit": 6,
+          "tags": [
+            "works:blunt",
+            "frost",
+            "school:arcane",
+            "camp:spell",
+            "technique:stave"
+          ],
+          "group": "payoff",
+          "starterRevision": 1,
+          "kind": "Smash",
+          "element": "Frost",
+          "mp": 1,
+          "magic": 15
+        },
+        {
+          "id": "prismWard",
+          "name": "Prism Ward",
+          "art": "frostVeil",
+          "clip": "cast",
+          "sp": 1,
+          "stance": "Guard",
+          "tags": [
+            "frost",
+            "ward",
+            "school:arcane",
+            "camp:spell",
+            "technique:stave"
+          ],
+          "group": "setup",
+          "block": 7,
+          "starterRevision": 1,
+          "kind": "Defend",
+          "element": "Frost",
+          "chill": 2
+        },
+        {
+          "id": "leyFocus",
+          "name": "Starlight Focus",
+          "art": "frostNova",
+          "clip": "cast",
+          "sp": 1,
+          "stance": "Ready",
+          "tags": [
+            "frost",
+            "school:arcane",
+            "camp:spell",
+            "role:skill",
+            "technique:stave"
+          ],
+          "group": "setup",
+          "weak": 3,
+          "starterRevision": 1,
+          "kind": "Skill",
+          "element": "Frost",
+          "chill": 2,
+          "vulnerable": 2
+        }
+      ],
+      "cards": [
+        {
+          "id": "rodStrike",
+          "name": "Arcane Bolt",
+          "art": "frostNova",
+          "clip": "cast",
+          "sp": 1,
+          "stance": "Attack",
+          "tags": [
+            "basic",
+            "frost",
+            "school:arcane",
+            "camp:spell"
+          ],
+          "element": "Frost",
+          "magic": 2
+        },
+        {
+          "id": "rodGuard",
+          "name": "Arcane Ward",
+          "art": "frostVeil",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Guard",
+          "tags": [
+            "basic",
+            "storm",
+            "ward",
+            "school:arcane",
+            "camp:spell"
+          ],
+          "block": 3,
+          "element": "Storm"
+        },
+        {
+          "id": "rodSig",
+          "budgetBonus": 4.7,
+          "name": "Arcane Blast",
+          "art": "astralCleave",
+          "clip": "cast",
+          "sp": 2,
+          "stance": "Smash",
+          "trigger": "Switch",
+          "bonusHit": 5,
+          "tags": [
+            "signature",
+            "storm",
+            "subject:stormMark",
+            "school:arcane",
+            "camp:spell"
+          ],
+          "all": true,
+          "kind": "Smash",
+          "element": "Storm",
+          "mp": 1,
+          "magic": 5,
+          "chain": 13,
+          "comboDiscount": 1
+        }
+      ],
+      "revision3Cards": [
+        {
+          "id": "rodStrike",
+          "name": "Cold Spark",
+          "art": "frostNova",
+          "clip": "cast",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 5,
+          "tags": [
+            "frost",
+            "school:arcane"
+          ],
+          "weak": 3,
+          "element": "Frost",
+          "chill": 1
+        },
+        {
+          "id": "rodGuard",
+          "name": "Crystal Ward",
+          "art": "frostVeil",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Guard",
+          "trigger": "Switch",
+          "tags": [
+            "frost",
+            "ward"
+          ],
+          "block": 5,
+          "bonusBlock": 6,
+          "element": "Frost"
+        },
+        {
+          "id": "rodSig",
+          "name": "Skycall",
+          "art": "astralCleave",
+          "clip": "cast",
+          "sp": 2,
+          "stance": "Attack",
+          "hit": 8,
+          "trigger": "Switch",
+          "bonusHit": 8,
+          "tags": [
+            "signature",
+            "storm",
+            "subject:stormMark"
+          ],
+          "all": true,
+          "element": "Storm",
+          "mp": 1
+        }
+      ]
+    },
+    {
+      "style": "Spread Burn early. Punish burning foes over several turns.",
+      "id": "spellBook",
+      "name": "Spell Book",
+      "passive": "burn",
+      "amount": 1,
+      "techniques": [
+        {
+          "id": "inkFlame",
+          "budgetBonus": 2.8,
+          "name": "Living Ink",
+          "art": "gorefireSlash",
+          "clip": "cast",
+          "stance": "Attack",
+          "hit": 2,
+          "tags": [
+            "fire",
+            "recipe:fire",
+            "technique:spellBook",
+            "subject:emberInk"
+          ],
+          "group": "setup",
+          "element": "Fire",
+          "mp": 1,
+          "burn": 2
+        },
+        {
+          "id": "emberWard",
+          "name": "Ember Ward",
+          "art": "aegisOfEmbers",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Guard",
+          "tags": [
+            "born:arcane/fire",
+            "fire",
+            "recipe:vow",
+            "technique:spellBook",
+            "subject:binding",
+            "reaction"
+          ],
+          "group": "setup",
+          "block": 5,
+          "element": "Fire",
+          "burn": 2
+        },
+        {
+          "id": "cinderScript",
+          "budgetBonus": 4.3,
+          "name": "Cinder Script",
+          "art": "gorefireSlash",
+          "clip": "cast",
+          "stance": "Attack",
+          "hit": 3,
+          "tags": [
+            "fire",
+            "recipe:fire",
+            "technique:spellBook",
+            "subject:gildedPage"
+          ],
+          "group": "setup",
+          "all": true,
+          "element": "Fire",
+          "mp": 2,
+          "burn": 3
+        },
+        {
+          "id": "sealCinders",
+          "name": "Sealed Ember",
+          "art": "gorefireSlash",
+          "clip": "cast",
+          "sp": 1,
+          "stance": "Counter",
+          "hit": 4,
+          "tags": [
+            "fire",
+            "recipe:fire",
+            "technique:spellBook",
+            "subject:echoing"
+          ],
+          "group": "setup",
+          "element": "Fire",
+          "burn": 2
+        },
+        {
+          "id": "redLedger",
+          "name": "Red Ledger",
+          "art": "gorefireSlash",
+          "clip": "cast",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 2,
+          "tags": [
+            "fire",
+            "recipe:fire",
+            "accent:storm",
+            "technique:spellBook",
+            "subject:kindled",
+            "school:arcane"
+          ],
+          "group": "payoff",
+          "grammar": [
+            "Per Burn · Deal 2"
+          ],
+          "fear": 1,
+          "element": "Fire"
+        },
+        {
+          "id": "blackSeal",
+          "name": "Black Seal",
+          "art": "aegisOfEmbers",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Counter",
+          "tags": [
+            "born:arcane/fire",
+            "fire",
+            "recipe:vow",
+            "accent:ward",
+            "technique:spellBook",
+            "subject:moonSeal",
+            "reaction"
+          ],
+          "group": "payoff",
+          "block": 2,
+          "grammar": [
+            "Per Burn · Gain Block 2"
+          ],
+          "element": "Fire"
+        },
+        {
+          "id": "flareVerse",
+          "budgetBonus": 6.2,
+          "name": "Flare Verse",
+          "art": "gorefireSlash",
+          "clip": "cast",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 8,
+          "trigger": "Burn",
+          "bonusHit": 6,
+          "tags": [
+            "fire",
+            "recipe:fire",
+            "technique:spellBook",
+            "subject:emberInk"
+          ],
+          "group": "payoff",
+          "all": true,
+          "element": "Fire",
+          "mp": 1
+        },
+        {
+          "id": "ashMargin",
+          "name": "Ash Margin",
+          "art": "gorefireSlash",
+          "clip": "cast",
+          "sp": 1,
+          "stance": "Guard",
+          "hit": 3,
+          "trigger": "Burn",
+          "tags": [
+            "fire",
+            "recipe:fire",
+            "technique:spellBook",
+            "subject:binding"
+          ],
+          "group": "payoff",
+          "block": 4,
+          "bonusBlock": 4,
+          "element": "Fire"
+        },
+        {
+          "id": "hotAsh",
+          "name": "Ash Script",
+          "art": "gorefireSlash",
+          "clip": "cast",
+          "sp": 1,
+          "stance": "Guard",
+          "hit": 3,
+          "trigger": "First",
+          "bonusHit": 6,
+          "tags": [
+            "fire",
+            "recipe:fire",
+            "subject:emberInk",
+            "accent:ward",
+            "technique:spellBook"
+          ],
+          "group": "setup",
+          "starterRevision": 1,
+          "element": "Fire",
+          "burn": 1
+        },
+        {
+          "id": "firebrand",
+          "name": "Conflagration",
+          "art": "flameToBlade",
+          "clip": "cast",
+          "sp": 2,
+          "stance": "Attack",
+          "hit": 5,
+          "tags": [
+            "fire",
+            "recipe:fire",
+            "subject:gildedPage",
+            "accent:kindled",
+            "technique:spellBook"
+          ],
+          "group": "payoff",
+          "grammar": [
+            "Per Burn · Deal 2 → All"
+          ],
+          "all": true,
+          "starterRevision": 1,
+          "element": "Fire"
+        },
+        {
+          "id": "pyreSigil",
+          "name": "Pyre Sigil",
+          "art": "aegisOfEmbers",
+          "clip": "cast",
+          "sp": 1,
+          "stance": "Ready",
+          "tags": [
+            "fire",
+            "school:arcane",
+            "camp:spell",
+            "type:power",
+            "technique:spellBook"
+          ],
+          "group": "setup",
+          "starterRevision": 1,
+          "kind": "Power",
+          "exhaust": true,
+          "powerTrigger": "OnSpell",
+          "powerEffect": "burn",
+          "powerAmount": 3,
+          "element": "Fire",
+          "mp": 1
+        },
+        {
+          "id": "cinderMaul",
+          "budgetBonus": 6.8,
+          "name": "Cinder Crash",
+          "art": "flameToBlade",
+          "clip": "cast",
+          "sp": 1,
+          "stance": "Smash",
+          "trigger": "Order:Skill>Attack",
+          "bonusHit": 6,
+          "tags": [
+            "works:blunt",
+            "fire",
+            "school:arcane",
+            "camp:spell",
+            "technique:spellBook"
+          ],
+          "group": "payoff",
+          "posture": 3,
+          "starterRevision": 1,
+          "kind": "Smash",
+          "element": "Fire",
+          "mp": 1,
+          "magic": 11,
+          "burn": 2
+        },
+        {
+          "id": "astralWell",
+          "name": "Tome Resonance",
+          "art": "aegisOfEmbers",
+          "clip": "cast",
+          "sp": 1,
+          "stance": "Ready",
+          "tags": [
+            "school:arcane",
+            "camp:spell",
+            "type:power",
+            "technique:spellBook"
+          ],
+          "group": "setup",
+          "starterRevision": 1,
+          "kind": "Power",
+          "exhaust": true,
+          "powerTrigger": "TurnStart",
+          "powerEffect": "draw",
+          "powerAmount": 1
+        }
+      ],
+      "cards": [
+        {
+          "id": "bookStrike",
+          "name": "Ember Script",
+          "art": "gorefireSlash",
+          "clip": "cast",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 2,
+          "tags": [
+            "basic",
+            "fire",
+            "subject:gildedPage",
+            "school:arcane"
+          ],
+          "element": "Fire"
+        },
+        {
+          "id": "bookGuard",
+          "name": "Sealed Page",
+          "art": "aegisOfEmbers",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Guard",
+          "tags": [
+            "basic",
+            "fire",
+            "ward",
+            "subject:vow"
+          ],
+          "block": 2,
+          "element": "Fire"
+        },
+        {
+          "id": "bookSig",
+          "budgetBonus": 5,
+          "name": "Last Verse",
+          "art": "starSlicer",
+          "clip": "cast",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 12,
+          "trigger": "Burn",
+          "bonusHit": 15,
+          "tags": [
+            "signature",
+            "storm",
+            "subject:vow"
+          ],
+          "element": "Storm",
+          "mp": 2
+        }
+      ],
+      "focus": 1
+    }
+  ],
+  "tactical": [
+    { "id": "silverDust", "price": 40, "stock": ["town:merchant", "outpost:merchant", "highwater:merchant"] },
+    { "id": "blessedWater", "price": 90, "stock": ["town:merchant", "town:inn", "highwater:merchant"] },
+    { "id": "burningPitch", "price": 40, "stock": ["town:merchant", "outpost:merchant", "highwater:merchant"] },
+    {
+      "id": "smoke",
+      "price": 50,
+      "stock": [
+        "town:merchant",
+        "highwater:inn"
+      ]
+    },
+    {
+      "id": "oil",
+      "price": 40,
+      "stock": [
+        "town:merchant",
+        "outpost:inn",
+        "outpost:merchant"
+      ]
+    },
+    {
+      "id": "chime",
+      "price": 80,
+      "stock": [
+        "town:merchant",
+        "highwater:merchant"
+      ]
+    },
+    {
+      "id": "bait",
+      "price": 70,
+      "stock": [
+        "town:inn",
+        "outpost:merchant"
+      ]
+    },
+    {
+      "id": "caltrops",
+      "price": 50,
+      "stock": [
+        "town:smith",
+        "outpost:smith"
+      ]
+    },
+    {
+      "id": "salve",
+      "price": 50,
+      "stock": [
+        "town:inn",
+        "highwater:inn"
+      ]
+    },
+    {
+      "id": "draught",
+      "price": 30,
+      "stock": [
+        "town:inn",
+        "outpost:inn"
+      ],
+      "craft": {
+        "from": "scroll",
+        "count": 1
+      }
+    },
+    {
+      "id": "salts",
+      "price": 50,
+      "stock": [
+        "town:merchant",
+        "outpost:inn"
+      ]
+    },
+    {
+      "id": "wax",
+      "price": 40,
+      "stock": [
+        "town:smith",
+        "highwater:merchant"
+      ],
+      "craft": {
+        "from": "chime",
+        "count": 1
+      }
+    },
+    {
+      "id": "ward",
+      "price": 70,
+      "stock": [
+        "town:smith",
+        "outpost:smith"
+      ]
+    },
+    {
+      "id": "jaws",
+      "price": 90,
+      "stock": [
+        "town:smith",
+        "outpost:smith"
+      ]
+    },
+    {
+      "id": "noose",
+      "price": 40,
+      "stock": [
+        "town:merchant",
+        "outpost:merchant"
+      ]
+    },
+    {
+      "id": "lens",
+      "price": 60,
+      "stock": [
+        "town:merchant",
+        "highwater:merchant"
+      ]
+    },
+    {
+      "id": "flash",
+      "price": 60,
+      "stock": [
+        "outpost:merchant",
+        "highwater:inn"
+      ]
+    },
+    {
+      "id": "homebell",
+      "price": 160,
+      "stock": [
+        "highwater:inn"
+      ]
+    },
+    {
+      "id": "waystone",
+      "price": 100,
+      "stock": [
+        "town:merchant"
+      ]
+    },
+    {
+      "id": "recall",
+      "price": 140,
+      "stock": [
+        "highwater:merchant"
+      ]
+    },
+    {
+      "id": "thread",
+      "price": 90,
+      "stock": [
+        "outpost:merchant"
+      ]
+    }
+  ],
+  "unarmed": {
+    "kit": {
+      "style": "Read intents. Throws cancel attacks and shoves trade rows.",
+      "id": "unarmed",
+      "name": "Bare Hands",
+      "passive": "combo",
+      "amount": 1,
+      "techniques": [
+        {
+          "id": "collarTie",
+          "name": "Collar Tie",
+          "art": "iron",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Guard",
+          "hit": 2,
+          "trigger": "Intent:Attack",
+          "tags": [
+            "recipe:guard",
+            "technique:unarmed",
+            "motion:grapple",
+            "school:martial",
+            "camp:physical",
+            "damage:blunt"
+          ],
+          "group": "setup",
+          "block": 4,
+          "bonusBlock": 4
+        },
+        {
+          "id": "measure",
+          "name": "Measure",
+          "art": "riposte",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Counter",
+          "trigger": "Intent:Defend",
+          "tags": [
+            "recipe:counter",
+            "technique:unarmed",
+            "motion:unarmed"
+          ],
+          "group": "setup",
+          "block": 4,
+          "bonusSp": 1
+        },
+        {
+          "id": "legSweep",
+          "name": "Leg Sweep",
+          "art": "strike",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 3,
+          "trigger": "Intent:Smash",
+          "bonusHit": 3,
+          "tags": [
+            "recipe:strike",
+            "technique:unarmed",
+            "motion:grapple",
+            "school:martial",
+            "camp:physical",
+            "damage:blunt"
+          ],
+          "group": "setup",
+          "weak": 2,
+          "shove": true
+        },
+        {
+          "id": "clinch",
+          "name": "Clinch",
+          "art": "riposte",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Guard",
+          "hit": 1,
+          "trigger": "Intent:Attack",
+          "tags": [
+            "recipe:strike",
+            "technique:unarmed",
+            "motion:grapple",
+            "school:martial",
+            "camp:physical",
+            "damage:blunt"
+          ],
+          "group": "setup",
+          "block": 1,
+          "bonusBlock": 3,
+          "interrupt": 1
+        },
+        {
+          "id": "suplex",
+          "name": "Suplex",
+          "art": "kilnCleave",
+          "clip": "smash",
+          "sp": 2,
+          "stance": "Smash",
+          "hit": 5,
+          "trigger": "Guard",
+          "bonusHit": 4,
+          "tags": [
+            "recipe:smash",
+            "technique:unarmed",
+            "motion:grapple",
+            "school:martial",
+            "camp:physical",
+            "damage:blunt"
+          ],
+          "group": "payoff",
+          "interrupt": 2
+        },
+        {
+          "id": "armDrag",
+          "name": "Arm Drag",
+          "art": "riposte",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 4,
+          "trigger": "Intent:Attack",
+          "bonusHit": 4,
+          "tags": [
+            "recipe:strike",
+            "technique:unarmed",
+            "motion:grapple",
+            "school:martial",
+            "camp:physical",
+            "damage:blunt"
+          ],
+          "group": "payoff",
+          "shove": true
+        },
+        {
+          "id": "haymaker",
+          "name": "Haymaker",
+          "art": "strike",
+          "clip": "smash",
+          "sp": 2,
+          "stance": "Smash",
+          "hit": 11,
+          "trigger": "Intent:Defend",
+          "bonusHit": 8,
+          "tags": [
+            "recipe:smash",
+            "technique:unarmed",
+            "motion:unarmed",
+            "school:martial",
+            "camp:physical",
+            "damage:blunt"
+          ],
+          "group": "payoff"
+        },
+        {
+          "id": "reversal",
+          "name": "Reversal",
+          "art": "riposte",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Counter",
+          "hit": 4,
+          "trigger": "Blocked",
+          "bonusHit": 4,
+          "tags": [
+            "recipe:strike",
+            "technique:unarmed",
+            "motion:grapple",
+            "school:martial",
+            "camp:physical",
+            "damage:blunt"
+          ],
+          "group": "payoff"
+        }
+      ],
+      "cards": [
+        {
+          "id": "jab",
+          "name": "Jab",
+          "art": "strike",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 4,
+          "tags": [
+            "subject:counter",
+            "motion:unarmed",
+            "school:martial",
+            "camp:physical",
+            "damage:blunt"
+          ],
+          "hits": 2
+        },
+        {
+          "id": "coverUp",
+          "name": "Cover Up",
+          "art": "iron",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Guard",
+          "tags": [
+            "recipe:guard",
+            "subject:stout",
+            "motion:unarmed"
+          ],
+          "block": 7
+        },
+        {
+          "id": "hipThrow",
+          "name": "Hip Throw",
+          "art": "strike",
+          "clip": "smash",
+          "sp": 2,
+          "stance": "Smash",
+          "hit": 6,
+          "tags": [
+            "signature",
+            "subject:sweep",
+            "motion:grapple",
+            "school:martial",
+            "camp:physical",
+            "damage:blunt"
+          ],
+          "interrupt": 2
+        }
+      ]
+    },
+    "gear": [
+      {
+        "id": "wBareHands",
+        "name": "Bare Hands",
+        "slot": "weapon",
+        "kit": "unarmed",
+        "starter": true,
+        "rarity": "common",
+        "price": 0,
+        "minimumWins": 0,
+        "weight": 0,
+        "weaponType": "Fists"
+      },
+      {
+        "id": "wHandWraps",
+        "name": "Hand Wraps",
+        "slot": "weapon",
+        "kit": "unarmed",
+        "starter": false,
+        "rarity": "uncommon",
+        "price": 150,
+        "minimumWins": 1,
+        "weight": 16,
+        "weaponType": "Wraps",
+        "effect": "strike",
+        "amount": 1,
+        "reach": 1
+      },
+      {
+        "id": "wBrassKnuckles",
+        "name": "Brass Knuckles",
+        "slot": "weapon",
+        "kit": "unarmed",
+        "starter": false,
+        "rarity": "uncommon",
+        "price": 240,
+        "minimumWins": 2,
+        "weight": 10,
+        "icon": "LegacyIronKnuckles",
+        "weaponType": "Knuckles",
+        "effect": "crush",
+        "amount": 2,
+        "reach": 2
+      },
+      {
+        "id": "wCestus",
+        "name": "Pit Cestus",
+        "slot": "weapon",
+        "kit": "unarmed",
+        "starter": false,
+        "rarity": "rare",
+        "price": 380,
+        "minimumWins": 3,
+        "weight": 7,
+        "weaponType": "Cestus",
+        "effect": "setup",
+        "amount": 1,
+        "reach": 4,
+        "extras": [
+          {
+            "effect": "grammar",
+            "amount": 1,
+            "sentence": "If staggered → Deal 2",
+            "cards": "role:strike"
+          }
+        ]
+      },
+      {
+        "id": "wGrappler",
+        "name": "Grappler's Grips",
+        "slot": "weapon",
+        "kit": "unarmed",
+        "starter": false,
+        "rarity": "rare",
+        "price": 520,
+        "minimumWins": 4,
+        "weight": 5,
+        "weaponType": "Gauntlets",
+        "effect": "payoff",
+        "amount": 2,
+        "reach": 5,
+        "extras": [
+          {
+            "effect": "grammar",
+            "amount": 1,
+            "sentence": "When fully blocked → Gain Block 3"
+          }
+        ]
+      },
+      {
+        "id": "wIronPalm",
+        "name": "Iron Palm",
+        "slot": "weapon",
+        "kit": "unarmed",
+        "starter": false,
+        "rarity": "epic",
+        "price": 660,
+        "minimumWins": 5,
+        "weight": 3,
+        "weaponType": "Fists",
+        "effect": "signature",
+        "amount": 2,
+        "reach": 6
+      }
+    ]
+  }
+}

@@ -1,0 +1,344 @@
+{
+  "oneRuinIn": 2,
+  "oneCoatIn": 2,
+  "coatSpecies": [
+    "undead",
+    "stitched"
+  ],
+  "firstDream": 6,
+  "dreamGap": 4,
+  "dreamSpread": 4,
+  "kinds": [
+    {
+      "id": "tenant",
+      "yes": true,
+      "pasts": [
+        "Hermitage",
+        "Shunned",
+        "Torn"
+      ],
+      "papers": [
+        {
+          "id": "tenant1",
+          "form": "notes",
+          "title": "The Second Tenant, sheet one",
+          "found": "A sheet folded into a waxed cloth. In the corner somebody has written a one.",
+          "years": 71,
+          "entries": [
+            "I was sent for because of somebody who drowned in the mill race on the ninth and asked for soup on the tenth.",
+            "The family say that it’s a miracle. The miller says that the water was shallow. I’m paid to say one or the other. First I’ll write down what I see.",
+            "The hands know the house. In the dark they find the latch, the lamp, the third step that creaks. The person they belong to has to ask where the spoons are."
+          ]
+        },
+        {
+          "id": "tenant2",
+          "form": "notes",
+          "title": "The Second Tenant, sheet two",
+          "found": "A sheet with a two in the corner. It has been folded and unfolded very often.",
+          "years": 71,
+          "entries": [
+            "I asked about childhood. Some of it comes at once. Some of it comes after a wait, as though somebody had gone upstairs to look.",
+            "I asked about the father, and got a good answer. I asked about the sea, which is eleven days from here. Nobody in this family has ever seen it. I got a better one.",
+            "Appetite good. Sleep good. Asks what things are called, and is delighted every time."
+          ]
+        },
+        {
+          "id": "tenant3",
+          "form": "notes",
+          "title": "The Second Tenant, sheet three",
+          "found": "A sheet with a three in the corner. Something with small teeth has had the edge.",
+          "years": 71,
+          "entries": [
+            "There’s a fever in the house. Five are ill, and since the fourth day I am too. My subject carries the water and changes the sheets, and has never looked better.",
+            "The beans by that window are twice as high as the beans by the door. I’ve moved the pots. Now it’s the other pots.",
+            "The cat sleeps on my subject’s feet. The dog won’t come in."
+          ]
+        },
+        {
+          "id": "tenant4",
+          "form": "notes",
+          "title": "The Second Tenant, sheet four",
+          "found": "A sheet with a four in the corner. The writing gets smaller toward the end.",
+          "years": 71,
+          "entries": [
+            "Today I said the name from behind. Nothing. I said it again, and got an answer and an apology.",
+            "Then I did something I’m not proud of. I read out a list of old words, the kind that are cut into stones nobody can read. At the seventh the head turned before I had finished it.",
+            "“I don’t know that one,” said my subject. I hadn’t asked."
+          ]
+        },
+        {
+          "id": "tenant5",
+          "form": "notes",
+          "title": "The Second Tenant, sheet five",
+          "found": "A sheet with a five in the corner. A cup has stood on it for a long time.",
+          "years": 71,
+          "entries": [
+            "The mother asked me tonight whether that’s her child in there. I said that the hands are.",
+            "She said nothing for a while. Then she said: “It folds the washing. Mine never folded the washing.” And later, at the door: “It’s kind, you know.”",
+            "She has asked me not to come again. I’ve been thinking about the house next to mine. It stood empty for a winter. One evening there was a light in the window, and I was so glad of the light that I never asked."
+          ]
+        },
+        {
+          "id": "tenant6",
+          "form": "notes",
+          "title": "The Second Tenant, the last sheet",
+          "found": "Half a sheet, brown at the edge. There’s a six in the corner.",
+          "years": 70,
+          "entries": [
+            "I went back. I asked it, in the end, and I asked politely. It wasn’t angry. It said that it had been cold for longer than there are words for, and the door was open, and nobody was sitting in the chair.",
+            "It wanted to know whether it had done wrong. I’ve tried to answer that for a year.",
+            "I don’t think that it knew before I asked. I don’t think that any of them do. If you ever meet one, then please"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tales",
+      "yes": true,
+      "pasts": [
+        "Farm",
+        "Flooded"
+      ],
+      "papers": [
+        {
+          "id": "drowned",
+          "form": "tale",
+          "title": "The One Who Came Home Wet",
+          "found": "A story in a round hand, on the back of a bill for nets.",
+          "years": 140,
+          "entries": [
+            "A fisher’s child fell out of the boat, and on the third day it walked up the beach and sat down to supper. Everybody cried, and then everybody ate.",
+            "It was as good a child as before. It only didn’t like to be indoors on a clear night. It lay on the roof and called the stars by names, and they weren’t our names for them.",
+            "When the priest asked who had taught it that, it said: “Nobody. That’s what they said they were called.”"
+          ]
+        },
+        {
+          "id": "bride",
+          "form": "tale",
+          "title": "The Bride Who Got Up",
+          "found": "A song, written down without the tune. Somebody has crossed out the last verse and written it again.",
+          "years": 200,
+          "entries": [
+            "They laid her out in the dress. At midnight she got up and asked who was getting married.",
+            "She was a good wife for sixty years. The apple tree by her door had fruit twice a year. All the neighbors were buried, and their children were buried, and she still carried her own water.",
+            "He said to her at the end, “You aren’t the one I asked, are you?” She said, “No. But I’m the one who said yes.”"
+          ]
+        },
+        {
+          "id": "coat",
+          "form": "tale",
+          "title": "The Shepherd’s Coat",
+          "found": "A page out of a children’s book. A sheep has been drawn on the margin, not badly.",
+          "years": 90,
+          "entries": [
+            "Once a shepherd found something warm in the snow and carried it home inside the coat. All that winter no lamb died.",
+            "In spring the shepherd climbed up to the high meadow and didn’t come down. The coat came down. It buttoned itself at the gate, and counted the sheep, and went in to light the fire.",
+            "The sheep didn’t mind. Sheep know a coat when they see one."
+          ]
+        },
+        {
+          "id": "guest",
+          "form": "tale",
+          "title": "Why We Knock on an Empty House",
+          "found": "A house rule on a square of tin, with two nail holes.",
+          "years": 160,
+          "entries": [
+            "In our valley you knock, also when you know that nobody has lived there for years. My grandmother knocked at her own door when she came back from market.",
+            "I asked her why. She said: “So that whoever has moved in has time to put on a face.”",
+            "Then she laughed, so I laughed too."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "theories",
+      "yes": false,
+      "pasts": [
+        "Chapel",
+        "Customs"
+      ],
+      "papers": [
+        {
+          "id": "blessing",
+          "form": "report",
+          "title": "On Those Whom Death Hands Back",
+          "found": "A sermon, printed and bound. The pages were never cut.",
+          "years": 55,
+          "entries": [
+            "It has been asked why some get up again from a wound that would fill a grave. The answer is simple, and the simple don’t like it. They are needed.",
+            "Count the good works of anybody who was given back. The harvests! The wells! I’ve counted those of eleven, and in each case the parish did better for it. It is the plain sign of a blessing.",
+            "Of the fires, the falling roof tiles and the two landslides I say nothing here. They are dealt with in the second volume."
+          ]
+        },
+        {
+          "id": "curse",
+          "form": "report",
+          "title": "The Lucky Are Ill",
+          "found": "Loose leaves in a cracked leather case. The ink is good, and the temper isn’t.",
+          "years": 33,
+          "entries": [
+            "I maintain that luck is an illness. It is caught, it runs its course, and it is worse for those who stand beside it.",
+            "Consider the lucky person. The cart misses them and hits the baker. The sickness goes round the bed and into the next. What they have been spared isn’t gone. It has only been handed on.",
+            "I advise the lucky to live alone. I’ve written to several, and none has thanked me."
+          ]
+        },
+        {
+          "id": "goodmood",
+          "form": "report",
+          "title": "Husks That Kept Their Manners",
+          "found": "A soldier’s notes, tied with a bootlace. Half of it is about boots.",
+          "years": 12,
+          "entries": [
+            "We all know that the grey takes people and walks about in them. What if now and then it does it well?",
+            "I’ve seen one stop at a gate and shut it behind it. If the thing can shut a gate, it can say good morning. My captain says good morning. I’ve started to watch my captain.",
+            "Later. It isn’t the captain. The captain has the hiccups. I don’t believe that they can get the hiccups."
+          ]
+        },
+        {
+          "id": "twins",
+          "form": "report",
+          "title": "A Sensible Explanation",
+          "found": "A letter that was never sent. The seal is whole.",
+          "years": 24,
+          "entries": [
+            "Dear colleague, there’s no riddle in any of your nine cases. There were two of them, there always had been, and the family didn’t like to mention it.",
+            "The first dies. The second is fetched from the aunt’s. The second doesn’t know where the spoons are. Quite so! At the aunt’s they’re kept somewhere else.",
+            "As for the beans, I can only say that some people have a way with beans."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "yes": true,
+      "pasts": [
+        "Inn",
+        "Lookout"
+      ],
+      "papers": [
+        {
+          "id": "beds",
+          "form": "list",
+          "title": "A Healer’s Night List",
+          "found": "A long narrow list. It was used to wedge a window.",
+          "years": 44,
+          "entries": [
+            "Bed one: leg, clean, will do.\n\nBed two: fever, sixth night, quieter.\n\nBed three: a child with a bead. Bead out. Child wants it back.",
+            "Bed four: fell from the tower scaffold. No breath from the third bell to the fifth. Sat up at the fifth and asked for the window to be opened.",
+            "Under it, in the same hand, on another day: Bed four, for third to fifth read: a moment."
+          ]
+        },
+        {
+          "id": "gate",
+          "form": "list",
+          "title": "Report of the North Gate",
+          "found": "A watch book with one page left in it.",
+          "years": 67,
+          "entries": [
+            "Out before noon: a cart with turnips, six pilgrims, one dog that wasn’t with anybody.\n\nIn before dark: the cart, five pilgrims, the dog.",
+            "The sixth came at first light, in the snow, without a hat. Said they’d both got lost. We looked for the other one. There was one set of tracks.",
+            "Let them in. They thanked us all by name. I don’t remember that we’d said our names."
+          ]
+        },
+        {
+          "id": "parish",
+          "form": "list",
+          "title": "From a Parish Book",
+          "found": "A single leaf, cut out very neatly.",
+          "years": 118,
+          "entries": [
+            "Buried on the second: Ode Marl, cooper, sixty.\n\nBuried on the fourth: nobody, thank goodness.",
+            "Buried on the ninth: Wim Tarry, thatcher, twenty-six. This is crossed out. Beside it: not buried. At the market on the fourteenth, buying nails.",
+            "On the next forty years of the same leaf Wim Tarry signs as a witness at every wedding. The hand doesn’t get any older. Then there’s one line with nothing in it but the name."
+          ]
+        },
+        {
+          "id": "lodger",
+          "form": "list",
+          "title": "What the Field Gave",
+          "found": "A farmer’s tally, cut in wood first and copied out later.",
+          "years": 80,
+          "entries": [
+            "First year: eleven sacks. Second year: ten, and the roof.\n\nThird year, when we had the lodger: thirty. Fourth year, the same lodger: thirty-four, and two calves out of one cow.",
+            "Fifth year. The barn was struck, and the neighbor’s barn, and the neighbor. The lodger cried, and packed, and wouldn’t say why.",
+            "Sixth year: nine sacks. I’d still have the lodger back. It was somebody who said good night."
+          ]
+        }
+      ]
+    }
+  ],
+  "dreams": [
+    {
+      "id": "thorns",
+      "text": "You dream of a hill with thorn trees on it. Sheep are coming down, and the first one has a bell. There’s a fence at the bottom, and smoke, and somebody calls good night across the whole valley.|You understood every word. When you try to say it, you’ve lost it."
+    },
+    {
+      "id": "wall",
+      "text": "You dream of a hill with half a wall on it. The mortar is wet. Two people are counting stones, and they only have four numbers, so they start again and again.|You wake up counting."
+    },
+    {
+      "id": "pocket",
+      "text": "It’s dark and warm, and it sways. Somebody is walking. Somebody is humming, very close, and the humming goes all the way through.|Then you’re awake, and it’s your own breath."
+    },
+    {
+      "id": "sea",
+      "text": "You dream of a hill, and the sea comes right up to it. A boat is tied to a tree. A child throws bread to the gulls and tells them all what they’re called.|You’ve never been to a hill like that. You’d know the crooked rock anywhere."
+    },
+    {
+      "id": "lamps",
+      "text": "You dream that you’re standing on a hill at night, and below you there’s a town with more lamps than there are stars. There’s music from a hundred windows. Somebody says: “They’ll never use it all up.”|It’s a cheerful dream. You don’t know why your face is wet."
+    },
+    {
+      "id": "north",
+      "text": "Snow on a hill, and a very clear night. You look for the North Star, so that you’ll know the way. It’s there, but it isn’t in the north.|In the morning you go out to check. It’s day, of course."
+    },
+    {
+      "id": "hurry",
+      "text": "You dream of the hill, and of fire, and somebody says: “Hurry.” You look round to see who’s with you.|You wake up before you’ve seen them. Your throat is sore, as if you’d been the one who shouted."
+    },
+    {
+      "id": "before",
+      "text": "There’s no hill yet. There’s a great deal of dark, and it isn’t cold. The others are near. Nobody has a name, and nobody has ever missed one.|Then somebody lets go.|You lie awake until it’s light. It must have been the cheese."
+    }
+  ],
+  "words": {
+    "hint": "Something is stuck behind the stones. It’s paper.",
+    "under": "There’s paper stuck behind the stones.",
+    "coat": "There’s a folded paper in the coat, dry and carefully kept.",
+    "read": "Read it",
+    "leave": "Keep it",
+    "later": "Not now",
+    "shelf": "Papers from old ruins",
+    "shelfWords": "You’ve kept them all, for no reason that you could name."
+  },
+  "question": {
+    "asks": "“And what are you?”",
+    "answers": [
+      {
+        "id": "lucky",
+        "text": "Somebody who got lucky."
+      },
+      {
+        "id": "unsure",
+        "text": "I don’t know."
+      },
+      {
+        "id": "cursed",
+        "text": "Cursed, I think.",
+        "paper": "curse"
+      },
+      {
+        "id": "blessed",
+        "text": "Somebody who was given back.",
+        "paper": "blessing"
+      },
+      {
+        "id": "kin",
+        "text": "What you are.",
+        "read": 7,
+        "dreamed": 5,
+        "lived": 3
+      }
+    ]
+  }
+}
