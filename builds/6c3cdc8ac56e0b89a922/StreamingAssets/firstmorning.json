@@ -1,0 +1,181 @@
+{
+  "about": "The first morning of a hero who fell on the hill: the hospital, the ways out at the guild's desk (Combat/HospitalMorning.cs, Docs/HospitalMorning.md). {place} and {person} are the story's, {leader} whoever carried the hero down, {side} the side of town. One thought a page. The talk at the desk itself is in another file.",
+  "rules": {
+    "house": "atlas.home.healer",
+    "stitches": 150,
+    "none": 30,
+    "light": 45,
+    "bad": 60,
+    "badHealth": 25,
+    "billDays": 10,
+    "remindEvery": 3
+  },
+  "healer": {
+    "wakes": [
+      "“Easy. Feel that tug when you sit up? Those are my stitches. Give them a moment.”",
+      "“You’re in the hospital. You slept a day and a night.”"
+    ],
+    "again": "“What else, while I’ve got you sitting still?”",
+    "here": "“How did I get here?”",
+    "hereSaid": ["“A company from the Wayfarers’ Hall carried you in. One had your blood right down to the boots.”", "“I had to warm your hands before I could feel a pulse.”", "“If you want to know what happened on the hill, ask the ones who brought you.”"],
+    "others": "“Where are the others?”",
+    "othersSaid": [
+      "“What others, love? There was only you on that stretcher.”"
+    ],
+    "called": "“You kept calling for {person}. Who’s that?”",
+    "calledLate": "“One thing. You kept calling for {person}. Who’s that?”",
+    "sorry": "“I’m sorry. Nobody by that name has come through my door. Where’s home?”",
+    "forgets": "“It’ll come back. Where’s home?”",
+    "unknown": "“{place}? Never heard of it. Someone at the guild hall might know.”",
+    "things": "“Where are my things?”",
+    "thingsSaid": [
+      "“Your pack’s by the bed. One red flask survived. I had to cut your armor off.”",
+      "“You asked for your {weapon} before you asked for water.”",
+      "“You came in without it. There’s a spare by the door. You’re welcome to it.”"
+    ],
+    "lends": [
+      {
+        "kit": "greatsword",
+        "said": "“There’s a sword by the door. Nobody’s coming back for it. Take it.”",
+        "name": "Sword",
+        "taken": "You take the sword."
+      },
+      {
+        "kit": "swordShield",
+        "said": "“There’s a sword and shield by the door. Nobody’s coming back for them. Take them.”",
+        "name": "Sword and shield",
+        "taken": "You take the sword and the shield."
+      },
+      {
+        "kit": "twinDaggers",
+        "said": "“There’s a pair of knives by the door. Nobody’s coming back for them. Take them.”",
+        "name": "Knives",
+        "taken": "You take the knives."
+      },
+      {
+        "kit": "stave",
+        "said": "“There’s a staff by the door. Nobody’s coming back for it. Take it.”",
+        "name": "Staff",
+        "taken": "You take the staff."
+      },
+      {
+        "kit": "spellBook",
+        "said": "“There’s a spell book by the door. Nobody’s coming back for it. Take it.”",
+        "name": "Spell book",
+        "taken": "You take the book."
+      },
+      {
+        "kit": "wBootKnife",
+        "said": "“There’s a knife by the door. Nobody’s coming back for it. Take it.”",
+        "name": "Knife",
+        "taken": "You take the knife."
+      },
+      {
+        "kit": "wRoadSword",
+        "said": "“There’s a sword by the door. Nobody’s coming back for it. Take it.”",
+        "name": "Sword",
+        "taken": "You take the sword."
+      },
+      {
+        "kit": "wOldRapier",
+        "said": "“There’s a rapier by the door. Nobody’s coming back for it. Take it.”",
+        "name": "Rapier",
+        "taken": "You take the rapier."
+      },
+      {
+        "kit": "wWalkingStaff",
+        "said": "“There’s a walking staff by the door. Nobody’s coming back for it. Take it.”",
+        "name": "Walking staff",
+        "taken": "You take the walking staff."
+      }
+    ],
+    "pack": "Your pack",
+    "packTaken": "You take your pack. One flask is still whole.",
+    "mark": "“That mark in your hand is old. Like a star with a point missing. Who did that?”",
+    "markSaid": [
+      "“I don’t know.”",
+      "Close your hand."
+    ],
+    "owe": "“How much do you need today?”",
+    "oweSaid": "“Today? Keep your money. Come back here when you’ve earned some. I’ll mark each payment in the book.”",
+    "oweLate": "“And there’s the stitches. The bed’s free. They aren’t, but a bit at a time will do.”",
+    "nothing": "“I haven’t got anything.”",
+    "nothingSaid": ["“I know. I went through your pockets for a name.”", "“I’ll put you down for the stitches. You can pay a little at a time.”", "“For paid work, ask the steward at the front desk in the Wayfarers’ Hall.”"],
+    "up": "“I’m getting up.”",
+    "slowly": "“Slowly, then. And come back if it bleeds.”",
+    "hall": "“The Wayfarers’ Hall is {side} of here, by {street}. Look for the red banners.”",
+    "hallNear": "“The Wayfarers’ Hall is {side} of here. Look for the red banners.”",
+    "rise": "Get up",
+    "sleep": "Sleep some more",
+    "lie": "Could I lie down again?",
+    "pay": "I’ve come to pay for the stitches",
+    "paid": "“You came back to pay? People don’t, you know.”",
+    "short": "“You haven’t got it. I can see that from here. Bring what you can, when you can.”",
+    "part": "“That’s something. Bring the rest when you have it.”",
+    "remind": "The clerk lowers their voice. “The healer was asking after you. Something about stitches.”"
+  },
+  "goalPack": "Take your pack from beside the bed.",
+  "goalArms": "Take the {arms} by the door.",
+  "goalFriend": "Talk to {name}.",
+  "goalHall": "Ask for work at the Wayfarers’ Hall.",
+  "goalDesk": "Ask for work at the front desk.",
+  "callsOver": "Back on your feet! Over here, at the front desk.",
+  "journal": "A company carried you down from the hill. Ask the steward at the Wayfarers’ Hall about paid work.",
+  "why": "You owe for the stitches, and your pockets are empty.",
+  "notYet": "“You’re up! Sign in with the steward at the front desk. We’ll come over.”",
+  "ways": {
+    "again": "“Well? What will it be?”",
+    "with": "“I’ll come with you.”",
+    "withThem": "“I’ll go with them.”",
+    "lamp": "“Something small, first.”",
+    "lampSaid": "“Take the oil from under the bench. Tell me when it’s lit.”",
+    "alone": "“I’ll go alone.”",
+    "aloneSaid": "“Take this, then. If you’re outnumbered, come back for help.”",
+    "aloneGift": "The steward puts a red flask on the desk.",
+    "other": "“What else is there?”",
+    "otherSaid": "“There’s the board. And there are other companies, if you don’t like the look of that one.”",
+    "board": "Look at the board",
+    "companies": "See which companies want people",
+    "back": "Back",
+    "time": "“I need some time.”",
+    "timeSaid": "“Take it. They’ll be here till evening, and in the morning too.”",
+    "look": "Look around",
+    "lie": "Go back to the hospital and sleep"
+  },
+  "back": [
+    "“There you are. Up, everybody.”",
+    "“Better?”",
+    "“There you are! We saved you a chair.”",
+    "“We said we’d wait. So we waited.”",
+    "“You’re still upright. I was just coming to look.”",
+    "“You’ve decided. You’re standing differently.”",
+    "“Ready? I’d have waited a week.”",
+    "“Oh, good. I wasn’t in any hurry.”"
+  ],
+  "went": [
+    "We went without you. We got most of them. The cart’s still out there.",
+    "We went. It’s not finished.",
+    "You missed it! We chased nearly all of them off! Not the last one.",
+    "We’d waited long enough. There’s one left, and the bread.",
+    "We had to go. I’m sorry. We couldn’t get at the cart.",
+    "You slept. We went. One of them is still by the cart.",
+    "What a fight! There’s still one out there, if you want it.",
+    "We went, and then we came back quicker. One of them stayed."
+  ],
+  "kept": {
+    "morning": "“I left something out, this morning.”",
+    "desk": "“I left something out, at the desk.”",
+    "knocks": "“It’s only me. I left something out, at the desk.”",
+    "won": "“There was a hand in that ash. Held out. Like this.”",
+    "lost": "“Before it went, it held out its hand to you. Like this.”",
+    "asks": "“What did it want?”",
+    "silent": "Say nothing",
+    "askedSaid": "“I don’t know.”",
+    "silentSaid": "“Go to sleep.”",
+    "clerk": [
+      "“I left the book open for the ink. Half your name’s dry.”",
+      "“Still wet.”"
+    ],
+    "clerkAsks": "“And the other half?”"
+  }
+}

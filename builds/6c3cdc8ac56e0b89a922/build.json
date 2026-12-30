@@ -1,0 +1,174 @@
+{
+  "loader": "tri1459.loader.js",
+  "framework": "tri1459.framework.js.unityweb",
+  "wasm": "tri1459.wasm.unityweb",
+  "version": "0.1.11.189",
+  "lifetimeBuild": 1459,
+  "data": "tri1459.data.unityweb",
+  "dataBytes": 407821755,
+  "parts": [
+    "tri1459.data.unityweb.000.bin",
+    "tri1459.data.unityweb.001.bin",
+    "tri1459.data.unityweb.002.bin",
+    "tri1459.data.unityweb.003.bin",
+    "tri1459.data.unityweb.004.bin",
+    "tri1459.data.unityweb.005.bin",
+    "tri1459.data.unityweb.006.bin",
+    "tri1459.data.unityweb.007.bin",
+    "tri1459.data.unityweb.008.bin",
+    "tri1459.data.unityweb.009.bin",
+    "tri1459.data.unityweb.010.bin",
+    "tri1459.data.unityweb.011.bin",
+    "tri1459.data.unityweb.012.bin",
+    "tri1459.data.unityweb.013.bin",
+    "tri1459.data.unityweb.014.bin",
+    "tri1459.data.unityweb.015.bin",
+    "tri1459.data.unityweb.016.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    5168571
+  ],
+  "partSha256": [
+    "6d86996cf8d9220cae7aea95f402a5b159191b84213d75cef1c73ef0d412f7ce",
+    "f7b1ee9bc0c0f6a2c5c3a6e0e26ffd2e99cf9f343724cf9d2560f733ca44f776",
+    "f480ef20ea50c9aa103f6520b84ce4e10db0ccd2f656e82942c9f2d69a5423ac",
+    "c3d96d2a80b71fb89e7872e8a76290261c2a70dd86f0c91bf5501e704703c14e",
+    "b5df6bd9880e8d22f199d40c34301f9f77349d601648a36dcd32995a76a39a94",
+    "ba10b77e7e3d59fcf6b105208b013906f80b8868185349968f2f11c21b740300",
+    "e0118ec78b4327dd8ce44796a50839556798a05d8851be8b622af4e4faa80f5a",
+    "57d9fb9fd656e92f0637a6df930db21756fc8e18cd05ca63fd1f8dbe43fe75ba",
+    "bd876779a430f0623f985bd2e296763fe12c76aa1d07e4f766f95a140d035b81",
+    "b7e38d536bc3b20e732f4a5c3756b1efc4ef1ae324bf3757d8bf3f781df88049",
+    "be3b059c901a264607d33348b9d5f858f73927699df2b2d77c917c685329bb84",
+    "c7457988d8ba89081a45f942604ef2c0a50b26b0bbe71808c96a7a63ff64e113",
+    "30b00c886c7fb41df619dd2e89a312dcf2b20c86fdc8b87daaa1be8e34562191",
+    "7250a18054c20a74557025d0428bd7ed9b2f6729c6f74139c40e7ea5d948edcd",
+    "d7466dd9a69a3021bba8a02781d6a4ed94d2e01c8271d87e007f7043497eef8f",
+    "f67d95e2e341957c45bc5aca9f7f100996ad12ab91f5f40c5b5b2c54291b52cd",
+    "ded4208ed348329b3d85f10042871e7bb347fde3f50796b6fe5ab65300082812"
+  ],
+  "id": "6c3cdc8ac56e0b89a922",
+  "channel": "dev",
+  "source": "5ad970441ebdf4a6bfb62e075b77a65bfb8c413c",
+  "branch": "chore/trial-1459",
+  "staged": "2026-12-30T20:46:43.750Z",
+  "downloads": [],
+  "whereToLook": "On the road, press I, then S to open the skill map. Pick a move you know and follow its gold path back to Will.",
+  "whatsNew": [
+    "On a controller, press A to talk or use the object in front of you. Press Y for more actions.",
+    "Learn a skill's colors, picture, name and effect separately. Practice a new skill once before putting it in your deck.",
+    "Focus raises your Concentration limit as it grows. Drawing mana with a class action now costs stamina and adds strain.",
+    "Focus takes over from Extend. Older saved fights still remember the extensions you already paid for.",
+    "Check the notice board before the council votes. Look at who backs each candidate and what their policies cost.",
+    "A ruling hero can hear cases in court. Guilds pay for broken contracts from their own purses."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "6c3cdc8ac56e0b89a922",
+    "rawSha256": "e284887b827e31b07eaaa63faf9f3b0cdda95e922811e4f699b54f532ba0ded3",
+    "dataBytes": 407821755,
+    "parts": [
+      {
+        "sha256": "6d86996cf8d9220cae7aea95f402a5b159191b84213d75cef1c73ef0d412f7ce",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f7b1ee9bc0c0f6a2c5c3a6e0e26ffd2e99cf9f343724cf9d2560f733ca44f776",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f480ef20ea50c9aa103f6520b84ce4e10db0ccd2f656e82942c9f2d69a5423ac",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c3d96d2a80b71fb89e7872e8a76290261c2a70dd86f0c91bf5501e704703c14e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b5df6bd9880e8d22f199d40c34301f9f77349d601648a36dcd32995a76a39a94",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ba10b77e7e3d59fcf6b105208b013906f80b8868185349968f2f11c21b740300",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e0118ec78b4327dd8ce44796a50839556798a05d8851be8b622af4e4faa80f5a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "57d9fb9fd656e92f0637a6df930db21756fc8e18cd05ca63fd1f8dbe43fe75ba",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "bd876779a430f0623f985bd2e296763fe12c76aa1d07e4f766f95a140d035b81",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b7e38d536bc3b20e732f4a5c3756b1efc4ef1ae324bf3757d8bf3f781df88049",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "be3b059c901a264607d33348b9d5f858f73927699df2b2d77c917c685329bb84",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c7457988d8ba89081a45f942604ef2c0a50b26b0bbe71808c96a7a63ff64e113",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "30b00c886c7fb41df619dd2e89a312dcf2b20c86fdc8b87daaa1be8e34562191",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "7250a18054c20a74557025d0428bd7ed9b2f6729c6f74139c40e7ea5d948edcd",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d7466dd9a69a3021bba8a02781d6a4ed94d2e01c8271d87e007f7043497eef8f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f67d95e2e341957c45bc5aca9f7f100996ad12ab91f5f40c5b5b2c54291b52cd",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ded4208ed348329b3d85f10042871e7bb347fde3f50796b6fe5ab65300082812",
+        "bytes": 5168571,
+        "shared": false
+      }
+    ]
+  }
+}

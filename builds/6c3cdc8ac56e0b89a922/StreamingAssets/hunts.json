@@ -1,0 +1,235 @@
+{
+ "$note": "Hunts on the towns' boards that lead to one foe with a name (Combat/MarkedHunt.cs, Docs/MarkedHunts.md). title: the notice in world.json. trail: the signs in questareas.json. foes: the first leads. words: {n} never stands here, a page has two short sentences.",
+ "perDanger": 11,
+ "giftDanger": 3,
+ "gift": "And behind it all lies something nobody asked you to bring back: the {item}.",
+ "gifts": [
+  "aThornBand",
+  "aFerryCoin"
+ ],
+ "hunts": [
+  {
+   "title": "Thin the beasts",
+   "name": "Halfear",
+   "den": "The feeding place",
+   "trail": "hunt.beast",
+   "goal": "Find what takes the stock",
+   "why": "There’s hardly any stock left.",
+   "met": "A lynx lies across what’s left of a sheep. One of her ears is gone, and she doesn’t get up.",
+   "found": "Under the bones lies a row of little bells, eleven of them. Somebody will want to count those.",
+   "told": "“Eleven bells. That’s all of ours, and one from next door.”",
+   "done": "Halfear won’t take any more sheep.",
+   "foes": [
+    {
+     "foe": "coalLynx",
+     "name": "Halfear",
+     "size": 1.3,
+     "health": 320,
+     "blows": 225,
+     "leads": true
+    },
+    {
+     "foe": "coalLynx",
+     "health": 150,
+     "blows": 185
+    }
+   ]
+  },
+  {
+   "title": "Break the raiders",
+   "name": "Red Marrit",
+   "den": "The squatters’ nest",
+   "trail": "hunt.people",
+   "goal": "Find where the raiders sleep",
+   "why": "Every cart that way comes home lighter.",
+   "met": "“We paid for this place,” says a woman in a red scarf. “Ask anybody. No, don’t ask.”",
+   "found": "Flour, boots, a chapel candlestick. And a list of carts and the days they pass, in a very neat hand.",
+   "told": "“I know this writing. That’s our toll clerk, and he has never once paid a round.”",
+   "done": "The raiders’ nest is empty.",
+   "foes": [
+    {
+     "foe": "chainScavenger",
+     "name": "Red Marrit",
+     "size": 1.08,
+     "health": 225,
+     "blows": 175,
+     "leads": true
+    },
+    {
+     "foe": "reedpipePoacher",
+     "health": 145,
+     "blows": 150
+    }
+   ]
+  },
+  {
+   "title": "They follow the carts",
+   "name": "The one with the bell",
+   "den": "Torn ground",
+   "trail": "hunt.beast",
+   "goal": "Find what follows the carts",
+   "why": "The carters won’t hang their bells out any more.",
+   "met": "A cart bell rings among the stumps, and there is no cart. One of the hounds is wearing it.",
+   "found": "The bell comes off easily. The collar under it is good leather, with a name on it: Biscuit.",
+   "told": "“Biscuit? He ran off two summers ago. He always did like the carts.”",
+   "done": "No bell rings out there any more.",
+   "foes": [
+    {
+     "foe": "blightHound",
+     "name": "Biscuit",
+     "size": 1.3,
+     "health": 190,
+     "blows": 125,
+     "leads": true
+    },
+    {
+     "foe": "blightHound",
+     "health": 95,
+     "blows": 105
+    },
+    {
+     "foe": "blightHound",
+     "health": 95,
+     "blows": 105
+    }
+   ]
+  },
+  {
+   "title": "Before the lambs come",
+   "name": "Old Plough",
+   "den": "The beast’s hollow",
+   "trail": "hunt.beast",
+   "goal": "Find what stands in the flock’s way",
+   "why": "The lambs won’t wait for anybody.",
+   "met": "The ground looks as if somebody ploughed it in a temper. The temper turns round.",
+   "found": "Behind the thorns the grass is deep and green. Nobody has grazed it for years.",
+   "told": "“Green, behind the thorns? The flock will be there by morning, and there’ll be lamb for you.”",
+   "done": "The flock can pass.",
+   "foes": [
+    {
+     "foe": "woundwoodTusker",
+     "name": "Old Plough",
+     "size": 1.25,
+     "health": 335,
+     "blows": 285,
+     "leads": true
+    },
+    {
+     "foe": "brackenTusker",
+     "health": 205,
+     "blows": 250
+    }
+   ]
+  },
+  {
+   "title": "A quiet night, please",
+   "name": "The night singer",
+   "den": "A gap in the rock",
+   "trail": "hunt.beast",
+   "goal": "Find what howls at night",
+   "why": "Somebody there hasn’t slept for a week.",
+   "met": "It puts its head back and howls. From here you feel it in your teeth.",
+   "found": "Wind goes through the gap in the rock, and the rock howls too, very softly. The beast was only answering.",
+   "told": "“It slept! The baby slept! I slept!” First you get the money, then a cake that’s still warm.",
+   "done": "Nothing howls out there now but the wind.",
+   "foes": [
+    {
+     "foe": "brassThroatIbex",
+     "name": "The night singer",
+     "size": 1.2,
+     "health": 430,
+     "blows": 330,
+     "leads": true
+    },
+    {
+     "foe": "brassThroatIbex",
+     "health": 150,
+     "blows": 175
+    }
+   ]
+  },
+  {
+   "title": "It took my good boots",
+   "name": "The one in the boots",
+   "den": "A thief’s camp",
+   "trail": "hunt.people",
+   "goal": "Find whoever has the boots",
+   "why": "Somebody walked home in their socks.",
+   "met": "He sits by the fire in very good boots. “They fit me,” he says. “That’s the law out here.”",
+   "found": "One pair of good boots and one lamp. The supper is gone.",
+   "told": "“My boots! Was it sorry?” You say it was very sorry, and you get your money.",
+   "done": "The boots are going home.",
+   "foes": [
+    {
+     "foe": "tollgateHookman",
+     "name": "The one in the boots",
+     "size": 1.1,
+     "health": 275,
+     "blows": 255,
+     "leads": true
+    },
+    {
+     "foe": "wanderingSoldier",
+     "health": 135,
+     "blows": 225
+    }
+   ]
+  },
+  {
+   "title": "The third party",
+   "name": "Grandfather",
+   "den": "The beast’s hollow",
+   "trail": "hunt.beast",
+   "goal": "Find what two parties won’t talk about",
+   "why": "Two parties came home early and won’t say why.",
+   "met": "It’s a ram. It’s only a ram. Then it stands up, and it goes on standing up.",
+   "found": "Two dented helmets lie in the grass, and half a shield. So that’s what they won’t talk about.",
+   "told": "“A ram?” The clerk writes it down very slowly. “I won’t tell them that you told me.”",
+   "done": "Two parties can stop being embarrassed.",
+   "foes": [
+    {
+     "foe": "quarryRam",
+     "name": "Grandfather",
+     "size": 1.6,
+     "health": 760,
+     "blows": 535,
+     "leads": true
+    },
+    {
+     "foe": "quarryRam",
+     "name": "Grandson",
+     "size": 0.8,
+     "health": 120,
+     "blows": 145
+    }
+   ]
+  },
+  {
+   "title": "Bolder every week",
+   "name": "The basket man",
+   "den": "A hiding place",
+   "trail": "hunt.wicker",
+   "goal": "Find what comes into the yards",
+   "why": "Last night it stood in somebody’s yard.",
+   "met": "It’s made of wicker, and it holds out a basket. It has come for its share.",
+   "found": "An egg, a ribbon, somebody’s good spoon. It took one thing from every yard, never two.",
+   "told": "“My spoon!” says somebody behind you. “It only wanted one thing each? We could have said.”",
+   "done": "Nobody comes into the yards at night.",
+   "foes": [
+    {
+     "foe": "wickerTitheman",
+     "name": "The basket man",
+     "size": 1.2,
+     "health": 195,
+     "blows": 175,
+     "leads": true
+    },
+    {
+     "foe": "wickerHind",
+     "health": 100,
+     "blows": 150
+    }
+   ]
+  }
+ ]
+}

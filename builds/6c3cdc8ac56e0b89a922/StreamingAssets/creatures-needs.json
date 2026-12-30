@@ -1,0 +1,109 @@
+{
+  "holdOn": 1,
+  "nudge": 12,
+  "pack": 1,
+  "hurtBelow": 40,
+  "perLevels": 6,
+  "likedHelps": 2,
+  "wary": "It doesn’t come closer.",
+  "leaning": "It has stopped growling.",
+  "goes": "leaves",
+  "treat": 6,
+  "treatKin": 3,
+  "road": {"pressing": 50, "restingEars": 45, "guardingEars": 55, "waitingEars": 70, "smells": 130, "manaLeast": 35, "manaMost": 150, "gives": 25, "lore": 30, "richFrom": 70, "richest": 80, "drawnMost": 80, "findPercent": 25, "richGear": 70, "richBooks": 3, "called": ["caster"]},
+  "words": [
+    {"id": "meat", "word": "Meat", "food": true},
+    {"id": "fish", "word": "Fish", "food": true},
+    {"id": "bread", "word": "Bread", "food": true},
+    {"id": "sweet", "word": "Honey and sweet things", "food": true},
+    {"id": "cheese", "word": "Cheese", "food": true},
+    {"id": "fruit", "word": "Fruit and berries", "food": true},
+    {"id": "mana", "word": "Mana"},
+    {"id": "fire", "word": "Fire"},
+    {"id": "silence", "word": "Company that keeps still"}
+  ],
+  "kinds": [
+    {"id": "canine", "calm": 3, "joins": 45, "likes": ["meat", "fish", "cheese"], "hates": ["fire"], "needs": [
+      {"id": "food", "word": "Food", "order": 1, "hours": 14, "doing": "hunting", "reason": "Hungry, and looking for something to eat"},
+      {"id": "company", "word": "Its pack", "order": 2, "hours": 30, "doing": "waiting", "reason": "Waiting for the rest of its pack"},
+      {"id": "rest", "word": "Sleep", "order": 3, "hours": 24, "doing": "resting", "reason": "Sleeping until it gets dark", "from": 8, "until": 16},
+      {"id": "safety", "word": "Its den", "order": 4, "hours": 40, "doing": "guarding", "reason": "Guarding its den"}]},
+    {"id": "blightHound", "calm": 5, "joins": 45, "likes": ["meat", "fish", "cheese"], "hates": ["fire"], "needs": [
+      {"id": "food", "word": "Food", "order": 1, "hours": 14, "doing": "hunting", "reason": "Hungry, and looking for something to eat"},
+      {"id": "company", "word": "Its pack", "order": 2, "hours": 30, "doing": "waiting", "reason": "Waiting for the rest of its pack"},
+      {"id": "rest", "word": "Sleep", "order": 3, "hours": 24, "doing": "resting", "reason": "Sleeping until it gets dark", "from": 8, "until": 16},
+      {"id": "safety", "word": "Its den", "order": 4, "hours": 40, "doing": "guarding", "reason": "Guarding its den"}]},
+    {"id": "feline", "calm": 4, "joins": 25, "likes": ["fish", "meat"], "hates": ["fire"], "needs": [
+      {"id": "food", "word": "Food", "order": 1, "hours": 16, "doing": "hunting", "reason": "Hungry, and looking for something to eat"},
+      {"id": "rest", "word": "Sleep", "order": 2, "hours": 24, "doing": "resting", "reason": "Sleeping until it gets dark", "from": 8, "until": 16},
+      {"id": "safety", "word": "Ground of its own", "order": 3, "hours": 36, "doing": "guarding", "reason": "This is its ground, and it means to keep it"}]},
+    {"id": "beast", "calm": 3, "joins": 30, "likes": ["fruit", "bread", "sweet"], "hates": ["fire"], "needs": [
+      {"id": "food", "word": "Grazing", "order": 1, "hours": 12, "doing": "wandering", "reason": "Looking for something to graze on"},
+      {"id": "safety", "word": "Room", "order": 2, "hours": 26, "doing": "guarding", "reason": "Its young are close by"},
+      {"id": "rest", "word": "Sleep", "order": 3, "hours": 24, "doing": "resting", "reason": "Asleep for the night", "from": 22, "until": 5}]},
+    {"id": "insect", "calm": 4, "joins": 15, "likes": ["sweet", "fruit"], "hates": ["fire"], "needs": [
+      {"id": "food", "word": "Food", "order": 1, "hours": 10, "doing": "wandering", "reason": "Looking for flowers"},
+      {"id": "rest", "word": "The dark", "order": 2, "hours": 24, "doing": "resting", "reason": "Folded up until dusk", "from": 8, "until": 16}]},
+    {"id": "arachnid", "calm": 5, "joins": 10, "likes": ["meat"], "hates": ["fire"], "needs": [
+      {"id": "food", "word": "Food", "order": 1, "hours": 20, "doing": "waiting", "reason": "Waiting for something to walk into its web"},
+      {"id": "safety", "word": "Its eggs", "order": 2, "hours": 30, "doing": "guarding", "reason": "Guarding its eggs"}]},
+    {"id": "amphibian", "calm": 2, "joins": 20, "likes": ["fish", "meat"], "hates": ["fire"], "needs": [
+      {"id": "food", "word": "Food", "order": 1, "hours": 12, "doing": "waiting", "reason": "Waiting for something small to come past"},
+      {"id": "rest", "word": "Sleep", "order": 2, "hours": 24, "doing": "resting", "reason": "Asleep for the night", "from": 22, "until": 5}]},
+    {"id": "reptile", "calm": 4, "joins": 15, "likes": ["meat", "fish"], "hates": [], "needs": [
+      {"id": "food", "word": "Food", "order": 1, "hours": 30, "doing": "hunting", "reason": "Hungry, and looking for something to eat"},
+      {"id": "rest", "word": "Warmth", "order": 2, "hours": 18, "doing": "resting", "reason": "Lying where the ground is warm"}]},
+    {"id": "shellback", "calm": 2, "joins": 25, "likes": ["fruit", "fish"], "hates": [], "needs": [
+      {"id": "food", "word": "Food", "order": 1, "hours": 20, "doing": "wandering", "reason": "Looking for something to graze on"},
+      {"id": "rest", "word": "Quiet", "order": 2, "hours": 16, "doing": "resting", "reason": "Drawn into its shell"}]},
+    {"id": "flier", "calm": 2, "joins": 20, "likes": ["fish", "fruit"], "hates": ["fire"], "needs": [
+      {"id": "food", "word": "Food", "order": 1, "hours": 8, "doing": "wandering", "reason": "Looking for something it can carry off"},
+      {"id": "safety", "word": "A safe roost", "order": 2, "hours": 28, "doing": "guarding", "reason": "There is a nest near"},
+      {"id": "rest", "word": "Sleep", "order": 3, "hours": 24, "doing": "resting", "reason": "Asleep for the night", "from": 22, "until": 5}]},
+    {"id": "spirit", "calm": 0, "mana": 3, "likes": ["mana", "silence"], "hates": [], "needs": [
+      {"id": "mana", "word": "Mana", "order": 1, "hours": 24, "doing": "drawn", "reason": "Drawn by the mana in people and places"},
+      {"id": "rest", "word": "Somebody to hear it", "order": 2, "hours": 30, "doing": "waiting", "reason": "Waiting for somebody who isn't coming"}]},
+    {"id": "undead", "calm": 0, "likes": ["silence"], "hates": ["fire"], "needs": [
+      {"id": "purpose", "word": "Its old road", "order": 1, "hours": 24, "doing": "wandering", "reason": "Walking a road it walked when it was alive"},
+      {"id": "rest", "word": "Rest", "order": 2, "hours": 40, "doing": "waiting", "reason": "Waiting where it was told to wait"}]},
+    {"id": "stitched", "calm": 0, "likes": [], "hates": ["fire"], "needs": [
+      {"id": "purpose", "word": "Its orders", "order": 1, "hours": 24, "doing": "guarding", "reason": "Standing where it was put"}]},
+    {"id": "construct", "calm": 0, "likes": [], "hates": [], "needs": [
+      {"id": "purpose", "word": "Its orders", "order": 1, "hours": 24, "doing": "guarding", "reason": "Keeping a post nobody has called it back from"}]},
+    {"id": "wicker", "calm": 0, "likes": [], "hates": ["fire"], "needs": [
+      {"id": "purpose", "word": "The old customs", "order": 1, "hours": 24, "doing": "waiting", "reason": "Waiting for the harvest it was made for"}]},
+    {"id": "plant", "calm": 0, "likes": [], "hates": ["fire"], "needs": [
+      {"id": "safety", "word": "Ground of its own", "order": 1, "hours": 24, "doing": "guarding", "reason": "Rooted here, and it won't have you on its ground"}]},
+    {"id": "dragon", "calm": 0, "likes": ["meat"], "hates": [], "needs": [
+      {"id": "food", "word": "Food", "order": 1, "hours": 60, "doing": "hunting", "reason": "Hungry, and looking for something to eat"},
+      {"id": "safety", "word": "Its hoard", "order": 2, "hours": 24, "doing": "guarding", "reason": "Guarding what it has gathered"},
+      {"id": "rest", "word": "Sleep", "order": 3, "hours": 40, "doing": "resting", "reason": "Sleeping off its last meal"}]},
+    {"id": "fiend", "calm": 0, "mana": 1, "likes": ["meat", "mana"], "hates": [], "needs": [
+      {"id": "food", "word": "Somebody to hurt", "order": 1, "hours": 9, "doing": "hunting", "reason": "Wants to hurt something"}]},
+    {"id": "graveWisp", "calm": 0, "mana": 4, "likes": ["mana", "silence"], "hates": [], "needs": [
+      {"id": "mana", "word": "Mana", "order": 1, "hours": 24, "doing": "drawn", "reason": "Drawn by the mana in people and places"},
+      {"id": "company", "word": "Somebody to hear it", "order": 2, "hours": 26, "doing": "waiting", "reason": "Waiting for somebody who isn't coming"}]},
+    {"id": "lanternMoth", "calm": 3, "joins": 25, "mana": 3, "likes": ["mana", "sweet"], "hates": [], "needs": [
+      {"id": "mana", "word": "Mana", "order": 1, "hours": 24, "doing": "drawn", "reason": "It can see the mana in you, like a lamp"},
+      {"id": "rest", "word": "The dark", "order": 2, "hours": 24, "doing": "resting", "reason": "Folded up until dusk", "from": 8, "until": 16}]},
+    {"id": "veilMoth", "calm": 3, "joins": 20, "mana": 3, "likes": ["mana", "sweet"], "hates": [], "needs": [
+      {"id": "mana", "word": "Mana", "order": 1, "hours": 24, "doing": "drawn", "reason": "It can see the mana in you, like a lamp"},
+      {"id": "rest", "word": "The dark", "order": 2, "hours": 24, "doing": "resting", "reason": "Folded up until dusk", "from": 8, "until": 16}]},
+    {"id": "stitchedHound", "calm": 5, "joins": 20, "likes": ["meat"], "hates": ["fire"], "needs": [
+      {"id": "food", "word": "Food", "order": 1, "hours": 9, "doing": "hunting", "reason": "Hungry. It is always hungry"},
+      {"id": "company", "word": "Its maker", "order": 2, "hours": 30, "doing": "waiting", "reason": "Waiting for the one who made it"}]},
+    {"id": "brackenTusker", "calm": 3, "joins": 30, "likes": ["sweet", "fruit", "bread"], "hates": ["fire"], "needs": [
+      {"id": "food", "word": "Something sweet", "order": 1, "hours": 9, "doing": "wandering", "reason": "Rooting for something sweet under the leaves"},
+      {"id": "safety", "word": "Its young", "order": 2, "hours": 22, "doing": "guarding", "reason": "Its young are close by"},
+      {"id": "rest", "word": "Sleep", "order": 3, "hours": 24, "doing": "resting", "reason": "Asleep for the night", "from": 22, "until": 5}]},
+    {"id": "woundwoodTusker", "calm": 4, "joins": 15, "likes": ["sweet", "fruit"], "hates": ["fire"], "needs": [
+      {"id": "safety", "word": "To be left alone", "order": 1, "hours": 20, "doing": "guarding", "reason": "It hurts, and it wants to be left alone"},
+      {"id": "food", "word": "Something sweet", "order": 2, "hours": 14, "doing": "wandering", "reason": "Rooting for something sweet under the leaves"}]},
+    {"id": "coalLynx", "calm": 4, "joins": 25, "likes": ["fish", "meat"], "hates": [], "needs": [
+      {"id": "food", "word": "Food", "order": 1, "hours": 16, "doing": "hunting", "reason": "Hungry, and looking for something to eat"},
+      {"id": "rest", "word": "Warmth", "order": 2, "hours": 20, "doing": "resting", "reason": "Asleep on warm ash"}]},
+    {"id": "thornHart", "calm": 3, "joins": 30, "likes": ["fruit", "bread", "sweet"], "hates": ["fire"], "needs": [
+      {"id": "food", "word": "Grazing", "order": 1, "hours": 10, "doing": "wandering", "reason": "Looking for something to graze on"},
+      {"id": "safety", "word": "Room", "order": 2, "hours": 18, "doing": "guarding", "reason": "Watching over the herd"}]}
+  ]
+}

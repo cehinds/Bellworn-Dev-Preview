@@ -2,6 +2,25 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "5ad970441ebdf4a6bfb62e075b77a65bfb8c413c",
+      "branch": "chore/trial-1459",
+      "version": "0.1.11.189",
+      "lifetimeBuild": 1459,
+      "id": "6c3cdc8ac56e0b89a922",
+      "staged": "2026-12-30T20:46:43.750Z",
+      "downloads": [],
+      "whereToLook": "On the road, press I, then S to open the skill map. Pick a move you know and follow its gold path back to Will.",
+      "whatsNew": [
+        "On a controller, press A to talk or use the object in front of you. Press Y for more actions.",
+        "Learn a skill's colors, picture, name and effect separately. Practice a new skill once before putting it in your deck.",
+        "Focus raises your Concentration limit as it grows. Drawing mana with a class action now costs stamina and adds strain.",
+        "Focus takes over from Extend. Older saved fights still remember the extensions you already paid for.",
+        "Check the notice board before the council votes. Look at who backs each candidate and what their policies cost.",
+        "A ruling hero can hear cases in court. Guilds pay for broken contracts from their own purses."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "3094c678e94dbc6158db700357fbe4f44994e293",
       "branch": "chore/trial-1458",
       "version": "0.1.11.188",

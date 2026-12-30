@@ -1,19 +1,19 @@
 {
   "channel": "dev",
-  "source": "3094c678e94dbc6158db700357fbe4f44994e293",
-  "branch": "chore/trial-1458",
-  "version": "0.1.11.188",
-  "lifetimeBuild": 1458,
-  "id": "a1570e0988e79a0b556c",
-  "staged": "2026-12-30T20:02:18.492Z",
+  "source": "5ad970441ebdf4a6bfb62e075b77a65bfb8c413c",
+  "branch": "chore/trial-1459",
+  "version": "0.1.11.189",
+  "lifetimeBuild": 1459,
+  "id": "6c3cdc8ac56e0b89a922",
+  "staged": "2026-12-30T20:46:43.750Z",
   "downloads": [],
-  "whereToLook": "Raise a held spell, then reload the fight. Check its level and the effects on your party before playing the next card.",
+  "whereToLook": "On the road, press I, then S to open the skill map. Pick a move you know and follow its gold path back to Will.",
   "whatsNew": [
-    "On a held spell, LB and RB preview levels. Press A to confirm, B to undo or Y to inspect. Hold X to let go.",
-    "Focus replaces Channel. Spend stamina to recover Concentration. The longer option also restores mana.",
-    "Overcharge can boost your attributes for the rest of a fight when a card restores health, mana or Concentration.",
-    "Check the monthly guild lists, sign another register and see your share of a job before taking it.",
-    "Couriers deliver winning bids. A lost dispatch can delay a contract. Check the calendar for court hearings.",
-    "Visit the mines that supply Bellhaven. A closure can leave the shelves bare or send traders farther afield."
+    "On a controller, press A to talk or use the object in front of you. Press Y for more actions.",
+    "Learn a skill's colors, picture, name and effect separately. Practice a new skill once before putting it in your deck.",
+    "Focus raises your Concentration limit as it grows. Drawing mana with a class action now costs stamina and adds strain.",
+    "Focus takes over from Extend. Older saved fights still remember the extensions you already paid for.",
+    "Check the notice board before the council votes. Look at who backs each candidate and what their policies cost.",
+    "A ruling hero can hear cases in court. Guilds pay for broken contracts from their own purses."
   ]
 }
