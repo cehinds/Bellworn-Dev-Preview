@@ -1,0 +1,174 @@
+{
+  "loader": "tri1456.loader.js",
+  "framework": "tri1456.framework.js.unityweb",
+  "wasm": "tri1456.wasm.unityweb",
+  "version": "0.1.11.186",
+  "lifetimeBuild": 1456,
+  "data": "tri1456.data.unityweb",
+  "dataBytes": 404863609,
+  "parts": [
+    "tri1456.data.unityweb.000.bin",
+    "tri1456.data.unityweb.001.bin",
+    "tri1456.data.unityweb.002.bin",
+    "tri1456.data.unityweb.003.bin",
+    "tri1456.data.unityweb.004.bin",
+    "tri1456.data.unityweb.005.bin",
+    "tri1456.data.unityweb.006.bin",
+    "tri1456.data.unityweb.007.bin",
+    "tri1456.data.unityweb.008.bin",
+    "tri1456.data.unityweb.009.bin",
+    "tri1456.data.unityweb.010.bin",
+    "tri1456.data.unityweb.011.bin",
+    "tri1456.data.unityweb.012.bin",
+    "tri1456.data.unityweb.013.bin",
+    "tri1456.data.unityweb.014.bin",
+    "tri1456.data.unityweb.015.bin",
+    "tri1456.data.unityweb.016.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    2210425
+  ],
+  "partSha256": [
+    "7a8440a110d0c3584ef4f425695df897fbc0aeaed4ab837dfc8df13eafa7e452",
+    "904f034b73a9f6762d691d0d8f0ef7785d220d5a347e58abec2b6693715246b7",
+    "995cf2f16999e543fe2361557826a03d7ad4ad9dc3081c894dac03c27dc2269d",
+    "752762e0a1e7fe53ad53f9e7dd21fcc4e113a6ff41be9df1d332c38a83e020ce",
+    "230e3c7e4d92b758d1e417e32f62ac028b522da216060ddf2f5079c573ab1e09",
+    "09b14a0b49165feafdbcb2a9715db2854493c51669fbde2c39b3f2c0a5b037d0",
+    "1af78f21ec612da1dbf15a0e5f4ac215fe8a2838ce65f994a571fe62dae49999",
+    "1a99464587962c8b4be239c5cb0f75ba5ee6dbc6da8ad86f073f891438f31368",
+    "c9621608853e63ed22a3c266c4240610213c37b5a0c29d7bfc004b85697828c1",
+    "be555b1fa2a5162adaac01796a2f2e5c271cb67269fbc7738a3d6a81d921d95d",
+    "269b9ae16307d7197fee9abcfbe7d727eecd493fb159c92e0831c027391e224c",
+    "14369137d7fc35b7a671a443aff0ec8d011140089d7ab79bf125ebfd307024be",
+    "40cf920bb090abdd532bc9a8b17a086824146c0def812db2cfdd316142bbae37",
+    "41da570c01124f3b8fc68c844a2759dd7b40d1f28d4880b23804ab721ce66fdd",
+    "a3f5db96de711168c0ac7c5a28c808260351ab9d0e0b8e5da2a41d692f7f387f",
+    "1b85f48d39de4c792445ee7fe7c5b75c9eaae32b1614795a384fbed6964c4d7a",
+    "7d2b748d1006717c16e35165fa8c596223be4fa14b055f688d2aa34894f8ff0d"
+  ],
+  "id": "0fb82e469934ea8163fb",
+  "channel": "dev",
+  "source": "10a56114471c4e775781e824bdc60b1cddc03e4f",
+  "branch": "chore/trial-1456",
+  "staged": "2026-12-30T18:36:32.453Z",
+  "downloads": [],
+  "whereToLook": "Hold a spell until Exertion fills. Watch the gem fade, then check the cost of keeping your spell active.",
+  "whatsNew": [
+    "Full Exertion now drains Concentration as well as mana or stamina. A broken hold adds Exertion. Letting go adds none.",
+    "The warning and turn estimate now count the extra cost while you are Rattled.",
+    "New picture guides cover upgrading a card, fatigue, recovering lost experience, giving orders and moving cards out of reserve.",
+    "Choose Request Heal to ask a companion for help.",
+    "Aim at a foe to see damage after weaknesses and resistances. The fight log moves aside for reactions such as Dodge Roll.",
+    "Cast Evening Coat on the friend beside you to protect them. Casting it on the whole group now covers that friend too."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "0fb82e469934ea8163fb",
+    "rawSha256": "297722752aefa0ffc5b918b50b073589c9be3592a64c8ad2135b68953b4b1bed",
+    "dataBytes": 404863609,
+    "parts": [
+      {
+        "sha256": "7a8440a110d0c3584ef4f425695df897fbc0aeaed4ab837dfc8df13eafa7e452",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "904f034b73a9f6762d691d0d8f0ef7785d220d5a347e58abec2b6693715246b7",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "995cf2f16999e543fe2361557826a03d7ad4ad9dc3081c894dac03c27dc2269d",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "752762e0a1e7fe53ad53f9e7dd21fcc4e113a6ff41be9df1d332c38a83e020ce",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "230e3c7e4d92b758d1e417e32f62ac028b522da216060ddf2f5079c573ab1e09",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "09b14a0b49165feafdbcb2a9715db2854493c51669fbde2c39b3f2c0a5b037d0",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1af78f21ec612da1dbf15a0e5f4ac215fe8a2838ce65f994a571fe62dae49999",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1a99464587962c8b4be239c5cb0f75ba5ee6dbc6da8ad86f073f891438f31368",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c9621608853e63ed22a3c266c4240610213c37b5a0c29d7bfc004b85697828c1",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "be555b1fa2a5162adaac01796a2f2e5c271cb67269fbc7738a3d6a81d921d95d",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "269b9ae16307d7197fee9abcfbe7d727eecd493fb159c92e0831c027391e224c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "14369137d7fc35b7a671a443aff0ec8d011140089d7ab79bf125ebfd307024be",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "40cf920bb090abdd532bc9a8b17a086824146c0def812db2cfdd316142bbae37",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "41da570c01124f3b8fc68c844a2759dd7b40d1f28d4880b23804ab721ce66fdd",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "a3f5db96de711168c0ac7c5a28c808260351ab9d0e0b8e5da2a41d692f7f387f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1b85f48d39de4c792445ee7fe7c5b75c9eaae32b1614795a384fbed6964c4d7a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "7d2b748d1006717c16e35165fa8c596223be4fa14b055f688d2aa34894f8ff0d",
+        "bytes": 2210425,
+        "shared": false
+      }
+    ]
+  }
+}

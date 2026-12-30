@@ -2,6 +2,25 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "10a56114471c4e775781e824bdc60b1cddc03e4f",
+      "branch": "chore/trial-1456",
+      "version": "0.1.11.186",
+      "lifetimeBuild": 1456,
+      "id": "0fb82e469934ea8163fb",
+      "staged": "2026-12-30T18:36:32.453Z",
+      "downloads": [],
+      "whereToLook": "Hold a spell until Exertion fills. Watch the gem fade, then check the cost of keeping your spell active.",
+      "whatsNew": [
+        "Full Exertion now drains Concentration as well as mana or stamina. A broken hold adds Exertion. Letting go adds none.",
+        "The warning and turn estimate now count the extra cost while you are Rattled.",
+        "New picture guides cover upgrading a card, fatigue, recovering lost experience, giving orders and moving cards out of reserve.",
+        "Choose Request Heal to ask a companion for help.",
+        "Aim at a foe to see damage after weaknesses and resistances. The fight log moves aside for reactions such as Dodge Roll.",
+        "Cast Evening Coat on the friend beside you to protect them. Casting it on the whole group now covers that friend too."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "addadceea81aa318f5a3708eae30e4b4fb64ac38",
       "branch": "chore/trial-1455",
       "version": "0.1.11.185",

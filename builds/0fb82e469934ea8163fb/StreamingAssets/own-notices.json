@@ -1,0 +1,34 @@
+{
+  "about": "Notices the hero hangs on a guild board for others (Docs/OwnNotices.md). rank: place in the guild's ranks (F is 0) from which the desk takes one. most: at once. fee: percent of the reward the guild keeps, whatever comes of it. shares: percent of the fair reward, for the three offers. shy: below this share only companies who like the hero go; bold: from this share on even those who don't. worth is added to the fair reward of goods. In words: {name}, {town}, {goods}, {company}, {coins}, {lost}.",
+  "on": true, "rank": 2, "most": 3, "fee": 10, "days": 12, "shares": [ 60, 100, 160 ], "shy": 80, "bold": 150, "hurt": 2, "warier": 1,
+  "offers": [ "Little", "Fair", "Generous" ],
+  "offerNotes": [ "Few will bother.", "What the guild would pay for it.", "They’ll fight over who gets it." ],
+  "tasks": [
+    { "id": "foe", "kind": 1, "tier": 2, "row": "Put a price on {name}", "note": "It beat you. Somebody else may do better.", "title": "Wanted: {name}", "ask": "It walks the country near {town}. Bring proof.",
+      "done": "{company} came back with proof. {name} won’t hurt anybody again.", "lapsed": "Nobody brought in {name}." },
+    { "id": "robbers", "kind": 1, "tier": 2, "row": "Have the stone hunters caught", "note": "Those who rob people by the road.", "title": "Stone hunters", "ask": "They wait by the road with a stone on a thread. Bring them to the watch.",
+      "done": "{company} handed the stone hunters to the watch. One of them asked after you.", "lapsed": "The stone hunters are still out there." },
+    { "id": "roads", "kind": 1, "tier": 2, "row": "Make the roads safer", "note": "Something bad comes out of the ground near here.", "title": "Drive them back", "ask": "Go to where they come from near {town}, and make them fewer.",
+      "done": "{company} say it’s quieter out there now. They need new boots.", "lapsed": "Nobody wanted to go near it." },
+    { "id": "goods", "kind": 0, "tier": 1, "row": "Ask for goods", "note": "Somebody else gets their hands dirty.", "title": "Wanted: {goods}", "ask": "Bring {goods} to the desk. Clean, please.",
+      "done": "{company} left {goods} for you at the desk.", "lapsed": "Nobody brought any {goods}." },
+    { "id": "warmstone", "kind": 0, "tier": 3, "row": "Look for a warm stone", "note": "Word will get around that you’re asking.", "title": "A stone that stays warm", "ask": "Small, bright, warm even in the morning. Don’t bring it. Say where it lies.",
+      "done": "{company} found a warm stone and left it where it was. It’s on your map now.", "lapsed": "Nobody found a warm stone." },
+    { "id": "debt", "kind": 1, "tier": 1, "row": "", "note": "", "title": "A word with {name}", "ask": "{name} owes money and knows it. Remind them. Nobody gets hurt.",
+      "done": "{company} have spoken with {name}.", "lapsed": "Nobody wanted to knock on {name}’s door." }
+  ],
+  "lost": "{lost} didn’t come back.",
+  "back": "The desk gives you the reward back.",
+  "goods": [
+    { "matter": "iron", "count": 8, "tier": 1, "worth": 60 },
+    { "matter": "oak", "count": 10, "tier": 1, "worth": 40 },
+    { "matter": "leather", "count": 6, "tier": 1, "worth": 60 },
+    { "matter": "mint", "count": 8, "tier": 1, "worth": 30 },
+    { "matter": "quartz", "count": 8, "tier": 2, "worth": 80 },
+    { "matter": "silk", "count": 6, "tier": 3, "worth": 120 },
+    { "matter": "silver", "count": 6, "tier": 3, "worth": 150 },
+    { "matter": "moonwater", "count": 5, "tier": 3, "worth": 120 },
+    { "matter": "obsidian", "count": 6, "tier": 4, "worth": 140 },
+    { "matter": "starmetal", "count": 2, "tier": 5, "worth": 300 }
+  ]
+}

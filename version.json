@@ -1,16 +1,19 @@
 {
   "channel": "dev",
-  "source": "addadceea81aa318f5a3708eae30e4b4fb64ac38",
-  "branch": "chore/trial-1455",
-  "version": "0.1.11.185",
-  "lifetimeBuild": 1455,
-  "id": "0c8d9522454475219b9d",
-  "staged": "2026-12-30T18:11:32.720Z",
+  "source": "10a56114471c4e775781e824bdc60b1cddc03e4f",
+  "branch": "chore/trial-1456",
+  "version": "0.1.11.186",
+  "lifetimeBuild": 1456,
+  "id": "0fb82e469934ea8163fb",
+  "staged": "2026-12-30T18:36:32.453Z",
   "downloads": [],
-  "whereToLook": "Hold a spell in a fight. Use the arrows or controller bumpers to see what can break your Concentration.",
+  "whereToLook": "Hold a spell until Exertion fills. Watch the gem fade, then check the cost of keeping your spell active.",
   "whatsNew": [
-    "Two illustrated pages show how casting and taking a hit affect Concentration, and what happens when Exertion fills up.",
-    "Picture tutorials wait until you finish talking in the hospital. After one opens, you get at least 15 minutes of play before another.",
-    "Inspect the Stamina gem on the road to see how much breath you have for training and field skills. Rest to refill it."
+    "Full Exertion now drains Concentration as well as mana or stamina. A broken hold adds Exertion. Letting go adds none.",
+    "The warning and turn estimate now count the extra cost while you are Rattled.",
+    "New picture guides cover upgrading a card, fatigue, recovering lost experience, giving orders and moving cards out of reserve.",
+    "Choose Request Heal to ask a companion for help.",
+    "Aim at a foe to see damage after weaknesses and resistances. The fight log moves aside for reactions such as Dodge Roll.",
+    "Cast Evening Coat on the friend beside you to protect them. Casting it on the whole group now covers that friend too."
   ]
 }

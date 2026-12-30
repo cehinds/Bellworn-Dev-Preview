@@ -1,0 +1,165 @@
+{
+  "about": "The word from the hill comes back (Combat/OldWordAgain.cs, Docs/OldWordAgain.md). Lines by the story thread. Never a number, never a reason.",
+  "days": [
+    7,
+    7,
+    7,
+    6,
+    6,
+    5,
+    5,
+    4,
+    4,
+    3
+  ],
+  "faster": 10,
+  "fasterMost": 50,
+  "lasts": 24,
+  "push": 120,
+  "mealLonger": 10,
+  "strikes": 8,
+  "perLevel": 5,
+  "sp": 1,
+  "tires": 90,
+  "costs": "Costs {tires} fatigue",
+  "dishes": [
+    "stew",
+    "pie",
+    "broth",
+    "tea",
+    "trout",
+    "marrow",
+    "venison",
+    "lamb",
+    "cream",
+    "pork",
+    "pudding"
+  ],
+  "spells": [
+    "Fire",
+    "Frost",
+    "Storm",
+    "Arcane"
+  ],
+  "deeds": [
+    "practice",
+    "rescued",
+    "favorKept",
+    "spared",
+    "recruited",
+    "escortSaved",
+    "boss",
+    "job"
+  ],
+  "steps": [
+    {
+      "from": 25,
+      "boost": 1,
+      "says": [
+        "Something hums, very faintly. You look round for a bee.",
+        "Your hands are warm this morning. It’s probably the gloves.",
+        "There’s a word on the tip of your tongue. It’s gone again."
+      ]
+    },
+    {
+      "from": 50,
+      "boost": 2,
+      "says": [
+        "Something has shifted, like a sack on a cart. The cart runs better now.",
+        "You wake before the birds, wide awake, and wait for them.",
+        "The word on the tip of your tongue is back. This time it stays a while."
+      ]
+    },
+    {
+      "from": 90,
+      "boost": 3,
+      "says": [
+        "It’s like weather in a bad knee, only that nothing hurts. Something’s coming.",
+        "You put your hand on the table, and the cups ring.",
+        "You feel strong enough to be careful with doors."
+      ]
+    },
+    {
+      "from": 100,
+      "boost": 5,
+      "says": [
+        "You know the word. You only have to open your mouth.",
+        "Everything’s very clear and very quiet, like the moment before somebody claps.",
+        "It’s there. It’s been standing behind you all morning, waiting to be asked."
+      ]
+    }
+  ],
+  "meal": [
+    "You’ve scraped the bowl clean, and you’re still scraping. You really liked that {food}.",
+    "The {food} is gone before you’ve sat down properly. You could eat that every day.",
+    "You catch yourself humming over the {food}.",
+    "It’s only {food}. You close your eyes for it all the same."
+  ],
+  "spell": [
+    "That one came easily, like a word you’ve known since you were small.",
+    "Your fingers want to do it again.",
+    "It felt like stretching after a long ride.",
+    "You’re grinning. You hadn’t noticed."
+  ],
+  "deed": [
+    "That did you good. You couldn’t say why.",
+    "You walk a little faster afterwards, and you don’t know where to.",
+    "You feel as if you’d slept in, and somebody had opened a window.",
+    "For a moment nothing hurts. You’d got used to it hurting."
+  ],
+  "casterSpells": 4,
+  "warriorSpells": 1,
+  "wonderDays": 6,
+  "caster": [
+    "“That was the fourth one,” says {name}. “My cousin can do three. Then my cousin has to lie down.”",
+    "{name} has been counting on both hands. “Don’t you ever run out?”",
+    "“Most people your age are sick in a bucket by now,” says {name}, impressed.",
+    "“You ate well this morning, didn’t you?” says {name}. “It must be the porridge.”",
+    "“The hedge witch at home needed a week for that,” says {name}. “And she’d have charged for it.”",
+    "{name} moves the lamp oil a little farther away from you. “No offense. You just don’t seem to stop.”"
+  ],
+  "warrior": [
+    "{name} looks at your weapon, then at your hand, then at your weapon again. “You can do that?”",
+    "“You?” says {name}. “With those arms? Who taught you?”",
+    "“I’ve known one soldier who could do that,” says {name}. “One. And I’ve known a lot of soldiers.”",
+    "{name} drops the bread. “I thought you people just hit things!”",
+    "“Is there a wizard behind you?” {name} has a look. There isn’t.",
+    "“My uncle learned one spell in thirty years with a spear,” says {name}. “It was for lighting his pipe. Who showed you?”"
+  ],
+  "trains": [
+    "“Oh, you can do magic!” {name} sits down on the wall to watch. “Do the other hand.”",
+    "{name} stops with two full buckets and forgets to put them down.",
+    "“I tried that once,” says {name}. “I got a nosebleed and a very small spark. Go on, don’t mind me.”",
+    "“You don’t see that every day,” says {name}. “Not round here. Not for nothing, anyway.”"
+  ],
+  "percent": 150,
+  "perSkill": 24,
+  "wideFrom": 9,
+  "lends": "{card} does twice as much this turn.",
+  "lendsMore": "{card} does three times as much this turn.",
+  "unlike": [
+    "What you did doesn’t sound like you when you tell it to yourself.",
+    "You lie awake. You keep coming back to what you did, and it’s as if somebody else had used your hands.",
+    "You hardly know yourself today. Something in you has turned its back."
+  ],
+  "above": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    6,
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "tiresLess": 10,
+  "tiresLeast": 10,
+  "costsMuch": "Costs {tires} fatigue. You’ll be dead on your feet",
+  "countsTimes": false,
+  "greatHours": 12,
+  "smallHours": 4,
+  "leastHours": 24
+}

@@ -1,0 +1,2192 @@
+{
+ "things": [
+  {
+   "id": "bag",
+   "kind": "left",
+   "ground": "any",
+   "title": "A bedroll",
+   "sees": "A bedroll, still tied, with a shield on it. Under the strap are bread and a list of things to say to her father.",
+   "take": "Take the bread",
+   "taken": "You tie the strap again.",
+   "leave": "Leave it",
+   "after": "The list is still in there.",
+   "parts": [
+    {
+     "piece": "Guild_Packs",
+     "east": 0,
+     "south": 0,
+     "yaw": 30,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "food": 1,
+   "picture": "bag",
+   "tells": "hunt",
+   "step": 0
+  },
+  {
+   "id": "yarn",
+   "kind": "left",
+   "ground": "open",
+   "title": "A basket of wool",
+   "sees": "Half a sock, still on the needles.\nThe wool is still warm, and there are coins under it.",
+   "take": "Take the coins",
+   "taken": "Whoever hid them here wasn’t hiding them from you.",
+   "leave": "Leave it",
+   "after": "Half a sock.",
+   "parts": [
+    {
+     "piece": "Yarn_Basket",
+     "east": 0,
+     "south": 0,
+     "yaw": 10,
+     "scale": 1,
+     "sunk": 0
+    },
+    {
+     "piece": "Stool",
+     "east": 0.75,
+     "south": -0.3,
+     "yaw": 200,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "gold": 9,
+   "picture": "basket"
+  },
+  {
+   "id": "slate",
+   "kind": "left",
+   "ground": "any",
+   "title": "A slate",
+   "sees": "The same sum, six times over. The sixth is right, and has a crown drawn on it.",
+   "take": "",
+   "taken": "",
+   "leave": "Leave it",
+   "after": "",
+   "parts": [
+    {
+     "piece": "School_Slate",
+     "east": 0,
+     "south": 0,
+     "yaw": 24,
+     "scale": 1,
+     "sunk": 0.03
+    },
+    {
+     "piece": "Buttercups_A",
+     "east": 0.6,
+     "south": 0.4,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "picture": "books",
+   "tells": "small",
+   "step": 0
+  },
+  {
+   "id": "buckets",
+   "kind": "left",
+   "ground": "any",
+   "title": "Two buckets",
+   "sees": "Two full buckets and a yoke. The water in them is still moving.\nThere’s nobody in sight.",
+   "take": "",
+   "taken": "",
+   "leave": "Leave it",
+   "after": "",
+   "parts": [
+    {
+     "piece": "Yoke_Buckets",
+     "east": 0,
+     "south": 0,
+     "yaw": 40,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "picture": "jug",
+   "tells": "ferry",
+   "step": 0
+  },
+  {
+   "id": "mugs",
+   "kind": "left",
+   "ground": "wood",
+   "title": "Two mugs",
+   "sees": "Two mugs by a stump. One is empty. The other has gone cold, and nobody has touched it.",
+   "take": "",
+   "taken": "",
+   "leave": "Leave it",
+   "after": "",
+   "parts": [
+    {
+     "piece": "Stump_B",
+     "east": 0,
+     "south": -0.35,
+     "yaw": 0,
+     "scale": 0.9,
+     "sunk": 0
+    },
+    {
+     "piece": "Guild_Mugs",
+     "east": 0.1,
+     "south": 0.5,
+     "yaw": 20,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "picture": "mug"
+  },
+  {
+   "id": "seed",
+   "kind": "left",
+   "ground": "open",
+   "title": "A split sack",
+   "sees": "Seed has run out of the sack, and some of it has come up. A field, two steps long.",
+   "take": "Fill your pockets",
+   "taken": "It’s good grain. Enough for a loaf.",
+   "leave": "Leave it",
+   "after": "A field, two steps long.",
+   "parts": [
+    {
+     "piece": "Sacks",
+     "east": 0,
+     "south": -0.2,
+     "yaw": 60,
+     "scale": 0.8,
+     "sunk": 0
+    },
+    {
+     "piece": "FieldWheat_A",
+     "east": 1.5,
+     "south": 0.3,
+     "yaw": 0,
+     "scale": 0.5,
+     "sunk": 0
+    },
+    {
+     "piece": "FieldWheat_B",
+     "east": 2.4,
+     "south": 0.4,
+     "yaw": 0,
+     "scale": 0.5,
+     "sunk": 0
+    }
+   ],
+   "food": 1,
+   "picture": "bread"
+  },
+  {
+   "id": "party",
+   "kind": "scene",
+   "ground": "any",
+   "title": "",
+   "sees": "",
+   "take": "",
+   "taken": "",
+   "leave": "",
+   "after": "",
+   "parts": [
+    {
+     "piece": "Stump_A",
+     "east": 0,
+     "south": 0,
+     "yaw": 0,
+     "scale": 0.8,
+     "sunk": 0
+    },
+    {
+     "piece": "Toys",
+     "east": -0.95,
+     "south": 0.35,
+     "yaw": 30,
+     "scale": 1,
+     "sunk": 0
+    },
+    {
+     "piece": "Guild_Mugs",
+     "east": 0.05,
+     "south": 0.95,
+     "yaw": 90,
+     "scale": 1,
+     "sunk": 0
+    },
+    {
+     "piece": "Mushrooms_A",
+     "east": 0.95,
+     "south": 0.3,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    },
+    {
+     "piece": "Mushrooms_B",
+     "east": 0.8,
+     "south": -0.5,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "tells": "small",
+   "step": 0
+  },
+  {
+   "id": "chair",
+   "kind": "scene",
+   "ground": "any",
+   "title": "",
+   "sees": "",
+   "take": "",
+   "taken": "",
+   "leave": "",
+   "after": "",
+   "parts": [
+    {
+     "piece": "Chair_High",
+     "east": 0,
+     "south": 0,
+     "yaw": 180,
+     "scale": 1,
+     "sunk": 0
+    },
+    {
+     "piece": "Dropped_Flowers",
+     "east": 0.7,
+     "south": 0.6,
+     "yaw": 20,
+     "scale": 1,
+     "sunk": 0
+    },
+    {
+     "piece": "Heather_A",
+     "east": -1.1,
+     "south": -0.3,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "tells": "watch",
+   "step": 0
+  },
+  {
+   "id": "scarecrows",
+   "kind": "scene",
+   "ground": "any",
+   "title": "",
+   "sees": "",
+   "take": "",
+   "taken": "",
+   "leave": "",
+   "after": "",
+   "parts": [
+    {
+     "piece": "Scarecrow",
+     "east": -1.3,
+     "south": 0,
+     "yaw": 90,
+     "scale": 1,
+     "sunk": 0
+    },
+    {
+     "piece": "Scarecrow",
+     "east": 1.3,
+     "south": 0.1,
+     "yaw": 270,
+     "scale": 1,
+     "sunk": 0
+    },
+    {
+     "piece": "Scarecrow",
+     "east": 0,
+     "south": -1.4,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    },
+    {
+     "piece": "Basket",
+     "east": 0,
+     "south": 0.1,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "wide": 0,
+   "tells": "small",
+   "step": 1
+  },
+  {
+   "again": 400,
+   "id": "washing",
+   "kind": "scene",
+   "ground": "water",
+   "title": "",
+   "sees": "",
+   "take": "",
+   "taken": "",
+   "leave": "",
+   "after": "",
+   "parts": [
+    {
+     "piece": "Washing",
+     "east": 0,
+     "south": -0.4,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    },
+    {
+     "piece": "Basket",
+     "east": 1.5,
+     "south": 0.6,
+     "yaw": 20,
+     "scale": 1,
+     "sunk": 0
+    }
+   ]
+  },
+  {
+   "again": 400,
+   "id": "crows",
+   "kind": "scene",
+   "ground": "open",
+   "title": "",
+   "sees": "",
+   "take": "",
+   "taken": "",
+   "leave": "",
+   "after": "",
+   "parts": [
+    {
+     "piece": "Crow",
+     "east": -1.6,
+     "south": 0,
+     "yaw": 90,
+     "scale": 1,
+     "sunk": 0
+    },
+    {
+     "piece": "Crow",
+     "east": -0.8,
+     "south": 0.1,
+     "yaw": 90,
+     "scale": 1,
+     "sunk": 0
+    },
+    {
+     "piece": "Crow",
+     "east": 0,
+     "south": 0,
+     "yaw": 90,
+     "scale": 1,
+     "sunk": 0
+    },
+    {
+     "piece": "Crow",
+     "east": 0.8,
+     "south": -0.1,
+     "yaw": 90,
+     "scale": 1,
+     "sunk": 0
+    },
+    {
+     "piece": "Crow",
+     "east": 1.7,
+     "south": 0.05,
+     "yaw": 270,
+     "scale": 1,
+     "sunk": 0
+    }
+   ]
+  },
+  {
+   "id": "smallgrave",
+   "kind": "scene",
+   "ground": "any",
+   "title": "",
+   "sees": "",
+   "take": "",
+   "taken": "",
+   "leave": "",
+   "after": "",
+   "parts": [
+    {
+     "piece": "Grave_Wood",
+     "east": 0,
+     "south": -0.3,
+     "yaw": 4,
+     "scale": 0.7,
+     "sunk": 0
+    },
+    {
+     "piece": "Dropped_Flowers",
+     "east": 0.1,
+     "south": 0.55,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    },
+    {
+     "piece": "Toys",
+     "east": -0.75,
+     "south": 0.2,
+     "yaw": 60,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "tells": "small",
+   "step": 2
+  },
+  {
+   "again": 260,
+   "id": "glowcaps",
+   "kind": "growth",
+   "ground": "wood",
+   "title": "Pale caps",
+   "sees": "They light up a little when you breathe on them.",
+   "take": "Cut the resin under them",
+   "taken": "It comes off in long warm threads.",
+   "leave": "Leave it",
+   "after": "Still glowing, a little less.",
+   "parts": [
+    {
+     "piece": "Glowcaps_A",
+     "east": 0,
+     "south": 0,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    },
+    {
+     "piece": "Glowcaps_B",
+     "east": 0.7,
+     "south": 0.4,
+     "yaw": 80,
+     "scale": 1,
+     "sunk": 0
+    },
+    {
+     "piece": "Glowcaps_C",
+     "east": -0.7,
+     "south": 0.3,
+     "yaw": 160,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "herb": "resin",
+   "herbs": 3,
+   "picture": "jar"
+  },
+  {
+   "again": 260,
+   "id": "glassbells",
+   "kind": "growth",
+   "ground": "high",
+   "title": "Glass bells",
+   "sees": "Flowers like blown glass. The wind goes through them and each one has its own note.",
+   "take": "Shake out the dew",
+   "taken": "They’re quiet while you do it. Then they start again.",
+   "leave": "Leave it",
+   "after": "Each one has its own note.",
+   "parts": [
+    {
+     "piece": "GlassBells_A",
+     "east": 0,
+     "south": 0,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    },
+    {
+     "piece": "GlassBells_B",
+     "east": 0.8,
+     "south": 0.5,
+     "yaw": 70,
+     "scale": 1,
+     "sunk": 0
+    },
+    {
+     "piece": "GlassBells_C",
+     "east": -0.8,
+     "south": 0.35,
+     "yaw": 200,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "herb": "dew",
+   "herbs": 3,
+   "picture": "flowers"
+  },
+  {
+   "again": 260,
+   "id": "dawn",
+   "kind": "growth",
+   "ground": "any",
+   "title": "A bright stone",
+   "sees": "It’s warm, though the ground round it is cold. A splinter comes loose by itself.",
+   "take": "Take the splinter",
+   "taken": "Somebody will pay for this. It goes on shining in your pocket.",
+   "leave": "Leave it",
+   "after": "It’s darker now where the splinter was.",
+   "parts": [
+    {
+     "piece": "CrystalDawn_A",
+     "east": 0,
+     "south": 0,
+     "yaw": 0,
+     "scale": 0.6,
+     "sunk": 0
+    },
+    {
+     "piece": "CrystalDawn_B",
+     "east": 0.6,
+     "south": 0.35,
+     "yaw": 90,
+     "scale": 0.5,
+     "sunk": 0
+    }
+   ],
+   "gold": 22,
+   "picture": "candle"
+  },
+  {
+   "again": 260,
+   "id": "mint",
+   "kind": "growth",
+   "ground": "water",
+   "title": "River mint",
+   "sees": "It grows as high as your knee here. Something has slept in it.",
+   "take": "Cut some",
+   "taken": "The smell stays on your hands.",
+   "leave": "Leave it",
+   "after": "It’ll grow back.",
+   "parts": [
+    {
+     "piece": "Bellflowers_A",
+     "east": 0,
+     "south": 0,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    },
+    {
+     "piece": "Fern_C",
+     "east": 0.7,
+     "south": 0.3,
+     "yaw": 60,
+     "scale": 1,
+     "sunk": 0
+    },
+    {
+     "piece": "Bellflowers_B",
+     "east": -0.6,
+     "south": 0.4,
+     "yaw": 90,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "herb": "mint",
+   "herbs": 3,
+   "picture": "flowers"
+  },
+  {
+   "id": "goose",
+   "kind": "stranger",
+   "years": 47,
+   "ground": "water",
+   "title": "A man with a net",
+   "sees": "“You haven’t seen a goose?” he says. “Big. Angry. She answers to Margaret.”",
+   "take": "",
+   "taken": "",
+   "leave": "Shake your head",
+   "after": "“Margaret!” he shouts. Something in the reeds goes quiet.",
+   "parts": [
+    {
+     "piece": "Basket",
+     "east": 1,
+     "south": 0.2,
+     "yaw": 30,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "trade": "Pathfinder"
+  },
+  {
+   "id": "counting",
+   "kind": "stranger",
+   "years": 38,
+   "woman": true,
+   "ground": "wood",
+   "title": "Somebody counting",
+   "sees": "“Four hundred and twelve,” she says to a tree. “Don’t talk to me. Four hundred and thirteen.”",
+   "take": "",
+   "taken": "",
+   "leave": "Say nothing",
+   "after": "She has started again from one, and it’s your fault.",
+   "parts": []
+  },
+  {
+   "id": "fishing",
+   "kind": "stranger",
+   "years": 72,
+   "ground": "open",
+   "title": "An old man with a rod",
+   "sees": "There’s no water anywhere near. “There was,” he says. “I’m waiting for it to come back.”",
+   "take": "",
+   "taken": "",
+   "leave": "Wish him luck",
+   "after": "“Sssh,” he says.",
+   "parts": [
+    {
+     "piece": "Yoke_Buckets",
+     "east": 1.3,
+     "south": 0.2,
+     "yaw": 40,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "trade": "Steward"
+  },
+  {
+   "id": "window",
+   "kind": "stranger",
+   "years": 61,
+   "woman": true,
+   "ground": "high",
+   "title": "A woman on the hill",
+   "sees": "“You can see my kitchen from here,” she says. “Somebody’s cooking in it. I live alone.”",
+   "take": "",
+   "taken": "",
+   "leave": "Look with her",
+   "after": "“They’ve lit the lamp now,” she says.",
+   "parts": [
+    {
+     "piece": "Stool",
+     "east": -0.9,
+     "south": 0.1,
+     "yaw": 60,
+     "scale": 1,
+     "sunk": 0
+    }
+   ]
+  },
+  {
+   "id": "purse",
+   "kind": "trap",
+   "ground": "any",
+   "title": "A bag with a bow",
+   "sees": "A bag on a log, with a bow on it and a candle lit beside it.\nIt’s for whoever comes by.",
+   "take": "Open it",
+   "taken": "Coins, and a smell of dogs. Somebody whistles.",
+   "leave": "Leave the candle burning",
+   "after": "",
+   "parts": [
+    {
+     "piece": "Shut_Bag",
+     "east": 0,
+     "south": 0,
+     "yaw": 10,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "gold": 14,
+   "picture": "bag"
+  },
+  {
+   "id": "hams",
+   "kind": "trap",
+   "ground": "wood",
+   "title": "Three hams",
+   "sees": "Three hams hang here, and nobody lives here.",
+   "take": "Cut one down",
+   "taken": "You weren’t the only one who smelled them.",
+   "leave": "Leave them hanging",
+   "after": "The string is still swinging.",
+   "parts": [
+    {
+     "piece": "Three_Hams",
+     "east": 0,
+     "south": 0,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "food": 2,
+   "picture": "plate"
+  },
+  {
+   "id": "crying",
+   "kind": "trap",
+   "ground": "open",
+   "title": "A cradle",
+   "sees": "It’s rocking. There’s only a stone in it, in a blanket.",
+   "take": "Hold it still",
+   "taken": "It stops. So does everything else.",
+   "leave": "Step back",
+   "after": "A stone in a blanket.",
+   "parts": [
+    {
+     "piece": "Cradle",
+     "east": 0,
+     "south": 0,
+     "yaw": 20,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "picture": "candle"
+  },
+  {
+   "id": "letter",
+   "kind": "rare",
+   "ground": "any",
+   "title": "A torn page",
+   "sees": "Most of it is gone. What’s left has your name on it, and the ink is older than you are.",
+   "take": "Turn it over",
+   "taken": "Two words. Not yet.",
+   "leave": "Let it lie",
+   "after": "Not yet.",
+   "parts": [
+    {
+     "piece": "Stool",
+     "east": 0,
+     "south": 0,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    },
+    {
+     "piece": "Torn_Contract",
+     "east": 0,
+     "south": 0,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": -0.486
+    }
+   ],
+   "picture": "parchment"
+  },
+  {
+   "id": "sorry",
+   "kind": "rare",
+   "ground": "high",
+   "title": "A heavy sack",
+   "sees": "It’s full of silver. There’s a note on top with one word on it. Sorry.",
+   "take": "Take it",
+   "taken": "You count it twice. Nobody comes.",
+   "leave": "Leave it for whoever it’s for",
+   "after": "",
+   "parts": [
+    {
+     "piece": "Sacks",
+     "east": 0,
+     "south": 0,
+     "yaw": 45,
+     "scale": 0.55,
+     "sunk": 0
+    },
+    {
+     "piece": "Boulder_C",
+     "east": -0.9,
+     "south": -0.4,
+     "yaw": 0,
+     "scale": 0.4,
+     "sunk": 0
+    }
+   ],
+   "gold": 85,
+   "picture": "coins",
+   "tells": "watch",
+   "step": 2
+  },
+  {
+   "id": "dog",
+   "kind": "left",
+   "ground": "any",
+   "title": "A dog",
+   "sees": "It lies beside a pack that isn’t yours, and won’t let you near it.\nIt isn’t growling. It’s asking.",
+   "take": "",
+   "taken": "",
+   "leave": "Tell it to stay",
+   "after": "",
+   "parts": [
+    {
+     "piece": "Guild_Dog",
+     "east": 0,
+     "south": 0,
+     "yaw": 20,
+     "scale": 1,
+     "sunk": 0
+    },
+    {
+     "piece": "Guild_Packs",
+     "east": 1.0,
+     "south": -0.35,
+     "yaw": 200,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "picture": "bag",
+   "tells": "hunt",
+   "step": 0
+  },
+  {
+   "id": "boat",
+   "kind": "left",
+   "ground": "any",
+   "title": "A boat",
+   "sees": "A boat, in the middle of the trees. The water is a long way off.\nThe oars are wet.",
+   "take": "",
+   "taken": "",
+   "leave": "Walk round it",
+   "after": "",
+   "parts": [
+    {
+     "piece": "Boat",
+     "east": 0,
+     "south": 0,
+     "yaw": 24,
+     "scale": 1,
+     "sunk": 0
+    },
+    {
+     "piece": "Fern_A",
+     "east": 1.5,
+     "south": 0.6,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "picture": "map",
+   "wide": 1.0,
+   "tells": "ferry",
+   "step": 0
+  },
+  {
+   "id": "spears",
+   "kind": "left",
+   "ground": "any",
+   "title": "A rack of spears",
+   "sees": "They stand here facing the trees, and the leaves have grown over the feet of the rack.\nSomebody has polished the points today.",
+   "take": "",
+   "taken": "",
+   "leave": "Leave them standing",
+   "after": "",
+   "parts": [
+    {
+     "piece": "Weapon_Rack",
+     "east": 0,
+     "south": 0,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    },
+    {
+     "piece": "LeafLitter_A",
+     "east": 0.4,
+     "south": 0.9,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "picture": "tools",
+   "wide": 0.7,
+   "tells": "hunt",
+   "step": 1
+  },
+  {
+   "id": "stakes",
+   "kind": "left",
+   "ground": "any",
+   "title": "Sharp stakes",
+   "sees": "A row of them, and they don’t point at the road.\nWhoever set them wasn’t afraid of people.",
+   "take": "",
+   "taken": "",
+   "leave": "Step back",
+   "after": "",
+   "parts": [
+    {
+     "piece": "Camp_Stakes",
+     "east": 0,
+     "south": 0,
+     "yaw": 0,
+     "scale": 1.1,
+     "sunk": 0
+    }
+   ],
+   "picture": "tools",
+   "wide": 0.6,
+   "tells": "hunt",
+   "step": 1
+  },
+  {
+   "id": "washstand",
+   "kind": "left",
+   "ground": "high",
+   "title": "A washstand",
+   "sees": "Clean water, a clean towel, and the best view for miles.",
+   "take": "",
+   "taken": "",
+   "leave": "Wash your face",
+   "after": "The towel is dry again.",
+   "parts": [
+    {
+     "piece": "Guild_Washstand",
+     "east": 0,
+     "south": 0,
+     "yaw": 180,
+     "scale": 1,
+     "sunk": 0
+    },
+    {
+     "piece": "Daisies_A",
+     "east": 0.9,
+     "south": 0.4,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "picture": "bowl",
+   "wide": 0.45
+  },
+  {
+   "id": "swept",
+   "kind": "left",
+   "ground": "any",
+   "title": "A broom",
+   "sees": "The grass has been swept here. All of it, as far as the trees.",
+   "take": "",
+   "taken": "",
+   "leave": "Walk on tiptoe",
+   "after": "",
+   "parts": [
+    {
+     "piece": "Broom",
+     "east": 0,
+     "south": 0,
+     "yaw": 60,
+     "scale": 1,
+     "sunk": 0
+    },
+    {
+     "piece": "Basket",
+     "east": 0.7,
+     "south": 0.3,
+     "yaw": 10,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "picture": "basket",
+   "tells": "watch",
+   "step": 1
+  },
+  {
+   "id": "ladder",
+   "kind": "rare",
+   "ground": "high",
+   "title": "A ladder",
+   "sees": "It stands here and leans on nothing. It holds.",
+   "take": "Climb it",
+   "taken": "From the top you see smoke in a place where nobody lives. Then a rung gives.",
+   "leave": "Leave it leaning",
+   "after": "It’s one rung shorter.",
+   "parts": [
+    {
+     "piece": "Lean_Ladder",
+     "east": 0,
+     "south": 0,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "picture": "doorway",
+   "tells": "watch",
+   "step": 2
+  },
+  {
+   "id": "snare",
+   "kind": "left",
+   "ground": "any",
+   "title": "A snare",
+   "sees": "It was set for a hare. Whatever stepped in it took the post along.",
+   "take": "",
+   "taken": "",
+   "leave": "Leave it",
+   "after": "",
+   "parts": [
+    {
+     "piece": "Snare",
+     "east": 0,
+     "south": 0,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "tells": "hunt",
+   "step": 0,
+   "picture": "bag"
+  },
+  {
+   "id": "stew",
+   "kind": "left",
+   "ground": "any",
+   "title": "A cold pot",
+   "sees": "Four bowls, and nobody has eaten. One is still in the grass where it was dropped.",
+   "take": "Eat",
+   "taken": "It needs salt. It’s better than nothing.",
+   "leave": "Leave it",
+   "after": "Four bowls. One is clean now.",
+   "parts": [
+    {
+     "piece": "Trench_Pot",
+     "east": 0,
+     "south": 0,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    },
+    {
+     "piece": "Guild_Mugs",
+     "east": 1.1,
+     "south": 0.3,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "tells": "hunt",
+   "step": 0,
+   "food": 1,
+   "likes": {
+    "wild": 0.5
+   }
+  },
+  {
+   "id": "tree",
+   "kind": "left",
+   "ground": "any",
+   "title": "A tree trunk",
+   "sees": "The bark is off as high as you can reach. And then as high again.",
+   "take": "",
+   "taken": "",
+   "leave": "Look up",
+   "after": "Nobody up there. Not any more.",
+   "parts": [
+    {
+     "piece": "Snag_A",
+     "east": 0,
+     "south": 0,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "tells": "hunt",
+   "step": 1,
+   "wide": 0.4,
+   "likes": {
+    "cover": 1
+   }
+  },
+  {
+   "id": "oneShoe",
+   "kind": "stranger",
+   "ground": "any",
+   "title": "A woman with one shoe",
+   "sees": "“Is it gone?” she says. “Then I wasn’t scared, and you never saw me.”",
+   "take": "",
+   "taken": "",
+   "leave": "Look behind you",
+   "after": "“Did you hear that?” she says.",
+   "parts": [],
+   "tells": "hunt",
+   "step": 2,
+   "trade": "Pathfinder",
+   "years": 29,
+   "woman": true
+  },
+  {
+   "sign": "Wreck",
+   "id": "bones",
+   "kind": "trap",
+   "ground": "any",
+   "title": "Under the root",
+   "sees": "Bones, licked clean, and one good boot. The grass is still warm.",
+   "take": "Reach in",
+   "taken": "A purse with somebody’s name on it. Behind you a twig breaks.",
+   "leave": "Back away",
+   "after": "Only bones.",
+   "parts": [
+    {
+     "piece": "RootCoil_A",
+     "east": 0,
+     "south": 0,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    },
+    {
+     "piece": "LeafLitter_A",
+     "east": 0.9,
+     "south": 0.4,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "tells": "hunt",
+   "step": 2,
+   "gold": 35,
+   "likes": {
+    "den": 1.5,
+    "cover": 0.5
+   }
+  },
+  {
+   "sign": "Lair",
+   "id": "limps",
+   "kind": "left",
+   "ground": "any",
+   "title": "A heap of stones",
+   "sees": "They’re fresh, with a skull on top. Somebody has scratched into the bone: It limps now.",
+   "take": "",
+   "taken": "",
+   "leave": "Put a stone on it",
+   "after": "You add a stone. It seems right.",
+   "parts": [
+    {
+     "piece": "Grave_Cairn",
+     "east": 0,
+     "south": 0,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    },
+    {
+     "piece": "Dropped_Flowers",
+     "east": 0.9,
+     "south": 0.7,
+     "yaw": 20,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "tells": "hunt",
+   "step": 2,
+   "wide": 0.6
+  },
+  {
+   "id": "apples",
+   "kind": "left",
+   "ground": "any",
+   "title": "A wet basket",
+   "sees": "Apples, dripping wet. It hasn’t rained.",
+   "take": "Take two",
+   "taken": "They taste of river.",
+   "leave": "Leave it",
+   "after": "They’re still dripping.",
+   "parts": [
+    {
+     "piece": "Basket",
+     "east": 0,
+     "south": 0,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "tells": "ferry",
+   "step": 0,
+   "food": 2,
+   "likes": {
+    "wet": 1
+   }
+  },
+  {
+   "id": "poles",
+   "kind": "left",
+   "ground": "any",
+   "title": "Poles with rags",
+   "sees": "They mark how high the water came. The last mark is over your head, and it’s new.",
+   "take": "",
+   "taken": "",
+   "leave": "Step back",
+   "after": "The rag on the last pole is still dripping.",
+   "parts": [
+    {
+     "piece": "Marsh_Poles",
+     "east": 0,
+     "south": 0,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "tells": "ferry",
+   "step": 1,
+   "wide": 0.5,
+   "likes": {
+    "wet": 1.5
+   }
+  },
+  {
+   "id": "bed",
+   "kind": "left",
+   "ground": "any",
+   "title": "A bed",
+   "sees": "It’s made, and it’s wet through. The nearest house is a long way off.",
+   "take": "",
+   "taken": "",
+   "leave": "Leave it made",
+   "after": "Somebody has slept in it since.",
+   "parts": [
+    {
+     "piece": "Guild_Cot",
+     "east": 0,
+     "south": 0,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "tells": "ferry",
+   "step": 1,
+   "wide": 0.6,
+   "likes": {
+    "wild": 0.5
+   }
+  },
+  {
+   "id": "coats",
+   "kind": "left",
+   "ground": "water",
+   "title": "Three coats",
+   "sees": "Somebody hung them up before going in. The moss has got to them since.",
+   "take": "Go through the pockets",
+   "taken": "Some coins, and a ring with a name scratched out.",
+   "leave": "Leave them",
+   "after": "The moss has got to the pockets, too.",
+   "parts": [
+    {
+     "piece": "Army_Coats",
+     "east": 0,
+     "south": 0,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "tells": "ferry",
+   "step": 2,
+   "gold": 28,
+   "wide": 0.9
+  },
+  {
+   "id": "brother",
+   "kind": "stranger",
+   "ground": "water",
+   "title": "A man in wet clothes",
+   "sees": "“It asked me my name,” he says. “I gave it my brother’s.”",
+   "take": "",
+   "taken": "",
+   "leave": "Give him your blanket",
+   "after": "“He’ll understand,” he says. He looks at the water.",
+   "parts": [],
+   "tells": "ferry",
+   "step": 2,
+   "trade": "Visitor",
+   "years": 41
+  },
+  {
+   "id": "shrine",
+   "kind": "rare",
+   "ground": "water",
+   "title": "A stone in the reeds",
+   "sees": "There’s a bowl in front of it, full of coins. All of them lie face down.",
+   "take": "Turn one over",
+   "taken": "It has your face on it. Then it’s a coin like any other.",
+   "leave": "Leave them face down",
+   "after": "One of them lies the other way.",
+   "parts": [
+    {
+     "piece": "Moss_Altar",
+     "east": 0,
+     "south": 0,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "tells": "ferry",
+   "step": 2,
+   "gold": 1,
+   "wide": 0.8
+  },
+  {
+   "id": "strokes",
+   "kind": "left",
+   "ground": "any",
+   "title": "A school slate",
+   "sees": "One stroke for each day. Next to today’s it says: left the road.",
+   "take": "Wipe it off",
+   "taken": "The chalk is still damp. It’s blank now.",
+   "leave": "Leave it",
+   "after": "Somebody has written: rude.",
+   "parts": [
+    {
+     "piece": "School_Slate",
+     "east": 0,
+     "south": 0,
+     "yaw": 15,
+     "scale": 0.8,
+     "sunk": 0
+    }
+   ],
+   "tells": "watch",
+   "step": 0,
+   "picture": "parchment"
+  },
+  {
+   "id": "peephole",
+   "kind": "left",
+   "ground": "any",
+   "title": "A hollow stone",
+   "sees": "Somebody has cleaned out the hole. Look through it and you see the town gate, and nothing else.",
+   "take": "",
+   "taken": "",
+   "leave": "Look through",
+   "after": "The gate. Somebody waves.",
+   "parts": [
+    {
+     "piece": "HollowStone_A",
+     "east": 0,
+     "south": 0,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "tells": "watch",
+   "step": 0,
+   "wide": 1.0,
+   "likes": {
+    "high": 0.5
+   }
+  },
+  {
+   "id": "bench",
+   "kind": "left",
+   "ground": "any",
+   "title": "A lookout",
+   "sees": "The bench is worn smooth. From here you can see every step you took.",
+   "take": "",
+   "taken": "",
+   "leave": "Get up",
+   "after": "The bench is warm.",
+   "parts": [
+    {
+     "piece": "Camp_Lookout",
+     "east": 0,
+     "south": 0,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "tells": "watch",
+   "step": 1,
+   "wide": 0.7,
+   "likes": {
+    "high": 1
+   }
+  },
+  {
+   "id": "kite",
+   "kind": "left",
+   "ground": "high",
+   "title": "A kite",
+   "sees": "It’s tied down. The tail is made of letters, all to the same address, all unopened.",
+   "take": "Cut the string",
+   "taken": "It goes up as if it had been waiting. You watch until you can’t see it.",
+   "leave": "Leave it tied",
+   "after": "The string is still humming.",
+   "parts": [
+    {
+     "piece": "Letter_Kite",
+     "east": 0,
+     "south": 0,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "tells": "watch",
+   "step": 2,
+   "wide": 0.4
+  },
+  {
+   "id": "oldWatch",
+   "kind": "stranger",
+   "ground": "high",
+   "title": "An old woman with a telescope",
+   "sees": "“There you are,” she says. “You’re late. I had you coming up the other side.”",
+   "take": "",
+   "taken": "",
+   "leave": "Say sorry",
+   "after": "“Go on, then,” she says. “I’ve got others to watch.”",
+   "parts": [
+    {
+     "piece": "Stool",
+     "east": -0.9,
+     "south": 0.1,
+     "yaw": 60,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "tells": "watch",
+   "step": 2,
+   "trade": "Steward",
+   "years": 74,
+   "woman": true
+  },
+  {
+   "id": "mine",
+   "kind": "left",
+   "ground": "any",
+   "title": "A low signpost",
+   "sees": "Somebody sawed it off and put it up again lower down. Every arm says: Mine.",
+   "take": "",
+   "taken": "",
+   "leave": "Leave it be",
+   "after": "Somebody has added: still mine.",
+   "parts": [
+    {
+     "piece": "Signpost_Old",
+     "east": 0,
+     "south": 0,
+     "yaw": 0,
+     "scale": 0.6,
+     "sunk": 0
+    }
+   ],
+   "tells": "small",
+   "step": 0,
+   "picture": "parchment"
+  },
+  {
+   "id": "ribbon",
+   "kind": "left",
+   "ground": "any",
+   "title": "A ribbon",
+   "sees": "It’s tied across a gap between two bushes. There’s a bell on it, and a sock to ring it with.",
+   "take": "Ring it",
+   "taken": "Somewhere close, somebody small runs away.",
+   "leave": "Step over it",
+   "after": "The sock is on the other side now.",
+   "parts": [
+    {
+     "piece": "Ribbon_Toll",
+     "east": 0,
+     "south": 0,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "tells": "small",
+   "step": 1,
+   "wide": 0.5,
+   "likes": {
+    "cover": 0.5
+   }
+  },
+  {
+   "id": "army",
+   "kind": "scene",
+   "ground": "any",
+   "title": "",
+   "sees": "",
+   "take": "",
+   "taken": "",
+   "leave": "",
+   "after": "",
+   "parts": [
+    {
+     "piece": "Toys",
+     "east": 0,
+     "south": 0,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    },
+    {
+     "piece": "Guild_Stool",
+     "east": 1.2,
+     "south": 0.2,
+     "yaw": 40,
+     "scale": 1,
+     "sunk": 0
+    },
+    {
+     "piece": "Broom",
+     "east": -1,
+     "south": 0.3,
+     "yaw": 90,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "tells": "small",
+   "step": 1
+  },
+  {
+   "id": "throne",
+   "kind": "left",
+   "ground": "wood",
+   "title": "A throne",
+   "sees": "It’s a stump, with a note on it: Back after supper.",
+   "take": "Sit down",
+   "taken": "It’s comfortable. That’s a worry.",
+   "leave": "Leave it for the king",
+   "after": "The note says: I know it was you.",
+   "parts": [
+    {
+     "piece": "Stump_B",
+     "east": 0,
+     "south": 0,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    },
+    {
+     "piece": "Toys",
+     "east": 1.3,
+     "south": 0.5,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "tells": "small",
+   "step": 2
+  },
+  {
+   "id": "king",
+   "kind": "stranger",
+   "ground": "any",
+   "title": "A king",
+   "sees": "“Kneel,” he says. He has a wooden spoon. “Or give me a turnip. It’s one or the other.”",
+   "take": "",
+   "taken": "",
+   "leave": "Kneel",
+   "after": "“Get up, Sir Turnip,” he says. “You may go.”",
+   "parts": [
+    {
+     "piece": "Stump_C",
+     "east": 0.9,
+     "south": 0.3,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "tells": "small",
+   "step": 2,
+   "trade": "Visitor",
+   "years": 8
+  },
+  {
+   "id": "hurt",
+   "kind": "beast",
+   "ground": "any",
+   "title": "It",
+   "sees": "The point of a spear is still in its side. It has licked all round it. It looks at you and doesn’t get up.",
+   "take": "Pull the point out",
+   "taken": "It screams. Then it lays its whole head on your arm, and it’s heavy.",
+   "leave": "Leave it be",
+   "after": "It’s asleep. It twitches when you move.",
+   "parts": [],
+   "tells": "hunt",
+   "step": 2,
+   "niche": "hunter",
+   "beasts": [
+    {
+     "east": 0,
+     "south": 0,
+     "turn": 1,
+     "lies": "rest",
+     "size": 1.25
+    }
+   ],
+   "wide": 0.8,
+   "later": "hare",
+   "likes": {
+    "den": 1,
+    "cover": 0.5
+   }
+  },
+  {
+   "id": "hare",
+   "kind": "left",
+   "ground": "any",
+   "title": "A hare",
+   "sees": "Laid down where it lay, with great care. It’s still warm.",
+   "take": "Take it",
+   "taken": "You look round. Nobody.",
+   "leave": "Leave it",
+   "after": "",
+   "parts": [],
+   "tells": "later",
+   "step": 0,
+   "food": 2
+  },
+  {
+   "again": 500,
+   "id": "ring",
+   "kind": "left",
+   "ground": "any",
+   "title": "A ring in the grass",
+   "sees": "Pressed flat, and still warm. You could lie down in it twice.",
+   "take": "",
+   "taken": "",
+   "leave": "Step out of it",
+   "after": "",
+   "parts": [
+    {
+     "piece": "LeafLitter_B",
+     "east": 0,
+     "south": 0,
+     "yaw": 20,
+     "scale": 1.2,
+     "sunk": 0
+    },
+    {
+     "piece": "GrassTall_A",
+     "east": -1.2,
+     "south": -0.5,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    },
+    {
+     "piece": "GrassTall_C",
+     "east": 1.1,
+     "south": -0.7,
+     "yaw": 60,
+     "scale": 1,
+     "sunk": 0
+    },
+    {
+     "piece": "GrassTall_B",
+     "east": 0.2,
+     "south": -1.3,
+     "yaw": 130,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "tells": "beast",
+   "step": 0
+  },
+  {
+   "again": 500,
+   "id": "nuts",
+   "kind": "left",
+   "ground": "any",
+   "title": "Nuts",
+   "sees": "Cracked open on a stone, one by one. The good halves are set aside.",
+   "take": "Eat them",
+   "taken": "A long way off, something grunts. It sounds hurt.",
+   "leave": "Leave them",
+   "after": "Only shells.",
+   "parts": [
+    {
+     "piece": "HollowStone_B",
+     "east": 0,
+     "south": 0,
+     "yaw": 0,
+     "scale": 0.6,
+     "sunk": 0
+    },
+    {
+     "piece": "LeafLitter_C",
+     "east": 0.7,
+     "south": 0.5,
+     "yaw": 40,
+     "scale": 0.8,
+     "sunk": 0
+    }
+   ],
+   "tells": "beast",
+   "step": 0,
+   "food": 1
+  },
+  {
+   "again": 500,
+   "id": "dugUp",
+   "kind": "left",
+   "ground": "any",
+   "title": "A hole",
+   "sees": "Dug with claws, down to a spring. It didn’t drink here. It let the water run out for somebody.",
+   "take": "",
+   "taken": "",
+   "leave": "Drink",
+   "after": "It’s cold, and tastes of stone.",
+   "parts": [
+    {
+     "piece": "MossPatch_A",
+     "east": 0,
+     "south": 0,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    },
+    {
+     "piece": "Scree_A",
+     "east": 0.9,
+     "south": -0.4,
+     "yaw": 30,
+     "scale": 0.7,
+     "sunk": 0
+    },
+    {
+     "piece": "Fern_B",
+     "east": -0.9,
+     "south": -0.5,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "tells": "beast",
+   "step": 0,
+   "likes": {
+    "high": 0.8
+   }
+  },
+  {
+   "again": 500,
+   "id": "polished",
+   "kind": "left",
+   "ground": "any",
+   "title": "A smooth stone",
+   "sees": "Something has scratched its back here since before you were born. The hair in the cracks is fresh.",
+   "take": "",
+   "taken": "",
+   "leave": "Scratch your own",
+   "after": "That was good.",
+   "parts": [
+    {
+     "piece": "StandingStone_B",
+     "east": 0,
+     "south": 0,
+     "yaw": 10,
+     "scale": 0.8,
+     "sunk": 0
+    },
+    {
+     "piece": "LeafLitter_A",
+     "east": 0.8,
+     "south": 0.7,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "tells": "beast",
+   "step": 1,
+   "wide": 0.5
+  },
+  {
+   "again": 500,
+   "id": "oneSide",
+   "kind": "left",
+   "ground": "any",
+   "title": "A bare root",
+   "sees": "The bark is gone up to your hip. Lower down it’s been left alone, all the way round, for somebody smaller.",
+   "take": "",
+   "taken": "",
+   "leave": "Leave it",
+   "after": "",
+   "parts": [
+    {
+     "piece": "RootCoil_B",
+     "east": 0,
+     "south": 0,
+     "yaw": 0,
+     "scale": 1,
+     "sunk": 0
+    }
+   ],
+   "tells": "beast",
+   "step": 1,
+   "wide": 0.5,
+   "likes": {
+    "cover": 0.8
+   }
+  },
+  {
+   "again": 500,
+   "id": "drinking",
+   "kind": "beast",
+   "ground": "water",
+   "title": "Drinking",
+   "sees": "One drinks and the others keep watch. Then they change over. You they have counted already.",
+   "take": "",
+   "taken": "",
+   "leave": "Stand still",
+   "after": "They’ve decided you’re a tree.",
+   "parts": [],
+   "tells": "beast",
+   "step": 2,
+   "niche": "prey",
+   "shy": 5,
+   "beasts": [
+    {
+     "east": 0,
+     "south": 0,
+     "turn": 2,
+     "lies": "feed",
+     "size": 1
+    },
+    {
+     "east": -1.9,
+     "south": 0.9,
+     "turn": 7,
+     "lies": "",
+     "size": 1
+    },
+    {
+     "east": 1.7,
+     "south": 1.3,
+     "turn": 1,
+     "lies": "",
+     "size": 0.9
+    }
+   ],
+   "likes": {
+    "wet": 0.8
+   }
+  },
+  {
+   "again": 500,
+   "sign": "Lair",
+   "id": "mother",
+   "kind": "beast",
+   "ground": "any",
+   "title": "Somebody asleep",
+   "sees": "Two small ones sleep against its belly. One eye is open. It was open before you came.",
+   "take": "Go closer",
+   "taken": "It gets up. It has been very patient with you.",
+   "leave": "Walk back slowly",
+   "after": "The eye shuts.",
+   "parts": [],
+   "tells": "beast",
+   "step": 2,
+   "niche": "hunter",
+   "bites": true,
+   "wide": 0.8,
+   "beasts": [
+    {
+     "east": 0,
+     "south": 0,
+     "turn": 2,
+     "lies": "rest",
+     "size": 1.15
+    },
+    {
+     "east": 0.2,
+     "south": 0.95,
+     "turn": 3,
+     "lies": "sleep",
+     "size": 0.45
+    },
+    {
+     "east": -0.75,
+     "south": 0.85,
+     "turn": 1,
+     "lies": "sleep",
+     "size": 0.4
+    }
+   ],
+   "likes": {
+    "cover": 0.8,
+    "den": 1
+   }
+  },
+  {
+   "again": 500,
+   "id": "oldOne",
+   "kind": "beast",
+   "ground": "high",
+   "title": "Somebody old",
+   "sees": "A bird has nested on its back once. It’s looking at the view. It moves over a little.",
+   "take": "",
+   "taken": "",
+   "leave": "Sit down beside it",
+   "after": "You both look for a while.",
+   "parts": [],
+   "tells": "beast",
+   "step": 2,
+   "niche": "apex",
+   "beasts": [
+    {
+     "east": 0,
+     "south": 0,
+     "turn": 2,
+     "lies": "rest",
+     "size": 1.1
+    }
+   ],
+   "wide": 1,
+   "likes": {
+    "high": 1
+   }
+  },
+  {
+   "again": 500,
+   "id": "grazing",
+   "kind": "beast",
+   "ground": "any",
+   "title": "Somebody eating",
+   "sees": "It chews, looks at you, and goes on chewing. You’re not that interesting.",
+   "take": "",
+   "taken": "",
+   "leave": "Wish it a good meal",
+   "after": "Still chewing.",
+   "parts": [],
+   "tells": "beast",
+   "step": 2,
+   "niche": "prey",
+   "shy": 3.5,
+   "beasts": [
+    {
+     "east": 0,
+     "south": 0,
+     "turn": 1,
+     "lies": "feed",
+     "size": 1
+    },
+    {
+     "east": 1.8,
+     "south": 0.6,
+     "turn": 5,
+     "lies": "feed",
+     "size": 0.85
+    }
+   ]
+  },
+  {"id": "flagMap", "kind": "left", "ground": "any", "title": "A drawn map", "sees": "Somebody has drawn the mountain, with a little flag on top. Under it: Father said it can’t be done.", "take": "", "taken": "", "leave": "Leave it", "after": "The flag looks very small.", "parts": [{"piece": "Find_Field_Map", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}], "picture": "map", "tells": "summit", "step": 0},
+  {"id": "fourNames", "kind": "left", "ground": "any", "title": "A tent", "sees": "Four names are sewn into the flap. Two have been unpicked, carefully, by somebody who had the time.", "take": "", "taken": "", "leave": "Close the flap", "after": "Two names.", "parts": [{"piece": "Camp_Tent", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}], "picture": "tools", "wide": 1.1, "tells": "summit", "step": 0},
+  {"id": "goodBoots", "kind": "left", "ground": "any", "title": "Good boots", "sees": "They stand side by side with the laces tucked in. Whoever took them off went on without them.", "take": "", "taken": "", "leave": "Leave them", "after": "They’ve begun to fill with rain.", "parts": [{"piece": "Find_Boots", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}], "picture": "bag", "tells": "summit", "step": 1},
+  {"id": "burntChair", "kind": "left", "ground": "any", "title": "A cold fire", "sees": "They burnt the tent poles here, and then the map case. Then a chair. Who carries a chair up here?", "take": "", "taken": "", "leave": "Warm your hands anyway", "after": "Cold ash.", "parts": [{"piece": "Trench_Fire", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Loose_Timber", "east": 1.2, "south": 0.2, "yaw": 40, "scale": 0.7, "sunk": 0}], "picture": "candle", "tells": "summit", "step": 1},
+  {"id": "pillowcase", "kind": "left", "ground": "any", "title": "A flag", "sees": "It’s a pillowcase on a pole. You can see so far from here that it takes a while to notice the other flag, a little higher up.", "take": "", "taken": "", "leave": "Salute", "after": "The other flag is still higher.", "parts": [{"piece": "Banner_Standing", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}], "picture": "map", "wide": 0.4, "likes": {"high": 1}, "tells": "summit", "step": 2},
+  {"id": "wasFirst", "kind": "stranger", "ground": "any", "title": "A man on a chair", "sees": "“I was first,” he says. “I want that written down. My brother’s over there, and he was first too.”", "take": "", "taken": "", "leave": "Promise to write it down", "after": "“First,” he says. “Two of us.”", "parts": [{"piece": "Chair_High", "east": 1, "south": -0.3, "yaw": 20, "scale": 1, "sunk": 0}], "years": 52, "trade": "Pathfinder", "tells": "summit", "step": 2},
+  {"id": "oilcloth", "kind": "rare", "ground": "any", "title": "A heap of stones", "sees": "A bundle in oilcloth is pushed in where the wind can’t get at it. For whoever makes it up here, it says.", "take": "Take the bundle", "taken": "It was heavy to carry up. Somebody wanted you to have it.", "leave": "Leave it for the next one", "after": "There’s a hollow where the bundle was.", "parts": [{"piece": "Grave_Cairn", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}], "gear": true, "picture": "bag", "wide": 0.6, "likes": {"high": 0.8}, "tells": "summit", "step": 2},
+  {"id": "plates", "kind": "left", "ground": "any", "title": "An open chest", "sees": "Good plates, packed in straw. Whoever left them had stopped caring about plates.", "take": "Take the silver spoon", "taken": "It has a name on it. You don’t know anybody called that.", "leave": "Leave it", "after": "Good plates, and no spoon.", "parts": [{"piece": "Chest_Open", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}], "gold": 8, "picture": "plate", "wide": 0.5, "tells": "dry", "step": 0},
+  {"id": "dayMarks", "kind": "left", "ground": "any", "title": "An empty barrel", "sees": "Somebody has scratched a line down the inside for each day. The lines get closer and closer together.", "take": "", "taken": "", "leave": "Leave it", "after": "It’s still empty.", "parts": [{"piece": "Barrel", "east": 0, "south": 0, "yaw": 30, "scale": 1, "sunk": 0}], "picture": "barrel", "wide": 0.4, "tells": "dry", "step": 0},
+  {"id": "shade", "kind": "left", "ground": "any", "title": "A wagon on its side", "sees": "They turned it over for the shade. In the dust under it, a child has drawn a river with fish in it.", "take": "", "taken": "", "leave": "Step round the river", "after": "The wind has taken two of the fish.", "parts": [{"piece": "Cart_Overturned", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}], "picture": "packingCase", "wide": 1.2, "tells": "dry", "step": 1},
+  {"id": "duchess", "kind": "left", "ground": "any", "title": "A grave", "sees": "The board says Duchess. Somebody has hung a very large collar on it, with a bell.", "take": "", "taken": "", "leave": "Ring it once", "after": "The bell is still moving.", "parts": [{"piece": "Grave_Wood", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Dropped_Flowers", "east": 0.6, "south": 0.6, "yaw": 0, "scale": 1, "sunk": 0}], "picture": "flowers", "wide": 0.4, "tells": "dry", "step": 1},
+  {"id": "nextOnes", "kind": "left", "ground": "any", "title": "A well with a lid", "sees": "A saddle holds the lid down, to keep the sand out. They found water. They even thought of the next ones.", "take": "Look under the saddle", "taken": "A purse, and a scrap of paper. For a new rope, it says.", "leave": "Leave the saddle on", "after": "The water is cold and a long way down.", "parts": [{"piece": "Capped_Well", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}], "gold": 30, "picture": "jug", "wide": 1, "likes": {"wet": 0.5}, "tells": "dry", "step": 2},
+  {"id": "soldWagon", "kind": "stranger", "ground": "any", "title": "A woman by a wheel", "sees": "“We sold the wagon for water,” she says. “Then it rained. I’ve been laughing ever since.”", "take": "", "taken": "", "leave": "Laugh with her", "after": "“It rained,” she says, and off she goes again.", "parts": [{"piece": "Wagon_Wheel", "east": 1, "south": 0.1, "yaw": 20, "scale": 1, "sunk": 0}], "years": 44, "woman": true, "trade": "Visitor", "tells": "dry", "step": 2},
+  {"id": "oxAndBoy", "kind": "trap", "ground": "any", "title": "Bones", "sees": "An ox lay down here, and somebody wouldn’t leave it. There’s something wrapped in the blanket between them.", "take": "Unwrap it", "taken": "The crows go up all at once. They weren’t looking at you.", "leave": "Cover them again", "after": "You put the blanket back.", "parts": [{"piece": "Loose_Bones", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Find_Blanket_1", "east": 0.5, "south": 0.3, "yaw": 0, "scale": 1, "sunk": 0}], "gear": true, "sign": "Wreck", "picture": "bag", "tells": "dry", "step": 2},
+  {"id": "twoHelpings", "kind": "left", "ground": "any", "title": "A supper basket", "sees": "Two helpings, and only one of them eaten. There’s candle wax on the cloth.", "take": "Eat the other one", "taken": "It’s still a little warm. You look round.", "leave": "Leave it", "after": "The spoon is clean.", "parts": [{"piece": "Basket", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Candle_Stick", "east": 0.6, "south": 0.2, "yaw": 0, "scale": 0.9, "sunk": 0}], "food": 1, "picture": "basket", "tells": "wisp", "step": 0},
+  {"id": "deepStep", "kind": "left", "ground": "any", "title": "A deep hole", "sees": "Somebody went in up to the hip here, and got out again. The boot didn’t.", "take": "", "taken": "", "leave": "Test the ground first", "after": "It has filled with water.", "parts": [{"piece": "Loose_Earth", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Reeds_A", "east": 0.9, "south": -0.4, "yaw": 0, "scale": 0.8, "sunk": 0}], "picture": "bag", "tells": "wisp", "step": 0},
+  {"id": "litAlone", "kind": "left", "ground": "any", "title": "A lantern", "sees": "It’s lit. By the moss on it, nobody has filled it for years. The flies keep well away.", "take": "", "taken": "", "leave": "Keep away as well", "after": "It’s a little brighter than before.", "parts": [{"piece": "Lantern_Shrine", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}], "picture": "lantern", "wide": 0.5, "tells": "wisp", "step": 1},
+  {"id": "twoArrows", "kind": "left", "ground": "any", "title": "A dead tree", "sees": "Somebody cut an arrow into the bark. Somebody else cut a better one under it, pointing the other way.", "take": "", "taken": "", "leave": "Choose neither", "after": "There’s a third one now.", "parts": [{"piece": "FenSnag_A", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}], "picture": "tools", "wide": 0.4, "tells": "wisp", "step": 1},
+  {"id": "sunkTable", "kind": "left", "ground": "any", "title": "A table for two", "sees": "The candle has burnt down to a thumb. One chair has sunk a good deal further than the other.", "take": "", "taken": "", "leave": "Leave it", "after": "The candle is out.", "parts": [{"piece": "Table_Two", "east": 0, "south": 0, "yaw": 8, "scale": 1, "sunk": 0.15}], "picture": "candle", "wide": 1, "sign": "Ruin", "tells": "wisp", "step": 2},
+  {"id": "jarMan", "kind": "stranger", "ground": "any", "title": "A man with a jar", "sees": "“Shut the lid when I say,” he says. The jar is empty. His arm is shaking, he’s held it out so long.", "take": "", "taken": "", "leave": "Wait with him", "after": "“Not yet,” he says.", "parts": [], "years": 33, "trade": "Visitor", "tells": "wisp", "step": 2},
+  {"id": "brightRing", "kind": "rare", "ground": "any", "title": "Bright things", "sees": "Something has carried them here and laid them in a ring. Snail shells, most of them. One isn’t.", "take": "Take that one", "taken": "You put a button in the gap. It seems only fair.", "leave": "Leave the ring whole", "after": "There’s a gap in the ring, and wet prints round it.", "parts": [{"piece": "ShellStone_A", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "ShellStone_B", "east": 1.1, "south": 0.3, "yaw": 60, "scale": 0.7, "sunk": 0}, {"piece": "ShellStone_C", "east": -1, "south": 0.4, "yaw": 140, "scale": 0.7, "sunk": 0}], "gear": true, "picture": "fallenStar", "wide": 0.5, "tells": "wisp", "step": 2},
+  {"id": "oranges", "kind": "left", "ground": "any", "title": "Crates", "sees": "Oranges, every one of them wrapped in paper. The sea has peeled the top row.", "take": "Take some", "taken": "They’re salty outside and sweet inside.", "leave": "Leave them", "after": "They smell of somewhere warm.", "parts": [{"piece": "Crate_Stack", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}], "food": 2, "picture": "packingCase", "wide": 0.7, "tells": "wreck", "step": 0},
+  {"id": "sixHats", "kind": "left", "ground": "any", "title": "A small trunk", "sees": "A child packed it. Six hats, and no shoes.", "take": "", "taken": "", "leave": "Close it", "after": "Six hats.", "parts": [{"piece": "Camp_Trunk", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Toys", "east": 0.9, "south": 0.3, "yaw": 0, "scale": 1, "sunk": 0}], "picture": "bag", "wide": 0.4, "tells": "wreck", "step": 0},
+  {"id": "fromInside", "kind": "left", "ground": "any", "title": "A boat", "sees": "There’s a hole in it you could put your head through. It was cut from the inside.", "take": "", "taken": "", "leave": "Leave it", "after": "The edges of the hole are very neat.", "parts": [{"piece": "Boat", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Loose_Timber", "east": 1.3, "south": 0.6, "yaw": 60, "scale": 0.7, "sunk": 0}], "picture": "map", "wide": 1, "tells": "wreck", "step": 1},
+  {"id": "dryingDress", "kind": "left", "ground": "any", "title": "A line of washing", "sees": "Sailors’ shirts on an anchor rope, hung out to dry. The last one is a wedding dress.", "take": "", "taken": "", "leave": "Leave it", "after": "It’s nearly dry.", "parts": [{"piece": "Washing", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}], "picture": "basket", "wide": 0.8, "tells": "wreck", "step": 1},
+  {"id": "notLost", "kind": "stranger", "ground": "any", "title": "A woman in a captain’s coat", "sees": "“I’m not lost,” she says. “The ship is lost. I know exactly where I am.”", "take": "", "taken": "", "leave": "Ask nothing", "after": "“Exactly where I am,” she says.", "parts": [{"piece": "Barrel", "east": 1, "south": 0, "yaw": 10, "scale": 0.9, "sunk": 0}], "years": 57, "woman": true, "trade": "Pathfinder", "sign": "People", "tells": "wreck", "step": 2},
+  {"id": "sixthGrave", "kind": "left", "ground": "any", "title": "Six graves", "sees": "Five are filled in. The sixth has a note on a stick: Back soon.", "take": "", "taken": "", "leave": "Leave it open", "after": "Nobody yet.", "parts": [{"piece": "Find_Grave_Open", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Grave_Wood", "east": -1.8, "south": -0.2, "yaw": 8, "scale": 1, "sunk": 0}, {"piece": "Grave_Wood", "east": 1.8, "south": -0.3, "yaw": -6, "scale": 1, "sunk": 0}], "picture": "parchment", "wide": 1, "tells": "wreck", "step": 2},
+  {"id": "keyInIt", "kind": "rare", "ground": "any", "title": "A sea chest", "sees": "It’s chained to a rock above the tide, and the key is in it. Somebody hoped the right people would come.", "take": "Open it", "taken": "You’ll have to be the right people now.", "leave": "Turn the key back", "after": "Empty, but dry.", "parts": [{"piece": "Chest", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Boulder_B", "east": -1.1, "south": -0.4, "yaw": 30, "scale": 0.6, "sunk": 0}], "gear": true, "sign": "Wreck", "picture": "crate", "wide": 0.6, "tells": "wreck", "step": 2},
+  {"id": "fiveHands", "kind": "left", "ground": "any", "title": "Stacked logs", "sees": "Cut, stacked and counted, and nobody ever came with the cart. The count on the end is in five different hands.", "take": "", "taken": "", "leave": "Leave them", "after": "You count them again. One short.", "parts": [{"piece": "Way_Logs_A", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}], "picture": "tools", "wide": 0.9, "tells": "cutters", "step": 0},
+  {"id": "ringsCounted", "kind": "left", "ground": "any", "title": "A wide stump", "sees": "Somebody has counted the rings in pencil, and stopped at one of them. Grandmother, it says.", "take": "", "taken": "", "leave": "Leave it", "after": "Grandmother was here a long time ago.", "parts": [{"piece": "Stump_D", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}], "picture": "books", "wide": 0.6, "tells": "cutters", "step": 0},
+  {"id": "notTheBig", "kind": "left", "ground": "any", "title": "A hut of branches", "sees": "Beds of moss inside, neatly made. Over the door they’ve carved: Not the big one.", "take": "", "taken": "", "leave": "Leave it", "after": "The beds have been slept in.", "parts": [{"piece": "Camp_Lean", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Firewood", "east": 1.6, "south": 0.2, "yaw": 12, "scale": 0.8, "sunk": 0}], "picture": "doorway", "wide": 1.1, "tells": "cutters", "step": 1},
+  {"id": "mindsChanged", "kind": "left", "ground": "any", "title": "A charcoal heap", "sees": "It was lit and put out again, many times over. They kept changing their minds.", "take": "", "taken": "", "leave": "Leave it", "after": "It’s warm on one side.", "parts": [{"piece": "Charcoal_Mound", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}], "picture": "candle", "wide": 1.1, "tells": "cutters", "step": 1},
+  {"id": "bigOne", "kind": "left", "ground": "any", "title": "The big one", "sees": "Their axes lean against it with the blades wrapped in rags. There are flowers in one of the rags.", "take": "", "taken": "", "leave": "Take your hat off", "after": "Somebody has changed the flowers.", "parts": [{"piece": "OldOak_B", "east": 0, "south": 0, "yaw": 70, "scale": 0.95, "sunk": 0.06}, {"piece": "Dropped_Flowers", "east": 0.9, "south": 0.9, "yaw": 0, "scale": 1, "sunk": 0}], "picture": "flowers", "wide": 0.9, "likes": {"cover": 0.8}, "tells": "cutters", "step": 2},
+  {"id": "measuring", "kind": "stranger", "ground": "any", "title": "A man hugging a tree", "sees": "“Don’t tell the others,” he says. “I’m only measuring it.”", "take": "", "taken": "", "leave": "Say nothing", "after": "“Nearly done,” he says. He hasn’t moved.", "parts": [{"piece": "Snag_B", "east": 0, "south": -0.8, "yaw": 0, "scale": 1, "sunk": 0}], "years": 49, "trade": "Visitor", "tells": "cutters", "step": 2},
+  {"id": "rootBox", "kind": "rare", "ground": "any", "title": "A box in the roots", "sees": "The tree grew round it for years, and then thought better of it. The lid stands open a hand’s width.", "take": "Reach in", "taken": "The roots let go of it. You say thank you, to be safe.", "leave": "Leave it to the tree", "after": "The roots have closed a little.", "parts": [{"piece": "Rooted_Strongbox", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}], "gear": true, "picture": "crate", "wide": 0.8, "likes": {"cover": 0.6}, "tells": "cutters", "step": 2},
+  {"id": "squareHole", "kind": "left", "ground": "any", "title": "A square hole", "sees": "Something stood here for a very long time. The grass round it still leans away.", "take": "", "taken": "", "leave": "Step round it", "after": "The grass has begun to stand up again.", "parts": [{"piece": "Loose_Earth", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Loose_Stones", "east": 0.9, "south": 0.4, "yaw": 0, "scale": 0.7, "sunk": 0}], "picture": "tools", "tells": "moved", "step": 0},
+  {"id": "ringGap", "kind": "left", "ground": "any", "title": "A ring of stones", "sees": "One of them is missing. The two beside the gap have started to lean in.", "take": "", "taken": "", "leave": "Walk round it, not through", "after": "They lean a little more.", "parts": [{"piece": "StandingStone_A", "east": -1.6, "south": -0.6, "yaw": 0, "scale": 0.7, "sunk": 0}, {"piece": "StandingStone_B", "east": 0, "south": -1.5, "yaw": 40, "scale": 0.7, "sunk": 0}, {"piece": "StandingStone_C", "east": 1.6, "south": -0.6, "yaw": 80, "scale": 0.7, "sunk": 0}], "picture": "map", "wide": 1.1, "tells": "moved", "step": 0},
+  {"id": "onionSkins", "kind": "left", "ground": "any", "title": "A broken cart", "sees": "The axle went. They sat down, had a quarrel, shared an onion and went on without it.", "take": "", "taken": "", "leave": "Leave it", "after": "Onion skins, and one heel mark, very deep.", "parts": [{"piece": "Cart_Lame", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}], "picture": "bread", "wide": 1.2, "tells": "moved", "step": 1},
+  {"id": "twoLists", "kind": "left", "ground": "any", "title": "A list", "sees": "Reasons to take it back, and reasons not to. The second list has one line: I’ve told everybody.", "take": "", "taken": "", "leave": "Leave it", "after": "Somebody has added a reason to the first one.", "parts": [{"piece": "Stool", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Torn_Contract", "east": 0, "south": 0.1, "yaw": 20, "scale": 1, "sunk": -0.45}], "picture": "parchment", "tells": "moved", "step": 1},
+  {"id": "scarf", "kind": "left", "ground": "any", "title": "A stone and a bench", "sees": "The bench is for whoever comes to sit with it. Somebody has knitted the stone a scarf.", "take": "", "taken": "", "leave": "Sit for a while", "after": "It’s good company.", "parts": [{"piece": "StandingStone_D", "east": 0, "south": -0.8, "yaw": 0, "scale": 0.8, "sunk": 0}, {"piece": "Bench", "east": 0.2, "south": 0.6, "yaw": 6, "scale": 1, "sunk": 0}, {"piece": "Yarn_Basket", "east": 1.4, "south": 0.6, "yaw": 0, "scale": 1, "sunk": 0}], "picture": "basket", "wide": 1, "tells": "moved", "step": 2},
+  {"id": "hummed", "kind": "stranger", "ground": "any", "title": "An old woman by a stone", "sees": "“It hummed up there all by itself,” she says. “Every night. You’d have done the same.”", "take": "", "taken": "", "leave": "Listen", "after": "It hums. So does she.", "parts": [{"piece": "StandingStone_B", "east": 1.2, "south": -0.6, "yaw": 30, "scale": 0.8, "sunk": 0}], "years": 71, "woman": true, "trade": "Steward", "sign": "People", "tells": "moved", "step": 2},
+  {"id": "betterHalf", "kind": "rare", "ground": "any", "title": "A cracked stone", "sees": "It was set down too fast. There’s a hollow inside, and somebody has been in there before you. They left the better half.", "take": "Reach in", "taken": "Your arm goes in much further than it should.", "leave": "Leave it shut", "after": "Hollow, all the way down.", "parts": [{"piece": "HollowStone_B", "east": 0, "south": 0, "yaw": 0, "scale": 1.1, "sunk": 0}, {"piece": "Scree_A", "east": 0.9, "south": 0.5, "yaw": 0, "scale": 1, "sunk": 0}], "gear": true, "picture": "fallenStar", "wide": 0.8, "tells": "moved", "step": 2},
+  {"id": "nobodySat", "kind": "left", "ground": "any", "title": "A long table", "sees": "It’s set for a great many people, and nobody has sat down. The wasps have started without them.", "take": "Sit down and eat", "taken": "You drink to whoever it’s for.", "leave": "Leave it", "after": "The wasps have reached the cake.", "parts": [{"piece": "Table_Feast", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}], "food": 2, "picture": "plate", "wide": 1.3, "tells": "wedding", "step": 0},
+  {"id": "thrown", "kind": "left", "ground": "any", "title": "Flowers", "sees": "Thrown hard, by the look of them. The card says: I do like you, really.", "take": "", "taken": "", "leave": "Leave them", "after": "A bee has moved in.", "parts": [{"piece": "Dropped_Flowers", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Dropped_Flowers", "east": 0.7, "south": 0.4, "yaw": 100, "scale": 1, "sunk": 0}], "picture": "flowers", "tells": "wedding", "step": 0},
+  {"id": "neverWorn", "kind": "left", "ground": "any", "title": "Fine shoes", "sees": "Never worn out of doors before today. Whoever had them on went on in the grass without them.", "take": "", "taken": "", "leave": "Leave them", "after": "Something small has tried one on.", "parts": [{"piece": "Find_Boots", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Daisies_A", "east": 0.7, "south": 0.3, "yaw": 0, "scale": 1, "sunk": 0}], "picture": "bag", "tells": "wedding", "step": 1},
+  {"id": "veil", "kind": "left", "ground": "any", "title": "A hay cart", "sees": "Somebody has been lying in it, dressed in white. There’s a veil on the pitchfork.", "take": "", "taken": "", "leave": "Leave it", "after": "Hay, and a good many pins.", "parts": [{"piece": "Cart_Hay", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}], "picture": "basket", "wide": 1.2, "tells": "wedding", "step": 1},
+  {"id": "bestCoat", "kind": "stranger", "ground": "any", "title": "A man in his best coat", "sees": "“Either she’s up that way,” he says, “or I’ve had a lovely walk for nothing.” He seems quite cheerful.", "take": "", "taken": "", "leave": "Wish him luck", "after": "“Lovely walk,” he says.", "parts": [], "years": 26, "trade": "Visitor", "tells": "wedding", "step": 2},
+  {"id": "twoVoices", "kind": "left", "ground": "any", "title": "A tent", "sees": "Two voices inside, laughing. One of them says: Did you hear something?", "take": "", "taken": "", "leave": "Tiptoe away", "after": "“Nobody,” says the other one.", "parts": [{"piece": "Tent", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}], "picture": "doorway", "wide": 1.2, "sign": "People", "tells": "wedding", "step": 2},
+  {"id": "takeOne", "kind": "rare", "ground": "any", "title": "A heap of presents", "sees": "They’ve been left in the grass, with a note on top. Take one. We mean it.", "take": "Take one", "taken": "It was meant for somebody’s kitchen wall.", "leave": "Add something of your own", "after": "The note now says: Thank you.", "parts": [{"piece": "Crate_Stack", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Chest_Gilded", "east": 1.2, "south": 0.3, "yaw": -20, "scale": 0.8, "sunk": 0}], "gear": true, "picture": "packingCase", "wide": 0.8, "tells": "wedding", "step": 2},
+  {"id": "saddleNest", "kind": "left", "ground": "any", "title": "A nest", "sees": "It has come down off the crags, and it’s big enough for you. There’s a chewed saddle in it.", "take": "", "taken": "", "leave": "Look up", "after": "Nothing up there. That’s no comfort.", "parts": [{"piece": "Great_Nest", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}], "picture": "basket", "wide": 0.9, "lands": ["Highland"]},
+  {"id": "clearStones", "kind": "growth", "ground": "any", "title": "Clear stones", "sees": "They’ve come up out of the ground like teeth. One of them is loose.", "take": "Wiggle it out", "taken": "It takes a while, as it always does.", "leave": "Leave it", "after": "The gap is still there.", "parts": [{"piece": "CrystalQuartz_A", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "CrystalQuartz_B", "east": 0.8, "south": 0.4, "yaw": 70, "scale": 1, "sunk": 0}], "gold": 18, "picture": "fallenStar", "again": 260, "lands": ["Highland"]},
+  {"id": "goatLedge", "kind": "scene", "ground": "any", "title": "", "sees": "", "take": "", "taken": "", "leave": "", "after": "", "parts": [{"piece": "Ledge_A", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Goat_Bare", "east": 0.2, "south": -0.1, "yaw": 40, "scale": 1, "sunk": -0.35}], "wide": 0.8, "again": 400, "lands": ["Highland"]},
+  {"id": "lampPost", "kind": "left", "ground": "any", "title": "A lamp post", "sees": "It’s lit. There’s no road here, and no house, and no prints but yours.", "take": "", "taken": "", "leave": "Stand under it for a while", "after": "There are other prints now, beside yours.", "parts": [{"piece": "Lamp_Post", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}], "picture": "lantern", "wide": 0.3, "lands": ["Snow"]},
+  {"id": "blueIce", "kind": "growth", "ground": "any", "title": "Blue ice", "sees": "It doesn’t melt in your hand. Your hand gets tired of waiting first.", "take": "Break some off", "taken": "It rings when it breaks, and something far off rings back.", "leave": "Leave it", "after": "It’s no smaller.", "parts": [{"piece": "CrystalFrost_A", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "CrystalFrost_B", "east": 0.8, "south": 0.3, "yaw": 50, "scale": 1, "sunk": 0}], "herb": "dew", "herbs": 3, "picture": "jar", "again": 260, "lands": ["Snow"]},
+  {"id": "snowBed", "kind": "scene", "ground": "any", "title": "", "sees": "", "take": "", "taken": "", "leave": "", "after": "", "parts": [{"piece": "Find_Bedroll_0", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Campfire", "east": 1.4, "south": 0.2, "yaw": 0, "scale": 0.8, "sunk": 0}, {"piece": "IceRock_A", "east": -1.6, "south": -0.4, "yaw": 30, "scale": 0.8, "sunk": 0}], "again": 400, "lands": ["Snow"]},
+  {"id": "standingDoor", "kind": "left", "ground": "any", "title": "A door", "sees": "It stands in its frame with nothing behind it but more of the same. There’s a mat.", "take": "", "taken": "", "leave": "Wipe your feet", "after": "It’s open a crack now.", "parts": [{"piece": "Dungeon_Door", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}], "picture": "doorway", "wide": 0.8, "lands": ["Barrens", "Steppe"]},
+  {"id": "hotGlass", "kind": "growth", "ground": "any", "title": "Glass", "sees": "Lightning hit the ground here and left this in it, like a root.", "take": "Scrape off the ash", "taken": "It’s still warm underneath.", "leave": "Leave it", "after": "It ticks as it cools.", "parts": [{"piece": "CrystalEmber_A", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "CrystalEmber_B", "east": 0.8, "south": 0.4, "yaw": 60, "scale": 1, "sunk": 0}], "herb": "ash", "herbs": 3, "picture": "candle", "again": 260, "lands": ["Barrens"]},
+  {"id": "oldHead", "kind": "scene", "ground": "any", "title": "", "sees": "", "take": "", "taken": "", "leave": "", "after": "", "parts": [{"piece": "Statue_Colossus_Head", "east": 0, "south": 0, "yaw": 24, "scale": 1, "sunk": 0.3}], "wide": 1.6, "again": 600, "lands": ["Barrens", "Steppe"]},
+  {"id": "wheelTurns", "kind": "left", "ground": "any", "title": "A spinning wheel", "sees": "It turns whenever the wind gets up. There’s a good length of thread on it already.", "take": "Take the thread", "taken": "It’s as fine as hair. Somebody will pay for that.", "leave": "Let it spin", "after": "It’s started again from nothing.", "parts": [{"piece": "Spinning_Wheel", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}], "gold": 11, "picture": "basket", "wide": 0.5, "lands": ["Steppe"]},
+  {"id": "shadowPoppies", "kind": "growth", "ground": "any", "title": "Dark poppies", "sees": "They open when your shadow falls on them, and close when you step back.", "take": "Cut a few", "taken": "You have to stand in your own light to do it.", "leave": "Leave them", "after": "They open for you.", "parts": [{"piece": "Poppies_A", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Poppies_B", "east": 0.7, "south": 0.4, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Poppies_C", "east": -0.7, "south": 0.3, "yaw": 0, "scale": 1, "sunk": 0}], "herb": "gall", "herbs": 3, "picture": "flowers", "again": 260, "lands": ["Steppe", "Farmland"]},
+  {"id": "grassLibrary", "kind": "scene", "ground": "any", "title": "", "sees": "", "take": "", "taken": "", "leave": "", "after": "", "parts": [{"piece": "Bookcase", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Chair_High", "east": 1.3, "south": 0.7, "yaw": -30, "scale": 1, "sunk": 0}], "wide": 0.8, "again": 600, "lands": ["Steppe", "Heath"]},
+  {"id": "oneCat", "kind": "left", "ground": "any", "title": "A notice board", "sees": "Every note on it is about the same cat. The newest says: Never mind. She was behind me.", "take": "", "taken": "", "leave": "Look behind you", "after": "No cat.", "parts": [{"piece": "Notice_Board", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}], "picture": "parchment", "wide": 0.6, "lands": ["Pinewood", "OldForest"]},
+  {"id": "ringMushrooms", "kind": "growth", "ground": "any", "title": "A ring of mushrooms", "sees": "The grass in the middle is trodden flat, from dancing or from somebody very patient.", "take": "Pick some", "taken": "You say sorry to nobody, and feel better.", "leave": "Walk round it", "after": "The ring is whole again.", "parts": [{"piece": "Mushrooms_A", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Mushrooms_B", "east": 0.9, "south": 0.5, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Mushrooms_C", "east": -0.9, "south": 0.5, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Mushrooms_A", "east": 0, "south": 1.1, "yaw": 90, "scale": 1, "sunk": 0}], "food": 2, "picture": "basket", "again": 260, "lands": ["Pinewood", "OldForest"]},
+  {"id": "stagStone", "kind": "scene", "ground": "any", "title": "", "sees": "", "take": "", "taken": "", "leave": "", "after": "", "parts": [{"piece": "Stag_Pillar", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Fern_A", "east": 0.9, "south": 0.5, "yaw": 0, "scale": 1, "sunk": 0}], "wide": 0.6, "again": 600, "lands": ["Pinewood", "OldForest"]},
+  {"id": "ivyBed", "kind": "left", "ground": "any", "title": "A bed with curtains", "sees": "The curtains are ivy by now. The sheets are fresh.", "take": "", "taken": "", "leave": "Don’t lie down", "after": "There’s a dent in the pillow.", "parts": [{"piece": "Bed_Canopy", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}], "picture": "candle", "wide": 1.3, "lands": ["OldForest"]},
+  {"id": "willowBark", "kind": "growth", "ground": "any", "title": "Old roots", "sees": "They’ve come up for air. The bark peels off like a glove and smells of the apothecary’s.", "take": "Peel some", "taken": "You leave enough to keep them warm.", "leave": "Leave them", "after": "They look a little cold.", "parts": [{"piece": "Roots_A", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Roots_B", "east": 0.9, "south": 0.4, "yaw": 70, "scale": 1, "sunk": 0}], "herb": "willow", "herbs": 3, "picture": "apothecary", "again": 260, "lands": ["OldForest", "Fen"]},
+  {"id": "lostThrone", "kind": "scene", "ground": "any", "title": "", "sees": "", "take": "", "taken": "", "leave": "", "after": "", "parts": [{"piece": "Throne", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "MossPatch_A", "east": 1, "south": 0.6, "yaw": 0, "scale": 1, "sunk": 0}], "wide": 0.9, "again": 600, "lands": ["OldForest", "Wilds"]},
+  {"id": "hatSaint", "kind": "left", "ground": "any", "title": "A saint", "sees": "Somebody has given her a hat against the rain, and somebody else a better one.", "take": "", "taken": "", "leave": "Straighten the hat", "after": "She has your hat’s cousin on.", "parts": [{"piece": "Saint_Niche", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}], "picture": "candles", "wide": 0.5, "lands": ["Heath", "Farmland"]},
+  {"id": "whiteHeather", "kind": "growth", "ground": "any", "title": "White heather", "sees": "For miles all of it is purple, and this isn’t. The bees go nowhere else.", "take": "Shake out the dew", "taken": "The bees let you, but they watch.", "leave": "Leave it to them", "after": "The bees are back.", "parts": [{"piece": "Heather_A", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Heather_B", "east": 0.7, "south": 0.4, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Heather_C", "east": -0.6, "south": 0.4, "yaw": 0, "scale": 1, "sunk": 0}], "herb": "dew", "herbs": 3, "picture": "flowers", "again": 260, "lands": ["Heath"]},
+  {"id": "swordGrave", "kind": "scene", "ground": "any", "title": "", "sees": "", "take": "", "taken": "", "leave": "", "after": "", "parts": [{"piece": "Grave_Sword", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Crow", "east": 0.9, "south": 0.4, "yaw": 50, "scale": 1, "sunk": 0}], "wide": 0.4, "again": 600, "lands": ["Heath", "Highland"]},
+  {"id": "blueRibbon", "kind": "left", "ground": "any", "title": "A pig", "sees": "It has a blue ribbon on, and it knows exactly where it’s going. It isn’t going home.", "take": "", "taken": "", "leave": "Step aside", "after": "It’s waiting for you to go first.", "parts": [{"piece": "Pig", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}], "picture": "bag", "wide": 0.5, "lands": ["Farmland"]},
+  {"id": "lastCabbage", "kind": "growth", "ground": "any", "title": "One great cabbage", "sees": "There was a whole field here once. This one has outlived them all, and doesn’t look sorry.", "take": "Cut it", "taken": "It takes both hands and a knee.", "leave": "Leave it", "after": "A stalk as thick as your arm.", "parts": [{"piece": "FieldCabbage_A", "east": 0, "south": 0, "yaw": 0, "scale": 1.6, "sunk": 0}], "food": 2, "picture": "basket", "again": 260, "lands": ["Farmland"]},
+  {"id": "fieldSchool", "kind": "scene", "ground": "any", "title": "", "sees": "", "take": "", "taken": "", "leave": "", "after": "", "parts": [{"piece": "School_Bench", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Find_Scarecrow_0", "east": -0.2, "south": -1.1, "yaw": 0, "scale": 0.8, "sunk": 0}, {"piece": "School_Slate", "east": 1.2, "south": 0.5, "yaw": 30, "scale": 1, "sunk": 0}], "wide": 0.8, "again": 600, "lands": ["Farmland"]},
+  {"id": "warmBath", "kind": "left", "ground": "any", "title": "A bath", "sees": "It’s full and it’s warm, and there’s a towel over the side. The frogs are being very polite about it.", "take": "", "taken": "", "leave": "Shut your eyes", "after": "The towel has gone.", "parts": [{"piece": "Guild_Tub", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}], "picture": "bowl", "wide": 0.7, "lands": ["Fen", "Wilds"]},
+  {"id": "blackReeds", "kind": "growth", "ground": "any", "title": "Black reeds", "sees": "They lean away from the water. No other reeds do that.", "take": "Cut the galls off", "taken": "Something in the water turns over.", "leave": "Leave them", "after": "They lean away from you now.", "parts": [{"piece": "Reeds_A", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Reeds_B", "east": 0.7, "south": 0.3, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Reeds_C", "east": -0.7, "south": 0.3, "yaw": 0, "scale": 1, "sunk": 0}], "herb": "gall", "herbs": 3, "picture": "jar", "again": 260, "lands": ["Fen", "Shore"]},
+  {"id": "candleRing", "kind": "scene", "ground": "any", "title": "", "sees": "", "take": "", "taken": "", "leave": "", "after": "", "parts": [{"piece": "Guild_Stool", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Candle_Stick", "east": 1.1, "south": 0.2, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Candle_Stick", "east": -1.1, "south": 0.2, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Candle_Stick", "east": 0, "south": -1.1, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Candle_Stick", "east": 0.1, "south": 1.1, "yaw": 0, "scale": 1, "sunk": 0}], "again": 600, "lands": ["Fen"]},
+  {"id": "stopAnswering", "kind": "left", "ground": "any", "title": "A bottle", "sees": "There’s a letter in it. It says: Please stop answering.", "take": "", "taken": "", "leave": "Put the cork back", "after": "It’s in a different place now.", "parts": [{"piece": "ShellStone_B", "east": 0, "south": 0, "yaw": 0, "scale": 0.7, "sunk": 0}, {"piece": "Loose_Timber", "east": 1, "south": 0.3, "yaw": 50, "scale": 0.7, "sunk": 0}], "picture": "bottle", "lands": ["Shore"]},
+  {"id": "roomShells", "kind": "growth", "ground": "any", "title": "Shells", "sees": "Hold one to your ear and you don’t hear the sea. You hear a room, and people talking in it.", "take": "Take the best one", "taken": "They stop talking. Then somebody asks: Is that you?", "leave": "Put it down", "after": "They’re whispering now.", "parts": [{"piece": "ShellStone_C", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "ShellStone_A", "east": 0.9, "south": 0.4, "yaw": 40, "scale": 0.6, "sunk": 0}], "gold": 16, "picture": "jar", "again": 400, "lands": ["Shore"]},
+  {"id": "sunkKeeper", "kind": "scene", "ground": "any", "title": "", "sees": "", "take": "", "taken": "", "leave": "", "after": "", "parts": [{"piece": "Statue_Keeper", "east": 0, "south": 0, "yaw": 15, "scale": 1, "sunk": 0.9}], "wide": 0.7, "again": 600, "lands": ["Shore", "Barrens"]},
+  {"id": "fourHands", "kind": "left", "ground": "any", "title": "A card table", "sees": "Four hands, face down. You look. Somebody here was about to lose a house.", "take": "Take the coins", "taken": "You leave the house.", "leave": "Turn them back over", "after": "Four hands, and all the same now.", "parts": [{"piece": "Guild_Table_Round_Cards", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}], "gold": 13, "picture": "coins", "wide": 0.8, "lands": ["Wilds", "Steppe"]},
+  {"id": "sortedPears", "kind": "growth", "ground": "any", "title": "A pear tree", "sees": "It’s out here on its own and has rather overdone it. Something has been sorting the pears on the ground.", "take": "Take from the big pile", "taken": "The good ones were in the small pile.", "leave": "Leave the piles alone", "after": "There’s a new pile.", "parts": [{"piece": "FruitTree_A", "east": 0, "south": -0.4, "yaw": 0, "scale": 1, "sunk": 0}], "food": 2, "picture": "apples", "wide": 0.4, "again": 260, "lands": ["Wilds", "Farmland"]},
+  {"id": "potKnight", "kind": "scene", "ground": "any", "title": "", "sees": "", "take": "", "taken": "", "leave": "", "after": "", "parts": [{"piece": "Guild_Dummy", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Find_Helmet_Pot", "east": 0.9, "south": 0.5, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Broom", "east": -0.9, "south": 0.4, "yaw": 30, "scale": 1, "sunk": 0}], "wide": 0.4, "again": 600, "lands": ["Wilds", "Farmland"]},
+  {"id": "snowSeller", "kind": "stranger", "ground": "any", "title": "A woman selling ice", "sees": "“You’d be surprised,” she says. “It’s a very good spot. No competition.”", "take": "", "taken": "", "leave": "Say you’ll think about it", "after": "“No hurry,” she says. “It keeps.”", "parts": [{"piece": "Crate", "east": 1, "south": 0.1, "yaw": 15, "scale": 0.8, "sunk": 0}], "years": 36, "woman": true, "trade": "Visitor", "lands": ["Snow", "Highland"]},
+  {"id": "heathWaiting", "kind": "stranger", "ground": "any", "title": "A man in a hollow", "sees": "“Get down,” he says. “It’s the only place out of the wind. I’ve been here since spring.”", "take": "", "taken": "", "leave": "Get down for a minute", "after": "He’s right about the wind.", "parts": [{"piece": "Find_Blanket_0", "east": 0.9, "south": 0.2, "yaw": 0, "scale": 1, "sunk": 0}], "years": 63, "trade": "Pathfinder", "lands": ["Heath", "Steppe", "Barrens"]},
+  {"id": "raker", "kind": "stranger", "ground": "any", "title": "A woman with a rake", "sees": "“The tide does it all wrong,” she says, and starts the beach again from the left.", "take": "", "taken": "", "leave": "Walk on the part she hasn’t done", "after": "“Thank you,” she says.", "parts": [], "years": 48, "woman": true, "trade": "Steward", "lands": ["Shore"]},
+  {"id": "goodFire", "kind": "trap", "ground": "any", "title": "A good fire", "sees": "It’s freshly made up, and there’s a place beside it just your size.", "take": "Sit down", "taken": "It’s lovely and warm. Then the dark round it shifts its feet.", "leave": "Walk on", "after": "Nobody has sat there yet.", "parts": [{"piece": "Camp_Fire", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Log_A", "east": 0.3, "south": 1.3, "yaw": 5, "scale": 0.8, "sunk": 0}], "food": 1, "picture": "candle", "sign": "People", "wide": 0.4, "lands": ["Snow", "Highland", "Pinewood", "Barrens"]},
+  {"id": "swordAcross", "kind": "rare", "ground": "any", "title": "A blade in the grass", "sees": "It lies right across the way you were going to take, with the handle towards you.", "take": "Pick it up", "taken": "It’s dry. There’s dew on everything else.", "leave": "Step over it", "after": "Flattened grass, in the shape of a blade.", "parts": [{"piece": "Find_Sword", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}], "gear": true, "picture": "tools"},
+  {"id": "everybodyAsks", "kind": "rare", "ground": "any", "title": "A locked chest", "sees": "The key hangs beside it on a nail, with a label. Everybody asks, so here it is.", "take": "Use the key", "taken": "You hang the key back up. It seems to be the custom.", "leave": "Leave it locked", "after": "The label says: You’re welcome.", "parts": [{"piece": "Chest", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}], "gear": true, "picture": "crate", "wide": 0.6}
+ ],
+ "quiet": 0.8,
+ "ways": [
+  {
+   "ground": "high",
+   "says": "uphill"
+  },
+  {
+   "ground": "water",
+   "says": "to the water"
+  },
+  {
+   "ground": "wood",
+   "says": "in under the trees"
+  },
+  {
+   "ground": "open",
+   "says": "out into the open"
+  }
+ ],
+ "sisters": [
+    {"trait": "Pale", "among": "One of them is white all over. The others keep close to it.", "alone": "It’s white all over, even the lashes.", "here": "You know this kind. Here they’re nearly white."},
+    {"trait": "Dark", "among": "One of them is black as a stove. It keeps to the shade.", "alone": "It’s black as a stove. You nearly walked into it.", "here": "You know this kind. Here they’re nearly black."},
+    {"trait": "Big", "among": "One of them is far bigger than the rest. Nobody pushes it.", "alone": "You’ve never seen one this big.", "here": "You know this kind. Here they grow bigger."},
+    {"trait": "Small", "among": "One of them is no bigger than a dog, and it’s the oldest.", "alone": "It’s no bigger than a dog, and it isn’t young.", "here": "You know this kind. Here they stay small."},
+    {"trait": "Shaggy", "among": "One of them has hair down to the ground, with half a bush in it.", "alone": "Its hair reaches the ground. There’s half a bush in it.", "here": "You know this kind. Here they wear more hair."},
+    {"trait": "Bare", "among": "One of them has no hair at all. It has been lying in the mud on purpose.", "alone": "It has no hair at all. It has rolled in mud instead.", "here": "You know this kind. Here they’ve hardly any hair."},
+    {"trait": "Armoured", "among": "One of them has plates down its back, like a slate roof.", "alone": "There are plates down its back, like a slate roof.", "here": "You know this kind. Here they’ve grown plates."},
+    {"trait": "Fleet", "among": "One of them is nearly all legs. It saw you first.", "alone": "It’s nearly all legs.", "here": "You know this kind. Here they’re all legs."},
+    {"trait": "Venomous", "among": "One of them has spines and bright spots. The birds leave it alone.", "alone": "It has spines and bright spots. The birds leave it alone.", "here": "You know this kind. Here they’ve grown spines."},
+    {"trait": "Soaked", "among": "One of them has stones growing out of its back. They shine a little.", "alone": "There are stones growing out of its back. They shine a little.", "here": "You know this kind. Here something shines under the skin."}
+  ],
+  "stories": [
+  {
+   "id": "hunt",
+   "ground": "any",
+   "share": 0.9,
+   "size": 0.8,
+   "onward": "Packs lie along the way {way}, as if somebody threw them off to run faster.",
+   "likes": {
+    "den": 1.6,
+    "cover": 0.8,
+    "wild": 0.5
+   },
+   "mark": "Guild_Packs"
+  },
+  {
+   "id": "ferry",
+   "ground": "water",
+   "share": 0.8,
+   "size": 0.6,
+   "onward": "Poles with rags on them stand in a row from here {way}.",
+   "likes": {
+    "wet": 0.8
+   },
+   "mark": "Marsh_Poles"
+  },
+  {
+   "id": "watch",
+   "ground": "high",
+   "share": 0.8,
+   "size": 0.55,
+   "mark": "StandingStone_A",
+   "onward": "Somebody has set up small stones in a row from here {way}.",
+   "likes": {
+    "high": 0.8
+   }
+  },
+  {
+   "id": "small",
+   "ground": "any",
+   "share": 0.8,
+   "size": 0.4,
+   "onward": "Knee-high scarecrows stand guard all the way {way}.",
+   "likes": {
+    "wild": -1.4,
+    "cover": 0.4
+   },
+   "mark": "Scarecrow"
+  },
+  {
+   "id": "beast",
+   "ground": "any",
+   "share": 0.9,
+   "size": 0.5,
+   "onward": "Tufts of hair hang in the brambles {way}.",
+   "likes": {
+    "wild": 0.8,
+    "cover": 0.6,
+    "wet": 0.4
+   },
+   "mark": "Bramble_A"
+  },
+  {"id": "summit", "ground": "any", "lands": ["Highland", "Snow"], "share": 1.6, "size": 1.0, "mark": "Find_Stake", "onward": "Stakes with red cloth lead on from here {way}.", "likes": {"high": 1.2}},
+  {"id": "dry", "ground": "any", "lands": ["Barrens", "Steppe"], "share": 1.6, "size": 0.7, "mark": "Crate", "onward": "Wheel ruts go on from here {way}, and more was thrown off beside them.", "likes": {"wild": 0.4, "wet": -0.6}},
+  {"id": "wisp", "ground": "any", "lands": ["Fen"], "share": 1.6, "size": 1.2, "mark": "Candle_Stick", "onward": "Candles stand in the grass {way}, one after the other. The nearest is still warm.", "likes": {"wet": 0.8}},
+  {"id": "wreck", "ground": "any", "lands": ["Shore"], "share": 1.6, "size": 0.7, "mark": "Barrel", "onward": "Barrels have been rolled up from the water and left {way}.", "likes": {"wet": 0.8}},
+  {"id": "cutters", "ground": "any", "lands": ["OldForest", "Pinewood"], "share": 1.6, "size": 0.7, "mark": "Log_A", "onward": "A log lies every few steps {way}, each with the same notch cut in it.", "likes": {"cover": 1}},
+  {"id": "moved", "ground": "any", "lands": ["Heath", "Wilds"], "share": 1.1, "size": 0.7, "mark": "Log_B", "onward": "Round logs lie across the grass {way}. Something heavy was rolled over them.", "likes": {"high": 0.4}},
+  {"id": "wedding", "ground": "any", "lands": ["Farmland", "Wilds"], "share": 0.8, "size": 0.8, "mark": "Ribbon_Thorn", "onward": "White ribbon hangs in the thorns {way}.", "likes": {"wild": -0.8}}
+ ]
+}
