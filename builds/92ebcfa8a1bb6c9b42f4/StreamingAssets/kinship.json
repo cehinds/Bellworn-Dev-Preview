@@ -1,0 +1,47 @@
+{
+  "rules": { "grave": 3, "neglectAfter": 24, "neglectEvery": 8, "neglectPoints": 12, "court": 15, "comes": 30, "grief": 25, "shared": 10, "lift": 12, "ease": 4, "wageEvery": 8, "wage": 10, "saving": 20, "jarMost": 240, "meal": "pie" },
+  "kinds": [
+    { "id": "spouse", "word": "Married to you", "begins": "You and {n} are kin now. A bad week won’t change that.", "breaks": "{n} has put your things out on the step. You are no longer kin.", "mourns": "{n} is dead. Their coat still hangs by the door.", "missed": "Your side of the bed is cold, and I’ve started talking to the kettle. Come home when you can. Come home a little before that." },
+    { "id": "child", "word": "Your child", "begins": "{n} is kin. Whatever happens, {n} is yours and you are theirs.", "breaks": "{n} says you are no parent of theirs, and means it.", "mourns": "{n} is dead. You had thought it would be the other way round.", "missed": "I looked down the road again today. You said you’d be back before the leaves. Which leaves?" },
+    { "id": "family", "word": "Family", "begins": "{n} is kin.", "breaks": "{n} wants nothing more to do with you. You are no longer kin.", "mourns": "{n} is dead. There is one fewer who knew you when you were small.", "missed": "Nobody’s ill and nothing’s burned down. I only wanted to know you’re alive. Write, or better, come." },
+    { "id": "sworn", "word": "Your sworn friend", "begins": "You and {n} have sworn it. You are kin now.", "breaks": "{n} gives you back your word. You are no longer kin.", "mourns": "{n} is dead. You had promised each other to be there.", "missed": "I’ve had a drink on you twice this month and you weren’t there for either. Where are you?" },
+    { "id": "party", "word": "Sworn company", "begins": "{n} have sworn to one another. You are kin now, all of you.", "breaks": "{n} have taken back their oath. You are no longer kin.", "mourns": "{n} are no more.", "missed": "" },
+    { "id": "guild", "word": "Family by the guild", "begins": "{n} calls you one of its own. The guild is family now.", "breaks": "{n} has struck your name from the family table.", "mourns": "{n} is no more.", "missed": "" }
+  ],
+  "plans": [
+    { "id": "savings", "label": "Could you put more in the jar?", "note": "They set aside more of what they earn.", "said": "I can. We’ll have turnips on the plain days, and you’ll say you like them." },
+    { "id": "table", "label": "Could you pack me something for the road?", "note": "Food goes with you every morning you wake at home.", "said": "You’ve been living on bread again, haven’t you? Leave it to me." },
+    { "id": "shop", "label": "Could you look in on our business?", "note": "They keep an eye on it while you are away.", "said": "I’ve been meaning to. Somebody has to look at those shelves who isn’t half asleep." }
+  ],
+  "acts": [
+    { "id": "trip", "kind": "spouse", "label": "Let’s get out of town for the day", "note": "You’d be back by evening.", "every": 24, "hours": 8, "before": 13, "trust": 0, "regard": 30, "ease": 15, "lift": 10, "because": "You took a whole day off, just for us.", "told": "You and {n} walked until the town was out of sight, ate on a wall, and came home with wet shoes.", "said": ["Race you to the gate. Loser carries the basket.", "Yes. Let me get the good cheese before you change your mind.", "What if somebody needs you? No. No, let’s go. Quickly.", "I know a place. You can’t hear anything there."] },
+    { "id": "vows", "kind": "spouse", "label": "I’d marry you again", "note": "Say it properly, the way you did then.", "every": 96, "after": 96, "hours": 1, "before": 21, "trust": 3, "regard": 60, "ease": 20, "because": "You said your vows again, and you remembered all of them.", "told": "You said the old words again. {n} knew yours by heart, too.", "said": ["Good. I’d hate to have to break in a new one.", "You remembered all of it. Even the bit about the goat.", "You mean it? After this year? Say the last part once more.", "Yes. Same as then."] },
+    { "id": "advice", "kind": "spouse", "label": "What would you do?", "note": "Ask for an honest answer.", "every": 1, "trust": 0, "said": ["…"] }
+  ],
+  "words": [
+    { "id": "missedWhy", "line": "You were gone so long, and I heard nothing." },
+    { "id": "mended", "line": "I said I was done with you. I wasn’t. Come in, it’s cold out there." },
+    { "id": "packed", "line": "{n} put something wrapped in a cloth on top of your pack." },
+    { "id": "jar", "line": "About the jar on the shelf" },
+    { "id": "jarNote", "line": "What you’ve both put by." },
+    { "id": "jarSaid", "line": "Take it. That’s what it’s for. Only don’t buy another sword you can’t lift." },
+    { "id": "court", "line": "{n} gets up before anybody asks. “I know this one better than any of you. Hear me first.”" },
+    { "id": "adviceHurt", "line": "I’d see to that first." },
+    { "id": "adviceCourt", "line": "I’d go to the hall and get it over with. They want to hear you, and it only gets worse if you don’t show your face." },
+    { "id": "adviceKin", "line": "I’d go and see {n}. You haven’t in a long while, and nobody will tell you it hurts." },
+    { "id": "adviceTired", "line": "I’d sleep. You’ve put your boots on the wrong feet." },
+    { "id": "advicePoor", "line": "I’d take some small, dull work that pays. We can’t eat glory. I’ve tried to cook it." },
+    { "id": "adviceBold", "line": "I’d pick the thing you’re putting off and do that one. You know which." },
+    { "id": "adviceWarm", "line": "I’d ask somebody along. You carry too much of it by yourself." },
+    { "id": "adviceAnxious", "line": "I’d check the straps. Then I’d check them again. Then I’d go, I suppose." },
+    { "id": "adviceQuiet", "line": "Nothing. It’s going well. Sit down for a minute." },
+    { "id": "leave", "line": "I think we should part" },
+    { "id": "leaveNote", "line": "You would no longer be kin." },
+    { "id": "leaveSure", "line": "You’ve thought about it, then. So have I. Say it once more and I’ll believe you." },
+    { "id": "leaveYes", "line": "I’m sure" },
+    { "id": "leaveNo", "line": "No. Not like this" },
+    { "id": "leaveSaid", "line": "All right. I’ll have your things ready by evening." },
+    { "id": "mend", "line": "Can we start again?" },
+    { "id": "mendNote", "line": "They turned away from you once." }
+  ]
+}

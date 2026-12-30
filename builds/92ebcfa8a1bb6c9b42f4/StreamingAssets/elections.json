@@ -1,0 +1,64 @@
+{
+  "rules": {
+    "ahead": 1, "least": 2, "most": 3, "thirdOdds": 40, "barredMonths": 24,
+    "forRenown": 2, "ruling": 8, "standsLuck": 10,
+    "tie": 6, "influenceShare": 2, "content": 8, "sore": 10, "voteLuck": 14,
+    "word": 10, "standingWord": 1, "mostWord": 24, "grateful": 2, "slighted": 1,
+    "ownPurse": 2, "honest": 30, "usualTax": 10, "tells": 2, "gossip": 45, "clear": 3
+  },
+  "backers": [
+    { "id": "guild", "weight": 30, "purse": 10, "focus": "Martial", "perOutsiders": 25, "perCutBelow": 4, "perTaxAbove": 0, "perFeeAbove": 0, "bids": 12,
+      "turn": { "by": "guild", "guildCut": 4, "license": 1, "outsiders": -1 },
+      "wants": "no guilds from elsewhere at the Contracts Office, and first look at the good work",
+      "owes": "“{k} paid for the posters. They’d like first look at the town’s work. It’s a small thing, isn’t it?”",
+      "gossip": "{k} has been buying drinks for whoever says they’ll vote for {n}.",
+      "after": "At the Contracts Office, {k} doesn’t have to wait in line any more." },
+    { "id": "shop", "weight": 30, "purse": 8, "focus": "Trade", "perOutsiders": 0, "perCutBelow": 0, "perTaxAbove": 5, "perFeeAbove": 0, "bids": 0,
+      "turn": { "by": "shop", "shopTax": -3 },
+      "wants": "lower taxes on the shops",
+      "owes": "“{k} lent me the hall and the lamp oil. The shops pay too much, and I said I’d look at it.”",
+      "gossip": "{k} gives a little more on the scales to whoever talks well of {n}.",
+      "after": "The shops pay less tax since {n} took the chair. {k} can count." },
+    { "id": "courier", "weight": 24, "purse": 6, "focus": "Trade", "perOutsiders": 0, "perCutBelow": 0, "perTaxAbove": 0, "perFeeAbove": 1, "bids": 0,
+      "turn": { "by": "courier", "courierFee": -50, "license": 1 },
+      "wants": "a cheap license, and no second courier house",
+      "owes": "“{k} carried my letters for nothing. They want a cheap license and no rival. I didn’t promise much.”",
+      "gossip": "{k} carries {n}’s letters for nothing. Everybody else pays.",
+      "after": "{k} pays next to nothing for the license now." }
+  ],
+  "words": {
+    "date": "The town votes",
+    "notice": "{H} votes for the council’s first chair. On the list: {names}.",
+    "alone": "{H} votes for the council’s first chair. Only {names} is on the list.",
+    "and": " and ",
+    "opens": "{H} votes at the end of the month. {names} want the chair.",
+    "opensAlone": "{H} votes at the end of the month. Nobody but {names} wants the chair.",
+    "won": ["{H} has voted. {n} takes the chair.", "The slips are counted in {H}. It’s {n}."],
+    "stays": ["{H} has voted, and {n} keeps the chair."],
+    "close": ["{H} counted the slips three times. {n} takes the chair by a hair."],
+    "unopposed": ["Nobody stood against {n} in {H}. The chair is theirs."],
+    "ask": "About the vote",
+    "askNote": "They want the council’s first chair.",
+    "askSeat": "Who helped you into the chair?",
+    "askSeatNote": "Votes cost lamp oil and beer.",
+    "askSeatBefore": "Who pays for you?",
+    "says": ["“I’d fix what’s broken before I paint what isn’t,” says {n}. “That’s all my speech.”", "“Somebody has to sit there,” says {n}. “I’d sooner it was somebody who reads the bills.”", "“They say I smile too little for it,” says {n}. “It’s a chair, not a wedding.”"],
+    "free": "“Nobody pays for me. You can tell by the posters.”",
+    "dodges": "“Friends,” says {n}, and looks for their gloves. “Everybody has friends.”",
+    "speak": "Speak up for {n}",
+    "speakNote": "People will remember whose side you took.",
+    "spoken": "You say a few good words at the well, and a few more at the inn. {n} hears about it before you’re back.",
+    "thanks": "You spoke up for me before the vote.",
+    "hurt": "You spoke up for somebody else before the vote.",
+    "backed": "“You’ve said your piece for {n} already,” says {o}. “It’s all over town.”",
+    "street": [
+      { "said": "Who gets your slip?", "answer": "{a}. Or {b}. Ask me at the box." },
+      { "said": "{a} shook my hand twice today.", "answer": "Votes, not manners." },
+      { "said": "They’re all the same once they sit.", "answer": "Then vote for the one who sits still." }
+    ],
+    "streetWon": [
+      { "said": "So it’s {n}.", "answer": "Could be worse. It has been." },
+      { "said": "{n} has the chair now.", "answer": "Let’s see who gets the first favor." }
+    ]
+  }
+}
