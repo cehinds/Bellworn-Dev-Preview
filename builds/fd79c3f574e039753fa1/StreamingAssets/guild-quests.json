@@ -1,0 +1,18 @@
+{
+  "about": "Ranks and pay of guild quests (Combat/GuildQuests.cs, Docs/GuildQuests.md). solo: the rank a hero alone needs for a quest of danger 1 to 6. partyEasier: by how many sections the letter of a party quest stands below that, so that a party quest of Rank D asks as much as a solo one of C+ to B. above: how many sections above their own rank somebody may take. partyPay: percent of the usual pay for a party quest. cut: percent of the full reward the guild keeps, lentCut where it lends something for the work. radiant: the section of the hero's letter each kind of the guild's own contracts is written for (-1, 0, 1), whether it is for a party, and what the guild lends.",
+  "solo": [ "F", "F+", "D-", "C-", "C+", "B" ],
+  "partyEasier": 5, "above": 1, "partyPay": 140, "cut": 10, "lentCut": 15,
+  "radiant": [
+    { "kind": "RoadPatrol", "section": 0 },
+    { "kind": "SupplyEscort", "section": 0, "party": true, "lent": "the cart and the mule" },
+    { "kind": "GuildDispatch", "section": -1 },
+    { "kind": "GatherSalvage", "section": -1 },
+    { "kind": "SiteSweep", "section": 1, "party": true },
+    { "kind": "BuildingIncidentRepair", "section": 0, "party": true, "lent": "the carts and the timber" },
+    { "kind": "FestivalWatch", "section": -1 },
+    { "kind": "CurfewPatrol", "section": 0 },
+    { "kind": "MilitiaAid", "section": 0 },
+    { "kind": "BeastSurge", "section": 1, "party": true },
+    { "kind": "DelegationEscort", "section": 1, "party": true }
+  ]
+}

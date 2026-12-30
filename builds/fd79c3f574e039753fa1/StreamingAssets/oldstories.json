@@ -1,0 +1,30 @@
+{
+  "chance": 35,
+  "stories": [
+    { "id": "notice", "topic": "the old notice", "talk": [
+      { "said": "You know the frame in the guild hall? My grandfather used to read it out to frighten us.", "answer": "Frighten you? It’s only a notice." },
+      { "said": "I asked the guild what the reward is, for the old notice.", "answer": "And?" , "then": "Nobody’s ever asked before. They had to go and look.", "last": "What did they find?" },
+      { "said": "They painted the hall last year. Every wall.", "answer": "Not that one. They painted round it." }
+    ] },
+    { "id": "blade", "topic": "the crown’s sword", "talk": [
+      { "said": "My cousin polishes for the crown. Cups, plates, all of it.", "answer": "The sword too?", "then": "Not the sword. There’s a chain in front of it.", "last": "They never clean it?" },
+      { "said": "The old king cut his thumb on it when he was sworn in.", "answer": "Did it hurt him?", "then": "He wore a glove for thirty-one years.", "last": "In summer?" },
+      { "said": "They only ever draw it once, you know. For the oath.", "answer": "I’d want to see it twice." }
+    ] },
+    { "id": "winter", "topic": "the frozen lake", "talk": [
+      { "said": "We went skating. My youngest waved at somebody under the ice.", "answer": "Children see all sorts of things.", "then": "That’s what I said. Then I looked.", "last": "Let’s talk about something else." },
+      { "said": "There’s a town up there that lays one place too many. Every year, the same night.", "answer": "Who’s it for?", "then": "I asked that. They passed me the bread.", "last": "Rude." },
+      { "said": "Ice in August. I’ve put my hand on it.", "answer": "You put your hand on everything." }
+    ] },
+    { "id": "bell", "topic": "the bell", "talk": [
+      { "said": "They rang it for my mother. She hadn’t known me since spring.", "answer": "And then?", "then": "She asked if I was eating enough.", "last": "Oh, love." },
+      { "said": "It rang last night. The big one.", "answer": "Who’s dying?", "then": "Nobody. That’s what worries me.", "last": "Ropes slip." },
+      { "said": "I heard that bell once and remembered where I’d left my good knife.", "answer": "That’s all it did for you?" }
+    ] },
+    { "id": "beast", "topic": "the beast", "talk": [
+      { "said": "They’ve killed it again. There’s a feast on.", "answer": "Again? I ate at the last one." },
+      { "said": "My brother-in-law has its skull over his door.", "answer": "So has the miller.", "then": "And the priest.", "last": "How many heads did it have?" },
+      { "said": "It came right up to the fence. It didn’t even look at the sheep.", "answer": "What did it want?", "then": "It lay down.", "last": "Lay down?" }
+    ] }
+  ]
+}

@@ -2,6 +2,25 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "6d3e1e361d699f0e47a12359acef4d7ddedef720",
+      "branch": "chore/trial-1460",
+      "version": "0.1.11.190",
+      "lifetimeBuild": 1460,
+      "id": "fd79c3f574e039753fa1",
+      "staged": "2026-12-30T21:27:06.288Z",
+      "downloads": [],
+      "whereToLook": "Open Character, dismiss the first tip, then press S. Pick a move on the skill map and trace its gold path back to Will.",
+      "whatsNew": [
+        "A skill that gained a new property can branch off under a name you choose. Find it beside the move it grew from.",
+        "The skill map marks moves that need practice. One try in training unlocks them for your deck, even if you miss.",
+        "The road clock and menu buttons step aside on the skill and class maps. They return when you close the map.",
+        "Mana stones dim with use. Drawing too hard can crack or break one. Use Keep safe in the pack to spare a stone.",
+        "Check last month's accounts at a notice board. If the figures disagree, question the copyist or take the case to court.",
+        "Watch your guild's letters. Rivals can close, merge or rebuild, and you can help your guild pay its debts."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "5ad970441ebdf4a6bfb62e075b77a65bfb8c413c",
       "branch": "chore/trial-1459",
       "version": "0.1.11.189",

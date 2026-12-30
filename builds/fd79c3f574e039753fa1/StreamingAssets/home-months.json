@@ -1,0 +1,33 @@
+{
+  "about": "Home's monthly steps (design doc: How home changes with time). Weights are a first guess, not measured. One step each full month counted from the day the hero wakes, whether the quest is followed or not. Draw with the world's seed and the month number. Multiply a weight by every `near` and `deeds` entry that holds. The sign is told signDays before the step. `arrival` names the words in findinghome-pieces.json; `left` says who can still be met there.",
+  "signDays": 10,
+  "start": "hurt",
+  "states": [
+    { "id": "hurt", "arrival": "holding", "left": ["avenger", "rebuilder", "guilty", "seeker"], "to": { "fightersLeave": 60, "fightersStay": 40 } },
+    { "id": "fightersLeave", "arrival": "half", "left": ["rebuilder", "guilty", "seeker"], "away": ["avenger"], "to": { "storesEmpty": 55, "bandMovesIn": 45 } },
+    { "id": "fightersStay", "arrival": "holding", "left": ["avenger", "rebuilder", "guilty", "seeker"], "to": { "bandMovesIn": 30, "wall": 70 } },
+    { "id": "storesEmpty", "arrival": "half", "left": ["rebuilder", "guilty"], "away": ["avenger", "seeker"], "to": { "peopleChange": 60, "conquered": 40 } },
+    { "id": "bandMovesIn", "arrival": "taken", "left": ["guilty", "rebuilder"], "away": ["avenger", "seeker"], "to": { "conquered": 100 } },
+    { "id": "wall", "arrival": "holding", "left": ["avenger", "rebuilder", "guilty"], "away": ["seeker"], "to": { "stands": 75, "conquered": 25 } },
+    { "id": "peopleChange", "arrival": "ash", "left": ["guilty"], "away": ["avenger", "seeker", "rebuilder"], "to": { "silence": 70, "strangers": 30 } },
+    { "id": "conquered", "arrival": "taken", "left": ["guilty", "rebuilder"], "away": ["avenger", "seeker"], "to": { "strangers": 60, "newVillage": 40 } },
+    { "id": "stands", "arrival": "holding", "left": ["avenger", "rebuilder", "guilty"], "away": ["seeker"], "to": { "stands": 85, "bandMovesIn": 15 } },
+    { "id": "silence", "arrival": "ash", "left": [], "away": ["avenger", "seeker", "rebuilder", "guilty"], "to": { "silence": 90, "newVillage": 10 } },
+    { "id": "strangers", "arrival": "strangers", "left": ["guilty"], "away": ["avenger", "seeker", "rebuilder"], "to": { "strangers": 60, "newVillage": 40 } },
+    { "id": "newVillage", "arrival": "strangers", "left": ["rebuilder"], "away": ["avenger", "seeker", "guilty"], "to": { "newVillage": 100 } }
+  ],
+  "near": [
+    { "what": "city within a few days", "state": "fightersLeave", "percent": 150 },
+    { "what": "bandit camp", "state": "bandMovesIn", "percent": 200 },
+    { "what": "closed trade road", "state": "storesEmpty", "percent": 200 },
+    { "what": "ash country", "state": "peopleChange", "percent": 200 },
+    { "what": "border of a strong nation", "state": "conquered", "percent": 200 },
+    { "what": "friendly village", "state": "wall", "percent": 200 }
+  ],
+  "deeds": [
+    { "what": "cleared the road", "state": "storesEmpty", "percent": 40 },
+    { "what": "sent food", "state": "peopleChange", "percent": 40 },
+    { "what": "sent fighters", "state": "fightersStay", "percent": 250 },
+    { "what": "sent fighters", "state": "stands", "percent": 200 }
+  ]
+}

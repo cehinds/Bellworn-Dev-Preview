@@ -1,19 +1,19 @@
 {
   "channel": "dev",
-  "source": "5ad970441ebdf4a6bfb62e075b77a65bfb8c413c",
-  "branch": "chore/trial-1459",
-  "version": "0.1.11.189",
-  "lifetimeBuild": 1459,
-  "id": "6c3cdc8ac56e0b89a922",
-  "staged": "2026-12-30T20:46:43.750Z",
+  "source": "6d3e1e361d699f0e47a12359acef4d7ddedef720",
+  "branch": "chore/trial-1460",
+  "version": "0.1.11.190",
+  "lifetimeBuild": 1460,
+  "id": "fd79c3f574e039753fa1",
+  "staged": "2026-12-30T21:27:06.288Z",
   "downloads": [],
-  "whereToLook": "On the road, press I, then S to open the skill map. Pick a move you know and follow its gold path back to Will.",
+  "whereToLook": "Open Character, dismiss the first tip, then press S. Pick a move on the skill map and trace its gold path back to Will.",
   "whatsNew": [
-    "On a controller, press A to talk or use the object in front of you. Press Y for more actions.",
-    "Learn a skill's colors, picture, name and effect separately. Practice a new skill once before putting it in your deck.",
-    "Focus raises your Concentration limit as it grows. Drawing mana with a class action now costs stamina and adds strain.",
-    "Focus takes over from Extend. Older saved fights still remember the extensions you already paid for.",
-    "Check the notice board before the council votes. Look at who backs each candidate and what their policies cost.",
-    "A ruling hero can hear cases in court. Guilds pay for broken contracts from their own purses."
+    "A skill that gained a new property can branch off under a name you choose. Find it beside the move it grew from.",
+    "The skill map marks moves that need practice. One try in training unlocks them for your deck, even if you miss.",
+    "The road clock and menu buttons step aside on the skill and class maps. They return when you close the map.",
+    "Mana stones dim with use. Drawing too hard can crack or break one. Use Keep safe in the pack to spare a stone.",
+    "Check last month's accounts at a notice board. If the figures disagree, question the copyist or take the case to court.",
+    "Watch your guild's letters. Rivals can close, merge or rebuild, and you can help your guild pay its debts."
   ]
 }

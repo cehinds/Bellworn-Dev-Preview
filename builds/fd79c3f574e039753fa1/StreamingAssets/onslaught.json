@@ -1,0 +1,71 @@
+{
+  "about": "What stands before a town's walls: robbers, the blight, an army after a fragment, an army at war, or the garrison of whoever took the town. Read by Onslaught.cs. {town}: the town; {foe}: the nation or 'nobody'; {gold}: coins.",
+  "daysStanding": 4,
+  "talkBase": 25, "talkPerPoint": 6, "talkMost": 75,
+  "rewardLeast": 40, "rewardMost": 140,
+  "lossWealth": 35, "lossStability": 20, "lossPeople": 6, "takenPercent": 60,
+  "settledLoyalty": 50, "freedLoyalty": 65,
+  "warDays": 24, "warPercent": 30,
+  "kinds": [
+    {
+      "id": "raid", "battle": "campRaiders", "trade": "Artisan", "title": "Raider",
+      "quest": "Raiders outside {town}", "summary": "They’ve sat down beside the road and are counting the chimneys.", "goal": "See to the camp outside {town}",
+      "arrives": "There’s a camp outside {town}. It wasn’t there yesterday.",
+      "meets": [ "“We’re not here for you. We’re here for the grain. Unless you’re the grain.”", "“Four days, we told them. Then we come in and help ourselves. It’s very fair, four days.”" ],
+      "fight": "Tell them to leave now", "warns": "They put their bowls down, one after the other.",
+      "pay": "Pay them to go", "paid": "“Oh.” They look at the coins, and then at each other. “Well, that’s that, then.”", "short": "You haven’t got {gold}.",
+      "talk": "Ask who’ll be left to rob next year", "talkYes": "Nobody says anything for a while. Then somebody starts rolling up the blankets.", "talkNo": "“Next year.” They laugh till one of them coughs.",
+      "won": "The camp is empty. In {town} somebody has started ringing a bell for no reason.",
+      "falls": "They came over the wall at {town} in the night. The grain is gone, and so are the good boots.",
+      "thanks": "{town} sends {gold} gold, in a sock."
+    },
+    {
+      "id": "blight", "battle": "greyRow", "trade": "", "title": "The grey ones",
+      "quest": "Grey ones outside {town}", "summary": "They stand in the field with their faces to the wall and don’t do anything.", "goal": "See to what stands outside {town}",
+      "arrives": "The birds have stopped outside {town}. People stand in the field there, and nobody knows them.",
+      "meets": [ "They don’t turn round. The nearest is wearing one shoe.", "One of them is saying something, over and over. It might be a name." ],
+      "fight": "Go in among them", "warns": "All the heads turn at once.",
+      "pay": "", "paid": "", "short": "",
+      "talk": "Ask one of them its name", "talkYes": "It thinks about it. Then it walks off, quite quickly, like somebody who has left a pot on the fire. The others follow.", "talkNo": "It opens its mouth. Ash comes out, and that’s all.",
+      "won": "The field outside {town} is only a field again. Somebody has picked up the shoe.",
+      "falls": "The grey ones went into {town} at noon, quite slowly. Some of those who live there came out with them.",
+      "thanks": "{town} sends {gold} gold. There’s a drawing with it, by a child, of you."
+    },
+    {
+      "id": "found", "battle": "warHost", "trade": "Warden", "title": "Captain",
+      "quest": "An army outside {town}", "summary": "They’ve come for something in the ground near {town}. They won’t say what it is.", "goal": "Speak with the camp outside {town}",
+      "arrives": "Soldiers from {foe} have pitched tents outside {town}, and they’re digging.",
+      "meets": [ "“There’s a stone here that hums. Our scholars heard it from home. Do you know how far away home is?”", "“Nobody has to be hurt. We dig, we find it, we go. If somebody hides it from us, that’s another matter.”" ],
+      "fight": "Order them off this land", "warns": "The captain folds the map up first, very neatly.",
+      "pay": "", "paid": "", "short": "",
+      "talk": "Say that it was carried off long ago", "talkYes": "“Long ago.” The captain sits down on a crate. “Three weeks we walked.” In the evening they’re gone.", "talkNo": "“Then why is my cup shaking?” says the captain, and shows you the cup.",
+      "won": "The tents are gone from {town}. They left eleven holes and a very good spade.",
+      "falls": "Soldiers from {foe} have gone through every cellar in {town}. They took what they were looking for, or something like it.",
+      "thanks": "{town} sends {gold} gold, and the spade."
+    },
+    {
+      "id": "war", "battle": "warHost", "trade": "Warden", "title": "Captain",
+      "quest": "{town} under siege", "summary": "Soldiers from {foe} mean to have the town. It’ll hold a few days.", "goal": "See to the camp outside {town}",
+      "arrives": "Soldiers from {foe} are camped outside {town}. The gate is shut, and people are carrying water up to the wall.",
+      "meets": [ "“It’s nothing against the town. It’s a nice town. That’s rather why.”", "“They can open the gate and keep their roofs. I’ve told them. I’ve told them very politely, twice.”" ],
+      "fight": "Stand with the town", "warns": "Somewhere behind the tents a drum starts.",
+      "pay": "", "paid": "", "short": "",
+      "talk": "Say what this will cost them", "talkYes": "The captain listens to the end, and then asks you to say the part about the winter again. They leave before it gets light.", "talkNo": "“I know what it costs,” says the captain. “I write the letters.”",
+      "won": "The soldiers from {foe} are gone. {town} opens the gate, a little at first.",
+      "falls": "{town} has opened its gate to {foe}. There’s a new flag on the wall, and it’s too big.",
+      "thanks": "{town} sends {gold} gold. The paper round it says thank you on both sides."
+    },
+    {
+      "id": "held", "battle": "warHost", "trade": "Warden", "title": "Captain",
+      "quest": "{town} under another flag", "summary": "{foe} took the town. People go about their work and don’t look up at the wall.", "goal": "See to the garrison outside {town}",
+      "arrives": "The flag over {town} is a new one. Soldiers from {foe} are asking people where they’re going.",
+      "meets": [ "“You’ll want to go in. That’s fine. We only ask. You’d be surprised how much people mind being asked.”", "“They’ll get used to us. My own village got used to us.”" ],
+      "fight": "Throw them out", "warns": "“Ah,” says the captain. “I did wonder.”",
+      "pay": "", "paid": "", "short": "",
+      "talk": "Ask when they last slept well here", "talkYes": "The captain looks up at the big flag for a long time. The next morning it’s been folded and left on the gatepost.", "talkNo": "“I sleep very well,” says the captain, who doesn’t look it.",
+      "won": "The big flag is down. In {town} they’re cutting it up for shirts.",
+      "falls": "",
+      "thanks": "{town} sends {gold} gold, and a shirt."
+    }
+  ]
+}
