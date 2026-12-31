@@ -1,0 +1,323 @@
+{
+ "about": "What a town and its guild do together: the buyer of horns and hides, the bell that calls every company out, the old hall and its cases. Read by Combat/TownTogether.cs (Docs/TownTogether.md). {name}: the thing; {foe}: what it came from; {hero}: the hero; {companies}: who marches; {town}: the town; {lacks}: what a room still lacks; {room}: the room.",
+ "desk": {
+  "most": 12,
+  "cleanPercent": 180,
+  "spoiledPercent": 60,
+  "blows": 7,
+  "row": "The monster desk",
+  "note": "Somebody in a leather apron buys what you bring home. They have opinions.",
+  "empty": "“Nothing on you? Then mind the bucket.”",
+  "sells": "Put {name} on the desk",
+  "hint": "The buyer at the guild takes {name}, if you haven’t ruined it.",
+  "wares": [
+   {
+    "matter": "hide",
+    "name": "the hide",
+    "price": 10
+   },
+   {
+    "matter": "horn",
+    "name": "the horn",
+    "price": 16
+   },
+   {
+    "matter": "scale",
+    "name": "the scaled hide",
+    "price": 22
+   },
+   {
+    "matter": "bone",
+    "name": "the bone",
+    "price": 7
+   },
+   {
+    "matter": "silk",
+    "name": "the silk",
+    "price": 14
+   },
+   {
+    "matter": "feather",
+    "name": "the feathers",
+    "price": 5
+   }
+  ],
+  "clean": [
+   "They turn it over twice and find nothing wrong with it. “Who taught you?”",
+   "“One blow. Maybe two. Look at that.” They hold it up so the others can see.",
+   "“That’s how it’s done,” they say, to nobody in particular, and count out more than you expected."
+  ],
+  "faults": [
+   {
+    "id": "burnt",
+    "spoils": [
+     "hide",
+     "silk",
+     "feather",
+     "bone",
+     "horn"
+    ],
+    "says": [
+     "“You set it on fire.” They blow on it, and a corner comes away. “Next time kill it first and light the fire after.”",
+     "They sniff at it. “Smoked. I buy skins, not supper. Leave the fire out of it.”"
+    ]
+   },
+   {
+    "id": "poisoned",
+    "spoils": [
+     "hide",
+     "bone",
+     "horn",
+     "scale",
+     "silk"
+    ],
+    "says": [
+     "They put on gloves before they touch it. “Poison. It goes right through. I’ll have to boil this for a week.”",
+     "“See the green? That’s you, that is. Keep the poison off it.”"
+    ]
+   },
+   {
+    "id": "hacked",
+    "spoils": [
+     "hide",
+     "scale",
+     "silk",
+     "feather"
+    ],
+    "says": [
+     "They hold it up to the window. It’s full of holes. “How often did you hit it? It was dead before that, you know.”",
+     "“Fewer blows,” they say, counting the holes. “Better ones.”"
+    ]
+   }
+  ],
+  "plain": [
+   "“It’s all right,” they say. “I’ve seen worse today.”",
+   "They weigh it in one hand and the coins in the other. “Fair enough.”",
+   "“A bit rough on one side. I can work round that.”",
+   "They hang it on a nail beside the others. “That’ll sell by the end of the week.”",
+   "“Somebody asked me for one of these,” they say, and mark it with chalk."
+  ]
+ },
+ "bell": {
+  "most": 3,
+  "walkers": 3,
+  "talkEach": 2,
+  "sharePercent": 45,
+  "row": "Ring the bell",
+  "note": "{town} has company at the gate. The bell is for that.",
+  "rings": "You pull the rope. Chairs go back all over the hall, and somebody swears about soup.\n{companies} take their banners down from the wall. They’ll be at the camp before you.",
+  "alone": "You pull the rope. The cook comes out with a spoon. Everybody else is away.",
+  "rung": "The bell has been rung",
+  "rungNote": "{companies} are out at the camp with their banners. They’ll wait for you, but not for ever.",
+  "stand": "{companies} stand on your side of the road with their banners up.",
+  "shares": "The companies have taken their part. Nobody even argued about it.",
+  "without": "{companies} saw the camp outside {town} off by themselves. They’re back in the hall, and very loud about it.",
+  "colours": [
+   "#8a2f2a",
+   "#2f5a7a",
+   "#3f6b3a",
+   "#b08a2e",
+   "#5b3f73",
+   "#7a4a2a"
+  ]
+ },
+ "hall": {
+  "least": 3,
+  "helpEvery": 9,
+  "walls": 1,
+  "visitors": 3,
+  "opens": 10,
+  "closes": 16,
+  "bowl": "stew",
+  "board": "The old hall. It burned before anybody here was born, and people have been stepping round it since.\nSomebody has nailed up a list of what it lacks, room by room.",
+  "some": "Part of the old hall has a roof again. The list is shorter now.",
+  "whole": "The old hall stands. People go in and out as if it had always been open.",
+  "lacks": "Still lacks {lacks}.",
+  "give": "Bring something for {room}",
+  "nothing": "You haven’t got any of that with you.",
+  "given": "You put it with the rest. Somebody crosses it off the list.",
+  "helped": "Somebody has been here. The pile for {room} is bigger than it was.",
+  "leave": "Leave it for today",
+  "rooms": [
+   {
+    "id": "kitchen",
+    "name": "the kitchen",
+    "needs": [
+     {
+      "matter": "iron",
+      "count": 3,
+      "one": "bar of iron",
+      "many": "bars of iron"
+     },
+     {
+      "matter": "leather",
+      "count": 2,
+      "one": "piece of leather",
+      "many": "pieces of leather"
+     }
+    ],
+    "done": "The kitchen is finished. By evening there’s smoke, and a queue.",
+    "use": "Take a bowl from the kitchen",
+    "note": "Anybody who’s hungry. That’s the whole rule.",
+    "used": "It’s mostly turnip. You feel better anyway.",
+    "again": "“You’ve had yours today,” says the cook."
+   },
+   {
+    "id": "sickroom",
+    "name": "the sickroom",
+    "needs": [
+     {
+      "matter": "mint",
+      "count": 3,
+      "one": "bunch of mint",
+      "many": "bunches of mint"
+     },
+     {
+      "matter": "willow",
+      "count": 2,
+      "one": "strip of willow bark",
+      "many": "strips of willow bark"
+     },
+     {
+      "matter": "flax",
+      "count": 2,
+      "one": "hank of thread",
+      "many": "hanks of thread"
+     }
+    ],
+    "done": "The sickroom is finished. There are six clean beds in it. The healer says care will cost less from now on."
+   },
+   {
+    "id": "scales",
+    "name": "the room with the scales",
+    "needs": [
+     {
+      "matter": "iron",
+      "count": 2,
+      "one": "bar of iron",
+      "many": "bars of iron"
+     },
+     {
+      "matter": "hide",
+      "count": 2,
+      "one": "hide",
+      "many": "hides"
+     },
+     {
+      "matter": "resin",
+      "count": 2,
+      "one": "lump of resin",
+      "many": "lumps of resin"
+     }
+    ],
+    "done": "The scales hang straight again, and anybody may use them. By noon three stalls have put their prices down."
+   },
+   {
+    "id": "cases",
+    "name": "the long room",
+    "needs": [
+     {
+      "matter": "resin",
+      "count": 2,
+      "one": "lump of resin",
+      "many": "lumps of resin"
+     },
+     {
+      "matter": "flax",
+      "count": 2,
+      "one": "hank of thread",
+      "many": "hanks of thread"
+     },
+     {
+      "matter": "iron",
+      "count": 1,
+      "one": "bar of iron",
+      "many": "bars of iron"
+     }
+    ],
+    "done": "The long room has a floor again, and a row of glass cases along the wall. They’re all empty, but people come to look anyway."
+   }
+  ],
+  "case": {
+   "row": "Look at the cases",
+   "empty": "There’s nothing in any of the cases yet.",
+   "card": "{name}. Given by {hero}.",
+   "put": "Leave {name} here",
+   "placed": "Somebody writes a small card and leans it against {name}. Your name is on it, spelled right.",
+   "full": "Every case has something in it now. People have started to argue about the order.",
+   "back": "Go back to the list",
+   "looks": "Looking at the cases",
+   "finds": [
+    {
+     "matter": "horn",
+     "name": "A horn",
+     "short": "the horn",
+     "says": [
+      "Have you seen the horn in the long room? My youngest won’t sleep now.",
+      "I stood in front of that horn for an hour. What was on the other end of it?"
+     ]
+    },
+    {
+     "matter": "scale",
+     "name": "A scaled hide",
+     "short": "the scaled hide",
+     "says": [
+      "They’ve got a scaled hide at the old hall. I touched it. You’re not supposed to touch it.",
+      "Your name’s on the card by the scaled hide. I read it out to my mother."
+     ]
+    },
+    {
+     "matter": "starmetal",
+     "name": "Star metal",
+     "short": "the star metal",
+     "says": [
+      "There’s a bit of star in the old hall, just lying there. It fell all that way.",
+      "I went to see the star metal. It’s smaller than I thought, and I thought about it all day."
+     ]
+    },
+    {
+     "matter": "stormshard",
+     "name": "A storm shard",
+     "short": "the storm shard",
+     "says": [
+      "The storm shard hums when it rains. Go and listen.",
+      "I put my ear to that case. Don’t tell anybody."
+     ]
+    },
+    {
+     "matter": "emberglass",
+     "name": "Emberglass",
+     "short": "the emberglass",
+     "says": [
+      "The emberglass is warm through the case. The old ones go there for their hands."
+     ]
+    },
+    {
+     "matter": "rimestone",
+     "name": "Rimestone",
+     "short": "the rimestone",
+     "says": [
+      "Somebody’s been keeping butter by the rimestone. It wasn’t me."
+     ]
+    },
+    {
+     "matter": "shade",
+     "name": "A shade in a jar",
+     "short": "the shade",
+     "says": [
+      "I don’t like the jar. It looks back.",
+      "We walk past the jar quickly. All of us do."
+     ]
+    },
+    {
+     "matter": "silk",
+     "name": "Spider silk",
+     "short": "the silk",
+     "says": [
+      "All that silk from one spider. I’ve moved my bed away from the wall."
+     ]
+    }
+   ]
+  }
+ }
+}

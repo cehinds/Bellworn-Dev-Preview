@@ -2,6 +2,25 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "1651fc2c308a261b18b9234f989e7e56ed77e468",
+      "branch": "chore/trial-1481",
+      "version": "0.1.12.10",
+      "lifetimeBuild": 1481,
+      "id": "f418053c6e4cf64fec28",
+      "staged": "2026-12-31T19:23:08.579Z",
+      "downloads": [],
+      "whereToLook": "Open Realm to rent out a house in another town. If nobody wants it, have it repaired and see who comes to the door.",
+      "whatsNew": [
+        "Your ledger shows the rent you collected. Each house lists what the tenant agreed to pay.",
+        "Found a school, field a ball team or raise a company in Bellhaven. A company you send to war stays on your payroll until it returns.",
+        "Ask your first company about the job before you join. Your nine o’clock guild meeting appears once on the calendar.",
+        "Friends spread out in crowded fights. Aim Evening Coat at “All of you” to see the full cost and the Block each person gets.",
+        "Throw a barrel and it leaves the floor. A blocked throw lands on the defender without a clash of swords.",
+        "Choose “Lead me there” and your destination returns after supper. Herb beds tell you what you need to plant."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "a384b077ff4838eea8b4c46252310a9edc255e96",
       "branch": "chore/trial-1480",
       "version": "0.1.12.9",
@@ -31,21 +50,6 @@
         "At your own bed, find house options on the first page. Companions’ words stay above the furniture controls.",
         "Choose a farm or its quest in Places, even at a shared gate. The map tells you when you’re adding or removing a quest.",
         "Your party leaves ambush plans until you’re away from the farm. The field keeps the farm’s name."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "85c7c48c03353bcb52b8f1ffde85cac90afecd3e",
-      "branch": "chore/trial-1478",
-      "version": "0.1.12.7",
-      "lifetimeBuild": 1478,
-      "id": "5c6aa86fa6e33ec2a005",
-      "staged": "2026-12-31T12:23:35.098Z",
-      "downloads": [],
-      "whereToLook": "Cross a bridge with your party, then wait on the far bank.",
-      "whatsNew": [
-        "Companions take the bend at the water’s edge instead of cutting across a sliver of river.",
-        "When a boulder blocks a companion’s resting spot, they’ll look for a clear way off the bridge after two failed tries."
       ]
     }
   ]
