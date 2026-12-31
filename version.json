@@ -1,18 +1,19 @@
 {
   "channel": "dev",
-  "source": "c9790474a765b5cc23e0319d3c8a5af9d567137a",
-  "branch": "chore/trial-1466",
-  "version": "0.1.11.196",
-  "lifetimeBuild": 1466,
-  "id": "df0a021bae45020d0bdc",
-  "staged": "2026-12-31T00:50:51.666Z",
+  "source": "e23397d4eaafebd6c7425e1da6b9b7b9a0d1098c",
+  "branch": "chore/trial-1467",
+  "version": "0.1.11.197",
+  "lifetimeBuild": 1467,
+  "id": "d24d8fb8c17105f238aa",
+  "staged": "2026-12-31T01:14:36.328Z",
   "downloads": [],
-  "whereToLook": "Visit the banker in Bellhaven or ask for the Steward of Coin at another town hall.",
+  "whereToLook": "Keep an eye on the guild door. Someone there thinks you need permission to come in.",
   "whatsNew": [
-    "Keep gold in an account and draw it out in another town. Robbers can take only what you carry.",
-    "Earn interest on the gold you leave there for a full season. You can pay loans straight from the account.",
-    "Choose the town carefully. If it falls, the gold held there is at risk. A family heir can inherit the account.",
-    "Pick up skill training where you left off when you load a save. Past work counts toward your next guild exam.",
-    "Look for harvest fairs, wedding invitations and search parties. An invitation can pass if you leave it too long."
+    "The ferry crew have a card game going. Come back another day to see who's winning.",
+    "At the inn, look for a lost cat, a note about a pair of boots and a traveler who wants pudding.",
+    "Two neighbors have spent forty years moving a fence. You can hold the post for whoever's turn it is.",
+    "Ask both sides of a story before you pick one. A friend may also ask you to carry a message.",
+    "If the town knows your name, someone might copy your coat or put you on the menu.",
+    "A troll needs a permit to build a road. Across town, a slime has done wonders for the drains."
   ]
 }
