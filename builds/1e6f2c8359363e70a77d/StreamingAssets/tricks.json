@@ -1,0 +1,103 @@
+{
+  "rules": { "cellGoldPerDay": 14, "friendTrust": 3, "busyMinutes": 3, "busyEase": 24, "busyEaseTalk": 12, "coatEase": 10, "coatKnownDays": 6, "coatPerSkill": 4, "questions": 3, "deadGold": 6, "deadGoldSpan": 9, "messageWarms": 2, "foxLevel": 3, "foxFar": 60, "loosenMinutes": 12, "loosenMostTier": 3, "leadsKept": 8 },
+  "cell": {
+    "pay": "Pay for the days left",
+    "paid": "{guard} counts it twice, and writes something in a book. “I never understood why that works,” says {guard}. The key turns.",
+    "wait": "Wait for a friend",
+    "waitNote": "Somebody may have heard.",
+    "nobody": "Nobody comes. In the evening the guard brings soup, and an extra spoon by mistake.",
+    "hot": [ "You hear {friend} long before you see {friend}. There’s a short talk about what the desk is made of. Then the key turns, quite quickly." ],
+    "gentle": [ "{friend} has brought the guard a pie. It’s a very good pie. Halfway through it the guard gets up and opens your door." ],
+    "plain": [ "{friend} puts some coins on the desk, one at a time, looking at you all the while. “You’d have done it for me,” says {friend}." ],
+    "remembers": "You were glad to see me, at the cells."
+  },
+  "busy": {
+    "ask": "Let {friend} do the talking",
+    "note": "While {he} listens, {he} won’t look round.",
+    "well": [ "“You must be the one who knows about eels,” says {friend}. {name} has waited a long time for somebody to say that.", "{friend} asks {name} the way to a street that doesn’t exist. {name} is much too polite to give up." ],
+    "badly": [ "{friend} smiles at {name}, and then can’t think of anything. {name} puts a hand on {his} purse.", "“Don’t turn round,” says {friend}. {name} turns round." ],
+    "holds": "{name} is listening to {friend}."
+  },
+  "coat": {
+    "take": "Take {his} coat",
+    "taken": "It’s a size too big, and there’s half an onion in the pocket. From a few steps away you’re the watch.",
+    "name": "a guard’s coat",
+    "gate": "Come back in the guard’s coat",
+    "gateNote": "It works until somebody knows your face.",
+    "past": [ "You walk up yawning. “You’re late,” says the guard, and lets you through. “Wipe your boots.”", "You nod, the way they all nod. The guard nods back, and reaches for the bar." ],
+    "border": "“From the town? They might have told us.” The guard steps aside. “Is it true that you get soup there?”",
+    "seen": [ "“That’s {owner}’s coat,” says the guard. “There’s half an onion in the pocket.” You give it back.", "The guard looks at the buttons, and then at you, and holds out a hand. You take the coat off." ],
+    "known": "“Evening,” says {guard}, and says your name. “{owner} has been looking for that coat.” You give it back."
+  },
+  "dead": {
+    "night": "Sit down and ask",
+    "nightNote": "They only talk a little, and only once.",
+    "day": "Come back after dark",
+    "dayNote": "It’s too loud here by day.",
+    "who": "Ask somebody who lies here",
+    "whom": "There are more names further back, under the hedge.",
+    "opens": "You sit down. After a while the grass stops moving, though there’s still a wind.",
+    "opensFriend": "You sit down. “Took you long enough,” says {name}.",
+    "refuses": "You sit down. It gets very cold, and nobody says anything. {name} knows who you are.",
+    "last": "“That’s all, I think,” says {name}. Then there’s only the wind.",
+    "silent": "You sit for a while. Nobody’s there any more. That’s all right, too.",
+    "leave": "Get up",
+    "askDied": "How did it happen?",
+    "askHeart": "Who do you miss?",
+    "askKnew": "What did you know?",
+    "askLeft": "Did you leave anything?",
+    "diedOld": [ "“I was going to get up,” says {name}. “I’d even decided on the socks.”", "“In my own bed. I heard them all being quiet in the kitchen.”" ],
+    "diedKilled": [ "“It was quick, and I was thinking of something else,” says {name}. “I never saw a face. Only boots.”" ],
+    "diedFriend": [ "“You know how. You were there,” says {name}. “I remember your back. Then a lot of sky.”" ],
+    "heart": [ "“{who},” says {name}, at once. “Tell {who} the good scissors are behind the flour.”", "“{who}. I never said it was me who broke the jug. Say it was me.”", "“{who} still sets out two cups, I think. Say that one’s enough. Say it nicely.”" ],
+    "heartNobody": "“They’re all down here by now,” says {name}. “It’s very crowded, and nobody talks.”",
+    "knew": [ "“I’ll tell you what I heard before I went,” says {name}. “{fact} After that I stopped listening.”" ],
+    "knewNothing": "“Nothing ever happened here,” says {name}. “I liked that about it.”",
+    "left": [ "“Under the flat stone, on the left. I was saving for a stove,” says {name}. It’s still there." ],
+    "leftFriend": "“You’ve got my {keepsake},” says {name}. “Keep it. It never worked for me either.”",
+    "bring": "I have a message for you",
+    "bringNote": "From {name}.",
+    "brought": [ "{who} doesn’t ask how you know. {who} asks you to say it once more.", "{who} laughs, and then has to sit down. “That’s just like {name},” says {who}." ],
+    "remembers": "You brought me {name}’s last words.",
+    "souls": [
+      { "id": "mabbe", "name": "Mabbe", "died": "“Coughing,” says Mabbe. “In the middle of a good story. He still wants to know how it ends.”", "heart": "“I don’t miss him, he’s here every evening with his dinner. Tell him it’s too short, that hole. He’s been told, but not by me.”", "knew": "“There’s a well up the lane that was never any good. My mother knew why, and she wouldn’t say, and I was a child, so I threw things in.”", "left": "“Scissors. He uses them on the grass. And something in the hem of my Sunday apron, which he’ll never find, because he’s never washed it.”" },
+      { "id": "osk", "name": "Osk the ferryman", "died": "“In the bath,” says Osk. “Forty years on the river, and then the bath.”", "heart": "“The boat. I had a wife as well. She was very nice about the boat.”", "knew": "“Everybody who crosses at night says it’s for a sick aunt. There can’t be so many aunts.”", "left": "“Look under the root there. It’s what people drop when they climb into a boat and won’t admit it.”" },
+      { "id": "teasel", "name": "Teasel", "died": "“I went up to mend the roof,” says Teasel. “I did mend it. Then I stepped back to look.”", "heart": "“My sister. We hadn’t spoken for nine years. I was going to, that week.”", "knew": "“The mason builds his own walls with better mortar than yours. They all do. Knock on one some time.”", "left": "“A purse on the ledge behind me. I didn’t like to climb with it.”" },
+      { "id": "brack", "name": "Corporal Brack", "died": "“Bravely,” says the corporal. There’s a pause. “It was a fever.”", "heart": "“Nobody. I had a dog. All right, I miss the dog.”", "knew": "“The night watch does its round in the same direction every night. I told them to turn it about. They said it made them dizzy.”", "left": "“My pay. I’d sewn it in my collar, and nobody looks at collars.”" }
+    ]
+  },
+  "fox": {
+    "ask": "Ask who came by last night",
+    "again": "{P} has told you all it knows, and thinks you should have listened.",
+    "nobody": [ "{P} sniffs the ground, sneezes, and sits down. Nobody. A hedgehog, but {P} doesn’t count him.", "{P} walks once round you and lies down again. Only you came by. You were loud." ],
+    "opens": "{P} puts its nose to the ground, and then looks at you until you understand.",
+    "pack": "One who smells of {smell} had a hand in your bag. {P} wants it known that it growled.",
+    "watcher": "One who smells of {smell} stood round the corner and saw what you did. Went away fast. Hasn’t barked yet.",
+    "watch": "One who smells of {smell} went past in the dark, twice, always the same way round.",
+    "guest": "The one by the fire turned over eleven times, and doesn’t sleep.",
+    "camp": "People {way} of here. Smoke, old meat, and nobody washes.",
+    "ways": [ "to the north", "to the northeast", "to the east", "to the southeast", "to the south", "to the southwest", "to the west", "to the northwest" ],
+    "smells": [
+      { "role": "Merchant", "smell": "coins and other people’s wool" },
+      { "role": "Artisan", "smell": "hot iron and sawdust" },
+      { "role": "Warden", "smell": "boot grease and onions" },
+      { "role": "Pathfinder", "smell": "wet grass and rope" },
+      { "role": "Arcanist", "smell": "burnt dust and lamp oil" },
+      { "role": "Archivist", "smell": "ink and mice" },
+      { "role": "Apprentice", "smell": "soap, but not behind the ears" },
+      { "role": "", "smell": "bread and cold smoke" }
+    ]
+  },
+  "fails": {
+    "hinge": "The lock won’t have it. But something else moved: the pins in the hinges are only pushed in.",
+    "board": "The lock holds. The board behind it doesn’t. There’s a crack now that wasn’t there before.",
+    "hingeDo": "Work the pins out of the hinges",
+    "boardDo": "Pull the cracked board off",
+    "loosenNote": "It takes a while.",
+    "loosened": "It takes a lot of patience and most of a fingernail. The lock is still locked. It just isn’t holding anything any more.",
+    "slip": "That was a no. But {name} can’t leave it at that:",
+    "point": "Ask {who}, if you must know. You won’t have it from me.",
+    "ask": "Ask about what {name} won’t talk about",
+    "askNote": "{name} sent you, more or less."
+  }
+}

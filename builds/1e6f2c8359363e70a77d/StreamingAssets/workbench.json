@@ -1,0 +1,102 @@
+{
+  "stones": [
+    { "matter": "quartz", "fits": [
+      { "slot": "weapon", "effect": "starlight", "amount": 1, "says": "Quartz: spells leave this hand a little brighter" },
+      { "slot": "armor", "effect": "mana", "amount": 1, "says": "Quartz: holds a sip of mana for you" },
+      { "slot": "accessory", "effect": "concentration", "amount": 1, "says": "Quartz: keeps your thoughts in line" } ] },
+    { "matter": "emberglass", "fits": [
+      { "slot": "weapon", "effect": "strike", "amount": 1, "says": "Emberglass: a plain blow lands hot" },
+      { "slot": "armor", "effect": "vitality", "amount": 2, "says": "Emberglass: warm against the ribs, and you last longer" },
+      { "slot": "accessory", "effect": "power", "amount": 1, "says": "Emberglass: you hit harder on the attack" } ] },
+    { "matter": "rimestone", "fits": [
+      { "slot": "weapon", "effect": "defend", "amount": 1, "says": "Rimestone: a parry holds firmer" },
+      { "slot": "armor", "effect": "shield", "amount": 1, "says": "Rimestone: stiffens while you guard" },
+      { "slot": "accessory", "effect": "ward", "amount": 1, "says": "Rimestone: a well-timed move leaves you covered" } ] },
+    { "matter": "stormshard", "fits": [
+      { "slot": "weapon", "effect": "flurry", "amount": 1, "says": "Storm shard: quick cuts sting more" },
+      { "slot": "armor", "effect": "exertion", "amount": 1, "says": "Storm shard: you’re slower to tire" },
+      { "slot": "accessory", "effect": "combo", "amount": 1, "says": "Storm shard: a well-timed blow hits harder" } ] },
+    { "matter": "obsidian", "fits": [
+      { "slot": "weapon", "effect": "bloodMark", "amount": 1, "says": "Obsidian: its cuts keep bleeding" },
+      { "slot": "armor", "effect": "defend", "amount": 1, "says": "Obsidian: you turn blows with less effort" },
+      { "slot": "accessory", "effect": "payoff", "amount": 1, "says": "Obsidian: finishing blows go deeper" } ] }
+  ],
+  "workings": [
+    { "effect": "might", "name": "Heavy hand", "amount": 1, "says": "Weapon blows land heavier", "slots": ["weapon", "armor", "accessory"] },
+    { "effect": "power", "name": "Forward lean", "amount": 1, "says": "You hit harder on the attack", "slots": ["weapon", "armor", "accessory"] },
+    { "effect": "shield", "name": "Closed gate", "amount": 1, "says": "Your guard holds more", "slots": ["weapon", "armor", "accessory"] },
+    { "effect": "burn", "name": "Slow coal", "amount": 1, "says": "Whatever you set alight burns longer", "slots": ["weapon", "accessory"] },
+    { "effect": "vitality", "name": "Deep breath", "amount": 2, "says": "You last longer", "slots": ["armor", "accessory"] },
+    { "effect": "mana", "name": "Still well", "amount": 1, "says": "Holds a little mana for you", "slots": ["weapon", "armor", "accessory"] },
+    { "effect": "concentration", "name": "Quiet room", "amount": 1, "says": "Your mind wanders less", "slots": ["armor", "accessory"] },
+    { "effect": "exertion", "name": "Long road", "amount": 1, "says": "You’re slower to tire", "slots": ["armor", "accessory"] },
+    { "effect": "strike", "name": "Plain edge", "amount": 1, "says": "A plain blow does more", "slots": ["weapon", "accessory"] },
+    { "effect": "defend", "name": "Set shoulder", "amount": 1, "says": "You turn blows with less effort", "slots": ["weapon", "armor"] },
+    { "effect": "signature", "name": "Own hand", "amount": 1, "says": "Your best-known move does more", "slots": ["weapon", "accessory"] },
+    { "effect": "setup", "name": "First step", "amount": 1, "says": "The moves that open a fight do more", "slots": ["weapon", "accessory"] },
+    { "effect": "payoff", "name": "Last word", "amount": 1, "says": "Finishing blows go deeper", "slots": ["weapon", "accessory"] },
+    { "effect": "combo", "name": "Good moment", "amount": 1, "says": "A well-timed blow hits harder", "slots": ["weapon", "accessory"] },
+    { "effect": "ward", "name": "Side door", "amount": 1, "says": "A well-timed move leaves you covered", "slots": ["weapon", "armor", "accessory"] },
+    { "effect": "bloodMark", "name": "Open seam", "amount": 1, "says": "Its cuts keep bleeding", "slots": ["weapon"] },
+    { "effect": "flurry", "name": "Quick wrist", "amount": 1, "says": "Quick cuts sting more", "slots": ["weapon"] },
+    { "effect": "starlight", "name": "Lit window", "amount": 1, "says": "Spells leave you a little brighter", "slots": ["weapon", "armor", "accessory"] }
+  ],
+  "bind": [ { "id": "ink", "count": 1 }, { "id": "resin", "count": 1 } ],
+  "dyes": [
+    { "matter": "moss", "name": "moss green", "colour": "#4f6b38" },
+    { "matter": "mushroom", "name": "glowcap teal", "colour": "#3f7d74" },
+    { "matter": "sulphur", "name": "sulphur yellow", "colour": "#b39a34" },
+    { "matter": "charcoal", "name": "charcoal black", "colour": "#2b2a2c" },
+    { "matter": "cinder", "name": "ember red", "colour": "#8c3a2a" },
+    { "matter": "willow", "name": "willow tan", "colour": "#8a7650" },
+    { "matter": "gall", "name": "gall olive", "colour": "#5e6330" },
+    { "matter": "copper", "name": "copper blue", "colour": "#2f6d8c" },
+    { "matter": "gravesalt", "name": "salt gray", "colour": "#9a9d94" },
+    { "matter": "clay", "name": "clay brown", "colour": "#8a5743" },
+    { "matter": "moonwater", "name": "moonwater blue", "colour": "#5d78a8" },
+    { "matter": "obsidian", "name": "night violet", "colour": "#4a355e" }
+  ],
+  "camp": [
+    { "id": "bedroll", "name": "A warm bedroll", "note": "Fleece inside, waxed cloth outside. You sleep better on the ground.", "gold": 45, "vendor": "merchant",
+      "needs": [ { "id": "hide", "count": 2 }, { "id": "thread", "count": 1 } ], "made": "You turn the last seam and lie down on it to be sure. It’s warm already.", "bought": "“Air it in the mornings and it’ll see you through ten winters.”" },
+    { "id": "pot", "name": "An iron pot", "note": "Hang it over your own fire and cook something hot from what’s in your pack.", "gold": 35, "vendor": "smith", "anvil": true,
+      "needs": [ { "id": "iron", "count": 2 } ], "made": "It comes out a little lopsided. It holds water, and that’s the test.", "bought": "“Don’t scrub it. A pot remembers.”" },
+    { "id": "tent", "name": "A small tent", "note": "Keeps the rain off you and your gear at night, and off the road you’re harder to spot.", "gold": 120, "vendor": "merchant",
+      "needs": [ { "id": "leather", "count": 3 }, { "id": "thread", "count": 2 } ], "made": "You pitch it on the floor to try it. One pole short, then none.", "bought": "“Slope it into the wind and you’ll never hear the rain.”" }
+  ],
+  "recipes": [
+    { "from": "mushroom", "dish": "stew", "said": "Glowcaps, a heel of bread, whatever else was in the bag. It smells better than it looks. You pack it while it’s hot." },
+    { "from": "mint", "dish": "broth", "said": "Bread and river mint in hot water. Somebody’s grandmother would call it broth. You pack it while it’s hot." },
+    { "from": "moss", "dish": "broth", "said": "You boil the moss twice, the way soldiers do, and thicken it with bread. You pack it while it’s hot." }
+  ],
+  "tastes": [
+    { "herb": "willow", "wounds": -3, "said": "So bitter your ears move. A minute later the sore places are quieter." },
+    { "herb": "mint", "breath": -2, "said": "Cold all the way down. Your chest opens up." },
+    { "herb": "dew", "mana": -2, "said": "It tastes of almost nothing, and then the whole field looks sharper." },
+    { "herb": "resin", "said": "It glues your teeth together. You spend a while on that." },
+    { "herb": "gall", "wounds": 3, "said": "You spit most of it out. What’s left burns the whole way down." },
+    { "herb": "ash", "wounds": 2, "breath": 1, "said": "There was still a spark in it. Your tongue will remember this one." }
+  ],
+  "words": {
+    "bench": "Stones, dyes and camp gear", "benchNote": "Set a stone, color your armor, or make something for the road.",
+    "stones": "Set a stone", "stonesNote": "One stone in each piece. You can take it out again whenever you like.",
+    "holds": "It holds {0}.", "bare": "Nothing is set in it.", "noStone": "Quartz, emberglass, rimestone, storm shards and obsidian can be set. You have none.",
+    "takeOut": "Take the {0} out", "takeOutNote": "The stone comes back to you whole.", "tookOut": "The {0} comes loose and drops into your palm.",
+    "set": "You bend the last claw over the {0}. It doesn’t move.", "smithSets": "Set a stone", "smithAsk": "Which piece, and which stone?", "smithSet": "“There. If you tire of it, bring it back or pry it out yourself.”",
+    "apart": "Take something apart", "apartNote": "Unpick a magic piece to learn how it was done. The piece doesn’t survive it.", "apartNone": "Bring a magic piece you aren’t wearing, with something in it you don’t know yet.",
+    "apartAsk": "The {0} won’t survive this. You’d learn how it was done, and that stays with you.", "apartKeep": "Leave it whole", "apartDo": "Take it apart",
+    "learned": "The {0} lies in pieces. Now you know how it’s done: {1}.",
+    "bind": "Put it on something else", "bindNote": "What you’ve learned from pieces you took apart, on a piece you wear.", "bindUnlearned": "You know how it’s done. You need to learn Enchanting to do it.",
+    "bindNone": "Nothing you wear would take it.", "bindSwap": "It takes the place of {0}.", "bound": "You close the last line on the {0}. It has it now: {1}.",
+    "dye": "Dye your armor", "dyeNote": "Plants and minerals from your bag make the color.", "dyeCloth": "Cloth", "dyeTrim": "Cloak and trim", "dyeOther": "Dye the {0} instead",
+    "dyed": "You wring it out and hang it by the fire. It’s {0} now.", "wash": "Wash the color out", "washNote": "It goes back to the color it was made in.", "washed": "It takes three buckets. The old color is back.",
+    "dyeNone": "You have nothing that would color it. Moss, glowcaps, charcoal, clay, sulphur and gall all leave a color behind.", "dyeBare": "You aren’t wearing any armor.",
+    "camp": "Make camp gear", "have": "You have one already.", "poor": "Not enough gold.", "short": "Bring {0}.",
+    "cook": "Cook in your pot", "cookBare": "You need bread and something from the ground: glowcaps, river mint or moss.", "cookFull": "You can’t carry any more of it.",
+    "taste": "Taste it", "tasteHint": "You could taste it to find out what it does, or study it at an alchemy desk.", "star": "A piece of the star sits there already.", "stoneSits": "A stone sits there already.",
+    "moveOffer": "Move a technique", "moveNote": "The special move of one weapon, worked into the one you carry.", "moveAsk": "Which one do I melt down for it?",
+    "movePiece": "{0}, from your {1}", "moveCost": "Your {0} is melted down. Your {1} forgets {2}.", "moveSure": "Your {0} won’t come back, and your {1} forgets {2}. It learns {3} for good.",
+    "moveKeep": "Leave them as they are", "moveDo": "Melt it down", "moved": "“Swing it a few times before you need it. It’ll want to go the other way.”", "moveSits": "A smith worked another move into this weapon."
+  },
+  "rules": { "setGold": 25, "moveGold": 60, "bedWarm": "bedroll" }
+}

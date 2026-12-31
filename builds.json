@@ -2,6 +2,25 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "04f84d11b12fdc0802e7f33d66b8b3f76a0eb709",
+      "branch": "chore/trial-1469",
+      "version": "0.1.11.199",
+      "lifetimeBuild": 1469,
+      "id": "1e6f2c8359363e70a77d",
+      "staged": "2026-12-31T06:27:43.463Z",
+      "downloads": [],
+      "whereToLook": "Listen at the door of the Hollow. That rhythm on the other side is how you fight.",
+      "whatsNew": [
+        "The Hollow changes when you leave. Open a chest and one might bite back on your next visit.",
+        "A wolf’s bite on the road at night can change you. Seek out the white pool or wait to see what happens.",
+        "You can answer letters, keep bees and put up a scarecrow at home.",
+        "Ring the guild bell when the town is under siege. Companies in the hall can march out to help.",
+        "The Old Word can take up to 70% of a boss’s health in one blow. Bosses gain less ground on their turn bar when companions hit.",
+        "With two friends you can split up to reach the back row. Watch who you leave without cover."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "df62dc8f9766e659165f8f2cdd6738d9f625b5a7",
       "branch": "chore/trial-1468",
       "version": "0.1.11.198",
@@ -36,24 +55,6 @@
         "Ask both sides of a story before you pick one. A friend may also ask you to carry a message.",
         "If the town knows your name, someone might copy your coat or put you on the menu.",
         "A troll needs a permit to build a road. Across town, a slime has done wonders for the drains."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "c9790474a765b5cc23e0319d3c8a5af9d567137a",
-      "branch": "chore/trial-1466",
-      "version": "0.1.11.196",
-      "lifetimeBuild": 1466,
-      "id": "df0a021bae45020d0bdc",
-      "staged": "2026-12-31T00:50:51.666Z",
-      "downloads": [],
-      "whereToLook": "Visit the banker in Bellhaven or ask for the Steward of Coin at another town hall.",
-      "whatsNew": [
-        "Keep gold in an account and draw it out in another town. Robbers can take only what you carry.",
-        "Earn interest on the gold you leave there for a full season. You can pay loans straight from the account.",
-        "Choose the town carefully. If it falls, the gold held there is at risk. A family heir can inherit the account.",
-        "Pick up skill training where you left off when you load a save. Past work counts toward your next guild exam.",
-        "Look for harvest fairs, wedding invitations and search parties. An invitation can pass if you leave it too long."
       ]
     }
   ]

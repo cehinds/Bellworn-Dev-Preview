@@ -1,19 +1,19 @@
 {
   "channel": "dev",
-  "source": "df62dc8f9766e659165f8f2cdd6738d9f625b5a7",
-  "branch": "chore/trial-1468",
-  "version": "0.1.11.198",
-  "lifetimeBuild": 1468,
-  "id": "9526bfa9d9b69c2b675c",
-  "staged": "2026-12-31T02:03:55.056Z",
+  "source": "04f84d11b12fdc0802e7f33d66b8b3f76a0eb709",
+  "branch": "chore/trial-1469",
+  "version": "0.1.11.199",
+  "lifetimeBuild": 1469,
+  "id": "1e6f2c8359363e70a77d",
+  "staged": "2026-12-31T06:27:43.463Z",
   "downloads": [],
-  "whereToLook": "Take some bait down to the water. If you catch supper, save me a plate.",
+  "whereToLook": "Listen at the door of the Hollow. That rhythm on the other side is how you fight.",
   "whatsNew": [
-    "Each fish has a favorite bait. Fishing takes an hour, and you can cook what you catch.",
-    "Town stories now open in the conversation panel, with room to read before you choose what to do.",
-    "People you meet can hand you something or leave town as a result of your choice.",
-    "Bosses watch for an opening before they strike.",
-    "Look for new stories at home, in villages and around the campfire.",
-    "Sit down for a game of Planks at the inn. Watch what the other player does with the dice."
+    "The Hollow changes when you leave. Open a chest and one might bite back on your next visit.",
+    "A wolf’s bite on the road at night can change you. Seek out the white pool or wait to see what happens.",
+    "You can answer letters, keep bees and put up a scarecrow at home.",
+    "Ring the guild bell when the town is under siege. Companies in the hall can march out to help.",
+    "The Old Word can take up to 70% of a boss’s health in one blow. Bosses gain less ground on their turn bar when companions hit.",
+    "With two friends you can split up to reach the back row. Watch who you leave without cover."
   ]
 }

@@ -1,0 +1,467 @@
+{
+  "rules": {
+    "good": 5,
+    "bad": 2,
+    "wall": 4,
+    "askSeconds": 14,
+    "askMost": 2,
+    "warms": 2,
+    "practiceMinutes": 60,
+    "coins": 3,
+    "coinDays": 1,
+    "eggShare": 20,
+    "eggMeals": 2,
+    "milkShare": 14,
+    "milkMeals": 2,
+    "troubleShare": 45,
+    "hensGold": 18,
+    "goatGold": 40,
+    "luteGold": 35,
+    "guestNights": 2,
+    "tuneSeconds": 28
+  },
+  "goods": [
+    {
+      "id": "lamp",
+      "gives": "light",
+      "name": "A lamp for the wall",
+      "note": "Something to read by, and to find the bed with.",
+      "gold": 12,
+      "says": "You hang the lamp where the draft can’t reach it. The corners of the room look friendlier already."
+    },
+    {
+      "id": "rug",
+      "gives": "rug",
+      "name": "A wool rug",
+      "note": "No more cold boards in the morning.",
+      "gold": 26,
+      "says": "You unroll the rug and walk across it twice. Barefoot, the second time."
+    },
+    {
+      "id": "curtain",
+      "gives": "warmth",
+      "name": "A thick door curtain",
+      "note": "There’s no fire in here. This keeps the wind out.",
+      "gold": 16,
+      "says": "You hang the curtain. The draft pushes at it, and gives up."
+    }
+  ],
+  "comforts": [
+    {
+      "id": "warmth",
+      "has": "It’s warm in here.",
+      "lacks": "It’s cold in here at night."
+    },
+    {
+      "id": "light",
+      "has": "There’s a lamp for the evenings.",
+      "lacks": "After dark you find your way by touch."
+    },
+    {
+      "id": "rug",
+      "has": "A rug keeps the cold off your feet.",
+      "lacks": "The floor is bare."
+    },
+    {
+      "id": "company",
+      "has": "And you’re not alone.",
+      "lacks": "It’s very quiet."
+    }
+  ],
+  "rooms": [
+    "You lay in the dark and heard the wind.",
+    "",
+    "",
+    "The room was good to wake up in.",
+    "You woke warm, with somebody moving about close by. You could have stayed there all day."
+  ],
+  "shapes": [
+    {
+      "shape": "horn",
+      "words": [
+        "horn",
+        "tusk",
+        "tine",
+        "claw",
+        "fang",
+        "spine",
+        "pincer",
+        "antler"
+      ]
+    },
+    {
+      "shape": "soft",
+      "words": [
+        "feather",
+        "veil",
+        "glove",
+        "thread",
+        "strap",
+        "fur",
+        "dust",
+        "page",
+        "collar"
+      ]
+    },
+    {
+      "shape": "blade",
+      "words": [
+        "spur",
+        "spoke",
+        "blade",
+        "splinter",
+        "clapper",
+        "key",
+        "needle",
+        "chain",
+        "pipe",
+        "pen",
+        "tongs"
+      ]
+    }
+  ],
+  "guests": [
+    {
+      "ask": "Where did you get {thing}?",
+      "told": "You tell {n} how it went at {place}. You leave out the part where you ran.",
+      "plain": "You tell {n} how it went. You leave out the part where you ran."
+    },
+    {
+      "ask": "Is that {thing}? On your wall?",
+      "told": "{n} hears all about {place}, and looks at the wall again, longer this time.",
+      "plain": "{n} hears the whole story, and looks at the wall again, longer this time."
+    },
+    {
+      "ask": "You kept {thing}. Why?",
+      "told": "You start with {place} and end up somewhere else entirely. {n} doesn’t mind.",
+      "plain": "You start at the beginning and end up somewhere else entirely. {n} doesn’t mind."
+    },
+    {
+      "ask": "There’s a story behind {thing}, isn’t there?",
+      "told": "There is. {n} makes you tell the bit at {place} twice.",
+      "plain": "There is. {n} makes you tell the best bit twice."
+    }
+  ],
+  "marks": [
+    {
+      "id": "stain",
+      "needs": "evening",
+      "years": 0,
+      "line": "There’s a stain on the floor from the evening {n} told a story with both hands."
+    },
+    {
+      "id": "chair",
+      "needs": "",
+      "years": 1,
+      "line": "One chair is worn smooth. Nobody else sits in it."
+    },
+    {
+      "id": "notches",
+      "needs": "child",
+      "years": 0,
+      "line": "Notches climb the door frame: {n}. The lowest ones are hard to believe now."
+    },
+    {
+      "id": "cups",
+      "needs": "partner",
+      "years": 0,
+      "line": "Two cups by the basin. {n}’s is the one with the chip."
+    },
+    {
+      "id": "claw",
+      "needs": "gate",
+      "years": 0,
+      "line": "Something once scratched at the door. You never sanded it out."
+    },
+    {
+      "id": "path",
+      "needs": "",
+      "years": 2,
+      "line": "There’s a pale path in the boards, from the bed to the window."
+    },
+    {
+      "id": "step",
+      "needs": "",
+      "years": 3,
+      "line": "Your foot knows which board creaks, and steps over it."
+    },
+    {
+      "id": "hook",
+      "needs": "gone",
+      "years": 0,
+      "line": "{n}’s hook by the door is still free. Nobody has hung anything on it."
+    },
+    {
+      "id": "smoke",
+      "needs": "",
+      "years": 5,
+      "line": "The beam above your bed has gone dark from all those lamps."
+    }
+  ],
+  "stainMorning": "There’s a new stain on the floor. {n} is very sorry, and very busy with a cloth.",
+  "troubles": [
+    {
+      "id": "washing",
+      "who": "goat",
+      "tells": "The goat has eaten half of {p}’s washing. {p} is at the gate with the other half.",
+      "answers": [
+        {
+          "label": "Pay for the shirts",
+          "gold": 6,
+          "warms": 2,
+          "says": "{p} counts the coins, looks at the goat, and scratches it behind the ear after all."
+        },
+        {
+          "label": "Give {p} the milk for a while",
+          "gold": 0,
+          "warms": 1,
+          "milk": true,
+          "says": "{p} goes home with a full can. The goat looks proud of itself."
+        }
+      ]
+    },
+    {
+      "id": "roof",
+      "who": "goat",
+      "tells": "The goat is on the roof. You don’t know how. It doesn’t seem to know either.",
+      "answers": [
+        {
+          "label": "Climb up after it",
+          "gold": 0,
+          "warms": 0,
+          "says": "It lets you come within an arm’s length, and then jumps down by itself."
+        },
+        {
+          "label": "Wait until it’s hungry",
+          "gold": 0,
+          "warms": 0,
+          "says": "At supper it stands in the yard as if nothing had happened."
+        }
+      ]
+    },
+    {
+      "id": "hat",
+      "who": "goat",
+      "tells": "{p} came by for a chat and went home without a hat. The goat is still chewing.",
+      "answers": [
+        {
+          "label": "Buy {p} a new one",
+          "gold": 4,
+          "warms": 2,
+          "says": "{p} says the new one is better. The goat thinks so too, by the look of it."
+        },
+        {
+          "label": "Say you saw nothing",
+          "gold": 0,
+          "warms": -1,
+          "says": "{p} looks at you, and at the goat, and at the bit of felt on its chin."
+        }
+      ]
+    },
+    {
+      "id": "nest",
+      "who": "hens",
+      "tells": "The hens have stopped laying in the coop. They have a place of their own, and they won’t say where.",
+      "answers": [
+        {
+          "label": "Follow the loudest one",
+          "gold": 0,
+          "warms": 0,
+          "eggs": true,
+          "says": "She leads you twice round the house and straight to a pile of eggs under the cart."
+        },
+        {
+          "label": "Let them have their secret",
+          "gold": 0,
+          "warms": 0,
+          "says": "A week from now there will be chicks, or a terrible smell."
+        }
+      ]
+    },
+    {
+      "id": "neighbor",
+      "who": "hens",
+      "tells": "Your hens have been scratching up {p}’s beans. {p} has brought them back, under both arms.",
+      "answers": [
+        {
+          "label": "Send {p} home with eggs",
+          "gold": 0,
+          "warms": 2,
+          "says": "{p} takes the eggs, and says the beans were poor this year anyway."
+        },
+        {
+          "label": "Mend the fence",
+          "gold": 0,
+          "warms": 1,
+          "says": "You mend it together. The hens watch and take note of the low spot."
+        }
+      ]
+    },
+    {
+      "id": "fox",
+      "who": "hens",
+      "tells": "Something went round the coop last night. The hens are all there, but none of them wants to talk about it.",
+      "answers": [
+        {
+          "label": "Sit up with them tonight",
+          "gold": 0,
+          "warms": 0,
+          "says": "Nothing comes. Toward morning one of them falls asleep on your boot."
+        },
+        {
+          "label": "Put a heavier bar on the door",
+          "gold": 0,
+          "warms": 0,
+          "says": "You hear it try the door once more that night, and then go and bother somebody else."
+        }
+      ]
+    }
+  ],
+  "songs": [
+    {
+      "id": "barrel",
+      "name": "The Barrel Song",
+      "hard": false,
+      "seed": 4101
+    },
+    {
+      "id": "miller",
+      "name": "The Miller’s Three Boots",
+      "hard": false,
+      "seed": 4117
+    },
+    {
+      "id": "ferry",
+      "name": "Row Me Over",
+      "hard": false,
+      "seed": 4133
+    },
+    {
+      "id": "lantern",
+      "name": "The Lantern on the Hill",
+      "hard": true,
+      "seed": 4159
+    }
+  ],
+  "stages": [
+    {
+      "name": "You don’t know it yet.",
+      "alone": [
+        "You find the first four notes. Not in order.",
+        "Your fingers hurt. The lute doesn’t sound happy either."
+      ],
+      "heard": [
+        "Somebody next door shuts a window.",
+        "A dog gets up and leaves.",
+        "“Is it broken?” somebody asks outside."
+      ],
+      "friend": [
+        "Is that the tune, or are you tuning it?",
+        "I have to go and see about something. Anything."
+      ]
+    },
+    {
+      "name": "You can play it, badly.",
+      "alone": [
+        "You get to the end. It’s the same song that you began, more or less.",
+        "Two wrong notes, both of them loud."
+      ],
+      "heard": [
+        "Somebody shuts a window, but gently.",
+        "Outside, somebody sings along to show you how it goes."
+      ],
+      "friend": [
+        "I knew that one! Near the end, I did.",
+        "Better. I only winced once."
+      ]
+    },
+    {
+      "name": "You can play it.",
+      "alone": [
+        "You play it through. For a moment your hands know more than you do."
+      ],
+      "heard": [
+        "Somebody hums it on the way past.",
+        "A window opens a little."
+      ],
+      "friend": [
+        "Again? No, really. Again.",
+        "My aunt used to play that. Not as well."
+      ]
+    },
+    {
+      "name": "You play it well.",
+      "alone": [
+        "You play it as it should be, and sit still for a while afterwards."
+      ],
+      "heard": [
+        "Steps stop outside, and don’t go on until you’ve finished.",
+        "Two people have stopped under the window. Neither says a word."
+      ],
+      "friend": [
+        "Don’t stop.",
+        "I didn’t know you had that in you."
+      ]
+    }
+  ],
+  "steps": [
+    0,
+    2,
+    5,
+    8
+  ],
+  "words": {
+    "room": "Your home",
+    "roomNote": "What it’s like here, and what hangs on the wall",
+    "buy": "{g}",
+    "poor": "You don’t have the gold for that.",
+    "hang": "Hang something on the wall",
+    "hangNote": "You carry things that have a story",
+    "hangAsk": "What goes up on the wall?",
+    "hung": "You knock in a nail and hang up {thing}. You step back. A little to the left. There.",
+    "wallFull": "The wall is full.",
+    "wall": "On the wall: {l}.",
+    "take": "Take down {thing}",
+    "taken": "You take it down. The nail stays.",
+    "tell": "Tell {n} the story",
+    "tellNote": "Asked about {thing}",
+    "look": "Look around",
+    "lookNote": "You’ve lived here a while",
+    "wallName": "Your trophies",
+    "notchName": "Notches",
+    "stainName": "An old stain",
+    "hangsAt": "It hangs on your wall at home.",
+    "stock": "Animals",
+    "stockNote": "Hens and a goat",
+    "stockNone": "The yard is quiet. A few hens would change that, and a goat would change it more.",
+    "hens": "Buy some hens",
+    "hensNote": "Eggs, now and then",
+    "hensCome": "{p} brings them over in a basket. They walk round the yard once and own it.",
+    "goat": "Buy a goat",
+    "goatNote": "Milk, and opinions",
+    "goatCome": "The goat comes on a rope behind {p}. By the time you reach the gate it has eaten the rope.",
+    "hensStand": "The hens are busy with something under the hedge.",
+    "eggsReady": "There are eggs in the straw.",
+    "goatStand": "The goat looks at you as if you were late.",
+    "milkReady": "The goat wants milking, and says so.",
+    "eggs": "Take the eggs",
+    "eggsTaken": "They’re still warm. You make a tart of them before anybody can say omelette.",
+    "milk": "Milk the goat",
+    "milkTaken": "She kicks the pail over once, for form’s sake. The rest will make a cheese.",
+    "noRoom": "Your pack has no room for more of it.",
+    "trouble": "There’s trouble in the yard",
+    "henName": "Your hens",
+    "goatName": "Your goat",
+    "seller": "a neighbor",
+    "lute": "A lute",
+    "luteNote": "Old, but the neck is straight",
+    "luteBought": "You try a string. The merchant smiles and says nothing.",
+    "play": "Play the lute",
+    "playNote": "Learn a song, or play one you know",
+    "playAsk": "What will you play?",
+    "locked": "Learn the other three first. This one is hard.",
+    "coin": "When you look up, somebody has left you a few coins.",
+    "again": "Your fingers have had enough of learning for today.",
+    "learned": "You know a little more of it now."
+  }
+}
