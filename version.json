@@ -1,19 +1,18 @@
 {
   "channel": "dev",
-  "source": "25f3777022d3c5e5ad7261cb06e6414649add2b8",
-  "branch": "chore/trial-1465",
-  "version": "0.1.11.195",
-  "lifetimeBuild": 1465,
-  "id": "97c08049e90cb0b57ad4",
-  "staged": "2026-12-31T00:18:50.898Z",
+  "source": "c9790474a765b5cc23e0319d3c8a5af9d567137a",
+  "branch": "chore/trial-1466",
+  "version": "0.1.11.196",
+  "lifetimeBuild": 1466,
+  "id": "df0a021bae45020d0bdc",
+  "staged": "2026-12-31T00:50:51.666Z",
   "downloads": [],
-  "whereToLook": "Ask a local what to see, read the notice board, then see how your company handles a fight on its own.",
+  "whereToLook": "Visit the banker in Bellhaven or ask for the Steward of Coin at another town hall.",
   "whatsNew": [
-    "Directions name the place once. A bookseller can help you find a copy of a book the guild has bought up.",
-    "Friends and foes weigh who needs help and who is close to falling. In Auto, your hero can give orders too.",
-    "The skill map responds to the keys shown on Choose and Go on. Card text and victory buttons have more room.",
-    "The fight log tells you when a mana stone cracks. Each class ability has its own picture.",
-    "A guest partway through a meal at the inn stays at the table when you load the game.",
-    "Loading a save no longer marks a scholar's quest complete when you never took the job."
+    "Keep gold in an account and draw it out in another town. Robbers can take only what you carry.",
+    "Earn interest on the gold you leave there for a full season. You can pay loans straight from the account.",
+    "Choose the town carefully. If it falls, the gold held there is at risk. A family heir can inherit the account.",
+    "Pick up skill training where you left off when you load a save. Past work counts toward your next guild exam.",
+    "Look for harvest fairs, wedding invitations and search parties. An invitation can pass if you leave it too long."
   ]
 }

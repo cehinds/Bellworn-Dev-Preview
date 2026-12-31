@@ -2,6 +2,24 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "c9790474a765b5cc23e0319d3c8a5af9d567137a",
+      "branch": "chore/trial-1466",
+      "version": "0.1.11.196",
+      "lifetimeBuild": 1466,
+      "id": "df0a021bae45020d0bdc",
+      "staged": "2026-12-31T00:50:51.666Z",
+      "downloads": [],
+      "whereToLook": "Visit the banker in Bellhaven or ask for the Steward of Coin at another town hall.",
+      "whatsNew": [
+        "Keep gold in an account and draw it out in another town. Robbers can take only what you carry.",
+        "Earn interest on the gold you leave there for a full season. You can pay loans straight from the account.",
+        "Choose the town carefully. If it falls, the gold held there is at risk. A family heir can inherit the account.",
+        "Pick up skill training where you left off when you load a save. Past work counts toward your next guild exam.",
+        "Look for harvest fairs, wedding invitations and search parties. An invitation can pass if you leave it too long."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "25f3777022d3c5e5ad7261cb06e6414649add2b8",
       "branch": "chore/trial-1465",
       "version": "0.1.11.195",
@@ -33,25 +51,6 @@
         "The square now posts the council vote and the next court day.",
         "Guild accounts have a page of their own. Read the full list, then take a closer look if something seems off.",
         "A spell you’ve made your own keeps its original shape and effect when you cast it or hold it."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "0c8ccae46649b85cb171930fbeff192e7eb7e252",
-      "branch": "chore/trial-1463",
-      "version": "0.1.11.193",
-      "lifetimeBuild": 1463,
-      "id": "33de5af9fbf96d343040",
-      "staged": "2026-12-30T23:18:58.363Z",
-      "downloads": [],
-      "whereToLook": "Take a friend to the market and listen. Then ask two strangers for directions to the same place.",
-      "whatsNew": [
-        "Your companions have a few words about hats. Some locals might tell you why they won't mark your map.",
-        "Townsfolk still eat, sleep and change shifts while you rest. They'll pick up where they left off when you load a save.",
-        "Dark hair catches more light at the edges. Windows under deep eaves reflect less of the sky.",
-        "Sworn friends can step between you and a blow or strike with you. A sworn company can choose a name and a banner.",
-        "Look for mana stones in mines and caves. Pour spare mana into one at rest, or break it for a burst of power.",
-        "Scholars sell their own books. Check your skill notes to see which friend or scholar taught you a trick."
       ]
     }
   ]

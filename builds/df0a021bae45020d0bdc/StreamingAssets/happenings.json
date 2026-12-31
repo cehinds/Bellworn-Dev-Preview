@@ -1,0 +1,316 @@
+{
+  "rules": { "first": 2, "most": 3, "apart": 1, "apartMore": 2, "patience": 30, "kept": 80, "fitting": 12, "worn": 40, "luck": 25 },
+  "happenings": [
+    {
+      "id": "harvestFair", "title": "The harvest fair", "ideas": [201], "big": true, "rest": 300, "when": ["autumn", "not state shortage"],
+      "cast": [ { "id": "baker", "who": "anyone" }, { "id": "rival", "who": "anyone" }, { "id": "judge", "who": "old" } ],
+      "words": [
+        { "id": "pie", "of": ["plum pie", "onion pie", "pear pie with too much clove", "pie nobody will name"] },
+        { "id": "turnip", "of": ["looks like the last mayor", "has two noses", "seems to be asleep", "has a beard"] }
+      ],
+      "beats": [
+        {
+          "id": "talk", "where": "town", "with": "judge", "lasts": 4, "told": "The harvest fair is coming to {H}. {judge} judges the pies again.",
+          "scene": ["“The fair’s in a few days, and I’m to judge the pies.”", "“{baker} and {rival} haven’t said good morning since last year’s. Whatever I pick, I’ll have to move house.”"],
+          "ways": [
+            { "id": "honest", "label": "“Say what you taste.”", "line": "“You don’t live here,” says {judge}, but writes it down.", "next": "fair", "does": [ { "what": "warm", "who": "judge", "by": 1 } ] },
+            { "id": "both", "label": "“Give them both a ribbon.”", "line": "{judge} thinks about it for a long time. “Coward’s way out. I like it.”", "next": "shared", "does": [ { "what": "warm", "who": "judge", "by": 1 } ] }
+          ],
+          "without": [ { "id": "came", "next": "fair" } ]
+        },
+        {
+          "id": "fair", "where": "town", "from": 9, "to": 21, "lasts": 2, "told": "Stalls are up in {H}. The fair is on.", "spot": "The fair table", "prop": "stock",
+          "goal": "Go to the harvest fair in {H} before it packs up.",
+          "scene": ["Trestles, straw, cider in buckets. Somebody has entered a turnip that {turnip}.", "{baker} brought a {pie}. {rival} brought the same pie, and says so loudly."],
+          "ways": [
+            { "id": "baker", "label": "Praise {baker}’s pie", "minutes": 60, "line": "{baker} cuts you the largest piece. {rival} watches you chew.", "kind": "making", "fact": "{baker} won the pie table at the fair in {H}.",
+              "does": [ { "what": "warm", "who": "baker", "by": 2 }, { "what": "warm", "who": "rival", "by": -1 }, { "what": "mood", "id": "hope", "by": 6 } ],
+              "echoes": [ { "who": "baker", "after": 2, "text": "“I hung the ribbon over the oven. {rival} walks past it twice a day.”" }, { "who": "rival", "after": 2, "text": "“You’ve no tongue in your head. That crust was raw.”" } ] },
+            { "id": "rival", "label": "Praise {rival}’s pie", "minutes": 60, "line": "{rival} goes red to the ears. {baker} takes the other pie home untouched.", "kind": "making", "fact": "{rival} won the pie table at the fair in {H}.",
+              "does": [ { "what": "warm", "who": "rival", "by": 2 }, { "what": "warm", "who": "baker", "by": -1 }, { "what": "mood", "id": "hope", "by": 6 } ],
+              "echoes": [ { "who": "rival", "after": 2, "text": "“Years I’ve waited for that ribbon. I wore it to bed.”" }, { "who": "baker", "after": 2, "text": "“It was my grandmother’s recipe. Ask {rival} where they got it.”" } ] },
+            { "id": "turnip", "label": "Vote for the turnip", "minutes": 60, "line": "The turnip wins. For a moment both bakers are on the same side.", "kind": "making", "fact": "A turnip won the pie table at the fair in {H}.",
+              "does": [ { "what": "bond", "who": "baker", "with": "rival", "by": 2 }, { "what": "warm", "who": "judge", "by": 1 }, { "what": "mood", "id": "hope", "by": 6 } ],
+              "echoes": [ { "who": "judge", "after": 1, "text": "“They’re planting it behind the well. There was a speech.”" } ] }
+          ],
+          "without": [
+            { "id": "wonBaker", "kind": "making", "fact": "{baker} won the pie table at the fair in {H}.", "does": [ { "what": "bond", "who": "baker", "with": "rival", "by": -1 }, { "what": "mood", "id": "hope", "by": 4 } ] },
+            { "id": "wonRival", "kind": "making", "fact": "{rival} won the pie table at the fair in {H}.", "does": [ { "what": "bond", "who": "baker", "with": "rival", "by": -1 }, { "what": "mood", "id": "hope", "by": 4 } ] }
+          ]
+        },
+        {
+          "id": "shared", "where": "town", "from": 9, "to": 21, "wait": 2, "lasts": 2, "told": "Stalls are up in {H}. The fair is on.", "spot": "The fair table", "prop": "stock",
+          "goal": "Go to the harvest fair in {H} before it packs up.",
+          "scene": ["{judge} ties two ribbons to two pies and steps back out of reach.", "{baker} looks at {rival}. Then {rival} laughs, and the whole table breathes out."],
+          "ways": [
+            { "id": "eat", "label": "Eat a piece of each", "minutes": 60, "line": "They taste exactly the same. You keep that to yourself.", "kind": "making", "fact": "{baker} and {rival} shared the ribbon at the fair in {H}.",
+              "does": [ { "what": "bond", "who": "baker", "with": "rival", "by": 3 }, { "what": "warm", "who": "baker", "by": 1 }, { "what": "warm", "who": "rival", "by": 1 }, { "what": "mood", "id": "hope", "by": 8 } ],
+              "echoes": [ { "who": "rival", "after": 3, "text": "“We’re baking together next year, {baker} and I. Don’t tell anyone which of us burned the first one.”" } ] }
+          ],
+          "without": [ { "id": "shared", "kind": "making", "fact": "{baker} and {rival} shared the ribbon at the fair in {H}.", "does": [ { "what": "bond", "who": "baker", "with": "rival", "by": 3 }, { "what": "mood", "id": "hope", "by": 6 } ] } ]
+        }
+      ]
+    },
+    {
+      "id": "wedding", "title": "{first} and {second}", "ideas": [213], "rest": 90, "when": ["known 2"],
+      "cast": [ { "id": "first", "who": "inlove" }, { "id": "second", "who": "sweetheart", "of": "first" }, { "id": "guest", "who": "anyone" } ],
+      "words": [ { "id": "mishap", "of": ["The bench under the uncles gives way.", "A goat has eaten the flowers.", "The fiddler knows one tune.", "It rains into the soup."] } ],
+      "beats": [
+        {
+          "id": "asked", "where": "town", "with": "first", "lasts": 5, "told": "{first} and {second} are getting married.",
+          "scene": ["“{second} and I are getting married. There’s a chair for you, if you want it.”"],
+          "ways": [
+            { "id": "yes", "label": "“I’ll be there.”", "line": "“Good. Eat before you come, my aunt is cooking.”", "next": "promised", "does": [ { "what": "warm", "who": "first", "by": 1 } ] },
+            { "id": "no", "label": "“I’ll be on the road.”", "line": "“Then we’ll keep you some cake. It’ll last. It’s that kind of cake.”", "next": "without" }
+          ],
+          "without": [ { "id": "unasked", "next": "without" } ]
+        },
+        {
+          "id": "promised", "where": "town", "from": 10, "to": 23, "wait": 2, "waitMore": 1, "lasts": 2, "told": "{first} and {second} are getting married today. The tables are out.",
+          "spot": "The wedding table", "prop": "stock", "goal": "Go to the wedding in {H}. You said you’d come.",
+          "scene": ["Your chair is between {guest} and somebody’s grandmother. {mishap}", "Then it goes quiet, and they’re all looking at you. Somebody has told them you’d say a few words."],
+          "ways": [
+            { "id": "warmly", "label": "Say what you wish them", "minutes": 120, "line": "You keep it short. {second} cries anyway, and {first} pretends to look for a fork.", "kind": "marriage", "fact": "{first} and {second} were married in {H}.",
+              "does": [ { "what": "warm", "who": "first", "by": 2 }, { "what": "warm", "who": "second", "by": 2 }, { "what": "mood", "id": "hope", "by": 6 } ],
+              "echoes": [ { "who": "second", "after": 3, "text": "“{first} says your speech in their sleep. Not all of it. The end.”" } ] },
+            { "id": "joke", "label": "Tell the story about the goat", "minutes": 120, "line": "The young ones howl. {guest} has to go outside.", "kind": "marriage", "fact": "{first} and {second} were married in {H}.",
+              "does": [ { "what": "warm", "who": "first", "by": 1 }, { "what": "warm", "who": "guest", "by": 2 }, { "what": "mood", "id": "hope", "by": 6 } ],
+              "echoes": [ { "who": "guest", "after": 2, "text": "“The goat! I told it at work. They sent me home.”" } ] },
+            { "id": "sit", "label": "Raise your cup and sit down", "minutes": 120, "line": "“To them,” you say. It turns out that’s enough.", "kind": "marriage", "fact": "{first} and {second} were married in {H}.",
+              "does": [ { "what": "warm", "who": "first", "by": 1 }, { "what": "warm", "who": "second", "by": 1 }, { "what": "mood", "id": "hope", "by": 6 } ] }
+          ],
+          "without": [
+            { "id": "missed", "kind": "marriage", "fact": "{first} and {second} were married in {H}.", "does": [ { "what": "warm", "who": "first", "by": -2 }, { "what": "mood", "id": "hope", "by": 4 } ],
+              "echoes": [ { "who": "first", "after": 1, "days": 40, "text": "“We kept your chair free until the candles were out.”" } ] }
+          ]
+        },
+        {
+          "id": "without", "where": "town", "from": 10, "to": 23, "wait": 2, "waitMore": 1, "lasts": 1, "told": "{first} and {second} are getting married today. The tables are out.", "spot": "The wedding table", "prop": "stock",
+          "scene": ["Long tables, a borrowed cloth, half the street. {mishap}", "{first} sees you at the edge of it and moves over on the bench."],
+          "ways": [
+            { "id": "stay", "label": "Sit down with them", "minutes": 120, "line": "You’re given a plate before you’re given a name. By the end you know all of theirs.", "kind": "marriage", "fact": "{first} and {second} were married in {H}.",
+              "does": [ { "what": "warm", "who": "first", "by": 2 }, { "what": "warm", "who": "second", "by": 1 }, { "what": "mood", "id": "hope", "by": 6 } ],
+              "echoes": [ { "who": "first", "after": 3, "text": "“You came after all. {second} won a bet on that.”" } ] }
+          ],
+          "without": [ { "id": "wed", "kind": "marriage", "fact": "{first} and {second} were married in {H}.", "does": [ { "what": "mood", "id": "hope", "by": 4 } ] } ]
+        }
+      ]
+    },
+    {
+      "id": "rainAtTheInn", "title": "Rained in", "ideas": [209, 229], "rest": 12, "when": ["rain"],
+      "cast": [ { "id": "quiet", "who": "stranger" }, { "id": "regular", "who": "anyone" } ],
+      "words": [
+        { "id": "steam", "of": ["Coats steam on every hook.", "There’s a puddle under each chair.", "The dog has the place by the fire.", "Somebody has hung their washing on the antlers."] },
+        { "id": "matter", "of": ["the brother who went to sea", "the winter the well froze", "a horse that was better than most people", "the song their mother never finished"] }
+      ],
+      "beats": [
+        {
+          "id": "full", "where": "inn", "from": 10, "to": 23, "lasts": 1,
+          "scene": ["Nobody’s working in this. {steam}", "The only free place is beside {quiet}, who never talks to anyone."],
+          "ways": [
+            { "id": "sit", "label": "Sit down by {quiet}", "minutes": 60, "line": "For a while you both watch the window. Then {quiet} tells you about {matter}.", "does": [ { "what": "warm", "who": "quiet", "by": 2 }, { "what": "ease", "who": "quiet", "by": 2 } ],
+              "echoes": [ { "who": "quiet", "after": 1, "days": 30, "text": "“I talked too much, that day in the rain. I’ve slept better since.”" } ] },
+            { "id": "round", "label": "Buy the wet ones something hot", "price": 6, "minutes": 60, "line": "Cups go round. {regular} moves over, and suddenly there’s room for everybody.", "does": [ { "what": "warm", "who": "regular", "by": 1 }, { "what": "warm", "who": "quiet", "by": 1 }, { "what": "mood", "id": "hope", "by": 3 } ],
+              "echoes": [ { "who": "regular", "after": 2, "text": "“Looks like rain, doesn’t it? No? Pity.”" } ] }
+          ],
+          "without": [ { "id": "dry", "does": [ { "what": "bond", "who": "quiet", "with": "regular", "by": 1 } ] } ]
+        }
+      ]
+    },
+    {
+      "id": "regularsChair", "title": "The chair by the window", "ideas": [229], "rest": 0, "when": ["heard death"],
+      "cast": [ { "id": "friend", "who": "grieving" }, { "id": "newcomer", "who": "anyone" } ],
+      "beats": [
+        {
+          "id": "empty", "where": "inn", "from": 17, "to": 24, "lasts": 6,
+          "scene": ["Every seat has its owner here. Tonight one by the window is empty, and there’s a full cup in front of it.", "{newcomer} is about to sit down. {friend} has seen it, and says nothing."],
+          "ways": [
+            { "id": "stop", "label": "Take {newcomer} to your own table", "minutes": 30, "line": "{friend} nods to you across the room. That’s all, and it’s a good deal.", "does": [ { "what": "warm", "who": "friend", "by": 2 }, { "what": "warm", "who": "newcomer", "by": 1 } ],
+              "echoes": [ { "who": "friend", "after": 4, "days": 30, "text": "“I drank the cup myself, in the end. It was time.”" } ] },
+            { "id": "tell", "label": "Ask {friend} who sat there", "minutes": 60, "line": "{friend} tells it badly, with all the wrong bits first. {newcomer} stays standing until the end.", "does": [ { "what": "ease", "who": "friend", "by": 4 }, { "what": "bond", "who": "friend", "with": "newcomer", "by": 2 } ],
+              "echoes": [ { "who": "newcomer", "after": 3, "days": 30, "text": "“{friend} gave me the chair. I’m to keep it warm, not fill it.”" } ] }
+          ],
+          "without": [ { "id": "sat", "does": [ { "what": "bond", "who": "friend", "with": "newcomer", "by": -1 } ] }, { "id": "kept", "does": [ { "what": "ease", "who": "friend", "by": 1 } ] } ]
+        }
+      ]
+    },
+    {
+      "id": "clerkWorries", "title": "The clerk won’t hand it over", "ideas": [243], "rest": 45, "when": ["member"],
+      "cast": [ { "id": "clerk", "who": "trade", "of": "Steward" } ],
+      "words": [ { "id": "job", "of": ["the cellar job", "the job at the old mill", "the one with the wolves", "the night watch at the ford"] } ],
+      "beats": [
+        {
+          "id": "refuses", "where": "town", "with": "clerk", "lasts": 8,
+          "scene": ["“I had {job} here for you. I’ve put it back.”", "“I write down how people leave and how they come in again. You should see your page.”"],
+          "ways": [
+            { "id": "listen", "label": "“You’re right. I’ll sleep first.”", "line": "“Nobody ever says that.” {clerk} looks at you as if you might be ill.", "next": "after", "does": [ { "what": "warm", "who": "clerk", "by": 2 }, { "what": "ease", "who": "clerk", "by": 3 } ] },
+            { "id": "insist", "label": "“It’s my neck.”", "line": "“It’s my ink.” But {clerk} pushes the slip across.", "next": "after", "does": [ { "what": "ease", "who": "clerk", "by": -2 } ] },
+            { "id": "page", "label": "“Show me the page.”", "line": "Under your name there’s only one word, again and again: back. {clerk} takes the book away quickly.", "next": "after", "does": [ { "what": "warm", "who": "clerk", "by": 1 }, { "what": "ease", "who": "clerk", "by": 1 } ] }
+          ],
+          "without": [ { "id": "silent" } ]
+        },
+        {
+          "id": "after", "where": "town", "with": "clerk", "wait": 4, "waitMore": 3, "lasts": 10,
+          "scene": ["{clerk} looks up, looks you over, and lets out a breath.", "“Back,” says {clerk}, and writes it down."],
+          "ways": [
+            { "id": "thanks", "label": "“Thank you for counting.”", "line": "“Somebody has to.” The pen stays where it is a moment longer than it needs to.", "does": [ { "what": "warm", "who": "clerk", "by": 2 }, { "what": "ease", "who": "clerk", "by": 3 } ],
+              "echoes": [ { "who": "clerk", "after": 5, "days": 40, "text": "“I’ve bought a thicker book. Take that as a hope.”" } ] },
+            { "id": "whole", "label": "“All fingers, look.”", "line": "{clerk} actually counts them.", "does": [ { "what": "warm", "who": "clerk", "by": 1 }, { "what": "ease", "who": "clerk", "by": 2 } ] }
+          ],
+          "without": [ { "id": "unsaid", "does": [ { "what": "ease", "who": "clerk", "by": -1 } ] } ]
+        }
+      ]
+    },
+    {
+      "id": "rookies", "title": "Beginners and a cave", "ideas": [244], "big": true, "rest": 120, "company": "new",
+      "cast": [ { "id": "eager", "who": "member" }, { "id": "careful", "who": "member" } ],
+      "words": [ { "id": "gear", "of": ["one lamp and no oil", "a very new sword and a very old map", "three ropes, all too short", "a pot, for afterwards"] } ],
+      "beats": [
+        {
+          "id": "setOut", "where": "hall", "lasts": 2, "told": "{P} have taken their first cave. They were singing.",
+          "scene": ["{P} are packing at the long table. They have {gear}.", "“It’s only goblins,” says {eager}. {careful} laughs, a little late."],
+          "ways": [
+            { "id": "warn", "label": "Tell them what a cave is like", "minutes": 60, "line": "{careful} asks the right questions. {eager} asks how much a goblin ear is worth.", "next": "warned", "does": [ { "what": "warm", "who": "careful", "by": 2 } ] },
+            { "id": "kit", "label": "Buy them oil and bandages", "price": 25, "minutes": 60, "line": "“We’ll pay you back out of the treasure,” says {eager}.", "next": "warned", "does": [ { "what": "warm", "who": "eager", "by": 1 }, { "what": "warm", "who": "careful", "by": 1 } ] },
+            { "id": "luck", "label": "Wish them luck", "line": "They wave until the corner. {careful} waves longest.", "next": "overdue" }
+          ],
+          "without": [ { "id": "left", "next": "overdue" } ]
+        },
+        {
+          "id": "warned", "where": "hall", "wait": 3, "waitMore": 1, "lasts": 3, "told": "{P} came back from their first cave. They’re very quiet and very alive.",
+          "goal": "Hear how it went for {P} at the guild house.",
+          "scene": ["{P} have a table to themselves. There’s mud on it, and nobody has minded.", "“We heard them before we saw them, like you said,” says {careful}. “So we left. Then we came back with smoke.”"],
+          "ways": [
+            { "id": "proud", "label": "“Leaving was the clever part.”", "minutes": 30, "line": "{eager} looks up. It hadn’t felt clever until now.", "kind": "rescue", "fact": "{P} came home whole from their first cave.", "does": [ { "what": "warm", "who": "eager", "by": 2 }, { "what": "warm", "who": "careful", "by": 2 }, { "what": "standing", "by": 1 } ] },
+            { "id": "drink", "label": "Pay for their supper", "price": 12, "minutes": 60, "line": "They eat like people who have just found out about food.", "kind": "rescue", "fact": "{P} came home whole from their first cave.", "does": [ { "what": "warm", "who": "eager", "by": 3 }, { "what": "warm", "who": "careful", "by": 2 }, { "what": "standing", "by": 1 } ] }
+          ],
+          "without": [ { "id": "home", "kind": "rescue", "fact": "{P} came home whole from their first cave." } ]
+        },
+        {
+          "id": "overdue", "where": "site", "wait": 2, "lasts": 4, "told": "{P} should have been back from {S} by now.", "spot": "A lamp in the dark", "prop": "pack",
+          "goal": "Look for {P} at {S}. They’re overdue.",
+          "scene": ["A lamp on its side, still warm. Farther in, somebody is counting aloud to keep calm.", "It’s {careful}. {eager} can’t walk, and whatever did that is between you and them."],
+          "ways": [
+            { "id": "fight", "label": "Get between them", "needs": "fight", "minutes": 30, "line": "You bring them out one at a time. {eager} asks if that was all of the goblins.", "kind": "rescue", "fact": "{P} were brought out of a cave alive.",
+              "does": [ { "what": "warm", "who": "careful", "by": 4 }, { "what": "warm", "who": "eager", "by": 4 }, { "what": "hurt", "who": "eager", "by": 1 }, { "what": "standing", "by": 2 }, { "what": "mood", "id": "hope", "by": 5 } ] },
+            { "id": "lure", "label": "Draw it off with the lamp", "needs": "party", "minutes": 60, "line": "Your friends make a great deal of noise at the wrong end of the cave. It works.", "kind": "rescue", "fact": "{P} were brought out of a cave alive.",
+              "does": [ { "what": "warm", "who": "careful", "by": 3 }, { "what": "warm", "who": "eager", "by": 3 }, { "what": "standing", "by": 2 } ] }
+          ],
+          "without": [
+            { "id": "crawled", "share": 3, "kind": "rescue", "fact": "{P} crawled out of their first cave by themselves. They don’t sing now.", "does": [ { "what": "hurt", "who": "eager", "by": 2 }, { "what": "ease", "who": "careful", "by": -4 }, { "what": "mood", "id": "fear", "by": 4 } ] },
+            { "id": "lost", "share": 1, "line": "It’s too much for you. By the time you can stand, they’ve dragged themselves out past you.", "kind": "rescue", "fact": "{P} got out of their first cave badly hurt.", "does": [ { "what": "hurt", "who": "eager", "by": 3 }, { "what": "hurt", "who": "careful", "by": 1 }, { "what": "mood", "id": "fear", "by": 6 } ] }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "searchParty", "title": "Three days late", "ideas": [249], "big": true, "rest": 60, "company": "out",
+      "cast": [ { "id": "lead", "who": "member" }, { "id": "waiting", "who": "anyone" } ],
+      "words": [ { "id": "left", "of": ["a half-finished game of cards", "a coat over a chair", "a letter nobody has opened", "a bowl for the cat"] } ],
+      "beats": [
+        {
+          "id": "cups", "where": "hall", "lasts": 3, "told": "{P} are three days late.", "does": [ { "what": "delay", "by": 5 } ],
+          "scene": ["The cups of {P} are still on their table, and {left}. Nobody has cleared it.", "“They said {S}, and three days,” says {waiting}. “It’s been six.”"],
+          "ways": [
+            { "id": "go", "label": "“I’ll look for them.”", "line": "{waiting} gives you a lantern and doesn’t say be careful.", "next": "trail", "does": [ { "what": "warm", "who": "waiting", "by": 2 } ] },
+            { "id": "calm", "label": "“They’ve been late before.”", "line": "“Not {lead},” says {waiting}, and straightens a cup.", "next": "waits", "does": [ { "what": "ease", "who": "waiting", "by": 1 } ] }
+          ],
+          "without": [ { "id": "nobody", "next": "waits" } ]
+        },
+        {
+          "id": "trail", "where": "site", "lasts": 5, "spot": "A cold camp", "prop": "bundle", "goal": "Look for {P} at {S}.",
+          "scene": ["A cold fire, packs in a row, and a drag mark that goes the wrong way.", "{lead} is behind the rocks with a splinted leg and an arrow on the string. It takes a moment until it’s lowered."],
+          "ways": [
+            { "id": "carry", "label": "Get them all home", "minutes": 180, "line": "It’s a long way with a stretcher. {lead} complains the whole time, which is a good sign.", "kind": "rescue", "fact": "{P} were found at {S} and carried home.",
+              "does": [ { "what": "warm", "who": "lead", "by": 4 }, { "what": "warm", "who": "waiting", "by": 3 }, { "what": "home" }, { "what": "hurt", "who": "lead", "by": 1 }, { "what": "standing", "by": 2 }, { "what": "mood", "id": "hope", "by": 6 } ],
+              "echoes": [ { "who": "waiting", "after": 1, "days": 30, "text": "“I washed the cups. All of them. I’ve never enjoyed it so much.”" } ] },
+            { "id": "fight", "label": "Deal with what did this first", "needs": "fight", "line": "It won’t follow anyone home now. {lead} wants the head for the wall.", "kind": "slaying", "fact": "What had pinned {P} down at {S} is dead.",
+              "does": [ { "what": "warm", "who": "lead", "by": 5 }, { "what": "home" }, { "what": "warm", "who": "waiting", "by": 2 }, { "what": "standing", "by": 3 }, { "what": "mood", "id": "hope", "by": 6 } ],
+              "echoes": [ { "who": "waiting", "after": 1, "days": 30, "text": "“They tell it as if they’d done it themselves. I know better.”" } ] }
+          ],
+          "without": [
+            { "id": "alone", "share": 1, "kind": "rescue", "fact": "{P} limped home from {S} by themselves.", "does": [ { "what": "hurt", "who": "lead", "by": 2 }, { "what": "warm", "who": "waiting", "by": -1 } ] },
+            { "id": "lost", "share": 0, "line": "You get yourself out, and no more than that. {lead} saw you try.", "kind": "rescue", "fact": "{P} limped home from {S} by themselves.", "does": [ { "what": "hurt", "who": "lead", "by": 2 }, { "what": "warm", "who": "lead", "by": 1 } ] }
+          ]
+        },
+        {
+          "id": "waits", "where": "hall", "wait": 3, "lasts": 2,
+          "scene": ["{lead} is back, thinner, with a stick. The others are asleep where they sat down.", "“We thought somebody might come,” says {lead}. It isn’t said to anyone in particular."],
+          "ways": [
+            { "id": "sorry", "label": "“I should have.”", "line": "“Next time,” says {lead}, and pushes a stool over with the stick.", "kind": "rescue", "fact": "{P} limped home from {S} by themselves.", "does": [ { "what": "warm", "who": "lead", "by": 1 }, { "what": "hurt", "who": "lead", "by": 2 } ] },
+            { "id": "food", "label": "Fetch them something hot", "price": 10, "line": "Nobody wakes up. The bowls are empty in the morning.", "kind": "rescue", "fact": "{P} limped home from {S} by themselves.", "does": [ { "what": "warm", "who": "lead", "by": 2 }, { "what": "warm", "who": "waiting", "by": 1 }, { "what": "hurt", "who": "lead", "by": 2 } ] }
+          ],
+          "without": [ { "id": "back", "kind": "rescue", "fact": "{P} limped home from {S} by themselves.", "does": [ { "what": "hurt", "who": "lead", "by": 2 } ] } ]
+        }
+      ]
+    },
+    {
+      "id": "tableStaysSet", "title": "The table nobody takes", "ideas": [250], "rest": 60, "company": "bereaved",
+      "cast": [ { "id": "left", "who": "member" }, { "id": "asker", "who": "anyone" } ],
+      "words": [ { "id": "thing", "of": ["A knife stuck in the wood where it always was.", "One cup, upside down.", "A stool tipped against the edge.", "A candle somebody keeps replacing."] } ],
+      "beats": [
+        {
+          "id": "set", "where": "hall", "lasts": 12, "told": "Nobody sits at the table of {P} just now.",
+          "scene": ["The hall is full, and one table isn’t. {thing}", "It belongs to {P}. They’re one fewer than they were."],
+          "ways": [
+            { "id": "stand", "label": "Stand there a moment", "minutes": 15, "line": "Someone turns the noise down without being asked. {left} has seen you.", "next": "free", "does": [ { "what": "warm", "who": "left", "by": 2 }, { "what": "ease", "who": "left", "by": 2 } ] },
+            { "id": "drink", "label": "Leave a full cup on it", "price": 3, "line": "By evening there are nine cups. Nobody says who began it.", "next": "free", "does": [ { "what": "warm", "who": "left", "by": 3 }, { "what": "mood", "id": "hope", "by": 3 } ] }
+          ],
+          "without": [ { "id": "passed", "next": "free" } ]
+        },
+        {
+          "id": "free", "where": "hall", "wait": 16, "waitMore": 6, "lasts": 4,
+          "scene": ["{asker} stands by the empty table with friends behind them. “Is this one free?”", "The hall goes quiet. {left} is looking at you, of all people."],
+          "ways": [
+            { "id": "yes", "label": "“Sit. Leave one stool.”", "line": "They sit down carefully, as if the wood were hot. {left} brings them the first jug.", "does": [ { "what": "bond", "who": "left", "with": "asker", "by": 2 }, { "what": "ease", "who": "left", "by": 5 }, { "what": "warm", "who": "asker", "by": 1 } ],
+              "echoes": [ { "who": "asker", "after": 3, "days": 30, "text": "“We still leave the stool. Nobody told us how long, so we’ll just go on.”" } ] },
+            { "id": "no", "label": "“Not yet.”", "line": "They nod and stand along the wall with their bowls. {left} wipes the table again.", "does": [ { "what": "warm", "who": "left", "by": 2 }, { "what": "warm", "who": "asker", "by": -1 } ] },
+            { "id": "ask", "label": "“Ask {left}, not me.”", "line": "It takes {left} a while. Then a chair is pulled out, and that’s the answer.", "does": [ { "what": "bond", "who": "left", "with": "asker", "by": 3 }, { "what": "ease", "who": "left", "by": 3 } ],
+              "echoes": [ { "who": "asker", "after": 3, "days": 30, "text": "“{left} told us who sat where. We try to be worth it.”" } ] }
+          ],
+          "without": [ { "id": "taken", "does": [ { "what": "bond", "who": "left", "with": "asker", "by": 1 }, { "what": "ease", "who": "left", "by": 2 } ] } ]
+        }
+      ]
+    },
+    {
+      "id": "childrenPlay", "title": "Playing at being you", "ideas": [365], "rest": 90, "when": ["storied", "known 4"],
+      "cast": [ { "id": "watcher", "who": "anyone" } ],
+      "words": [ { "id": "wolf", "of": ["the smallest one", "a boy with a wooden spoon", "a girl in her mother’s boots", "the one who is always late"] }, { "id": "sword", "of": ["a broom", "half a fence post", "a very long carrot", "a soup ladle"] } ],
+      "beats": [
+        {
+          "id": "play", "where": "town", "from": 9, "to": 19, "lasts": 3, "spot": "Children at play", "prop": "stock",
+          "scene": ["Children have piled up crates to fight on. One of them is you, with {sword}.", "The wolf is {wolf}, again. Then they notice who’s standing there. “Tell us how it really went!”"],
+          "ways": [
+            { "id": "true", "label": "Tell them how it was", "minutes": 30, "line": "“That’s all?” says {wolf}. They agree among themselves to keep their version.", "does": [ { "what": "warm", "who": "watcher", "by": 1 }, { "what": "mood", "id": "hope", "by": 2 } ],
+              "echoes": [ { "who": "watcher", "after": 2, "text": "“They’ve put a dragon in now. I thought you should know.”" } ] },
+            { "id": "wolf", "label": "Offer to be the wolf", "minutes": 30, "line": "You die four times, each time louder. {watcher} leans out of a window to see who’s howling.", "does": [ { "what": "warm", "who": "watcher", "by": 2 }, { "what": "mood", "id": "hope", "by": 4 } ],
+              "echoes": [ { "who": "watcher", "after": 2, "text": "“Best wolf this street ever had. They’re asking when you’re back.”" } ] }
+          ],
+          "without": [ { "id": "supper" } ]
+        }
+      ]
+    },
+    {
+      "id": "puppetPlay", "title": "The puppet play", "ideas": [367], "rest": 120, "when": ["storied", "not rain"],
+      "cast": [ { "id": "neighbor", "who": "anyone" } ],
+      "words": [
+        { "id": "player", "of": ["Old Tibbet", "Mistress Quill", "One-Glove Hob", "Aunt Farthing"] },
+        { "id": "friend", "of": ["a donkey", "a goose in a hat", "a sack with eyes", "a talking spade"] }
+      ],
+      "beats": [
+        {
+          "id": "show", "where": "town", "from": 14, "to": 22, "lasts": 3, "told": "{player} is in {H} with the puppets. The play is a new one.", "spot": "The puppet cart", "prop": "cart",
+          "scene": ["“{D}” That’s how it begins, in a squeaky voice, and from there on nothing is true.", "You’re very tall in it. Your best friend is {friend}, and gets all the laughs."],
+          "ways": [
+            { "id": "clap", "label": "Clap with the others", "minutes": 60, "line": "{player} bows, sees you, and bows a good deal lower.", "does": [ { "what": "warm", "who": "neighbor", "by": 1 }, { "what": "mood", "id": "hope", "by": 4 } ],
+              "echoes": [ { "who": "neighbor", "after": 1, "text": "“You’re shorter than your puppet. Nobody minds.”" } ] },
+            { "id": "correct", "label": "Shout what really happened", "minutes": 60, "line": "“Everyone’s a critic,” squeaks your puppet. The whole square turns round.", "does": [ { "what": "warm", "who": "neighbor", "by": 2 }, { "what": "mood", "id": "hope", "by": 5 } ],
+              "echoes": [ { "who": "neighbor", "after": 1, "text": "“They’ve put the shouting in. It’s the best part now.”" } ] },
+            { "id": "pay", "label": "Pay for a better ending", "price": 8, "minutes": 60, "line": "You get a crown, a horse and a kiss from the moon. {friend} gets a speech.", "does": [ { "what": "warm", "who": "neighbor", "by": 1 }, { "what": "standing", "by": 1 } ] }
+          ],
+          "without": [ { "id": "gone", "does": [ { "what": "mood", "id": "hope", "by": 2 } ] } ]
+        }
+      ]
+    }
+  ]
+}
