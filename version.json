@@ -1,19 +1,17 @@
 {
   "channel": "dev",
-  "source": "1651fc2c308a261b18b9234f989e7e56ed77e468",
-  "branch": "chore/trial-1481",
-  "version": "0.1.12.10",
-  "lifetimeBuild": 1481,
-  "id": "f418053c6e4cf64fec28",
-  "staged": "2026-12-31T19:23:08.579Z",
+  "source": "6ceba1469903a381451386929a616c2685951479",
+  "branch": "chore/trial-1482",
+  "version": "0.1.12.11",
+  "lifetimeBuild": 1482,
+  "id": "cd04d1edc82ab672cbb6",
+  "staged": "2026-12-31T19:58:09.179Z",
   "downloads": [],
-  "whereToLook": "Open Realm to rent out a house in another town. If nobody wants it, have it repaired and see who comes to the door.",
+  "whereToLook": "Build a school or a company house away from Bellhaven. Step inside and check your town on the map.",
   "whatsNew": [
-    "Your ledger shows the rent you collected. Each house lists what the tenant agreed to pay.",
-    "Found a school, field a ball team or raise a company in Bellhaven. A company you send to war stays on your payroll until it returns.",
-    "Ask your first company about the job before you join. Your nine o’clock guild meeting appears once on the calendar.",
-    "Friends spread out in crowded fights. Aim Evening Coat at “All of you” to see the full cost and the Block each person gets.",
-    "Throw a barrel and it leaves the floor. A blocked throw lands on the defender without a clash of swords.",
-    "Choose “Lead me there” and your destination returns after supper. Herb beds tell you what you need to plant."
+    "You can set up a school, hire a company or start a ball team on open ground in other towns.",
+    "In Bellhaven, company guards leave their posts when you send them to war. You can hire again when they come home.",
+    "At a workshop, Max tells you how many supplies you can carry, pay for and buy from the stock on hand.",
+    "Clothiers and bulk merchants mark prices you can afford. In battle, Auto takes account of Slag you’ve already scraped off."
   ]
 }

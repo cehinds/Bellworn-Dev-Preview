@@ -1,0 +1,172 @@
+{
+  "loader": "tri1482.loader.js",
+  "framework": "tri1482.framework.js.unityweb",
+  "wasm": "tri1482.wasm.unityweb",
+  "version": "0.1.12.11",
+  "lifetimeBuild": 1482,
+  "data": "tri1482.data.unityweb",
+  "dataBytes": 412000658,
+  "parts": [
+    "tri1482.data.unityweb.000.bin",
+    "tri1482.data.unityweb.001.bin",
+    "tri1482.data.unityweb.002.bin",
+    "tri1482.data.unityweb.003.bin",
+    "tri1482.data.unityweb.004.bin",
+    "tri1482.data.unityweb.005.bin",
+    "tri1482.data.unityweb.006.bin",
+    "tri1482.data.unityweb.007.bin",
+    "tri1482.data.unityweb.008.bin",
+    "tri1482.data.unityweb.009.bin",
+    "tri1482.data.unityweb.010.bin",
+    "tri1482.data.unityweb.011.bin",
+    "tri1482.data.unityweb.012.bin",
+    "tri1482.data.unityweb.013.bin",
+    "tri1482.data.unityweb.014.bin",
+    "tri1482.data.unityweb.015.bin",
+    "tri1482.data.unityweb.016.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    9347474
+  ],
+  "partSha256": [
+    "85c237f72dda7d1e58e880d6b3d1622b9cf89947b759c03a5c86646b7803efb5",
+    "c653b8d49cde6327411c89bc5947deaaa98f3a918e71b6dac4f6061101f3fef0",
+    "08d8546ef07334a133219780c41db9cdc9280f3d1b8ef0261d9c6142c42c0acf",
+    "2a82354e6c832bc5a6c85a83a5901bb1aba0ff53d02ec1a059b1c1b0946fdbd4",
+    "e4c52258edd012cddd58ebce013f73f002b8947bcf61790bc1c6bfc09e80378d",
+    "b9f636aaab4863912860fb46ac27744a061db99fb202dfcc0b065767c327ad71",
+    "0914d9cd8c26bed27996aab461b687a08e0a6ab0e5e877ec024bb79dc496d75a",
+    "ac732f4bc04b2085f6e2cac1ece0e10d1b1543a8464cfe48ea5ec1eb8b2b5913",
+    "b06146480bafdc5a195841a6184c01d61eee175a902871dbc417e54dd3e793b9",
+    "5fcaab02386b963da728a66b56c923de70a33be45587c376c12829121eba1fb1",
+    "72efedee8487533d5d5fe8f1d9e55b14329674231c8e7398afdcf9b6de8668c3",
+    "3b899b5e6c673ea48af62a4888c13f88f6f982755fb2b2cff03d9676f3d9fa2b",
+    "759922acc277fb1ccae1bc4ee17a05a87e67d0f85e83a52021c7af01edb87220",
+    "343534c0372eb4163ed019d0c0c201b9339d54cd2c9fe23112698ed77b71ed83",
+    "40dd14c9e705053e8b5f4a8eecab030444fc9327f45c6834c62e5acd8dba84f1",
+    "62ef58d7c7744d15456dd70f3be4bfea34cac9526cc21eecaa6a3cb9972030ff",
+    "d3b2ec5df9d7aeeda51aa447e23ef369e6bc63863989fa18b8a79d1338a71d1d"
+  ],
+  "id": "cd04d1edc82ab672cbb6",
+  "channel": "dev",
+  "source": "6ceba1469903a381451386929a616c2685951479",
+  "branch": "chore/trial-1482",
+  "staged": "2026-12-31T19:58:09.179Z",
+  "downloads": [],
+  "whereToLook": "Build a school or a company house away from Bellhaven. Step inside and check your town on the map.",
+  "whatsNew": [
+    "You can set up a school, hire a company or start a ball team on open ground in other towns.",
+    "In Bellhaven, company guards leave their posts when you send them to war. You can hire again when they come home.",
+    "At a workshop, Max tells you how many supplies you can carry, pay for and buy from the stock on hand.",
+    "Clothiers and bulk merchants mark prices you can afford. In battle, Auto takes account of Slag you’ve already scraped off."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "cd04d1edc82ab672cbb6",
+    "rawSha256": "39239842ee6ef9d5e0a1e946c5720f3d0f109160fa51ecdeaf7172d0d14dbfc2",
+    "dataBytes": 412000658,
+    "parts": [
+      {
+        "sha256": "85c237f72dda7d1e58e880d6b3d1622b9cf89947b759c03a5c86646b7803efb5",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c653b8d49cde6327411c89bc5947deaaa98f3a918e71b6dac4f6061101f3fef0",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "08d8546ef07334a133219780c41db9cdc9280f3d1b8ef0261d9c6142c42c0acf",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "2a82354e6c832bc5a6c85a83a5901bb1aba0ff53d02ec1a059b1c1b0946fdbd4",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e4c52258edd012cddd58ebce013f73f002b8947bcf61790bc1c6bfc09e80378d",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b9f636aaab4863912860fb46ac27744a061db99fb202dfcc0b065767c327ad71",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "0914d9cd8c26bed27996aab461b687a08e0a6ab0e5e877ec024bb79dc496d75a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ac732f4bc04b2085f6e2cac1ece0e10d1b1543a8464cfe48ea5ec1eb8b2b5913",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b06146480bafdc5a195841a6184c01d61eee175a902871dbc417e54dd3e793b9",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "5fcaab02386b963da728a66b56c923de70a33be45587c376c12829121eba1fb1",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "72efedee8487533d5d5fe8f1d9e55b14329674231c8e7398afdcf9b6de8668c3",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "3b899b5e6c673ea48af62a4888c13f88f6f982755fb2b2cff03d9676f3d9fa2b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "759922acc277fb1ccae1bc4ee17a05a87e67d0f85e83a52021c7af01edb87220",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "343534c0372eb4163ed019d0c0c201b9339d54cd2c9fe23112698ed77b71ed83",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "40dd14c9e705053e8b5f4a8eecab030444fc9327f45c6834c62e5acd8dba84f1",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "62ef58d7c7744d15456dd70f3be4bfea34cac9526cc21eecaa6a3cb9972030ff",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d3b2ec5df9d7aeeda51aa447e23ef369e6bc63863989fa18b8a79d1338a71d1d",
+        "bytes": 9347474,
+        "shared": false
+      }
+    ]
+  }
+}
