@@ -2,6 +2,24 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "2711284cb277be8da15555f9284aa887a2b21dfb",
+      "branch": "chore/trial-1475",
+      "version": "0.1.12.4",
+      "lifetimeBuild": 1475,
+      "id": "46351703c3c19731c5e5",
+      "staged": "2026-12-31T10:38:07.620Z",
+      "downloads": [],
+      "whereToLook": "When a friend brings you a pair of boots from the next bed, take them and check your Armory.",
+      "whatsNew": [
+        "Somebody Else’s Boots go into your pack when you say yes. An older journey that accepted them gets one pair too.",
+        "You can keep the socks off the inn board and the jar of honey your friend offers you.",
+        "Stand close to the person you want to talk to. At a counter, step up to the person serving you.",
+        "In conversation, the place, day and hour stand out without coloring the whole sentence.",
+        "Townsfolk take longer walks. Your company crosses bridges before looking for a place to wait."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "095ad6ce9b449ef513915236fe4fe447c8931a87",
       "branch": "chore/trial-1474",
       "version": "0.1.12.3",
@@ -35,25 +53,6 @@
         "Casting Evening Coat over the whole party costs one extra mana and shields each person a little less.",
         "On the road, the face buttons show what they do. Use X for the item in your hand with the default controls.",
         "The small map and quest line fade together. After the meeting, try tracking a quest and finding the date on the calendar."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "b98308e3500699aec842d92f25ddd392c91b7c6e",
-      "branch": "chore/trial-1472",
-      "version": "0.1.12.1",
-      "lifetimeBuild": 1472,
-      "id": "da364eb4ea09b413263f",
-      "staged": "2026-12-31T08:59:49.288Z",
-      "downloads": [],
-      "whereToLook": "The Walker raises a fist. Beside you, a wagon eases off the road to let him pass.",
-      "whatsNew": [
-        "Pick up your weapon and pack together in the hospital. Your first flask is in the pack.",
-        "On the road, watch the Walker’s arm. You have a turn to guard or interrupt his blow.",
-        "Split the Bell Giant’s bronze with cold and heat and your blade can get through.",
-        "Rent out a house or open a school. Come back after a long trip and the books catch up one month at a time.",
-        "Violet edges warn that a spell is slipping. Low health takes priority. Hold Y to end your turn on a controller.",
-        "Keep your settings in a file. When you load it, the game tells you which controls it couldn’t use."
       ]
     }
   ]

@@ -1,18 +1,18 @@
 {
   "channel": "dev",
-  "source": "095ad6ce9b449ef513915236fe4fe447c8931a87",
-  "branch": "chore/trial-1474",
-  "version": "0.1.12.3",
-  "lifetimeBuild": 1474,
-  "id": "317f0dc4648d9d952469",
-  "staged": "2026-12-31T09:58:43.437Z",
+  "source": "2711284cb277be8da15555f9284aa887a2b21dfb",
+  "branch": "chore/trial-1475",
+  "version": "0.1.12.4",
+  "lifetimeBuild": 1475,
+  "id": "46351703c3c19731c5e5",
+  "staged": "2026-12-31T10:38:07.620Z",
   "downloads": [],
-  "whereToLook": "Watch for Reflected when you aim at the Silver Witness. Check where your next blow will land before you strike.",
+  "whereToLook": "When a friend brings you a pair of boots from the next bed, take them and check your Armory.",
   "whatsNew": [
-    "A red Reflected warning tells you when part or all of your blow will come back at you. It also shows with Target details off.",
-    "Cancel a Move from Waiting cards and the card it covered returns to your hand. No stamina is spent.",
-    "When the healer starts talking, there’s one Continue prompt. You can still see your replies before it’s your turn.",
-    "Listen to your companions over supper at the Last Crossing. The bowl on the table no longer shines through your back.",
-    "The bedside pack adds one crimson flask to your supplies. You pick up your weapon at the same time."
+    "Somebody Else’s Boots go into your pack when you say yes. An older journey that accepted them gets one pair too.",
+    "You can keep the socks off the inn board and the jar of honey your friend offers you.",
+    "Stand close to the person you want to talk to. At a counter, step up to the person serving you.",
+    "In conversation, the place, day and hour stand out without coloring the whole sentence.",
+    "Townsfolk take longer walks. Your company crosses bridges before looking for a place to wait."
   ]
 }
