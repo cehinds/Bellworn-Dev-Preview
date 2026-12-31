@@ -1,15 +1,18 @@
 {
   "channel": "dev",
-  "source": "85c7c48c03353bcb52b8f1ffde85cac90afecd3e",
-  "branch": "chore/trial-1478",
-  "version": "0.1.12.7",
-  "lifetimeBuild": 1478,
-  "id": "5c6aa86fa6e33ec2a005",
-  "staged": "2026-12-31T12:23:35.098Z",
+  "source": "749ee0080524d4b3eb1760c8ce2569de67f8c78b",
+  "branch": "chore/trial-1479",
+  "version": "0.1.12.8",
+  "lifetimeBuild": 1479,
+  "id": "c924560bd9479e309512",
+  "staged": "2026-12-31T12:51:38.909Z",
   "downloads": [],
-  "whereToLook": "Cross a bridge with your party, then wait on the far bank.",
+  "whereToLook": "Try a barrel throw before taking an animal shape, or take a bench home and turn it to fit.",
   "whatsNew": [
-    "Companions take the bend at the water’s edge instead of cutting across a sliver of river.",
-    "When a boulder blocks a companion’s resting spot, they’ll look for a clear way off the bridge after two failed tries."
+    "Wolf, bear and owl cards show your animal. Bear’s Roar reaches both rows. Wingbeat slows the survivors it hits.",
+    "Barrels, falling lights and a chance to talk have their own cards. Check the damage before you act and watch the barrel fly.",
+    "At your own bed, find house options on the first page. Companions’ words stay above the furniture controls.",
+    "Choose a farm or its quest in Places, even at a shared gate. The map tells you when you’re adding or removing a quest.",
+    "Your party leaves ambush plans until you’re away from the farm. The field keeps the farm’s name."
   ]
 }

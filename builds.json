@@ -2,6 +2,24 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "749ee0080524d4b3eb1760c8ce2569de67f8c78b",
+      "branch": "chore/trial-1479",
+      "version": "0.1.12.8",
+      "lifetimeBuild": 1479,
+      "id": "c924560bd9479e309512",
+      "staged": "2026-12-31T12:51:38.909Z",
+      "downloads": [],
+      "whereToLook": "Try a barrel throw before taking an animal shape, or take a bench home and turn it to fit.",
+      "whatsNew": [
+        "Wolf, bear and owl cards show your animal. Bear’s Roar reaches both rows. Wingbeat slows the survivors it hits.",
+        "Barrels, falling lights and a chance to talk have their own cards. Check the damage before you act and watch the barrel fly.",
+        "At your own bed, find house options on the first page. Companions’ words stay above the furniture controls.",
+        "Choose a farm or its quest in Places, even at a shared gate. The map tells you when you’re adding or removing a quest.",
+        "Your party leaves ambush plans until you’re away from the farm. The field keeps the farm’s name."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "85c7c48c03353bcb52b8f1ffde85cac90afecd3e",
       "branch": "chore/trial-1478",
       "version": "0.1.12.7",
@@ -30,24 +48,6 @@
         "When you furnish a house, the floor outline and controls show where a piece will fit. You can see what’s in the way if it won’t fit.",
         "Companions look for dry ground when leaving a bridge. They keep gates and crossings clear when they stop to look around.",
         "A guide gives you room when you’re standing in the doorway."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "9cda317a28726c950bd54aaa18772da585a02b85",
-      "branch": "chore/trial-1476",
-      "version": "0.1.12.5",
-      "lifetimeBuild": 1476,
-      "id": "02925cc155fa76941a35",
-      "staged": "2026-12-31T11:07:22.503Z",
-      "downloads": [],
-      "whereToLook": "Cross a bridge with your company, then stop on the far bank and see where your friends wait.",
-      "whatsNew": [
-        "Timber and stone bridges have wider decks. You can pass someone in the middle without stepping into the river.",
-        "A guide waits when you reach your destination. Townsfolk keep short pauses on a stroll and leave crossings clear.",
-        "You can pick a companion with the D-pad while their Talk prompt is still up, even if they just stopped walking.",
-        "If you leave the conversation about a jar of honey, you can still answer when you come back.",
-        "A trade shows the keepsake you received. Somebody Else’s Boots have their own picture in the Armory."
       ]
     }
   ]
