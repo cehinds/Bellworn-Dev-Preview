@@ -1,19 +1,19 @@
 {
   "channel": "dev",
-  "source": "d0b87ca4b0b9ad779f52d3f5048243de16fe7a6e",
-  "branch": "chore/trial-1470",
-  "version": "0.1.11.200",
-  "lifetimeBuild": 1470,
-  "id": "9ccba3603a8d4f55e1f2",
-  "staged": "2026-12-31T07:59:20.425Z",
+  "source": "b98308e3500699aec842d92f25ddd392c91b7c6e",
+  "branch": "chore/trial-1472",
+  "version": "0.1.12.1",
+  "lifetimeBuild": 1472,
+  "id": "da364eb4ea09b413263f",
+  "staged": "2026-12-31T08:59:49.288Z",
   "downloads": [],
-  "whereToLook": "A rope hangs over the last drop. Down in Evenfall, the moths are out and the light still hasn’t gone.",
+  "whereToLook": "The Walker raises a fist. Beside you, a wagon eases off the road to let him pass.",
   "whatsNew": [
-    "Follow a cave down three levels to Evenfall. Three wells have stopped running.",
-    "You can scout a house, choose who picks the lock and talk your way out when a heist goes wrong.",
-    "Ask around after a murder. Two people can lie about the same evening for very different reasons.",
-    "A companion can tell you a tall tale. You get to play the fight as they remember it.",
-    "Choosing one save keeps the backup from another window. Old checkpoints stay hidden while the browser finishes saving.",
-    "Town visits run more smoothly, and a good word at the guild now tells you what you earned."
+    "Pick up your weapon and pack together in the hospital. Your first flask is in the pack.",
+    "On the road, watch the Walker’s arm. You have a turn to guard or interrupt his blow.",
+    "Split the Bell Giant’s bronze with cold and heat and your blade can get through.",
+    "Rent out a house or open a school. Come back after a long trip and the books catch up one month at a time.",
+    "Violet edges warn that a spell is slipping. Low health takes priority. Hold Y to end your turn on a controller.",
+    "Keep your settings in a file. When you load it, the game tells you which controls it couldn’t use."
   ]
 }

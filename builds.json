@@ -2,6 +2,25 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "b98308e3500699aec842d92f25ddd392c91b7c6e",
+      "branch": "chore/trial-1472",
+      "version": "0.1.12.1",
+      "lifetimeBuild": 1472,
+      "id": "da364eb4ea09b413263f",
+      "staged": "2026-12-31T08:59:49.288Z",
+      "downloads": [],
+      "whereToLook": "The Walker raises a fist. Beside you, a wagon eases off the road to let him pass.",
+      "whatsNew": [
+        "Pick up your weapon and pack together in the hospital. Your first flask is in the pack.",
+        "On the road, watch the Walker’s arm. You have a turn to guard or interrupt his blow.",
+        "Split the Bell Giant’s bronze with cold and heat and your blade can get through.",
+        "Rent out a house or open a school. Come back after a long trip and the books catch up one month at a time.",
+        "Violet edges warn that a spell is slipping. Low health takes priority. Hold Y to end your turn on a controller.",
+        "Keep your settings in a file. When you load it, the game tells you which controls it couldn’t use."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "d0b87ca4b0b9ad779f52d3f5048243de16fe7a6e",
       "branch": "chore/trial-1470",
       "version": "0.1.11.200",
@@ -36,25 +55,6 @@
         "Ring the guild bell when the town is under siege. Companies in the hall can march out to help.",
         "The Old Word can take up to 70% of a boss’s health in one blow. Bosses gain less ground on their turn bar when companions hit.",
         "With two friends you can split up to reach the back row. Watch who you leave without cover."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "df62dc8f9766e659165f8f2cdd6738d9f625b5a7",
-      "branch": "chore/trial-1468",
-      "version": "0.1.11.198",
-      "lifetimeBuild": 1468,
-      "id": "9526bfa9d9b69c2b675c",
-      "staged": "2026-12-31T02:03:55.056Z",
-      "downloads": [],
-      "whereToLook": "Take some bait down to the water. If you catch supper, save me a plate.",
-      "whatsNew": [
-        "Each fish has a favorite bait. Fishing takes an hour, and you can cook what you catch.",
-        "Town stories now open in the conversation panel, with room to read before you choose what to do.",
-        "People you meet can hand you something or leave town as a result of your choice.",
-        "Bosses watch for an opening before they strike.",
-        "Look for new stories at home, in villages and around the campfire.",
-        "Sit down for a game of Planks at the inn. Watch what the other player does with the dice."
       ]
     }
   ]
