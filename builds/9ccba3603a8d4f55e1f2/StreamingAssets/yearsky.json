@@ -1,0 +1,162 @@
+{
+  "about": "What stands in the sky on certain days of the year, and what is kept on certain days on the ground (Combat/SkySigns.cs, Combat/YearDays.cs, Docs/YearAndSky.md). season: 0 spring, 1 summer, 2 autumn, 3 winter. from and until: where in the season it may begin, 0 to 1. lasts: nights or days in a row. starts and ends: hours; past 24 it runs into the next morning. ramp: hours until it is all there. every: years between two. {D} the date, {N} the people of the nation, {P} a person.",
+  "aheadDays": 30,
+  "eyeDays": 2,
+  "talkBefore": 6,
+  "talkShare": 40,
+  "signs": [
+    {
+      "id": "comet", "season": 0, "every": 2, "from": 0.3, "until": 0.6, "lasts": 8, "starts": 20, "ends": 28, "ramp": 1.5, "foretold": true,
+      "title": "The comet",
+      "told": "There’s a comet on its way. Look up after dark from {D} on. It will stay a few nights.",
+      "first": "There’s a new light in the sky, and it has a tail. Everybody who is still up has stopped walking.",
+      "chronicle": "Saw the comet.",
+      "topic": "the comet",
+      "before": [
+        {"said": "My aunt has seen the last one. She says it had a kinder face.", "answer": "Your aunt says that about everybody who left."},
+        {"said": "A comet, they say. Should we take the washing in?", "answer": "I’d leave it out. It might like us."}
+      ],
+      "during": [
+        {"said": "Is it coming closer?", "answer": "It’s going away. The tail tells you."},
+        {"said": "The baker is selling comet buns. They’re the old buns with a tail.", "answer": "I had four."},
+        {"said": "I asked it for something. Is that allowed?", "answer": "Did it answer? Then it’s allowed."}
+      ],
+      "words": [
+        "Did you see it? I stood in the yard until my feet were ice.",
+        "They say somebody important dies when it comes. My neighbor has been so polite to everyone since."
+      ],
+      "traderWords": ["Hats with a tail! It hangs down behind. You’ll be the talk of the lane."]
+    },
+    {
+      "id": "stars", "season": 1, "every": 1, "from": 0.45, "until": 0.75, "lasts": 1, "starts": 21, "ends": 28, "ramp": 1, "foretold": true,
+      "title": "Night of falling stars",
+      "told": "On {D} there will be falling stars. Find a place without lamps, and lie on your back.",
+      "first": "A star falls. Then another, and soon you’ve stopped counting.",
+      "chronicle": "Watched the stars fall.",
+      "topic": "the falling stars",
+      "before": [
+        {"said": "Where will you be when they fall?", "answer": "On my roof. Where I’ll be afterwards is up to the roof."},
+        {"said": "You get a wish for each one.", "answer": "Then I’ll need to start sorting them now."}
+      ],
+      "during": [
+        {"said": "There! Did you see that one?", "answer": "No. I was looking at the one before."},
+        {"said": "What do you wish for?", "answer": "I had a list. I’ve forgotten to bring it."}
+      ],
+      "words": [
+        "Shh. If you say your wish out loud it falls on somebody else.",
+        "My father took me up the hill for this once. I should have said thank you then."
+      ],
+      "traderWords": ["A hat, friend? The big ones have gone through roofs before. Straw, yes. It’s more for the feeling."]
+    },
+    {
+      "id": "eclipse", "season": 2, "every": 1, "from": 0.35, "until": 0.7, "lasts": 1, "starts": 11, "ends": 14, "ramp": 1.2, "foretold": true, "byDay": true,
+      "title": "The sun goes dark",
+      "told": "On {D}, around noon, the sun goes dark. It comes back. I’d stay near a door all the same, because some beasts take it for night.",
+      "first": "The birds stop. It’s noon, and there are stars.",
+      "chronicle": "Stood under the dark sun.",
+      "topic": "the dark sun",
+      "before": [
+        {"said": "They say the sun will go out.", "answer": "For good? I’ve only just painted the shutters."},
+        {"said": "I’m keeping the hens in that day.", "answer": "I’m keeping me in that day."}
+      ],
+      "during": [
+        {"said": "It’s cold. Why is it cold?", "answer": "Give me your hand. It comes back. It always has."},
+        {"said": "The rooster doesn’t know what to do.", "answer": "Nobody does."}
+      ],
+      "words": [
+        "I’m not afraid. I’m only holding on to this doorpost.",
+        "My grandmother banged pots until it came back. It has always worked."
+      ],
+      "traderWords": ["Sun hats! Half price while it’s dark. You’ll want one when it comes back, and by then I’ll have remembered the price."]
+    },
+    {
+      "id": "lights", "season": 3, "every": 1, "from": 0, "until": 1, "lasts": 1, "starts": 20, "ends": 29, "ramp": 1.5, "foretold": false, "nightShare": 35, "snowShare": 25,
+      "title": "Lights over the snow",
+      "told": "",
+      "first": "Green light comes up behind the hills and begins to move, like a curtain in the wind. You could stop for a while.",
+      "chronicle": "Saw the lights over the snow.",
+      "topic": "the lights in the north",
+      "before": [],
+      "during": [
+        {"said": "The lights are out again.", "answer": "Wave. My mother always waved."},
+        {"said": "They say you can hear them if you’re up in the snow.", "answer": "I’ve been up in the snow. I could hear my teeth."}
+      ],
+      "words": ["Go out of the gate and look north. No, leave the lamp here."],
+      "traderWords": []
+    }
+  ],
+  "deeds": [
+    {"id": "pray", "signs": ["eclipse"], "who": "", "label": "Pray with {P}", "scene": "{P} doesn’t know all the words, and neither do you. Together you get through it. When you look up, one edge of the sun is back.", "warm": 1, "fact": "Somebody from the guild prayed with {P} while the sun was dark."},
+    {"id": "wish", "signs": ["comet", "stars"], "who": "", "label": "Look up together", "scene": "You stand with your heads back until your necks hurt. {P} says nothing for a long time, and then: “I’m glad somebody else saw that.”", "warm": 1, "fact": "{P} stood outside with somebody from the guild and looked up."},
+    {"id": "hat", "signs": ["comet", "stars", "eclipse"], "who": "trader", "label": "Buy a hat", "scene": "It’s a terrible hat. {P} sets it straight on your head and steps back, very pleased.", "warm": 1, "gold": 3, "fact": "{P} sold a hat against the sky, and the buyer wore it."}
+  ],
+  "midwinter": {
+    "name": "Midwinter Night", "place": "every house", "at": 0.5, "starts": 17, "ends": 24,
+    "hint": "Knock anywhere. There’s a chair free.",
+    "door": "The door opens before you’ve finished knocking. “There you are,” says somebody. Behind them there’s a table, and one free chair.",
+    "rival": "The door opens. {P} looks at you for a while, and then at the snow. “It’s midwinter,” they say at last, and pull out the free chair.",
+    "sit": "Sit down",
+    "warmHands": "Only warm your hands",
+    "sat": [
+      "Nobody asks where you’ve been. You get the big spoon. After supper somebody puts a blanket round you.",
+      "They were in the middle of a story, and they start again from the beginning, for you.",
+      "The soup is hot and there’s too much of it. That’s on purpose, they say. Somebody else might still knock."
+    ],
+    "warmed": "You hold your hands to the fire until you can feel them again. The chair stays free. “For the next one, then,” they say.",
+    "later": "You’ve sat already tonight. They give you something hot in a cup, and you leave the chair for somebody else.",
+    "stay": "Stay a while",
+    "go": "Back out into the snow",
+    "words": ["Go home, or go to somebody else’s. Nobody should be out tonight.", "We’ve put the chair out. We always do. One year it was a goat."],
+    "after": "You kept our chair warm. Come again before next winter, will you?",
+    "minutes": 60, "warm": 1,
+    "fact": "Somebody from the guild came in out of the snow at midwinter, and {P} had the chair ready."
+  },
+  "nation": {
+    "hint": "It’s how {N} keep it. Come hungry.",
+    "hintBuilders": "The people who built this town have always kept it, whoever rules here.",
+    "join": "Join the feast",
+    "scene": "“You came!” {P} takes you by the sleeve. “{F}” There’s {food}. {music}",
+    "eat": "Eat with them",
+    "ate": "{table} You do as they do, and you’re only a little late each time. {P} fills your plate again without asking.",
+    "ask": "Ask what one doesn’t do here",
+    "asked": "{P} looks round first. “{rude}”",
+    "back": "Leave the table",
+    "after": "You ate like one of us. Well, nearly. We’ve all been talking about it.",
+    "minutes": 45, "warm": 1,
+    "fact": "A stranger ate with {P} at {feast}, and did nearly everything right.",
+    "music": [
+      {"land": "coast", "text": "Two people play one long horn, and the others stamp the beat like waves on a boat’s side."},
+      {"land": "hills", "text": "Somebody beats a kettle with a hammer, and a whole table sings low enough to shake the cups."},
+      {"land": "ash", "text": "They play on clay pots, each one tuned with water, and nobody claps until the last pot is still."},
+      {"land": "fen", "text": "The reed pipes sound a lot like frogs."},
+      {"land": "heights", "text": "One voice calls from a roof, and another answers from the far end of the street."},
+      {"land": "vale", "text": "There are three fiddles, and each plays something else."},
+      {"land": "", "text": "Somebody has a drum, and everybody tells them how to play it."}
+    ]
+  },
+  "dance": {
+    "ask": "Ask for a dance",
+    "base": 40, "perTrust": 14, "minutes": 20, "warm": 1, "wallWarm": 1,
+    "yes": [
+      "“Me?” {P} looks behind them, and then puts the cup down. You step on each other’s feet twice, and then you don’t anymore.",
+      "“I thought nobody would ask.” {P} leads, or you do. By the second round it goes quite well."
+    ],
+    "no": [
+      "“Oh. No. Not tonight.” {P} means it kindly.",
+      "{P} says something about their knee. Then somebody else asks, and the knee is better.",
+      "“With you?” {P} laughs, and stops when they see your face. “Sorry. No.”"
+    ],
+    "again": "You’ve already asked {P} tonight.",
+    "wall": "Stand by the wall",
+    "walls": [
+      "You stand by the wall with the others who were turned down. {Q} moves over a little. “They’ve got no ear for music anyway,” says {Q}.",
+      "By the wall it’s warm, and somebody has left a plate. {Q} holds it out to you. “Best place in the room,” says {Q}. “You can see everybody.”"
+    ],
+    "alone": "You stand by the wall. After a while the fiddler nods at you, over everybody’s heads.",
+    "back": "Never mind",
+    "afterDance": "My feet still hurt. I’d do it again.",
+    "afterNo": "About last night. I should have said yes. The one I danced with counts out loud.",
+    "afterWall": "I’ve stood by a lot of walls. That was a good evening.",
+    "fact": "{P} danced with somebody from the guild, and the fiddlers played it again."
+  }
+}

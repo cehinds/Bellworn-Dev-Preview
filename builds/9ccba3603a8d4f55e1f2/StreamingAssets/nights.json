@@ -1,0 +1,160 @@
+{
+  "about": "What there is only at night or in the ash, what the ash does to the breath, and the crows after a fight (Combat/HourSites.cs, AshBreath.cs, Crows.cs, Docs/NightAndAsh.md). set: ash, dark, moon, far (a landmark that shows itself from afar at any hour by its sign), or a sign in the sky (comet, stars, eclipse, lights; Docs/YearAndSky.md). rest: minutes one lies there and looks up. share: how often it comes among those of its set. back: days until it is there again, 0 for never.",
+  "sets": [
+    {
+      "id": "ash",
+      "cell": 36,
+      "share": 85
+    },
+    {
+      "id": "dark",
+      "cell": 34,
+      "share": 75
+    },
+    {
+      "id": "moon",
+      "cell": 130,
+      "share": 75
+    },
+    {
+      "id": "comet",
+      "cell": 56,
+      "share": 75
+    },
+    {
+      "id": "stars",
+      "cell": 36,
+      "share": 80
+    },
+    {
+      "id": "eclipse",
+      "cell": 36,
+      "share": 85
+    },
+    {
+      "id": "lights",
+      "cell": 44,
+      "share": 80
+    },
+    {
+      "id": "far",
+      "cell": 120,
+      "share": 70
+    }, {"id": "sisters", "cell": 110, "share": 55}
+  ],
+  "breath": {
+    "fills": 60,
+    "clears": 15,
+    "tastes": 0.3,
+    "heavy": 0.65,
+    "tires": 0.7,
+    "hurts": 1.2,
+    "least": 4,
+    "petalLeaves": 0.15,
+    "mostPetals": 9,
+    "shelterMinutes": 20,
+    "tasted": "The air tastes of old fires. You can stay a while, but not long.",
+    "weighs": "The ash is in your chest now. It’s time to turn back, or to find a cellar.",
+    "full": "You can’t get your breath. Every step costs you something.",
+    "free": "Clean air. You cough until your eyes run, and then it’s over.",
+    "petal": "You put a nightbell under your tongue. It opens, and you can breathe again.",
+    "friend": "I can’t… sorry. Can we go back? Just until I can breathe.",
+    "petalName": "Nightbells",
+    "petalKind": "Flower",
+    "petalAbout": "They only open after dark. Under the tongue they keep the ash out of your chest for a while."
+  },
+  "crows": {
+    "comes": 2,
+    "stays": 30,
+    "most": 6,
+    "from": 6,
+    "until": 20,
+    "friend": 3,
+    "chased": 2,
+    "wary": -3,
+    "title": "Crows",
+    "first": "They’ve come to see what’s left. One of them looks at you.",
+    "known": "One of them says something to the rest. They make room for you.",
+    "friends": "They’ve been waiting for you. The oldest walks up to your boots.",
+    "forgiven": "They haven’t forgotten. But you came quietly, and they stay.",
+    "feed": "Share your bread",
+    "feedNote": "A ration from your pack.",
+    "bait": "Give them the bait",
+    "baitNote": "It smells, but they don’t mind.",
+    "none": "You have none with you.",
+    "chase": "Chase them off",
+    "leave": "Leave them to it",
+    "fed": "They take it, one after the other. The last one looks at you for a long time.",
+    "fedAgain": "This time they come right up to you.",
+    "gone": "They go up all at once.",
+    "full": "They’re full. One is asleep on its feet.",
+    "gifts": [
+      {
+        "says": "The oldest puts something down before you and steps back. It’s a coin, and it’s been polished.",
+        "gold": 12
+      },
+      {
+        "says": "One drops a bit of silver on your boot, picks it up, and drops it again where you can see it.",
+        "matter": "silver",
+        "count": 1
+      },
+      {
+        "says": "They’ve brought you a long black feather.",
+        "matter": "feather",
+        "count": 3
+      },
+      {
+        "says": "It’s a button, then a pin, then a gold piece. They watch which one you like.",
+        "gold": 20
+      }
+    ]
+  },
+  "sisters": {"last": 8, "regard": 12, "elder": ["Halla", "Oda", "Runa", "Ismene"], "younger": ["Berit", "Tove", "Sunniva", "Asta"], "halves": ["combElder", "combYounger"]},
+  "things": [
+    {"set": "ash", "id": "cinderbloom", "share": 4, "title": "Grey flowers", "sees": "They came up after the fire and never got a color. The middle of each one is still warm.", "take": "Pick the warm ones", "taken": "They go out one by one in your hand. The dust of them stays hot.", "leave": "Leave them", "after": "Stalks, still a little warm.", "picture": "flowers", "parts": [{"piece": "Poppies_A", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Poppies_C", "east": 0.5, "south": 0.3, "yaw": 80, "scale": 1, "sunk": 0}], "herb": "ash", "herbs": 4, "back": 30},
+    {"set": "ash", "id": "galls", "share": 3, "title": "A black root", "sees": "It’s still alive, under the ash. It has got hold of your sleeve.", "take": "Cut the galls off", "taken": "It lets go of your sleeve.", "leave": "Pull your sleeve free", "after": "It has gone back under.", "picture": "jar", "parts": [{"piece": "RootCoil_A", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}], "herb": "gall", "herbs": 4, "back": 30},
+    {"set": "ash", "id": "runMetal", "share": 3, "title": "Something that ran", "sees": "A bell, or a row of pans, melted down. It’s a very good lump of metal.", "take": "Break a piece off", "taken": "It comes off with a clear ring.", "leave": "Leave it", "after": "There’s a piece missing.", "picture": "scales", "parts": [{"piece": "Ore_Heap", "east": 0, "south": 0, "yaw": 20, "scale": 0.7, "sunk": 0}], "matter": "silver", "count": 3, "back": 0},
+    {"set": "ash", "id": "deepBar", "share": 2, "title": "A smith’s floor", "sees": "The house and the forge have burned down. The bars lie where they were stacked, by size.", "take": "Take the best one", "taken": "You straighten the others.", "leave": "Leave them stacked", "after": "Stacked by size, one short.", "picture": "tools", "parts": [{"piece": "Ruin_Wall_Low", "east": 0, "south": -0.8, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Ore_Heap", "east": 0.2, "south": 0.4, "yaw": 70, "scale": 0.5, "sunk": 0}], "matter": "deepsteel", "count": 1, "back": 0},
+    {"set": "ash", "id": "whistle", "share": 2, "title": "A tin whistle", "sees": "It lies on a doorstep. The door is gone, and so is the house.", "take": "Take it with you", "taken": "You blow the ash out of it. It makes half a note.", "leave": "Put it back", "after": "A doorstep.", "picture": "bag", "parts": [{"piece": "Loose_Stones", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Toys", "east": 0.3, "south": 0.4, "yaw": 30, "scale": 0.7, "sunk": 0}], "keepsake": "ashWhistle"},
+    {"set": "ash", "id": "ringBox", "share": 2, "title": "A box in the wall", "sees": "The rest of the house is gone. Inside are two rings tied together with thread. The thread isn’t even brown.", "take": "Take the rings", "taken": "You leave them tied together.", "leave": "Shut the box", "after": "An empty place in a wall.", "picture": "crate", "parts": [{"piece": "Ruin_Wall_Low", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Ruin_Rubble_B", "east": 1, "south": 0.5, "yaw": 0, "scale": 1, "sunk": 0}], "keepsake": "ashRings"},
+    {"set": "ash", "id": "cellar", "share": 5, "title": "A cellar hatch", "sees": "It’s shut tight, and somebody packed clay round the edges. They knew what was coming.", "take": "Go down and breathe", "taken": "The air down here is old and cold, but it’s clean. You take your time.", "leave": "Leave it shut", "after": "", "picture": "barrel", "parts": [{"piece": "Mill_Hatch", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Ruin_Wall_Low", "east": 0, "south": -1.6, "yaw": 0, "scale": 1, "sunk": 0}], "shelter": true},
+    {"set": "dark", "id": "nightbell", "share": 6, "title": "Nightbells", "sees": "They’re shut all day, and open now. The air round them is very clean.", "take": "Pick two", "taken": "They stay open in your hand.", "leave": "Leave them open", "after": "They’ve shut for the night.", "picture": "flowers", "parts": [{"piece": "GlassBells_A", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "GlassBells_C", "east": 0.5, "south": 0.3, "yaw": 60, "scale": 1, "sunk": 0}], "petals": 2, "back": 12},
+    {"set": "dark", "id": "dewWeb", "share": 3, "title": "A web full of dew", "sees": "There’s a small moon in every drop. The spider sits in the middle.", "take": "Catch the drops", "taken": "You leave the spider in peace.", "leave": "Leave the web alone", "after": "She’s mending it.", "picture": "jar", "parts": [{"piece": "Snag_A", "east": 0, "south": 0, "yaw": 0, "scale": 0.6, "sunk": 0}], "herb": "dew", "herbs": 4, "back": 12},
+    {"set": "dark", "id": "lampcaps", "share": 4, "title": "Lamp caps", "sees": "By day you’d step on them. Now they light up the whole hollow.", "take": "Cut the resin under them", "taken": "It’s warm and thick, and still glows a little.", "leave": "Leave the light on", "after": "It’s darker than it was.", "picture": "candle", "parts": [{"piece": "Glowcaps_A", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Glowcaps_B", "east": 0.6, "south": 0.2, "yaw": 50, "scale": 1, "sunk": 0}, {"piece": "Glowcaps_C", "east": -0.5, "south": 0.4, "yaw": 120, "scale": 1, "sunk": 0}], "herb": "resin", "herbs": 4, "back": 12},
+    {"set": "dark", "id": "warmStones", "share": 1, "title": "Stones with a glow", "sees": "They’ve been in the sun all day, and they’re still warm.", "take": "Pry one loose", "taken": "It’ll keep your pocket warm all night.", "leave": "Warm your hands and go", "after": "They’ve cooled down.", "picture": "fallenStar", "parts": [{"piece": "CrystalDawn_A", "east": 0, "south": 0, "yaw": 0, "scale": 0.6, "sunk": 0}, {"piece": "CrystalDawn_B", "east": 0.6, "south": 0.3, "yaw": 70, "scale": 0.5, "sunk": 0}], "gold": 15, "back": 30},
+    {"set": "dark", "id": "nightGrazers", "share": 4, "title": "Shapes in the grass", "sees": "They only come out when it’s dark, and they talk the whole time, very low. When you move, they stop.", "take": "", "taken": "", "leave": "Let them eat", "after": "", "picture": "bag", "parts": [], "beasts": [{"east": 0, "south": 0, "turn": 1, "lies": "feed", "size": 1}, {"east": 1.8, "south": 0.7, "turn": 5, "lies": "feed", "size": 0.9}, {"east": -1.6, "south": 0.9, "turn": 7, "lies": "", "size": 1}], "niche": "prey", "shy": 4, "back": 3},
+    {"set": "dark", "id": "nightFeast", "share": 3, "title": "A late supper", "sees": "They’ve found something to eat. Nobody has noticed you.", "take": "", "taken": "", "leave": "Go before they do", "after": "", "picture": "bag", "parts": [], "beasts": [{"east": 0, "south": 0, "turn": 2, "lies": "feed", "size": 1}, {"east": 1.5, "south": 0.6, "turn": 6, "lies": "feed", "size": 0.85}], "niche": "scavenger", "shy": 3, "back": 3},
+    {"set": "dark", "id": "twoEyes", "share": 4, "title": "Two eyes", "sees": "Low down, and much too far apart. They blink one after the other.", "take": "Go closer", "taken": "It was waiting for that.", "leave": "Walk backward", "after": "", "picture": "bag", "parts": [], "beasts": [{"east": 0, "south": 0, "turn": 1, "lies": "rest", "size": 1.15}], "niche": "hunter", "bites": true, "back": 5},
+    {"set": "moon", "id": "moonChapel", "share": 2, "title": "A chapel door", "sees": "There’s a door in the old wall, and light under it. There was no door here by day.", "take": "Take what they left for you", "taken": "The candles burn a little lower.", "leave": "Leave the door as it is", "after": "The benches are empty.", "picture": "gothic", "parts": [{"piece": "Ruin_Wall_Door", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Ruin_Rubble_A", "east": 1.9, "south": 0.6, "yaw": 40, "scale": 1, "sunk": 0}, {"piece": "Lantern_Shrine", "east": -1.7, "south": 0.7, "yaw": 0, "scale": 1, "sunk": 0}], "dayParts": [{"piece": "Ruin_Wall_High", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Ruin_Rubble_A", "east": 1.9, "south": 0.6, "yaw": 40, "scale": 1, "sunk": 0}], "daySees": "An old wall, and a step in front of it, worn hollow. There’s no door.", "enter": "Go in", "inside": "Benches, candles, nobody. There’s a bundle on the first bench, with your name on it.", "gear": true, "wide": 1.4},
+    {"set": "moon", "id": "moonStair", "share": 3, "title": "A stair into the hill", "sees": "The stones have moved aside. A stair goes down, and there’s moonlight on the steps.", "take": "Fill a flask", "taken": "It weighs nothing. The flask is still full when you look again.", "leave": "Leave the stair", "after": "The moon is halfway down.", "picture": "doorway", "parts": [{"piece": "Dungeon_Door", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "StandingStone_A", "east": -1.8, "south": 0.3, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "StandingStone_B", "east": 1.8, "south": 0.3, "yaw": 0, "scale": 1, "sunk": 0}], "dayParts": [{"piece": "StandingStone_C", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "StandingStone_A", "east": -1.8, "south": 0.3, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "StandingStone_B", "east": 1.8, "south": 0.3, "yaw": 0, "scale": 1, "sunk": 0}], "daySees": "Three stones, close together. A cold draft comes out between them.", "enter": "Go down", "inside": "At the bottom is a pool that shows the sky, though there’s a hill on top of it. Somebody has put out a cup.", "matter": "moonwater", "count": 4, "back": 28, "wide": 1.4},
+    {"set": "moon", "id": "moonCounter", "share": 2, "title": "A shop with nobody in it", "sees": "A door in a broken wall. A bell rings behind it.", "take": "Take the parcel", "taken": "You leave a coin on the counter. When you look back, there’s change.", "leave": "Leave the shop", "after": "Closed for stocktaking, says the sign.", "picture": "drawers", "parts": [{"piece": "Ruin_Wall_Door", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Ruin_Rubble_A", "east": 1.9, "south": 0.6, "yaw": 40, "scale": 1, "sunk": 0}, {"piece": "Lantern_Shrine", "east": -1.7, "south": 0.7, "yaw": 0, "scale": 1, "sunk": 0}], "dayParts": [{"piece": "Ruin_Wall_High", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Ruin_Rubble_A", "east": 1.9, "south": 0.6, "yaw": 40, "scale": 1, "sunk": 0}], "daySees": "There was a shop here once. You can still read half of the sign: after dark.", "enter": "Go in", "inside": "Shelves to the ceiling, all empty and all dusted. On the counter is one parcel. The label says: for whoever comes.", "matter": "starmetal", "count": 1, "wide": 1.4},
+    {"set": "comet", "id": "cometHill", "share": 3, "title": "A good place to look up", "sees": "Somebody has put a log here. If you lie with your head on it, you see the whole tail.", "take": "Lie down for a while", "taken": "You lie there for a long time. It doesn’t seem to move at all.", "leave": "Look on the way", "after": "The grass is still flat where you lay.", "picture": "openBook", "parts": [{"piece": "Find_Log", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}], "rest": 40, "back": 1},
+    {"set": "comet", "id": "cometFox", "share": 2, "title": "They’re all looking up", "sees": "They sit in a row, very straight, with their backs to you.", "take": "", "taken": "", "leave": "Leave them to it", "after": "", "picture": "bag", "parts": [], "beasts": [{"east": 0, "south": 0, "turn": 0, "lies": "rest", "size": 1}, {"east": 1.5, "south": 0.3, "turn": 0, "lies": "rest", "size": 0.8}, {"east": -1.4, "south": 0.4, "turn": 0, "lies": "rest", "size": 0.9}], "niche": "prey", "shy": 3, "back": 2},
+    {"set": "stars", "id": "fallenStone", "share": 5, "title": "A small hole that smokes", "sees": "The grass is black round it. Down in the earth something ticks as it cools, like a pan taken off the fire.", "take": "Dig it out", "taken": "It’s very heavy, and still warm.", "leave": "Let it cool", "after": "An empty hole. It smells burnt.", "picture": "fallenStar", "parts": [{"piece": "CrystalQuartz_A", "east": 0, "south": 0, "yaw": 0, "scale": 0.35, "sunk": 0.1}], "matter": "starmetal", "count": 1, "back": 0},
+    {"set": "stars", "id": "starBlanket", "share": 3, "title": "A blanket in the grass", "sees": "Two people have lain here. They’ve left the blanket for whoever comes next.", "take": "Lie down for a while", "taken": "You count them out loud. Somewhere past a hundred you stop counting.", "leave": "Leave it for the next ones", "after": "You’ve folded the blanket.", "picture": "openBook", "parts": [{"piece": "Find_Blanket_0", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}], "rest": 40, "back": 1},
+    {"set": "eclipse", "id": "darkHunter", "share": 5, "title": "Something that slept", "sees": "It has slept in the ground since the last time the sun went out. It’s only half awake, but it’s hungry.", "take": "Draw before it’s awake", "taken": "It opens the other eye.", "leave": "Walk backward, quietly", "after": "", "picture": "bag", "parts": [], "beasts": [{"east": 0, "south": 0, "turn": 1, "lies": "rest", "size": 1.35}], "niche": "apex", "bites": true, "back": 0},
+    {"set": "eclipse", "id": "darkPack", "share": 3, "title": "They think it’s night", "sees": "They’ve come out hours early, in a bad mood. One of them sees you.", "take": "Stand your ground", "taken": "They come at you.", "leave": "Walk backward", "after": "", "picture": "bag", "parts": [], "beasts": [{"east": 0, "south": 0, "turn": 1, "lies": "", "size": 1}, {"east": 1.8, "south": 0.8, "turn": 3, "lies": "", "size": 0.9}], "niche": "hunter", "bites": true, "back": 0},
+    {"set": "eclipse", "id": "noonBell", "share": 3, "title": "Nightbells at noon", "sees": "They’ve opened in the middle of the day.", "take": "Pick two", "taken": "The rest shut at once.", "leave": "Leave them open", "after": "Shut tight.", "picture": "flowers", "petals": 2, "back": 3, "parts": [{"piece": "GlassBells_A", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "GlassBells_C", "east": 0.5, "south": 0.3, "yaw": 60, "scale": 1, "sunk": 0}]},
+    {"set": "lights", "id": "lightsRest", "share": 3, "title": "Out of the wind", "sees": "There’s a hollow here with a rock at its back, and nothing in front of you but the sky. It’s green, and it’s moving.", "take": "Lie down for a while", "taken": "You think you can hear it, if you hold your breath. Nobody says a word until it fades.", "leave": "Go on, and keep looking up", "after": "The grass is still flat where you lay.", "picture": "openBook", "parts": [{"piece": "Find_Blanket_1", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}], "rest": 45, "back": 1},
+    {"set": "lights", "id": "lightsHerd", "share": 2, "title": "A herd that stands still", "sees": "None of them is eating. They stand with their heads up, and the green light runs along their backs.", "take": "", "taken": "", "leave": "Stand with them for a moment", "after": "", "picture": "bag", "parts": [], "beasts": [{"east": 0, "south": 0, "turn": 0, "lies": "", "size": 1}, {"east": 1.9, "south": 0.6, "turn": 1, "lies": "", "size": 0.9}, {"east": -1.7, "south": 0.9, "turn": 0, "lies": "", "size": 1}], "niche": "prey", "shy": 3, "back": 1},
+    {"set": "far", "id": "lastWatch", "share": 2, "title": "A watchtower", "sees": "Nobody has used the tower for years, but the lamp is lit. There’s fresh oil in it.", "take": "Climb up to the lamp", "taken": "A bedroll, a good coat of dust, and something wrapped in oilcloth. On the wall somebody has counted nights and given up.", "leave": "Leave the light on", "after": "The lamp still burns. You never do find out who fills it.", "picture": "tower", "sign": "Ruin", "gear": true, "wide": 2.2, "parts": [{"piece": "Works_WatchtowerRuined", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Ruin_Rubble_A", "east": 2.6, "south": 0.8, "yaw": 40, "scale": 1, "sunk": 0}, {"piece": "Camp_Trunk", "east": -2.4, "south": 0.9, "yaw": 20, "scale": 1, "sunk": 0}]},
+    {"set": "far", "id": "kingsKnee", "share": 2, "title": "A stone knee", "sees": "It’s as big as a barn, and the rest of him must be under the hill. Crows sit on it because it’s warm.", "take": "Look behind the knee", "taken": "People have been leaving coins here for a very long time.", "leave": "Pat it and go", "after": "Somebody’s put a coin there again.", "picture": "gothic", "sign": "Crows", "gold": 26, "wide": 2.4, "parts": [{"piece": "Statue_Colossus_Head", "east": 0, "south": 0, "yaw": 30, "scale": 1, "sunk": 0.4}, {"piece": "Scree_A", "east": 2.6, "south": 0.6, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Scree_C", "east": -2.5, "south": 0.8, "yaw": 70, "scale": 1, "sunk": 0}]},
+    {"set": "far", "id": "oneChimney", "share": 3, "title": "Smoke, and no house", "sees": "A hearth, a chimney and a kettle. The house went long ago. Somebody still comes to light the fire.", "take": "Sit down for a bowl", "taken": "Nobody comes. You wash the bowl, and you wrap up what’s left for the road.", "leave": "Warm your hands and go", "after": "The fire’s been banked. The bowl is where you left it.", "picture": "bowl", "sign": "People", "food": 3, "wide": 1.2, "parts": [{"piece": "Hearth", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Ruin_Wall_Low", "east": -2.4, "south": 0.2, "yaw": 90, "scale": 1, "sunk": 0}, {"piece": "Stool", "east": 1.3, "south": 1.2, "yaw": 20, "scale": 1, "sunk": 0}, {"piece": "Firewood", "east": 2.1, "south": 0.1, "yaw": 10, "scale": 1, "sunk": 0}]},
+    {"set": "far", "id": "shipOnHill", "share": 2, "title": "A boat on dry land", "sees": "There’s no water for days in any direction. The rope is still tied.", "take": "Look under the seats", "taken": "A net, a dry biscuit and a purse. The last page of the log says: any day now.", "leave": "Leave the boat alone", "after": "Nobody’s come.", "picture": "barrel", "sign": "Wreck", "gold": 22, "wide": 1.6, "lands": ["Highland", "Heath", "Steppe", "Barrens", "Wilds", "Farmland", "OldForest", "Pinewood"], "parts": [{"piece": "Boat", "east": 0, "south": 0, "yaw": 65, "scale": 1, "sunk": 0}, {"piece": "Find_Post_1", "east": 1.9, "south": 1, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Barrel", "east": -1.7, "south": 0.9, "yaw": 0, "scale": 1, "sunk": 0}]},
+    {"set": "far", "id": "burntBell", "share": 2, "title": "A chapel with no roof", "sees": "One candle burns in there, dead straight, in all this wind. Nobody’s kneeling at it.", "take": "Take the silver", "taken": "The candle doesn’t even flicker.", "leave": "Leave it to them", "after": "The candle’s a little shorter now.", "picture": "candle", "sign": "Ruin", "matter": "silver", "count": 3, "wide": 2.4, "parts": [{"piece": "Burnt_Chapel", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Grave_Slab", "east": 2.9, "south": 1.4, "yaw": 15, "scale": 1, "sunk": 0}]},
+    {"set": "far", "id": "crowParliament", "share": 2, "title": "A dead tree, full", "sees": "There isn’t a free branch left. They stop calling when you come, and look at your pockets.", "take": "See what they’ve got", "taken": "Feathers, mostly. They let you take them.", "leave": "Bow and back away", "after": "They’ve gone back to their own business.", "picture": "bag", "sign": "Crows", "matter": "feather", "count": 5, "wide": 0.9, "parts": [{"piece": "DeadTree_B", "east": 0, "south": 0, "yaw": 0, "scale": 1.5, "sunk": 0}, {"piece": "Loose_Bones", "east": 1, "south": 0.8, "yaw": 30, "scale": 1, "sunk": 0}]},
+    {"set": "far", "id": "beaconKeeper", "share": 2, "title": "A beacon on stones", "sees": "It was lit to call for help, and somebody has lit it every night for years. The wood’s stacked for tomorrow.", "take": "Put your name in the tin", "taken": "There’s a list in it, with a coin for each name. Yours makes one more. You take the coin, as it says you should.", "leave": "Leave it burning", "after": "Your name’s still there, and someone has written “thank you” next to it.", "picture": "lantern", "sign": "People", "gold": 20, "wide": 1.5, "parts": [{"piece": "Great_Fire", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "StandingStone_A", "east": -2.3, "south": -0.4, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "StandingStone_B", "east": 2.3, "south": -0.3, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Firewood", "east": 2.2, "south": 1.3, "yaw": 60, "scale": 1, "sunk": 0}]},
+    {"set": "far", "id": "lastCart", "share": 2, "title": "A train of one cart", "sees": "The oxen and the driver are gone, and the load is still tied down. Crows are picking at the knots.", "take": "Cut the knots", "taken": "Under the cloth is something nobody would leave behind, unless they had to run.", "leave": "Leave the knots", "after": "Rope ends, and a cart.", "picture": "packingCase", "sign": "Wreck", "gear": true, "wide": 1.6, "parts": [{"piece": "Cart_Overturned", "east": 0, "south": 0, "yaw": 20, "scale": 1, "sunk": 0}, {"piece": "Crate_Stack", "east": 1.9, "south": 0.9, "yaw": 40, "scale": 1, "sunk": 0}, {"piece": "Cart_Wheel", "east": -1.8, "south": 1.1, "yaw": 15, "scale": 1, "sunk": 0}]},
+    {"set": "sisters", "side": "elder", "id": "sisterBanner", "title": "Half a banner", "sees": "Half a banner on a good pole. The cut is very straight. Somebody took care to get the bigger half.", "leave": "Let it hang", "after": "It still hangs there, being bigger.", "picture": "bag", "wide": 0.3, "parts": [{"piece": "Banner_Standing", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Loose_Stones", "east": 0.5, "south": 0.4, "yaw": 30, "scale": 1, "sunk": 0}]},
+    {"set": "sisters", "side": "elder", "id": "sisterNotches", "title": "A doorway without a house", "sees": "Two rows of notches in the doorpost, for two children. By the end {younger} was the taller one. Somebody has filed that notch down.", "leave": "Leave the post alone", "after": "Two rows of notches. You stand next to them for a moment, and you’d have been the tallest.", "picture": "doorway", "wide": 1, "parts": [{"piece": "Ruin_Wall_Door", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Ruin_Rubble_B", "east": 1.9, "south": 0.5, "yaw": 40, "scale": 1, "sunk": 0}]},
+    {"set": "sisters", "side": "elder", "id": "sisterCake", "title": "An old catapult", "sees": "A catapult, aimed at {youngerLand}. In the sling lies a cake, long gone to stone. It has a candle in it.", "leave": "Don’t touch the lever", "after": "It’s still aimed, and still iced.", "picture": "packingCase", "wide": 1.2, "parts": [{"piece": "Cart_Pole", "east": 0, "south": 0, "yaw": 20, "scale": 1, "sunk": 0}, {"piece": "Cart_Wheel", "east": -1.4, "south": 0.4, "yaw": 10, "scale": 1, "sunk": 0}, {"piece": "Cart_Wheel", "east": 1.2, "south": 0.5, "yaw": 75, "scale": 1, "sunk": 0}, {"piece": "Road_Loaf_Round", "east": 0.1, "south": 0.9, "yaw": 0, "scale": 1.3, "sunk": 0}]},
+    {"set": "sisters", "side": "elder", "id": "sisterDog", "title": "A small grave", "sees": "A dog’s grave. The board has two names for the dog. Each is crossed out in the other’s hand.", "leave": "Say both names", "after": "Somebody has put a stick on it. It’s a good stick.", "picture": "flowers", "parts": [{"piece": "Grave_Wood", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Loose_Earth", "east": 0, "south": 0.5, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Dropped_Flowers", "east": 0.4, "south": 0.7, "yaw": 20, "scale": 1, "sunk": 0}]},
+    {"set": "sisters", "side": "elder", "id": "sisterLetters", "title": "A chest of letters", "sees": "The letters are sealed and none was sent. They’re all to {younger}, and they all begin: you started it. Under them lies half a comb.", "take": "Take the comb", "taken": "Half a silver comb, broken over somebody’s knee. There’s still a fair hair in it.", "leave": "Close the chest", "after": "She wrote a great many letters. The last one only begins.", "picture": "drawers", "keepsake": "combElder", "wide": 0.6, "parts": [{"piece": "Chest_Open", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Letter_Wall", "east": 0, "south": -1.6, "yaw": 0, "scale": 1, "sunk": 0}]},
+    {"set": "sisters", "side": "younger", "id": "sisterHem", "title": "A small banner", "sees": "Half a banner. The cut side has been hemmed in gold thread, as if it had always been this size.", "leave": "Let it hang", "after": "The gold thread is still very good. Someone wanted it to be seen from over there.", "picture": "bag", "wide": 0.3, "parts": [{"piece": "Guild_Banner", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Loose_Stones", "east": 0.5, "south": 0.4, "yaw": 30, "scale": 1, "sunk": 0}]},
+    {"set": "sisters", "side": "younger", "id": "sisterToys", "title": "A toy fort", "sees": "A fort of river clay, baked hard. Everybody in the garrison has the same nose. Somebody has practiced on them with a sling.", "leave": "Stand one up again", "after": "The one you stood up is still standing. It does look like someone’s sister.", "picture": "jar", "parts": [{"piece": "Toys", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Ruin_Rubble_C", "east": 0.8, "south": -0.5, "yaw": 0, "scale": 0.4, "sunk": 0}, {"piece": "Loose_Stones", "east": -0.7, "south": 0.3, "yaw": 60, "scale": 1, "sunk": 0}]},
+    {"set": "sisters", "side": "younger", "id": "sisterCrater", "title": "A hole with a fence", "sees": "A small crater, with a fence round it. The sign says: she missed. Under that, in older ink and smaller: she knew what day it was.", "leave": "Read it once more", "after": "There are crumbs of stone in it. One has icing.", "picture": "lantern", "wide": 0.8, "parts": [{"piece": "Loose_Earth", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Loose_Stones", "east": 0.6, "south": 0.3, "yaw": 70, "scale": 1, "sunk": 0}, {"piece": "Signpost_Old", "east": 0, "south": -1.2, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Fence_Picket", "east": 0, "south": 1.5, "yaw": 0, "scale": 1, "sunk": 0}]},
+    {"set": "sisters", "side": "younger", "id": "sisterTable", "title": "A table for two", "sees": "A table laid for two, out in the rain for as long as anybody can say. One chair has been turned to face the wall. There is no wall.", "leave": "Turn the chair round", "after": "You turned the chair round. It’s been turned back.", "picture": "bowl", "wide": 1, "parts": [{"piece": "Table_Two", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Find_Bowl", "east": 0.3, "south": 0, "yaw": 0, "scale": 1, "sunk": -0.78}]},
+    {"set": "sisters", "side": "younger", "id": "sisterTrunk", "title": "A soldier’s trunk", "sees": "Socks, darned and packed. A note says: if {elder} asks, they were for the soldiers. They’re all her size. On top lies half a comb.", "take": "Take the comb", "taken": "Half a silver comb. The break has been polished, over and over, by somebody’s thumb.", "leave": "Close the trunk", "after": "You count the socks. There’s a pair for every winter.", "picture": "crate", "keepsake": "combYounger", "wide": 0.6, "parts": [{"piece": "Camp_Trunk", "east": 0, "south": 0, "yaw": 0, "scale": 1, "sunk": 0}, {"piece": "Find_Blanket_1", "east": 1, "south": 0.5, "yaw": 30, "scale": 1, "sunk": 0}]},
+    {"set": "sisters", "side": "last", "id": "sisterChairs", "title": "Two high chairs", "sees": "Two high chairs in the grass, back to back. Both seats are worn thin. Between them is a box, just big enough for a comb.", "take": "Lay the two halves in the box", "taken": "They fit. In the box are two folded notes, and you take those. Both say sorry. Both say: you first.", "leave": "Leave them to it", "after": "The chairs stand as they stood. You could swear they were closer together.", "picture": "openBook", "keepsake": "sisterNotes", "wide": 1, "parts": [{"piece": "Chair_High", "east": -0.55, "south": 0, "yaw": 90, "scale": 1, "sunk": 0}, {"piece": "Chair_High", "east": 0.55, "south": 0, "yaw": 270, "scale": 1, "sunk": 0}, {"piece": "Saint_Niche", "east": 0, "south": -1.4, "yaw": 0, "scale": 1, "sunk": 0}]}
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "about": "Fishing: which fish is where and when, what it takes, and what becomes of it (Combat/Fishing.cs, Docs/Fishing.md). waters: Grime's. parts: morning, day, evening, night; empty for all. seasons: 0 spring to 3 winter; empty for all. air: rain, dry or empty.",
+  "rules": {
+    "minutes": 60, "digMinutes": 10, "digFinds": 3, "wormsCarried": 12, "patch": 6, "spotGives": 2, "carried": 6,
+    "keepsDays": 2, "winterKeepsDays": 5, "cookMinutes": 20, "benchReach": 3, "morning": 5, "day": 9, "evening": 17, "night": 21,
+    "otherTakes": 2, "cutOneIn": 3
+  },
+  "words": {
+    "fish": "Fish", "title": "By the water", "bench": "Fish from here", "benchNote": "The water is close enough to cast from where you sit.",
+    "noRod": "You have no rod. A general store sells them.", "frozen": "The water is frozen over.", "noBait": "None with you",
+    "dead": "Nothing lives in this water.", "full": "You have as much fish as you can carry before it turns.",
+    "quiet": "It has gone quiet here. Try farther along the bank, or come back tomorrow.",
+    "dig": "Dig for worms", "digNote": "The wet ground by the bank is the best place.", "digHard": "The ground is frozen hard.", "digFull": "You have worms enough.",
+    "dug": ["You turn over a few wet clods. Worms, more than one.", "Under a flat stone, all in a knot. You take the fat ones."],
+    "leave": "Leave it", "early": "You wind the line in. Nothing yet.",
+    "cuts": "Fresh cuts", "cutsKind": "Meat", "cutsRaw": "Wrapped in leaves. Cook them by a fire or give them to a cook, soon.",
+    "cutTaken": "There’s a good piece on it. You wrap it in leaves: {cut}.",
+    "tookBefore": "{0} took it before", "caught": "Caught", "raw": "Raw. Cook it by a fire or give it to a cook.",
+    "cook": "Cook your catch", "cookNote": "Clean it and put it over the fire.", "cookPlate": "Your pack has no room for more packed meals.",
+    "cooked": "You take your time over the fire. Dinner’s ready: {0}.",
+    "kitchen": "Have your catch cooked", "kitchenNote": "The cook does it for nothing, if you say where you caught it.",
+    "kitchenDone": "“Where did you get that one? No, don’t tell me. Everybody will go.” The cook wraps it up for you: {0}.",
+    "turned": "What you caught has turned. You leave it for the crows."
+  },
+  "misses": [
+    "The line trembles once, and that’s all. When you pull it in, the hook is bare.",
+    "Something follows it, close enough to see, and then swims off.",
+    "An hour goes by. The bait is gone, and you never felt a bite."
+  ],
+  "baits": [
+    { "id": "worms", "name": "Worms", "from": "work", "item": "worms", "note": "Most things in the mud will look at one." },
+    { "id": "bread", "name": "Bread from a ration", "from": "ration", "item": "", "note": "Rolled into little balls. It floats for a while." },
+    { "id": "fly", "name": "A feather tied as a fly", "from": "work", "item": "feathers", "note": "From a little way off it could be alive." },
+    { "id": "meat", "name": "Carrion bait", "from": "belt", "item": "", "note": "You’ll want to wash your hands afterwards." },
+    { "id": "roach", "name": "A roach on the hook", "from": "catch", "item": "roach", "note": "A small fish, for something that eats small fish." }
+  ],
+  "fish": [
+    { "id": "perch", "name": "Perch", "a": "A perch", "waters": ["clean", "town"], "parts": ["morning", "day"], "baits": ["worms"], "dish": "panfish",
+      "signs": ["Striped backs hang beside the reeds, all facing the same way.", "Small fish jump out of the water all at once, and something striped turns under them."],
+      "wants": "They’re nosing in the mud for something soft.", "caught": "A perch, with all its spines up. You mind your thumb." },
+    { "id": "trout", "name": "Trout", "a": "A trout", "waters": ["clean"], "parts": ["morning", "evening"], "seasons": [0, 1, 2], "baits": ["fly"], "dish": "stonetrout",
+      "signs": ["Rings open on the water, one and then another. Something is picking flies off the top.", "A nose comes up, takes a fly and is gone. It hardly makes a sound."],
+      "wants": "They only look up, at whatever lands on the water.", "caught": "It comes out of the water like a thrown knife. A trout, and a good one." },
+    { "id": "roach", "name": "Roach", "a": "A roach", "waters": ["town", "clean"], "parts": [], "baits": ["bread"], "dish": "panfish",
+      "signs": ["A cloud of small silver fish, following the crumbs somebody dropped.", "Little fish mouth at everything that floats."],
+      "wants": "They go for crumbs, like ducks.", "caught": "A roach, no longer than your hand. It would do for a pan, or for a hook." },
+    { "id": "carp", "name": "Carp", "a": "A carp", "waters": ["clean", "marsh"], "parts": ["day", "evening"], "seasons": [1, 2], "baits": ["bread"], "dish": "fishstew",
+      "signs": ["A broad back pushes the weed aside, slowly.", "Something big sucks at the leaves on the water. You can hear it."],
+      "wants": "It takes soft things off the top, slowly.", "caught": "It leans on the line with all its weight. In the end you win. A carp." },
+    { "id": "pike", "name": "Pike", "a": "A pike", "waters": ["clean"], "parts": [], "seasons": [2, 3, 0], "baits": ["roach", "meat"], "dish": "fishstew",
+      "signs": ["A log lies under the bank. It has eyes.", "There isn’t one small fish to be seen. Something must be eating them."],
+      "wants": "Whatever lives here eats other fish.", "caught": "It’s all teeth. A pike." },
+    { "id": "eel", "name": "Eel", "a": "An eel", "waters": ["marsh", "clean", "town"], "parts": ["evening", "night"], "baits": ["meat", "worms"], "dish": "eelstick",
+      "signs": ["Something long goes over the mud and doesn’t stir any of it.", "Bubbles come up in a line, moving."],
+      "wants": "They come out for whatever smells.", "caught": "It ties itself round your arm, and then round the rod. An eel." },
+    { "id": "tench", "name": "Tench", "a": "A tench", "waters": ["marsh"], "parts": ["morning", "day"], "baits": ["worms"], "dish": "fishstew",
+      "signs": ["Tiny bubbles, as fine as beer. Something is eating with its nose in the mud.", "The lily stems shake, one after another."],
+      "wants": "It feeds on the bottom, on whatever wriggles there.", "caught": "Green as an old coin and just as slippery. A tench." },
+    { "id": "herring", "name": "Herring", "a": "A herring", "waters": ["sea"], "parts": ["morning", "evening", "night"], "baits": ["fly"], "dish": "panfish",
+      "signs": ["The gulls are all shouting in one place. The water there is full of silver.", "A whole shoal turns at once, and the sea goes bright."],
+      "wants": "They snap at anything small that shines or flutters.", "caught": "A herring." },
+    { "id": "flounder", "name": "Flounder", "a": "A flounder", "waters": ["sea"], "parts": [], "baits": ["worms", "meat"], "dish": "panfish",
+      "signs": ["Part of the sand gets up, moves a yard and lies down again.", "Two eyes look at you out of the sand, both on the same side."],
+      "wants": "It lies on the bottom and waits for something to crawl past.", "caught": "Flat as a plate, with both eyes on one side. A flounder." }
+  ],
+  "beasts": [
+    {"id": "haunch", "name": "Haunch", "dish": "haunch", "bodies": ["Quadruped"], "of": ["brackenTusker", "quarryRam", "brassThroatIbex", "pallidOathCamel"], "appalled": "It looked at me. Before. I’m only saying that it looked at me.", "curious": "How long on each side? Slower, I’m writing this down."},
+    {"id": "coil", "name": "Length of coil", "dish": "coilpan", "bodies": ["Serpent"], "of": ["fenwickToad", "siltCrownNewt"], "appalled": "No. No, that’s the part that was moving last.", "curious": "It tastes like chicken. Does everything taste like chicken? I’m starting a list."},
+    {"id": "claws", "name": "Legs and claws", "dish": "crackedlegs", "bodies": ["Insect", "Shell"], "of": ["cinderMantis", "stitchCrab", "pearlbackSnail", "kilnshellTortoise", "kilnbackTerrapin"], "appalled": "An hour ago it had my boot in that.", "curious": "The big one cracks best with a pommel. That goes in the book."},
+    {"id": "wing", "name": "Wing and breast", "dish": "roastwing", "bodies": ["Avian"], "of": ["blackrushStork", "slagwingHeron"], "appalled": "We buried the last thing that screamed like that.", "curious": "Thyme inside, not outside. Why did nobody ever tell me that?"},
+    {"id": "wobble", "name": "Lump of something clear", "dish": "wobble", "bodies": ["Amorph"], "of": [], "appalled": "I can see my hand through it. Food shouldn’t do that.", "curious": "It keeps wobbling after I’ve stopped. How do you spell “wobbling”?"}
+  ]
+}

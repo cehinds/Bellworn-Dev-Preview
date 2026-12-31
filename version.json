@@ -1,19 +1,19 @@
 {
   "channel": "dev",
-  "source": "04f84d11b12fdc0802e7f33d66b8b3f76a0eb709",
-  "branch": "chore/trial-1469",
-  "version": "0.1.11.199",
-  "lifetimeBuild": 1469,
-  "id": "1e6f2c8359363e70a77d",
-  "staged": "2026-12-31T06:27:43.463Z",
+  "source": "d0b87ca4b0b9ad779f52d3f5048243de16fe7a6e",
+  "branch": "chore/trial-1470",
+  "version": "0.1.11.200",
+  "lifetimeBuild": 1470,
+  "id": "9ccba3603a8d4f55e1f2",
+  "staged": "2026-12-31T07:59:20.425Z",
   "downloads": [],
-  "whereToLook": "Listen at the door of the Hollow. That rhythm on the other side is how you fight.",
+  "whereToLook": "A rope hangs over the last drop. Down in Evenfall, the moths are out and the light still hasn’t gone.",
   "whatsNew": [
-    "The Hollow changes when you leave. Open a chest and one might bite back on your next visit.",
-    "A wolf’s bite on the road at night can change you. Seek out the white pool or wait to see what happens.",
-    "You can answer letters, keep bees and put up a scarecrow at home.",
-    "Ring the guild bell when the town is under siege. Companies in the hall can march out to help.",
-    "The Old Word can take up to 70% of a boss’s health in one blow. Bosses gain less ground on their turn bar when companions hit.",
-    "With two friends you can split up to reach the back row. Watch who you leave without cover."
+    "Follow a cave down three levels to Evenfall. Three wells have stopped running.",
+    "You can scout a house, choose who picks the lock and talk your way out when a heist goes wrong.",
+    "Ask around after a murder. Two people can lie about the same evening for very different reasons.",
+    "A companion can tell you a tall tale. You get to play the fight as they remember it.",
+    "Choosing one save keeps the backup from another window. Old checkpoints stay hidden while the browser finishes saving.",
+    "Town visits run more smoothly, and a good word at the guild now tells you what you earned."
   ]
 }

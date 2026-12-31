@@ -2,6 +2,25 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "d0b87ca4b0b9ad779f52d3f5048243de16fe7a6e",
+      "branch": "chore/trial-1470",
+      "version": "0.1.11.200",
+      "lifetimeBuild": 1470,
+      "id": "9ccba3603a8d4f55e1f2",
+      "staged": "2026-12-31T07:59:20.425Z",
+      "downloads": [],
+      "whereToLook": "A rope hangs over the last drop. Down in Evenfall, the moths are out and the light still hasn’t gone.",
+      "whatsNew": [
+        "Follow a cave down three levels to Evenfall. Three wells have stopped running.",
+        "You can scout a house, choose who picks the lock and talk your way out when a heist goes wrong.",
+        "Ask around after a murder. Two people can lie about the same evening for very different reasons.",
+        "A companion can tell you a tall tale. You get to play the fight as they remember it.",
+        "Choosing one save keeps the backup from another window. Old checkpoints stay hidden while the browser finishes saving.",
+        "Town visits run more smoothly, and a good word at the guild now tells you what you earned."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "04f84d11b12fdc0802e7f33d66b8b3f76a0eb709",
       "branch": "chore/trial-1469",
       "version": "0.1.11.199",
@@ -36,25 +55,6 @@
         "Bosses watch for an opening before they strike.",
         "Look for new stories at home, in villages and around the campfire.",
         "Sit down for a game of Planks at the inn. Watch what the other player does with the dice."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "e23397d4eaafebd6c7425e1da6b9b7b9a0d1098c",
-      "branch": "chore/trial-1467",
-      "version": "0.1.11.197",
-      "lifetimeBuild": 1467,
-      "id": "d24d8fb8c17105f238aa",
-      "staged": "2026-12-31T01:14:36.328Z",
-      "downloads": [],
-      "whereToLook": "Keep an eye on the guild door. Someone there thinks you need permission to come in.",
-      "whatsNew": [
-        "The ferry crew have a card game going. Come back another day to see who's winning.",
-        "At the inn, look for a lost cat, a note about a pair of boots and a traveler who wants pudding.",
-        "Two neighbors have spent forty years moving a fence. You can hold the post for whoever's turn it is.",
-        "Ask both sides of a story before you pick one. A friend may also ask you to carry a message.",
-        "If the town knows your name, someone might copy your coat or put you on the menu.",
-        "A troll needs a permit to build a road. Across town, a slime has done wonders for the drains."
       ]
     }
   ]
