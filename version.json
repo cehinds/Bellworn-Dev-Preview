@@ -1,19 +1,18 @@
 {
   "channel": "dev",
-  "source": "43a6d8042ea148b6f14ef4903025e383943efe17",
-  "branch": "chore/trial-1473",
-  "version": "0.1.12.2",
-  "lifetimeBuild": 1473,
-  "id": "70efd94b8ac407aba563",
-  "staged": "2026-12-31T09:28:58.509Z",
+  "source": "095ad6ce9b449ef513915236fe4fe447c8931a87",
+  "branch": "chore/trial-1474",
+  "version": "0.1.12.3",
+  "lifetimeBuild": 1474,
+  "id": "317f0dc4648d9d952469",
+  "staged": "2026-12-31T09:58:43.437Z",
   "downloads": [],
-  "whereToLook": "The bowls come out at the Last Crossing. Pull up a seat and listen to what your companions have to say.",
+  "whereToLook": "Watch for Reflected when you aim at the Silver Witness. Check where your next blow will land before you strike.",
   "whatsNew": [
-    "Sit down with your company after the bread delivery. Eat together, or get up early and head back to the guild.",
-    "People remember your questions. A new governor or a passing traveler gets a first meeting of their own.",
-    "Up to four situational cards show at once. With Classic controls, open the ground menu and choose Waiting cards for the rest.",
-    "Casting Evening Coat over the whole party costs one extra mana and shields each person a little less.",
-    "On the road, the face buttons show what they do. Use X for the item in your hand with the default controls.",
-    "The small map and quest line fade together. After the meeting, try tracking a quest and finding the date on the calendar."
+    "A red Reflected warning tells you when part or all of your blow will come back at you. It also shows with Target details off.",
+    "Cancel a Move from Waiting cards and the card it covered returns to your hand. No stamina is spent.",
+    "When the healer starts talking, there’s one Continue prompt. You can still see your replies before it’s your turn.",
+    "Listen to your companions over supper at the Last Crossing. The bowl on the table no longer shines through your back.",
+    "The bedside pack adds one crimson flask to your supplies. You pick up your weapon at the same time."
   ]
 }
