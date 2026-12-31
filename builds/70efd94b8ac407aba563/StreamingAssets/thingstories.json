@@ -1,0 +1,742 @@
+{
+  "about": "Lines on special gear, rules a piece bends, pieces that want something, the seven masks and the collection (Docs/ThingStories.md).",
+  "stories": [
+    {
+      "gear": "aSilverRing",
+      "first": "Two names are scratched inside. One has been crossed out, kindly.",
+      "second": "The silver is from a spoon."
+    },
+    {
+      "gear": "aAster",
+      "first": "Asters were worn in Ashenspire by people who had given a name to the flame.",
+      "second": "Later they were worn by people who said they never had."
+    },
+    {
+      "gear": "aKnucklebone",
+      "first": "Dice were forbidden in the old city, so people played with what the butcher threw away.",
+      "second": "This one has won a house."
+    },
+    {
+      "gear": "aWolfFang",
+      "first": "The hunter always said it was a wolf.",
+      "second": "The hunter’s children say it was a very cross dog."
+    },
+    {
+      "gear": "aAetherEye",
+      "first": "The old city had one of these over every gate. They watched whoever came in.",
+      "second": "When the last gate fell, somebody kept one."
+    },
+    {
+      "gear": "aHawkBell",
+      "first": "It hung on a hawk that never came back.",
+      "second": "The falconer left the window open for eleven winters."
+    },
+    {
+      "gear": "aSerpentTorque",
+      "first": "A present from one ambassador to another.",
+      "second": "Both of them wore gloves."
+    },
+    {
+      "gear": "aThornBand",
+      "first": "Pilgrims plaited these before they climbed to the city.",
+      "second": "The ones who came home again never said what for."
+    },
+    {
+      "gear": "aFerryCoin",
+      "first": "The ferry over the grey water took one coin a head, dead or alive.",
+      "second": "There are still a few of those coins in the lining."
+    },
+    {
+      "gear": "aBellRim",
+      "first": "Cut from a bell that was told to be quiet and wasn’t.",
+      "second": "Hold it to your ear and you can still hear it."
+    },
+    {
+      "gear": "aThirdBeat",
+      "first": "Drummers in the old guard got one for never missing the third beat.",
+      "second": "The march had only two. Nobody had told them."
+    },
+    {
+      "gear": "aLionsMarch",
+      "first": "The Lion Guard swore to hold the south stair of Ashenspire.",
+      "second": "They held it. Nobody had told them that everybody else had left."
+    },
+    {
+      "gear": "aStormMantle",
+      "first": "It belonged to a priest of the storm, back when the storm still answered.",
+      "second": "It’s torn where they were holding on to it."
+    },
+    {
+      "gear": "aFarRoadCloak",
+      "first": "There’s a town sewn into the hem for every town it has slept in.",
+      "second": "The last stitch goes on for a bit and then stops."
+    },
+    {
+      "gear": "aReadersRobe",
+      "first": "Readers sat in the great library day and night, reading aloud.",
+      "second": "The sleeves are worn through at the elbows."
+    },
+    {
+      "gear": "aGuildSurcoat",
+      "first": "A guild that folds hands its coats on.",
+      "second": "If you look closely, there are three older badges under this one."
+    },
+    {
+      "gear": "aDrumshell",
+      "first": "Beaten out of the drums of a regiment that didn’t want to march any more.",
+      "second": "On some nights it still keeps time."
+    },
+    {
+      "gear": "aGoatIrons",
+      "first": "Shepherds under Ashenspire put them on their goats, and then on themselves.",
+      "second": "The goats had been fine without."
+    },
+    {
+      "gear": "aStokersSoles",
+      "first": "The people who fed the great flame wore these. They stood in it up to the ankles.",
+      "second": "They were told what was wood. They weren’t told about the rest."
+    },
+    {
+      "gear": "aBruiseRing",
+      "first": "A sergeant had it made for the ones who only wake up once they’ve been hit.",
+      "second": "It’s warm on the sore side."
+    },
+    {
+      "gear": "aTollRing",
+      "first": "The keeper of the east bridge took a coin from everybody, also from family.",
+      "second": "The bridge is gone. The ring is still taking coins."
+    },
+    {
+      "gear": "forsakenMedallion",
+      "first": "Everybody in the order had one. When the order was struck from the rolls, they had to hand them in.",
+      "second": "Somebody handed in a button."
+    },
+    {
+      "gear": "cutpursesCoin",
+      "first": "Both sides are heads.",
+      "second": "It has never once been spent, only borrowed."
+    },
+    {
+      "gear": "starstoneShard",
+      "first": "Some say it fell from the sky. Some say it was thrown.",
+      "second": "Both were there that night, and they’re not on speaking terms."
+    },
+    {
+      "gear": "pCompanyMedal",
+      "first": "For staying to the end, it says on the back.",
+      "second": "It doesn’t say of what."
+    },
+    {
+      "gear": "pStarSplinter",
+      "first": "The night watch of the old city swept these off the roofs in the morning.",
+      "second": "They were told not to count them."
+    },
+    {
+      "gear": "pMinersLantern",
+      "first": "It went down with nine and came up with nine.",
+      "second": "Ask any of them and they’ll tell you there were ten."
+    },
+    {
+      "gear": "pBoneWhistle",
+      "first": "Only dogs can hear it, and one old woman in Highwater.",
+      "second": "She’d like you to stop."
+    },
+    {
+      "gear": "pHandBell",
+      "first": "It rang for supper in the orphans’ house of Ashenspire, till the day it rang for something else.",
+      "second": "It cracked that day. The children got out."
+    },
+    {
+      "gear": "pPrayerBeads",
+      "first": "One bead for each of the old gods. One is missing.",
+      "second": "Whoever wore it out must have needed that one most."
+    },
+    {
+      "gear": "pKnottedCord",
+      "first": "Every knot was a promise.",
+      "second": "Most of them have been undone."
+    },
+    {
+      "gear": "rVerdantKey",
+      "first": "The gardens of the old city were locked, so that nobody would take an apple.",
+      "second": "After the fire the wall was gone. The gate is still locked."
+    },
+    {
+      "gear": "rLastLight",
+      "first": "The first lamplighter who wouldn’t use the great flame carried this instead.",
+      "second": "It gave less light, and it cost nobody anything."
+    },
+    {
+      "gear": "rWindward",
+      "first": "The council’s own quill. It wrote down the vote about the flame.",
+      "second": "It was found snapped in two, and somebody has mended it since."
+    },
+    {
+      "gear": "rSaltPouch",
+      "first": "Salt on the step keeps the dead out, people said in the old city.",
+      "second": "In the last year they put it on the inside."
+    },
+    {
+      "gear": "rSands",
+      "first": "One turn of the glass was the watch at the great flame. Nobody stood two.",
+      "second": "The sand is very fine and rather grey."
+    },
+    {
+      "gear": "rPocketWatch",
+      "first": "It stopped at the hour the bells of Ashenspire stopped.",
+      "second": "It has gone since, but nobody trusts it."
+    },
+    {
+      "gear": "rFogmansGlass",
+      "first": "The harbour of Ashenspire had a watcher for fog. It was the best job in the city.",
+      "second": "He said there was always a ship in it. Nobody else could see one."
+    },
+    {
+      "gear": "rThirstyNail",
+      "first": "It held the city’s first gate shut, and a good many people were on the wrong side of it.",
+      "second": "Smiths have tried to make a hinge of it. It broke their hammers."
+    },
+    {
+      "gear": "rMothLantern",
+      "first": "Something lives in it. It isn’t a moth.",
+      "second": "The lamplighter who had it before you was very thin and very polite."
+    },
+    {
+      "gear": "rEighthFace",
+      "first": "There were seven seats at the vote about the flame, and eight people voted.",
+      "second": "It has no mouth. Nobody ever said they had heard it."
+    },
+    {
+      "gear": "wLongestRoad",
+      "first": "It has walked farther than the people who carried it.",
+      "second": "They’re all scratched in below the guard. There’s room for one more."
+    },
+    {
+      "gear": "wRoadsEnd",
+      "first": "It was made to be laid down one day.",
+      "second": "So far nobody has."
+    },
+    {
+      "gear": "wRookbreaker",
+      "first": "Made for one door in one tower.",
+      "second": "The door was open. They used the sword anyway."
+    },
+    {
+      "gear": "wLastEmber",
+      "first": "It was pulled out of the great flame on the last day, already glowing.",
+      "second": "The smith swore it hadn’t gone in as a sword."
+    },
+    {
+      "gear": "wLionheart",
+      "first": "Its first bearer was afraid of everything, and wrote it all down.",
+      "second": "It’s quite a long list. Nothing on it was ever run away from."
+    },
+    {
+      "gear": "wCrownWard",
+      "first": "It hung behind the throne for a hundred years and stopped nothing.",
+      "second": "Then somebody took it down and stood in a doorway with it."
+    },
+    {
+      "gear": "wNightfall",
+      "first": "They were forged after dark, because the smith owed money.",
+      "second": "That’s all. People want there to be more to it."
+    },
+    {
+      "gear": "wTwinMoons",
+      "first": "There was only ever one moon over Ashenspire.",
+      "second": "The song says two. The song was written by whoever sold the daggers."
+    },
+    {
+      "gear": "wSkyglass",
+      "first": "A window from the highest room in the city. It never showed the street, only weather.",
+      "second": "The council liked it best on cloudy days."
+    },
+    {
+      "gear": "wOldGodSword",
+      "first": "It was somebody’s, before there were hands.",
+      "second": "It fits yours well enough."
+    },
+    {
+      "gear": "wOldGodShield",
+      "first": "They say a god stood behind it once, and was glad of it.",
+      "second": "They don’t say from what."
+    },
+    {
+      "gear": "wEldritchStaff",
+      "first": "The king who carried it had no country and wasn’t looking for one.",
+      "second": "He asked people their names and gave them back."
+    },
+    {
+      "gear": "wInfiniteTome",
+      "first": "The librarians of the old city never found the last page.",
+      "second": "One of them went in to look."
+    },
+    {
+      "gear": "wCloudPiercer",
+      "first": "On every feast day one bolt was fired at the sky, to thank it.",
+      "second": "One day the sky answered."
+    },
+    {
+      "gear": "wPyreLeaves",
+      "first": "They burned the books that named the flame’s names. These pages came out again.",
+      "second": "They’re still warm."
+    },
+    {
+      "gear": "wSunlessCodex",
+      "first": "Written in the cellars, by people who had seen what the light was made of.",
+      "second": "They chose the dark and asked that nobody feel sorry for them."
+    },
+    {
+      "gear": "wBriar",
+      "first": "The blade was straight until it was used on something that asked it not to.",
+      "second": "It has been wavy ever since."
+    },
+    {
+      "gear": "wStormglass",
+      "first": "A lightning rod, taken from the house of a man who had been warned.",
+      "second": "It has never missed the house."
+    },
+    {
+      "gear": "wUmbral",
+      "first": "Hold it up to a lamp and there’s a shadow in it. Take the lamp away and it’s still there.",
+      "second": "It waves back."
+    },
+    {
+      "gear": "wCoalheart",
+      "first": "It was a stoker’s poker once.",
+      "second": "The mark on the grip is from someone holding on too long."
+    },
+    {
+      "gear": "wMarchwarden",
+      "first": "The wardens stood it in the ground wherever the border was that day.",
+      "second": "There are a great many small holes along the old road."
+    },
+    {
+      "gear": "wStormpeal",
+      "first": "It was the clapper of the great bell of Ashenspire. The bell came down. This didn’t.",
+      "second": "It’s still very loud."
+    },
+    {
+      "gear": "wCragwatch",
+      "first": "Whoever kept the pass was paid by the arrow.",
+      "second": "They came home rich, and never said a word about the birds."
+    },
+    {
+      "gear": "wLastHarvest",
+      "first": "The last wheat outside the city was cut with it, by torchlight, with the ash already falling.",
+      "second": "They baked it all. There was enough for everybody that once."
+    },
+    {
+      "gear": "wCitadel",
+      "first": "It came with a list of everybody who had carried it, and a line under the last.",
+      "second": "The next one wrote themselves in below the line."
+    },
+    {
+      "gear": "wCopperVow",
+      "first": "A bride and a groom hung these over the door instead of rings.",
+      "second": "They used them once, together, on the same night."
+    },
+    {
+      "gear": "wMoonshards",
+      "first": "Made from the mirror in a dancing school.",
+      "second": "If you swing them slowly you can see who used to lead."
+    },
+    {
+      "gear": "wSilverthorn",
+      "first": "A duel was to be fought with it at dawn. Both of them overslept.",
+      "second": "It went on to do great things without them."
+    },
+    {
+      "gear": "wSwiftwing",
+      "first": "The message birds of the old city all came back on the last day, with their letters unread.",
+      "second": "Somebody made this from what the birds had left behind."
+    },
+    {
+      "gear": "wGlassneedle",
+      "first": "The glassblowers needed something to test for bubbles.",
+      "second": "It turned out to work on people too."
+    },
+    {
+      "gear": "wStillAxis",
+      "first": "In the middle of the great hall was a tile where nothing ever moved.",
+      "second": "Somebody dug it up and gave it two edges."
+    },
+    {
+      "gear": "wGoldbough",
+      "first": "One tree in the city gardens bore gold for the council and apples for everybody else.",
+      "second": "It’s a branch from the other side."
+    },
+    {
+      "gear": "wBeacon",
+      "first": "Ships steered by it for years, before anyone asked who was holding it up.",
+      "second": "It was never the same person twice."
+    },
+    {
+      "gear": "wWaylight",
+      "first": "Whoever left the city at night was given one, and told to bring it back.",
+      "second": "The hooks by the gate are all still empty."
+    },
+    {
+      "gear": "wGloaming",
+      "first": "It was rung in the evening to tell the children to come in.",
+      "second": "In the last week it was rung at noon."
+    },
+    {
+      "gear": "wCestus",
+      "first": "The prize fighters of the old city were let out one by one, if they won often enough.",
+      "second": "These belonged to the last one, who went back to open the doors."
+    },
+    {
+      "gear": "wGrappler",
+      "first": "Wrestlers wore them in the ring, and outside it to carry pianos.",
+      "second": "There were three pianos in Ashenspire. All of them got out."
+    },
+    {
+      "gear": "wIronPalm",
+      "first": "A monk struck the same rock every morning for forty years.",
+      "second": "The rock is a bit smaller. The monk said that wasn’t the point."
+    },
+    {
+      "gear": "wDaystar",
+      "first": "The seal that made a law a law. The one about the flame was sealed twice.",
+      "second": "The second time it slipped."
+    }
+  ],
+  "bends": [
+    {
+      "id": "ice",
+      "says": "Ice never slips or holds you"
+    },
+    {
+      "id": "heat",
+      "says": "Fire and steam underfoot don’t hurt you"
+    },
+    {
+      "id": "mist",
+      "says": "You see and shoot through mist"
+    }
+  ],
+  "wants": [
+    {
+      "id": "nail",
+      "fight": true,
+      "days": 3,
+      "bite": 3,
+      "says": "Wants a won fight every few days, or it drinks from you at night",
+      "asleep": "Asleep. Win a fight with it on and it wakes.",
+      "sleeps": "The nail has waited too long for a fight. It goes dull, and it drinks from you while you sleep.",
+      "wakes": "The nail has had its fill. It’s bright again."
+    },
+    {
+      "id": "toll",
+      "gold": 4,
+      "says": "Wants a few coins the night after a fight",
+      "asleep": "Asleep. It wakes the night you can pay it.",
+      "sleeps": "The ring looks for its coins in the night and finds none. It turns cold.",
+      "wakes": "In the morning a few coins are gone, and the ring is warm again."
+    },
+    {
+      "id": "moth",
+      "rations": 1,
+      "says": "Eats one of your rations the night after a fight",
+      "asleep": "Asleep. It wakes the night there’s food in your pack.",
+      "sleeps": "Something in the lantern looks for food in the night. There’s none, and it goes dark.",
+      "wakes": "In the morning there’s one ration less, and the lantern glows."
+    }
+  ],
+  "masks": [
+    {
+      "id": "baker",
+      "name": "The baker’s mask",
+      "piece": "Grave_Cairn",
+      "foes": "campPrey",
+      "sees": "A mask lies on a heap of stones, with flour in the creases of its smile. Something has made its bed in front of it, and it’s awake.",
+      "won": "You brush the straw off the mask and take it along.",
+      "inside": "I said no. I’ve said so every day since."
+    },
+    {
+      "id": "judge",
+      "name": "The judge’s mask",
+      "piece": "StandingStone_A",
+      "foes": "caveImps",
+      "sees": "A stern old mask hangs on the stone. Small quick things have been using it to frighten each other, and now they’ve seen you.",
+      "won": "It seems to be looking at you.",
+      "inside": "I said no. It was read out as yes, and I had to sign it."
+    },
+    {
+      "id": "lamplighter",
+      "name": "The lamplighter’s mask",
+      "piece": "Ruin_Rubble_A",
+      "foes": "manyLegs",
+      "sees": "A mask with soot round the eyes lies between the stones. There’s web all over it, and the web moves.",
+      "won": "You pull it out of the web. It’s smiling.",
+      "inside": "I said yes. It got dark so early that year."
+    },
+    {
+      "id": "midwife",
+      "name": "The midwife’s mask",
+      "piece": "StandingStone_B",
+      "foes": "campRaiders",
+      "sees": "A round, tired, friendly mask hangs on the stone. The people camped below it think it’s worth something, and they don’t want to share.",
+      "won": "It was worth something. They were right.",
+      "inside": "They wanted the names of the newborn. I said no and shut the door."
+    },
+    {
+      "id": "gravedigger",
+      "name": "The gravedigger’s mask",
+      "piece": "Grave_Cairn",
+      "foes": "barrowLights",
+      "sees": "A mask with its eyes shut lies on the stones. Pale lights stand round it like people at a funeral. They turn to you.",
+      "won": "The lights go out one by one. The mask’s eyes are still shut.",
+      "inside": "They said the dead wouldn’t mind, so I said yes. They mind."
+    },
+    {
+      "id": "founder",
+      "name": "The bell founder’s mask",
+      "piece": "StandingStone_C",
+      "foes": "elite",
+      "sees": "A copper mask, green with age, hangs on the stone. Whatever stands guard under it has been here longer than the moss.",
+      "won": "You knock on it, because you can’t help it. It rings.",
+      "inside": "I cast the bell for the vote. Nobody asked me how I would vote."
+    },
+    {
+      "id": "weigher",
+      "name": "The weigher’s mask",
+      "piece": "Ruin_Rubble_A",
+      "foes": "warden",
+      "sees": "A mask with one eyebrow up, as if it doubted something. Its guard doesn’t doubt anything at all.",
+      "won": "One eyebrow is still up.",
+      "inside": "Four for it, three against. I counted twice. We were seven, and the bell founder never voted."
+    }
+  ],
+  "places": [
+    {
+      "kind": "StoneRing",
+      "says": "where the stones stand in a ring"
+    },
+    {
+      "kind": "IslandLake",
+      "says": "by the round lake"
+    },
+    {
+      "kind": "RuinedTower",
+      "says": "in the ruins of a tower"
+    },
+    {
+      "kind": "FlowerMeadow",
+      "says": "in a wide meadow"
+    },
+    {
+      "kind": "GreatOak",
+      "says": "under one huge old tree"
+    },
+    {
+      "kind": "Orchard",
+      "says": "between fruit trees in rows"
+    },
+    {
+      "kind": "DeadGrove",
+      "says": "where the trees are dead"
+    }
+  ],
+  "fars": [
+    {
+      "within": 90,
+      "says": "Not far"
+    },
+    {
+      "within": 220,
+      "says": "A day’s walk"
+    },
+    {
+      "within": 0,
+      "says": "A long way"
+    }
+  ],
+  "odds": [
+    {
+      "id": "button.anchor",
+      "kind": "button",
+      "name": "a brass button with an anchor",
+      "loves": "“From a coat that has been to sea. You can tell by the smell. Go on, smell it.”"
+    },
+    {
+      "id": "button.horn",
+      "kind": "button",
+      "name": "a horn button, chewed",
+      "loves": "“Teeth marks! Small ones. Somebody learned to walk holding on to this coat.”"
+    },
+    {
+      "id": "button.lion",
+      "kind": "button",
+      "name": "a button with half a lion",
+      "loves": "“The other half was on the left side. Lion Guard, the city, long ago. They had to button up properly or the lion looked silly.”"
+    },
+    {
+      "id": "button.glass",
+      "kind": "button",
+      "name": "a blue glass button",
+      "loves": "“Hold it up to the window. There. That’s what I mean, when people ask me why.”"
+    },
+    {
+      "id": "button.wood",
+      "kind": "button",
+      "name": "a wooden button, whittled",
+      "loves": "“Made by somebody who was in love or in prison. It takes that kind of time.”"
+    },
+    {
+      "id": "button.pearl",
+      "kind": "button",
+      "name": "a mother-of-pearl button",
+      "loves": "“Off a wedding dress. They always lose one. It’s good luck, if you’re the one who finds it.”"
+    },
+    {
+      "id": "button.bell",
+      "kind": "button",
+      "name": "a button shaped like a bell",
+      "loves": "“Bell founders had them. It ought to rattle. Yes! Do that again.”"
+    },
+    {
+      "id": "button.bone",
+      "kind": "button",
+      "name": "a plain bone button",
+      "loves": "“Oh, a plain one. I like the plain ones best. Nobody ever looks for them.”"
+    },
+    {
+      "id": "button.flame",
+      "kind": "button",
+      "name": "a black button with a flame on it",
+      "loves": "“From before the fire. They sewed them all off again, afterwards. One each night, so nobody would notice.”"
+    },
+    {
+      "id": "button.thread",
+      "kind": "button",
+      "name": "a button with the thread still on",
+      "loves": "“Somebody pulled it off in a hurry. What do you think, running away or getting undressed?”"
+    },
+    {
+      "id": "shell.spiral",
+      "kind": "shell",
+      "name": "a small spiral shell",
+      "loves": "“It’s empty. They move out when they grow. Very sensible.”"
+    },
+    {
+      "id": "shell.pink",
+      "kind": "shell",
+      "name": "a pink shell, thin as a nail",
+      "loves": "“Don’t breathe on it. Well, breathe a little.”"
+    },
+    {
+      "id": "shell.striped",
+      "kind": "shell",
+      "name": "a striped snail shell",
+      "loves": "“Seven stripes. I have a six and an eight. You can’t imagine how that has bothered me.”"
+    },
+    {
+      "id": "shell.mussel",
+      "kind": "shell",
+      "name": "a blue mussel shell",
+      "loves": "“Children paint with these. You put the color in the inside, where it’s smooth.”"
+    },
+    {
+      "id": "shell.hole",
+      "kind": "shell",
+      "name": "a shell with a hole in it",
+      "loves": "“That’s not from a string. Something ate its way in. Isn’t it neat?”"
+    },
+    {
+      "id": "shell.black",
+      "kind": "shell",
+      "name": "a black shell",
+      "loves": "“It was white once. Ash does that, if a river carries it long enough.”"
+    },
+    {
+      "id": "shell.ear",
+      "kind": "shell",
+      "name": "a shell like a little ear",
+      "loves": "“I tell mine things. It’s cheaper than the inn.”"
+    },
+    {
+      "id": "shell.pair",
+      "kind": "shell",
+      "name": "two shells, still joined",
+      "loves": "“Still together! Put them on the good cloth. No, the good one.”"
+    }
+  ],
+  "delights": [
+    {
+      "count": 1,
+      "says": "“You came! Nobody ever comes. Sit down, no, not there, that’s where the buttons are.”"
+    },
+    {
+      "count": 3,
+      "masks": true,
+      "says": "“You have an eye for it. So I’ll tell you what I could never get. Seven masks, from the old city. All the big collectors went after them, and they were very rude to me. I know where the first one is.”"
+    },
+    {
+      "count": 6,
+      "swap": true,
+      "says": "“I’ve told everybody about you. They said that’s nice. They always say that.”"
+    },
+    {
+      "count": 10,
+      "swap": true,
+      "says": "“I moved the bed out. We need the wall.”"
+    },
+    {
+      "count": 15,
+      "swap": true,
+      "says": "“Do you know what somebody asked me? What it’s all worth. I laughed so much I had to sit down.”"
+    },
+    {
+      "count": 20,
+      "says": "“People used to walk past my window. Now they stop. One of them had a button in their hand and didn’t know what to say. I knew exactly how they felt.”"
+    }
+  ],
+  "words": {
+    "yours": "Yours",
+    "thisOne": "This one",
+    "bare": "Nothing there",
+    "less": "Loses: {0}",
+    "heavier": "Heavier",
+    "lighter": "Lighter",
+    "mend": "Needs mending",
+    "both": "Takes both hands",
+    "masksPack": "Masks of the seven",
+    "masksKind": "From the old city",
+    "masksSays": "Seven people voted on the flame of Ashenspire. They wore masks, so that nobody would know who had said what. Each has something written inside.",
+    "masksQuest": "Seven faces",
+    "masksSummary": "Seven masks from the old city are scattered over the country, and something guards each of them. Together they’re said to open a door.",
+    "masksGoal": "Look for {name}, {where}.",
+    "masksDoorGoal": "You have all seven. Take them to the door, {where}.",
+    "where": "{far} {way} of Bellhaven, {place}",
+    "fight": "Take it from them",
+    "leave": "Leave it there",
+    "lost": "The mask stays where it is for now.",
+    "inside": "Inside somebody has written: “{line}”",
+    "next": "Below that, a newer hand has scratched the way to another one: {where}.",
+    "nextDoor": "That’s all seven. On the back of this one there’s a drawing of a door, {where}.",
+    "door": "A door without a house",
+    "doorNone": "A door stands in the grass, frame and all, and there’s no house. Seven hollows are cut into the wood, each as big as a face.",
+    "doorSome": "A door stands in the grass, and there’s no house. You hold what you have up to the seven hollows. It fits, but some are still empty.",
+    "doorAll": "Seven hollows, and you have seven faces.",
+    "doorPut": "Put the masks in",
+    "doorOpened": "The door swings open, and behind it is the same grass as in front. But on the inside of the wood there’s an eighth hollow, and an eighth mask, one without a mouth. So that’s how they got to four.",
+    "doorAfter": "The door stands open. Birds fly through it.",
+    "doorLeave": "Leave the door alone",
+    "oddsPack": "Odds and ends",
+    "oddsKind": "A collection",
+    "oddsSays": "Good for nothing at all. You wouldn’t give them away.",
+    "buttons": "Buttons",
+    "shells": "Shells",
+    "signs": "Inn signs",
+    "more": "and more",
+    "found": "You also find {name}. You keep it.",
+    "sign": "On the way out they give you a little painted sign of the house, {name}, no bigger than a thumb. You keep it.",
+    "letter": "Somebody told me you picked up {name} and kept it. Just like that! I collect them too. Buttons, shells, those little inn signs. Nobody here understands it. Please come by and show me. I’ve cleared the table.\n\n{who}",
+    "show": "I’ve found something for you to look at",
+    "showNote": "Buttons, shells and inn signs",
+    "reason": "You came to show them your collection.",
+    "swap": "“And this one’s for you. I have two.” It’s {name}."
+  }
+}

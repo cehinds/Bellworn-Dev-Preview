@@ -1,0 +1,94 @@
+{
+ "about": "Letters the hero can answer, what comes back, and recipes by letter (Combat/LetterAnswers.cs, Docs/Letters.md). A kind is what a letter’s id begins with.",
+ "rules": {"open": 14, "reply": 2, "replyMore": 4, "friend": 16, "friendMore": 12, "home": 2, "cookTrust": 4, "recipe": 18, "cookMinutes": 40},
+ "words": {
+  "write": "Write back",
+  "sent": "Your letter goes with the next courier.",
+  "wrote": "You wrote back:",
+  "recipeFrom": "You always clear your plate, so here’s something you can make yourself. Don’t show it to everybody.",
+  "first": "You haven’t tried the {dish} yet, have you? I can tell. Here’s another one, so you have no excuse left.",
+  "cooked": "I heard about your {dish}. Somebody said it was brown, somebody said it was brave. Try this one next.",
+  "cook": "Cook from a recipe",
+  "cookNote": "Something hot for the pack.",
+  "pick": "What will it be?",
+  "back": "Not now",
+  "lacks": "You need {needs}.",
+  "full": "No room for more of that in your pack.",
+  "triedOnce": "The {dish} is darker than it should be, and it leans a little. It smells right, though. You pack it.",
+  "triedAgain": "This time the {dish} looks the way it was meant to. You pack it.",
+  "noRoom": "I was on my way, and then I heard you’re all full up. Don’t worry. I’ve unpacked again. Ask me another time."
+ },
+ "kinds": [
+  {"id": "afar", "answers": [
+   {"id": "miss", "label": "Say you miss them", "said": "Your chair is empty. Nobody has dared to sit in it. Write again soon.", "warms": 2, "because": "You wrote back, and you meant it.", "does": "friend", "replies": ["You kept my chair? I read that line twice, and then I read it out loud to nobody.", "I’ve put your letter on the wall, over the bad painting. It’s an improvement."]},
+   {"id": "tease", "label": "Tease them a little", "said": "It’s very quiet without you. We’ve started to enjoy our meals. Write again before we get used to it.", "warms": 2, "because": "You wrote back and made me laugh.", "does": "friend", "replies": ["Enjoy your meals, then. I hope there’s sand in all of them. More soon.", "I laughed so loudly that the neighbor came to look. I told her it was bad news."]},
+   {"id": "well", "label": "Just wish them well", "said": "I’m glad you’re well. Look after yourself.", "does": "quiet", "replies": ["And you. I’ll leave it at that, then. It was a good road.", "That’s kind. I won’t keep you. You know where I am."]}
+  ]},
+  {"id": "news", "answers": [
+   {"id": "miss", "label": "Say you miss them", "said": "I read your letters to the others by the fire. They ask when the next one comes. So do I.", "warms": 2, "because": "You wrote back, and you meant it.", "does": "friend", "replies": ["You read them out? All of them? Even the part about the goose?", "Then I’ll have to write better ones. Tell them I said hello, and to wash."]},
+   {"id": "tease", "label": "Tease them a little", "said": "Your handwriting is getting worse. We had to guess at half of it, and we liked our half better.", "warms": 2, "because": "You wrote back and made me laugh.", "does": "friend", "replies": ["My handwriting is fine. Your eyes are getting old.", "Tell me your half. I may use it next time."]},
+   {"id": "well", "label": "Just wish them well", "said": "I’m glad you’re well. Look after yourself.", "does": "quiet", "replies": ["And you. I’ll leave it at that, then. It was a good road.", "That’s kind. I won’t keep you. You know where I am."]},
+   {"id": "home", "label": "Ask them to come back", "said": "There’s a place free at our table. It’s yours, if you want it.", "warms": 2, "because": "You asked me to come back.", "does": "home", "replies": ["I’d packed before I got to the end of your letter. Make some room, I’m here.", "Yes. I thought you’d never ask. I’m downstairs, and I’m hungry."]}
+  ]},
+  {"id": "goodbye", "answers": [
+   {"id": "roads", "label": "Wish them a good road", "said": "Go well. If it rains, blame me. I’ll be thinking of you anyway.", "warms": 1, "because": "You let me go kindly.", "replies": ["It rained. I blamed you the whole way. It helped."]},
+   {"id": "write", "label": "Make them promise to write", "said": "Go, then. But write to me, or I’ll come and find you.", "warms": 1, "because": "You wanted to hear from me.", "replies": ["I promise. Give me some time to find a table that doesn’t wobble."]}
+  ]},
+  {"id": "grief", "answers": [
+   {"id": "come", "label": "Say you’ll sit with them", "said": "I’ll come and sit with you. Nobody has to talk.", "warms": 2, "because": "You were there when we buried one of ours.", "replies": ["Thank you. It was good that you were there."]},
+   {"id": "story", "label": "Write down a good memory", "said": "I keep thinking of how they laughed at their own jokes before the end. I wrote one down for you.", "warms": 2, "because": "You remembered them the way they were.", "replies": ["We read it out. It’s a terrible joke. We all laughed."]}
+  ]},
+  {"id": "thanks", "answers": [
+   {"id": "same", "label": "Say they’d do the same", "said": "You’d have done the same for me. Next time I’ll be the one lying down.", "warms": 1, "because": "You didn’t make a thing of helping me.", "replies": ["I would have. I’d have complained more, though."]},
+   {"id": "supper", "label": "Ask for a supper", "said": "You owe me a supper. A big one.", "warms": 1, "because": "You let me pay you back.", "replies": ["One supper. I’ve asked what the cheapest thing is. You’re having two of it."]}
+  ]},
+  {"id": "bed", "answers": [
+   {"id": "rest", "label": "Tell them to take their time", "said": "Stay in bed until you’re well. We’ll save you something worth hitting.", "warms": 1, "because": "You wrote when I was ill.", "replies": ["I’m staying in bed. I’ve counted the beams. Come and tell me something, anything."]},
+   {"id": "lazy", "label": "Call them lazy", "said": "I hear you’ve found a way to sleep till noon. We’re all very jealous.", "warms": 1, "because": "You made me laugh when I was ill.", "replies": ["Don’t make me laugh, it pulls at the bandage. Do it again."]}
+  ]},
+  {"id": "missed", "answers": [
+   {"id": "sorry", "label": "Say you’re sorry", "said": "I’m sorry. I should have been there, and I wasn’t. I’ll come next time.", "warms": 1, "because": "You said you were sorry.", "does": "patience", "replies": ["All right. We’ll ask again. We kept your place, don’t tell the others I said so."]},
+   {"id": "short", "label": "Say something came up", "said": "Something came up. Ask me again.", "does": "patience", "replies": ["Something always does. We’ll ask again."]}
+  ]},
+  {"id": "kin", "answers": [
+   {"id": "soon", "label": "Say you’ll visit soon", "said": "I’ve been away too long. I’ll come by as soon as I can. Keep something warm.", "warms": 1, "because": "You wrote when you couldn’t come.", "does": "seen", "replies": ["There’s soup. There’s always soup. Come when you can."]},
+   {"id": "tell", "label": "Tell them where you’ve been", "said": "I’ve seen a good deal of mud and some very fine hills. I thought of you at both.", "warms": 1, "because": "You told me about your road.", "does": "seen", "replies": ["I read it to everybody. They want more hills and less mud."]}
+  ]},
+  {"id": "taken", "answers": [
+   {"id": "well", "label": "Say well done", "said": "Well done. I mean it. The next one is ours.", "warms": 1, "because": "You were decent about losing a job to us.", "replies": ["You’re making this very hard to enjoy. Good luck with the next one."]},
+   {"id": "wait", "label": "Tell them to enjoy it", "said": "Enjoy it. We let you have that one, you looked hungry.", "replies": ["We were hungry. We ate very well. Thank you."]}
+  ]},
+  {"id": "alone", "answers": [
+   {"id": "sorry", "label": "Say you should have come", "said": "You needed us and we didn’t come. I’m sorry.", "warms": 1, "because": "You owned up that you didn’t come.", "replies": ["It’s done. I was angry for a while. It’s good that you wrote."]},
+   {"id": "glad", "label": "Say you’re glad they’re back", "said": "I heard you brought them home. I’m glad.", "warms": 1, "because": "You were glad for us.", "replies": ["So are we. Nobody has let them carry anything since."]}
+  ]},
+  {"id": "lost", "answers": [
+   {"id": "sorry", "label": "Say you’re sorry", "said": "I heard. I’m sorry. If there’s anything to carry, we’ll carry it.", "warms": 2, "because": "You wrote when we lost one of ours.", "replies": ["There wasn’t much to carry. Thank you for asking."]}
+  ]},
+  {"id": "recipe", "answers": [
+   {"id": "thanks", "label": "Thank them", "said": "Thank you. If it goes wrong, I’ll say you taught me.", "warms": 1, "because": "You were glad of my recipe.", "replies": ["If it goes wrong, I’ll say I’ve never met you."]},
+   {"id": "salt", "label": "Ask how much salt", "said": "You forgot to say how much salt.", "warms": 1, "because": "You read my recipe to the end.", "replies": ["I didn’t forget. Until it tastes right."]}
+  ]},
+  {"id": "last", "near": true, "answers": [
+   {"id": "letter", "label": "Write to who they left behind", "said": "A letter reached me after they were gone. I thought you should have the words too, so I’ve copied them out.", "warms": 3, "because": "You sent me their last words.", "replies": ["I didn’t know there was a letter. I’ve read it every evening. Thank you."]},
+   {"id": "thinking", "label": "Send your sympathy", "said": "I’ve only just heard from them, and I know I won’t again. I’m thinking of you.", "warms": 2, "because": "You wrote when I was grieving.", "replies": ["Thank you. People have stopped saying the name. You didn’t."]}
+  ]}
+ ],
+ "news": [
+  "I’ve bought a goose. It was meant for dinner. It sleeps by the door now and hates everyone but me.",
+  "They asked me to teach the children how to hold a stick. By evening they had taken the bakery.",
+  "There was a frost last night, and I got up to check that everybody had a blanket. There’s nobody here but me. Old habits.",
+  "I told them about the time we got lost. They asked which time. I’ve been talking for three evenings.",
+  "Somebody here has the same laugh as one of ours. I turned round so fast that I spilled my soup.",
+  "I walked up the hill to see your road from here. You can’t. I stood there for a while anyway.",
+  "My old boots have finally given up. I couldn’t throw them away. There are beans growing in them."
+ ],
+ "recipes": [
+  {"dish": "broth", "rations": 1, "letter": "Barley broth. Put the barley in cold water, not hot. Then leave it alone. That’s the hard part."},
+  {"dish": "tea", "herb": "mint", "letter": "Moonmint tea. Tear the mint, don’t cut it. Take it off the fire before you think it’s ready."},
+  {"dish": "stew", "rations": 2, "letter": "Pepper beef stew. Brown the meat until you’re worried, then a little longer. The pepper goes in last."},
+  {"dish": "pie", "rations": 2, "letter": "Wild berry tart. Pick twice the berries, because you’ll eat half."},
+  {"dish": "marrow", "rations": 2, "letter": "Garlic and marrowbone soup. Use more garlic than seems polite. It’s for people who are shivering, not for dancing."},
+  {"dish": "venison", "rations": 3, "letter": "Venison pie with juniper. My mother’s. She’d want you to have it, and she’d want you to wash your hands first."}
+ ]
+}

@@ -1,0 +1,129 @@
+{
+  "about": "Places few people know of: the night tables, the cellar with nine chairs, the college behind the green door (Combat/HiddenPlaces.cs, Docs/HiddenPlaces.md). No number of the rules is ever shown.",
+  "tables": {
+    "days": 6, "goods": 4, "pricePercent": 140, "shutDays": 60, "regard": 1, "minutes": 10,
+    "pages": ["Four planks on barrels, one lantern, and nobody behind them. There’s only a bowl for the money.", "Every thing has a card with a name on it. It isn’t the name of who’s selling."],
+    "bare": "The planks are empty tonight, and somebody has wiped them. The bowl is still here.",
+    "buy": "Pay for {thing}",
+    "bought": "The coins sink into the bowl without a sound. {owner} lives three streets from here, and sleeps badly at the moment.",
+    "put": "Put {thing} on the table",
+    "sold": "When you look again, there are coins where it lay. The card is already written.",
+    "watch": "Fetch the watch",
+    "raided": "The lantern is still warm when the watch gets here. By noon everything on those planks has gone home.",
+    "home": "You sent the watch to the night tables."
+  },
+  "chair": {
+    "needed": 3, "days": 10, "minutes": 30, "bread": 20, "ease": 25, "hope": 2, "regard": 2,
+    "opens": "Nine nails in the door, and the ninth is new. Inside there’s a candle, and a chair that’s yours.",
+    "waits": "“Not so soon,” somebody says from behind the candle. “We’re only any good as long as nobody notices.”",
+    "tests": [
+      {"row": "chairPurse", "ways": ["back"], "saw": "There was a purse on a bench. You could have been alone with it."},
+      {"row": "chairWord", "ways": ["weather"], "saw": "Somebody bought you a drink for a name. You gave them the weather."},
+      {"row": "chairLamp", "ways": ["light"], "saw": "A lamp had gone out, and it wasn’t your lamp."},
+      {"row": "wrongRumor", "ways": ["truth", "own"], "saw": "They told a fine tale about you, and you said it wasn’t true."},
+      {"fact": "rescue", "saw": "Somebody is alive because you turned back."}
+    ],
+    "seats": 8,
+    "watch": "“The watch has its eye on me.”",
+    "watched": "“Has it?” Somebody writes a line and blows on the ink. By morning the watch is looking for a tall man with a goat.",
+    "flour": "Pay for somebody’s flour",
+    "flourDone": "In the morning a sack of flour stands at {name}’s door. {name} asks the whole street, and nobody knows a thing.",
+    "word": "“Who here thinks badly of me?”",
+    "wordDone": "“{name},” they say, without looking it up. “Leave it with us. Somebody {name} trusts will say something nice.”"
+  },
+  "college": {
+    "days": 7, "shows": 3, "showMinutes": 20, "lessonMinutes": 120, "rank": 4, "rankMore": 2, "odds": 5, "knack": 4, "foe": 4, "standing": 2,
+    "stranger": "The hatch in the green door slides open. “Before we talk,” says a voice, “show us something.”",
+    "inside": "Go in", "outside": "The green door",
+    "empty": "“A word out of the rock. A map that doesn’t lie. A face that isn’t yours. We’re not hard to please, only hard to bore.”",
+    "guest": "The green door is open a hand’s width. Inside it smells of ink, and somebody is arguing with a bird.",
+    "resting": "“You’ve had your lesson,” says {master}. “Go and use it on something.”",
+    "fellow": "Your name is on the inside of the green door, under a great many others. The porter doesn’t even look up.",
+    "welcome": "“Well, come in, before it gets cold.” The door closes behind you, and the street is suddenly a long way off.",
+    "welcomed": "On the way out you see somebody painting your name on the inside of the door. They’ve spelled it right.",
+    "lesson": "An afternoon with {master}",
+    "taught": "“Again,” says {master}, and again, until it’s dark. On the way home your hands do it by themselves.",
+    "known": "“I’ve nothing left that you don’t know,” says {master}. “Bring me something new, and I’ll have to think.”",
+    "masters": [
+      {"id": "deep", "name": "Master Orrin", "knack": "perception"},
+      {"id": "living", "name": "Master Sool", "knack": "tending"},
+      {"id": "useless", "name": "Master Pim", "knack": "lockpicking"}
+    ],
+    "room": {
+      "id": "college", "service": "college", "name": "The college", "beyond": "street.college",
+      "text": "One long room, and more books than walls. A small gray bird is sitting on the map of the realm.",
+      "width": 13.2, "depth": 12, "doorway": 3.6, "storeys": 1,
+      "doors": [{"id": "street", "side": "south", "at": 0, "role": "entrance"}],
+      "windows": {"north": [-1.8, 3.0], "east": [2.4], "west": [-4.8]},
+      "floor": ["Guild_Floor", "Guild_Floor_Broad"],
+      "fixtures": [
+        {"id": "books1", "piece": "Bookcase", "x": -5.9, "y": 5.7, "tale": "college"},
+        {"id": "books2", "piece": "Bookcase", "x": -4.6, "y": 5.7, "tale": "college"},
+        {"id": "books3", "piece": "Bookcase", "x": -3.3, "y": 5.7, "tale": "college"},
+        {"id": "books4", "piece": "Bookcase", "x": -6.3, "y": 3.9, "turn": 90, "tale": "college"},
+        {"id": "books5", "piece": "Bookcase", "x": -6.3, "y": 2.6, "turn": 90, "tale": "college"},
+        {"id": "maps", "piece": "Guild_Table_Round_Map", "x": -3.9, "y": 3.0},
+        {"id": "mapChair", "piece": "Chair_High", "x": -5.1, "y": 3.2, "turn": 90},
+        {"id": "lampBooks", "piece": "Lamp_Stand", "x": -2.2, "y": 5.5},
+        {"id": "fire", "piece": "Hearth", "x": -6.05, "y": -1.2, "turn": 90},
+        {"id": "rug", "piece": "Guild_Rug_Hearth", "x": -4.4, "y": -1.2},
+        {"id": "fireChair1", "piece": "Chair_High", "x": -4.2, "y": -0.2, "turn": -40},
+        {"id": "fireChair2", "piece": "Chair_High", "x": -4.2, "y": -2.3, "turn": -140},
+        {"id": "basin", "piece": "Guild_Washstand", "x": 6.1, "y": 5.5},
+        {"id": "remedies", "piece": "Guild_Remedies", "x": 6.25, "y": 3.9, "turn": -90},
+        {"id": "board", "piece": "Guild_Healer_Table", "x": 3.9, "y": 3.4},
+        {"id": "lampHerbs", "piece": "Lamp_Stand", "x": 1.9, "y": 5.5},
+        {"id": "crates", "piece": "Crate_Stack", "x": 5.7, "y": -4.9, "turn": 180, "tale": "college"},
+        {"id": "chest", "piece": "Chest", "x": 6.1, "y": -3.4, "turn": -90, "tale": "college"},
+        {"id": "oddments1", "piece": "Shelf", "x": 6.3, "y": -0.2, "turn": -90, "tale": "college"},
+        {"id": "oddments2", "piece": "Shelf", "x": 6.3, "y": -1.5, "turn": -90, "tale": "college"},
+        {"id": "locks", "piece": "Guild_Table_Round_Cards", "x": 3.6, "y": -2.2},
+        {"id": "bookSacks", "piece": "Sacks", "x": -5.9, "y": -5.0}
+      ],
+      "runs": [
+        {"piece": "Guild_Runner", "x": 0, "from": -6, "to": 1.2},
+        {"piece": "Guild_Stool", "round": ["locks"], "away": 1.05, "count": 3}
+      ],
+      "hangings": [
+        {"piece": "Guild_Realm_Map", "x": 0.6, "y": 5.92, "z": 2.0},
+        {"piece": "Guild_Herbs", "x": 4.8, "y": 5.9, "z": 2.5},
+        {"piece": "Guild_Lantern", "x": -6.5, "y": 0.9, "z": 2.55, "turn": 90},
+        {"piece": "Guild_Lantern", "x": 6.5, "y": -2.5, "z": 2.55, "turn": -90}
+      ],
+      "spots": [], "lanes": [], "voids": [],
+      "keepers": [
+        {"id": "porter", "name": "The porter", "trade": "Steward", "x": -2.4, "y": -4.0, "years": 78, "words": [
+          "Wipe your feet. Not there, that’s somebody’s work.",
+          "Don’t feed the bird. It’s on a diet, and it’ll tell you it isn’t.",
+          "I’ve sat at this door since before it was green."
+        ]},
+        {"id": "deep", "name": "Master Orrin", "trade": "Scholar", "x": -2.4, "y": 1.6, "years": 66, "words": [
+          "Somebody carved words into the rocks, long before us. I’d give my good chair to hear one.",
+          "There’s a stone out there that asks questions. Everybody brings a hammer, and nobody brings an answer.",
+          "All the maps I own are lying to me. Draw me one that isn’t sure."
+        ]},
+        {"id": "living", "name": "Master Sool", "trade": "Healer", "x": 2.2, "y": 2.6, "years": 49, "woman": true, "words": [
+          "The bird says it’s Thursday. We’ve been over this.",
+          "Tell me about a beast. Not how you killed it. How it slept.",
+          "Turn out your pockets some time. People carry the best things, and never look at them."
+        ]},
+        {"id": "useless", "name": "Master Pim", "trade": "Artisan", "x": 1.9, "y": -1.6, "years": 38, "words": [
+          "I made a lock that opens for anybody polite. It’s been shut for years.",
+          "Have you ever worn somebody else’s face? Only asking.",
+          "I’m looking for something completely useless. You wouldn’t believe how rare that is."
+        ]}
+      ]
+    },
+    "proofs": [
+      {"id": "word", "master": "deep", "label": "Say the word from the rock", "says": "You say it quietly. All the ink in the room leans toward you, and Master Orrin asks if you’d mind sitting down."},
+      {"id": "stone", "master": "deep", "label": "Tell what the stone asked you", "says": "“And you answered it? People usually fetch a hammer.” Master Orrin wants to know exactly how it opened its mouth."},
+      {"id": "map", "master": "deep", "label": "Show your map, white corners and all", "says": "Master Orrin runs a finger over the white parts. “This is the best bit,” they say. “Here you didn’t know, and you said so.”"},
+      {"id": "foe", "master": "living", "label": "Tell all you know about one beast", "says": "Master Sool puts down the bird to listen. By the end there are five people listening, and the bird."},
+      {"id": "heal", "master": "living", "label": "Show how you close a wound", "says": "There’s always somebody with a cut finger in a college. Master Sool watches your hands the whole time."},
+      {"id": "odds", "master": "living", "label": "Empty your pockets of small things", "says": "Master Sool sorts them by who might have lived in them. It takes a while, and nobody is bored."},
+      {"id": "mask", "master": "useless", "label": "Put on the old mask", "says": "Nobody laughs. Master Pim walks round you twice and says good evening to somebody who isn’t you."},
+      {"id": "spoon", "master": "useless", "label": "Let them hear the spoon", "says": "It hums. “I’ve never told a lie in my life,” says Master Pim, very pleased, and it hums louder."},
+      {"id": "lock", "master": "useless", "label": "Open the hatch from outside", "says": "It takes you a moment and a bent nail. “That was shut for a reason,” says Master Pim. “Do it again, slower.”"}
+    ]
+  }
+}

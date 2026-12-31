@@ -1,19 +1,19 @@
 {
   "channel": "dev",
-  "source": "b98308e3500699aec842d92f25ddd392c91b7c6e",
-  "branch": "chore/trial-1472",
-  "version": "0.1.12.1",
-  "lifetimeBuild": 1472,
-  "id": "da364eb4ea09b413263f",
-  "staged": "2026-12-31T08:59:49.288Z",
+  "source": "43a6d8042ea148b6f14ef4903025e383943efe17",
+  "branch": "chore/trial-1473",
+  "version": "0.1.12.2",
+  "lifetimeBuild": 1473,
+  "id": "70efd94b8ac407aba563",
+  "staged": "2026-12-31T09:28:58.509Z",
   "downloads": [],
-  "whereToLook": "The Walker raises a fist. Beside you, a wagon eases off the road to let him pass.",
+  "whereToLook": "The bowls come out at the Last Crossing. Pull up a seat and listen to what your companions have to say.",
   "whatsNew": [
-    "Pick up your weapon and pack together in the hospital. Your first flask is in the pack.",
-    "On the road, watch the Walker’s arm. You have a turn to guard or interrupt his blow.",
-    "Split the Bell Giant’s bronze with cold and heat and your blade can get through.",
-    "Rent out a house or open a school. Come back after a long trip and the books catch up one month at a time.",
-    "Violet edges warn that a spell is slipping. Low health takes priority. Hold Y to end your turn on a controller.",
-    "Keep your settings in a file. When you load it, the game tells you which controls it couldn’t use."
+    "Sit down with your company after the bread delivery. Eat together, or get up early and head back to the guild.",
+    "People remember your questions. A new governor or a passing traveler gets a first meeting of their own.",
+    "Up to four situational cards show at once. With Classic controls, open the ground menu and choose Waiting cards for the rest.",
+    "Casting Evening Coat over the whole party costs one extra mana and shields each person a little less.",
+    "On the road, the face buttons show what they do. Use X for the item in your hand with the default controls.",
+    "The small map and quest line fade together. After the meeting, try tracking a quest and finding the date on the calendar."
   ]
 }
