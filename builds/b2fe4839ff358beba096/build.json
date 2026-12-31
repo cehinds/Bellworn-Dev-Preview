@@ -1,0 +1,172 @@
+{
+  "loader": "tri1477.loader.js",
+  "framework": "tri1477.framework.js.unityweb",
+  "wasm": "tri1477.wasm.unityweb",
+  "version": "0.1.12.6",
+  "lifetimeBuild": 1477,
+  "data": "tri1477.data.unityweb",
+  "dataBytes": 411547837,
+  "parts": [
+    "tri1477.data.unityweb.000.bin",
+    "tri1477.data.unityweb.001.bin",
+    "tri1477.data.unityweb.002.bin",
+    "tri1477.data.unityweb.003.bin",
+    "tri1477.data.unityweb.004.bin",
+    "tri1477.data.unityweb.005.bin",
+    "tri1477.data.unityweb.006.bin",
+    "tri1477.data.unityweb.007.bin",
+    "tri1477.data.unityweb.008.bin",
+    "tri1477.data.unityweb.009.bin",
+    "tri1477.data.unityweb.010.bin",
+    "tri1477.data.unityweb.011.bin",
+    "tri1477.data.unityweb.012.bin",
+    "tri1477.data.unityweb.013.bin",
+    "tri1477.data.unityweb.014.bin",
+    "tri1477.data.unityweb.015.bin",
+    "tri1477.data.unityweb.016.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    8894653
+  ],
+  "partSha256": [
+    "62409598ac3133ba73aa2c4513cf1bf93494ebbc4a51a4a514ebea50cae9597e",
+    "4729b4500ec7a26e85d100eb994a808df15ac807196147d533e2fc9d34829f7b",
+    "9f27cb7645dccb2b0430bbaaf7d69b0e871166f341b09c0691c84214d79c3e99",
+    "c77706c704fa5c418c85768e2f5d435159d33bba445241e06ec21d87eee20051",
+    "960ae75099505059537bcdf3f34f9d368b02f7cc26542488cfaa3f9074f3fc76",
+    "52c2f2c349185cd4980b72380f021d28daaf57c073c10674581b9f6ece145da4",
+    "ee3e712e34b42857f26818d810d0ed743a10e241e1b657e81896bfb72613949b",
+    "07c090f6d4bca1d53d020ecaae1fc1217fd17f85a91863451541d055b8a0a283",
+    "c3d8e02af63970c689e3ef7e3e5cb07d84c757547cd18ca43846f9c5df34736f",
+    "39930567d0b387b73250bffd9be8255770e94d62e2a0dc9898d951a0384f30f9",
+    "2bdc7321b76695935f7e82a81a3494761c99bdd08112107478ed46272c415c1c",
+    "5b8f442118f26375ce9452c8f4c41a755ed66153b69851f328f1c5b21db13d5c",
+    "fb0b5e2968c6614ce370687498abc5a810160a407849dedfa364c146bcdf516a",
+    "715661a927b91a9faa6a142284bc726d6fc87f753d3f35e699d67dd93fad924b",
+    "549ed14cff4fe004af72f164757d51cf35c94b1ac14be99bc6dfacdd3f6cca57",
+    "74e6e0605ce84b40db0603c111158858c37fea88ab1d4ac8120ea8d8254b1eac",
+    "e6e275ed47a7451581fb8cda13c885418e0a13580b9440a0b20ea0edfee3c8b4"
+  ],
+  "id": "b2fe4839ff358beba096",
+  "channel": "dev",
+  "source": "a1dd80b66b60c47210f854d7a2f35afa4fecc106",
+  "branch": "chore/trial-1477",
+  "staged": "2026-12-31T11:57:41.869Z",
+  "downloads": [],
+  "whereToLook": "Follow your journal to the farm and try the table at the back of the house.",
+  "whatsNew": [
+    "Your farm appears on both maps as soon as it’s yours. The journal leads you to the door, then to the farm table inside.",
+    "When you furnish a house, the floor outline and controls show where a piece will fit. You can see what’s in the way if it won’t fit.",
+    "Companions look for dry ground when leaving a bridge. They keep gates and crossings clear when they stop to look around.",
+    "A guide gives you room when you’re standing in the doorway."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "b2fe4839ff358beba096",
+    "rawSha256": "d5718d993ffd1dd83defaba701316d68b8b7881e59f6a0f5d980ff4102cda75b",
+    "dataBytes": 411547837,
+    "parts": [
+      {
+        "sha256": "62409598ac3133ba73aa2c4513cf1bf93494ebbc4a51a4a514ebea50cae9597e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "4729b4500ec7a26e85d100eb994a808df15ac807196147d533e2fc9d34829f7b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "9f27cb7645dccb2b0430bbaaf7d69b0e871166f341b09c0691c84214d79c3e99",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c77706c704fa5c418c85768e2f5d435159d33bba445241e06ec21d87eee20051",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "960ae75099505059537bcdf3f34f9d368b02f7cc26542488cfaa3f9074f3fc76",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "52c2f2c349185cd4980b72380f021d28daaf57c073c10674581b9f6ece145da4",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ee3e712e34b42857f26818d810d0ed743a10e241e1b657e81896bfb72613949b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "07c090f6d4bca1d53d020ecaae1fc1217fd17f85a91863451541d055b8a0a283",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c3d8e02af63970c689e3ef7e3e5cb07d84c757547cd18ca43846f9c5df34736f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "39930567d0b387b73250bffd9be8255770e94d62e2a0dc9898d951a0384f30f9",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "2bdc7321b76695935f7e82a81a3494761c99bdd08112107478ed46272c415c1c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "5b8f442118f26375ce9452c8f4c41a755ed66153b69851f328f1c5b21db13d5c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "fb0b5e2968c6614ce370687498abc5a810160a407849dedfa364c146bcdf516a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "715661a927b91a9faa6a142284bc726d6fc87f753d3f35e699d67dd93fad924b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "549ed14cff4fe004af72f164757d51cf35c94b1ac14be99bc6dfacdd3f6cca57",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "74e6e0605ce84b40db0603c111158858c37fea88ab1d4ac8120ea8d8254b1eac",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e6e275ed47a7451581fb8cda13c885418e0a13580b9440a0b20ea0edfee3c8b4",
+        "bytes": 8894653,
+        "shared": false
+      }
+    ]
+  }
+}

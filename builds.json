@@ -2,6 +2,23 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "a1dd80b66b60c47210f854d7a2f35afa4fecc106",
+      "branch": "chore/trial-1477",
+      "version": "0.1.12.6",
+      "lifetimeBuild": 1477,
+      "id": "b2fe4839ff358beba096",
+      "staged": "2026-12-31T11:57:41.869Z",
+      "downloads": [],
+      "whereToLook": "Follow your journal to the farm and try the table at the back of the house.",
+      "whatsNew": [
+        "Your farm appears on both maps as soon as it’s yours. The journal leads you to the door, then to the farm table inside.",
+        "When you furnish a house, the floor outline and controls show where a piece will fit. You can see what’s in the way if it won’t fit.",
+        "Companions look for dry ground when leaving a bridge. They keep gates and crossings clear when they stop to look around.",
+        "A guide gives you room when you’re standing in the doorway."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "9cda317a28726c950bd54aaa18772da585a02b85",
       "branch": "chore/trial-1476",
       "version": "0.1.12.5",
@@ -34,24 +51,6 @@
         "Stand close to the person you want to talk to. At a counter, step up to the person serving you.",
         "In conversation, the place, day and hour stand out without coloring the whole sentence.",
         "Townsfolk take longer walks. Your company crosses bridges before looking for a place to wait."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "095ad6ce9b449ef513915236fe4fe447c8931a87",
-      "branch": "chore/trial-1474",
-      "version": "0.1.12.3",
-      "lifetimeBuild": 1474,
-      "id": "317f0dc4648d9d952469",
-      "staged": "2026-12-31T09:58:43.437Z",
-      "downloads": [],
-      "whereToLook": "Watch for Reflected when you aim at the Silver Witness. Check where your next blow will land before you strike.",
-      "whatsNew": [
-        "A red Reflected warning tells you when part or all of your blow will come back at you. It also shows with Target details off.",
-        "Cancel a Move from Waiting cards and the card it covered returns to your hand. No stamina is spent.",
-        "When the healer starts talking, there’s one Continue prompt. You can still see your replies before it’s your turn.",
-        "Listen to your companions over supper at the Last Crossing. The bowl on the table no longer shines through your back.",
-        "The bedside pack adds one crimson flask to your supplies. You pick up your weapon at the same time."
       ]
     }
   ]

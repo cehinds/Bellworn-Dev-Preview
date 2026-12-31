@@ -1,18 +1,17 @@
 {
   "channel": "dev",
-  "source": "9cda317a28726c950bd54aaa18772da585a02b85",
-  "branch": "chore/trial-1476",
-  "version": "0.1.12.5",
-  "lifetimeBuild": 1476,
-  "id": "02925cc155fa76941a35",
-  "staged": "2026-12-31T11:07:22.503Z",
+  "source": "a1dd80b66b60c47210f854d7a2f35afa4fecc106",
+  "branch": "chore/trial-1477",
+  "version": "0.1.12.6",
+  "lifetimeBuild": 1477,
+  "id": "b2fe4839ff358beba096",
+  "staged": "2026-12-31T11:57:41.869Z",
   "downloads": [],
-  "whereToLook": "Cross a bridge with your company, then stop on the far bank and see where your friends wait.",
+  "whereToLook": "Follow your journal to the farm and try the table at the back of the house.",
   "whatsNew": [
-    "Timber and stone bridges have wider decks. You can pass someone in the middle without stepping into the river.",
-    "A guide waits when you reach your destination. Townsfolk keep short pauses on a stroll and leave crossings clear.",
-    "You can pick a companion with the D-pad while their Talk prompt is still up, even if they just stopped walking.",
-    "If you leave the conversation about a jar of honey, you can still answer when you come back.",
-    "A trade shows the keepsake you received. Somebody Else’s Boots have their own picture in the Armory."
+    "Your farm appears on both maps as soon as it’s yours. The journal leads you to the door, then to the farm table inside.",
+    "When you furnish a house, the floor outline and controls show where a piece will fit. You can see what’s in the way if it won’t fit.",
+    "Companions look for dry ground when leaving a bridge. They keep gates and crossings clear when they stop to look around.",
+    "A guide gives you room when you’re standing in the doorway."
   ]
 }
