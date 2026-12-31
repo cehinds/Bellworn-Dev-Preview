@@ -2,6 +2,21 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "a384b077ff4838eea8b4c46252310a9edc255e96",
+      "branch": "chore/trial-1480",
+      "version": "0.1.12.9",
+      "lifetimeBuild": 1480,
+      "id": "9a367e65368789fd6c03",
+      "staged": "2026-12-31T17:37:47.300Z",
+      "downloads": [],
+      "whereToLook": "Take your party past the herbs by your front door.",
+      "whatsNew": [
+        "Companions walk around both ends of the herb bed, even when the door faces east or west.",
+        "They can take the narrow path beside the stones without swinging wide into the road."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "749ee0080524d4b3eb1760c8ce2569de67f8c78b",
       "branch": "chore/trial-1479",
       "version": "0.1.12.8",
@@ -31,23 +46,6 @@
       "whatsNew": [
         "Companions take the bend at the water’s edge instead of cutting across a sliver of river.",
         "When a boulder blocks a companion’s resting spot, they’ll look for a clear way off the bridge after two failed tries."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "a1dd80b66b60c47210f854d7a2f35afa4fecc106",
-      "branch": "chore/trial-1477",
-      "version": "0.1.12.6",
-      "lifetimeBuild": 1477,
-      "id": "b2fe4839ff358beba096",
-      "staged": "2026-12-31T11:57:41.869Z",
-      "downloads": [],
-      "whereToLook": "Follow your journal to the farm and try the table at the back of the house.",
-      "whatsNew": [
-        "Your farm appears on both maps as soon as it’s yours. The journal leads you to the door, then to the farm table inside.",
-        "When you furnish a house, the floor outline and controls show where a piece will fit. You can see what’s in the way if it won’t fit.",
-        "Companions look for dry ground when leaving a bridge. They keep gates and crossings clear when they stop to look around.",
-        "A guide gives you room when you’re standing in the doorway."
       ]
     }
   ]
