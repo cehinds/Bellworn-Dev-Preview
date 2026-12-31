@@ -2,6 +2,24 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "9cda317a28726c950bd54aaa18772da585a02b85",
+      "branch": "chore/trial-1476",
+      "version": "0.1.12.5",
+      "lifetimeBuild": 1476,
+      "id": "02925cc155fa76941a35",
+      "staged": "2026-12-31T11:07:22.503Z",
+      "downloads": [],
+      "whereToLook": "Cross a bridge with your company, then stop on the far bank and see where your friends wait.",
+      "whatsNew": [
+        "Timber and stone bridges have wider decks. You can pass someone in the middle without stepping into the river.",
+        "A guide waits when you reach your destination. Townsfolk keep short pauses on a stroll and leave crossings clear.",
+        "You can pick a companion with the D-pad while their Talk prompt is still up, even if they just stopped walking.",
+        "If you leave the conversation about a jar of honey, you can still answer when you come back.",
+        "A trade shows the keepsake you received. Somebody Else’s Boots have their own picture in the Armory."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "2711284cb277be8da15555f9284aa887a2b21dfb",
       "branch": "chore/trial-1475",
       "version": "0.1.12.4",
@@ -34,25 +52,6 @@
         "When the healer starts talking, there’s one Continue prompt. You can still see your replies before it’s your turn.",
         "Listen to your companions over supper at the Last Crossing. The bowl on the table no longer shines through your back.",
         "The bedside pack adds one crimson flask to your supplies. You pick up your weapon at the same time."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "43a6d8042ea148b6f14ef4903025e383943efe17",
-      "branch": "chore/trial-1473",
-      "version": "0.1.12.2",
-      "lifetimeBuild": 1473,
-      "id": "70efd94b8ac407aba563",
-      "staged": "2026-12-31T09:28:58.509Z",
-      "downloads": [],
-      "whereToLook": "The bowls come out at the Last Crossing. Pull up a seat and listen to what your companions have to say.",
-      "whatsNew": [
-        "Sit down with your company after the bread delivery. Eat together, or get up early and head back to the guild.",
-        "People remember your questions. A new governor or a passing traveler gets a first meeting of their own.",
-        "Up to four situational cards show at once. With Classic controls, open the ground menu and choose Waiting cards for the rest.",
-        "Casting Evening Coat over the whole party costs one extra mana and shields each person a little less.",
-        "On the road, the face buttons show what they do. Use X for the item in your hand with the default controls.",
-        "The small map and quest line fade together. After the meeting, try tracking a quest and finding the date on the calendar."
       ]
     }
   ]

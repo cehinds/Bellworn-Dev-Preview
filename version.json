@@ -1,18 +1,18 @@
 {
   "channel": "dev",
-  "source": "2711284cb277be8da15555f9284aa887a2b21dfb",
-  "branch": "chore/trial-1475",
-  "version": "0.1.12.4",
-  "lifetimeBuild": 1475,
-  "id": "46351703c3c19731c5e5",
-  "staged": "2026-12-31T10:38:07.620Z",
+  "source": "9cda317a28726c950bd54aaa18772da585a02b85",
+  "branch": "chore/trial-1476",
+  "version": "0.1.12.5",
+  "lifetimeBuild": 1476,
+  "id": "02925cc155fa76941a35",
+  "staged": "2026-12-31T11:07:22.503Z",
   "downloads": [],
-  "whereToLook": "When a friend brings you a pair of boots from the next bed, take them and check your Armory.",
+  "whereToLook": "Cross a bridge with your company, then stop on the far bank and see where your friends wait.",
   "whatsNew": [
-    "Somebody Else’s Boots go into your pack when you say yes. An older journey that accepted them gets one pair too.",
-    "You can keep the socks off the inn board and the jar of honey your friend offers you.",
-    "Stand close to the person you want to talk to. At a counter, step up to the person serving you.",
-    "In conversation, the place, day and hour stand out without coloring the whole sentence.",
-    "Townsfolk take longer walks. Your company crosses bridges before looking for a place to wait."
+    "Timber and stone bridges have wider decks. You can pass someone in the middle without stepping into the river.",
+    "A guide waits when you reach your destination. Townsfolk keep short pauses on a stroll and leave crossings clear.",
+    "You can pick a companion with the D-pad while their Talk prompt is still up, even if they just stopped walking.",
+    "If you leave the conversation about a jar of honey, you can still answer when you come back.",
+    "A trade shows the keepsake you received. Somebody Else’s Boots have their own picture in the Armory."
   ]
 }
