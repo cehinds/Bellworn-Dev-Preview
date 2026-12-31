@@ -1,17 +1,18 @@
 {
   "channel": "dev",
-  "source": "6ceba1469903a381451386929a616c2685951479",
-  "branch": "chore/trial-1482",
-  "version": "0.1.12.11",
-  "lifetimeBuild": 1482,
-  "id": "cd04d1edc82ab672cbb6",
-  "staged": "2026-12-31T19:58:09.179Z",
+  "source": "ba1300f51e924339eff5872ff1ae58b3edfcd5a8",
+  "branch": "chore/trial-1483",
+  "version": "0.1.12.12",
+  "lifetimeBuild": 1483,
+  "id": "e59dd4e8f545db1c48d3",
+  "staged": "2026-12-31T21:07:37.233Z",
   "downloads": [],
-  "whereToLook": "Build a school or a company house away from Bellhaven. Step inside and check your town on the map.",
+  "whereToLook": "Start a journey as a Mage. Choose your first spell on the hill, then look for the magenta marks on your map.",
   "whatsNew": [
-    "You can set up a school, hire a company or start a ball team on open ground in other towns.",
-    "In Bellhaven, company guards leave their posts when you send them to war. You can hire again when they come home.",
-    "At a workshop, Max tells you how many supplies you can carry, pay for and buy from the stock on hand.",
-    "Clothiers and bulk merchants mark prices you can afford. In battle, Auto takes account of Slag you’ve already scraped off."
+    "The Mage has 3 SP a turn on the hill, before fear takes its toll. The Burnt Pilgrim at the Grey Knight’s side has 4 less health.",
+    "Quest goals appear in magenta on the small map or its rim. When the next step comes, it takes the old one’s place.",
+    "When you register, you give your name and home together. You only have to say where you’re from once.",
+    "Your companions tend to their needs on breaks and tell you when it’s time to go. Check their small portraits to see how they feel.",
+    "Look for the new map table at the guild. Usable things have outlines, and quest objects carry the colour of their quest."
   ]
 }
