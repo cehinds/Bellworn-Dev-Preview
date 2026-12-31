@@ -1,17 +1,15 @@
 {
   "channel": "dev",
-  "source": "a1dd80b66b60c47210f854d7a2f35afa4fecc106",
-  "branch": "chore/trial-1477",
-  "version": "0.1.12.6",
-  "lifetimeBuild": 1477,
-  "id": "b2fe4839ff358beba096",
-  "staged": "2026-12-31T11:57:41.869Z",
+  "source": "85c7c48c03353bcb52b8f1ffde85cac90afecd3e",
+  "branch": "chore/trial-1478",
+  "version": "0.1.12.7",
+  "lifetimeBuild": 1478,
+  "id": "5c6aa86fa6e33ec2a005",
+  "staged": "2026-12-31T12:23:35.098Z",
   "downloads": [],
-  "whereToLook": "Follow your journal to the farm and try the table at the back of the house.",
+  "whereToLook": "Cross a bridge with your party, then wait on the far bank.",
   "whatsNew": [
-    "Your farm appears on both maps as soon as it’s yours. The journal leads you to the door, then to the farm table inside.",
-    "When you furnish a house, the floor outline and controls show where a piece will fit. You can see what’s in the way if it won’t fit.",
-    "Companions look for dry ground when leaving a bridge. They keep gates and crossings clear when they stop to look around.",
-    "A guide gives you room when you’re standing in the doorway."
+    "Companions take the bend at the water’s edge instead of cutting across a sliver of river.",
+    "When a boulder blocks a companion’s resting spot, they’ll look for a clear way off the bridge after two failed tries."
   ]
 }

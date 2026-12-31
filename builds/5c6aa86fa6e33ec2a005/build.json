@@ -1,0 +1,170 @@
+{
+  "loader": "tri1478.loader.js",
+  "framework": "tri1478.framework.js.unityweb",
+  "wasm": "tri1478.wasm.unityweb",
+  "version": "0.1.12.7",
+  "lifetimeBuild": 1478,
+  "data": "tri1478.data.unityweb",
+  "dataBytes": 411547741,
+  "parts": [
+    "tri1478.data.unityweb.000.bin",
+    "tri1478.data.unityweb.001.bin",
+    "tri1478.data.unityweb.002.bin",
+    "tri1478.data.unityweb.003.bin",
+    "tri1478.data.unityweb.004.bin",
+    "tri1478.data.unityweb.005.bin",
+    "tri1478.data.unityweb.006.bin",
+    "tri1478.data.unityweb.007.bin",
+    "tri1478.data.unityweb.008.bin",
+    "tri1478.data.unityweb.009.bin",
+    "tri1478.data.unityweb.010.bin",
+    "tri1478.data.unityweb.011.bin",
+    "tri1478.data.unityweb.012.bin",
+    "tri1478.data.unityweb.013.bin",
+    "tri1478.data.unityweb.014.bin",
+    "tri1478.data.unityweb.015.bin",
+    "tri1478.data.unityweb.016.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    8894557
+  ],
+  "partSha256": [
+    "4754db292c5e96a11b70051f587a2b030174dd67371ccdfc69e46c7d5f7fec01",
+    "45c840997c10bcfcd5317d72d28fb6c010e3404c43383ef96bfe52ee8d737bd9",
+    "569f1ee60e6e113c74c4a7751a3d4b52ffaf7324f6849210f934dc0d9dfd8cd6",
+    "c65595b10ea0d32e3a976e25868270be5c90f9449a8426c06eec13015c80f930",
+    "cb804c30e8d1a39d050fa55f1b90fcfca6695ebca91029c8d1da95091a68a6be",
+    "b1b378ec0a4db902b146159ea057a92022be24c7b13e2b80b3873085fa1c07e0",
+    "56d3431574f38ef284051cfc0060e7ccb11cfe7a5e0683d545cb7d7b23a35244",
+    "0f62799818bf0bcb2575670759bba63e5dd8b7ed001e0f3d9cf8b07bbe29697e",
+    "a960019f5b3ff494af909c5685eaaaf61ca769dea182e7d0379a0903eb842b18",
+    "d547959561a9c84b1eecb301415ffb4b5d65fb571cbabc8947378c9d068e1c0c",
+    "93f345ba7ce67ad88a9679114fb3b73c659dbe5c726b885a9a5c98c9afbed96e",
+    "d95a3e6a839e70d3e9195265130f885bc73afb7aa71eb53af480b9a48638d1d6",
+    "4dcfae9afcbac42dac394dc3c58a13713dafddc57311a5203e40e5b361ec50ab",
+    "e312f8eebe3791e4be812297d851e55fa320baf757f14e455fef5b001afb9f26",
+    "2d061ee0546a20ab29870cc70444a77ea1b06ecb9399a2c5205e6f0876cc2a83",
+    "23d942b50c10f34a46209b8dc589c831d4d79fa92313a4999a345817d9831f50",
+    "96e889cc3d2f6af1469694d4f3c5ef0eb78f1c6d383dc7ba37bbc9b36eeeae66"
+  ],
+  "id": "5c6aa86fa6e33ec2a005",
+  "channel": "dev",
+  "source": "85c7c48c03353bcb52b8f1ffde85cac90afecd3e",
+  "branch": "chore/trial-1478",
+  "staged": "2026-12-31T12:23:35.098Z",
+  "downloads": [],
+  "whereToLook": "Cross a bridge with your party, then wait on the far bank.",
+  "whatsNew": [
+    "Companions take the bend at the water’s edge instead of cutting across a sliver of river.",
+    "When a boulder blocks a companion’s resting spot, they’ll look for a clear way off the bridge after two failed tries."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "5c6aa86fa6e33ec2a005",
+    "rawSha256": "f04f69feed32e315167512f64a00e2d16285e9e1751966475b6ba73c255eb5ec",
+    "dataBytes": 411547741,
+    "parts": [
+      {
+        "sha256": "4754db292c5e96a11b70051f587a2b030174dd67371ccdfc69e46c7d5f7fec01",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "45c840997c10bcfcd5317d72d28fb6c010e3404c43383ef96bfe52ee8d737bd9",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "569f1ee60e6e113c74c4a7751a3d4b52ffaf7324f6849210f934dc0d9dfd8cd6",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c65595b10ea0d32e3a976e25868270be5c90f9449a8426c06eec13015c80f930",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "cb804c30e8d1a39d050fa55f1b90fcfca6695ebca91029c8d1da95091a68a6be",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b1b378ec0a4db902b146159ea057a92022be24c7b13e2b80b3873085fa1c07e0",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "56d3431574f38ef284051cfc0060e7ccb11cfe7a5e0683d545cb7d7b23a35244",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "0f62799818bf0bcb2575670759bba63e5dd8b7ed001e0f3d9cf8b07bbe29697e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "a960019f5b3ff494af909c5685eaaaf61ca769dea182e7d0379a0903eb842b18",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d547959561a9c84b1eecb301415ffb4b5d65fb571cbabc8947378c9d068e1c0c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "93f345ba7ce67ad88a9679114fb3b73c659dbe5c726b885a9a5c98c9afbed96e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d95a3e6a839e70d3e9195265130f885bc73afb7aa71eb53af480b9a48638d1d6",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "4dcfae9afcbac42dac394dc3c58a13713dafddc57311a5203e40e5b361ec50ab",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e312f8eebe3791e4be812297d851e55fa320baf757f14e455fef5b001afb9f26",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "2d061ee0546a20ab29870cc70444a77ea1b06ecb9399a2c5205e6f0876cc2a83",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "23d942b50c10f34a46209b8dc589c831d4d79fa92313a4999a345817d9831f50",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "96e889cc3d2f6af1469694d4f3c5ef0eb78f1c6d383dc7ba37bbc9b36eeeae66",
+        "bytes": 8894557,
+        "shared": false
+      }
+    ]
+  }
+}
