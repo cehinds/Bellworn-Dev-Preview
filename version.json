@@ -1,19 +1,19 @@
 {
   "channel": "dev",
-  "source": "e23397d4eaafebd6c7425e1da6b9b7b9a0d1098c",
-  "branch": "chore/trial-1467",
-  "version": "0.1.11.197",
-  "lifetimeBuild": 1467,
-  "id": "d24d8fb8c17105f238aa",
-  "staged": "2026-12-31T01:14:36.328Z",
+  "source": "df62dc8f9766e659165f8f2cdd6738d9f625b5a7",
+  "branch": "chore/trial-1468",
+  "version": "0.1.11.198",
+  "lifetimeBuild": 1468,
+  "id": "9526bfa9d9b69c2b675c",
+  "staged": "2026-12-31T02:03:55.056Z",
   "downloads": [],
-  "whereToLook": "Keep an eye on the guild door. Someone there thinks you need permission to come in.",
+  "whereToLook": "Take some bait down to the water. If you catch supper, save me a plate.",
   "whatsNew": [
-    "The ferry crew have a card game going. Come back another day to see who's winning.",
-    "At the inn, look for a lost cat, a note about a pair of boots and a traveler who wants pudding.",
-    "Two neighbors have spent forty years moving a fence. You can hold the post for whoever's turn it is.",
-    "Ask both sides of a story before you pick one. A friend may also ask you to carry a message.",
-    "If the town knows your name, someone might copy your coat or put you on the menu.",
-    "A troll needs a permit to build a road. Across town, a slime has done wonders for the drains."
+    "Each fish has a favorite bait. Fishing takes an hour, and you can cook what you catch.",
+    "Town stories now open in the conversation panel, with room to read before you choose what to do.",
+    "People you meet can hand you something or leave town as a result of your choice.",
+    "Bosses watch for an opening before they strike.",
+    "Look for new stories at home, in villages and around the campfire.",
+    "Sit down for a game of Planks at the inn. Watch what the other player does with the dice."
   ]
 }

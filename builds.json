@@ -2,6 +2,25 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "df62dc8f9766e659165f8f2cdd6738d9f625b5a7",
+      "branch": "chore/trial-1468",
+      "version": "0.1.11.198",
+      "lifetimeBuild": 1468,
+      "id": "9526bfa9d9b69c2b675c",
+      "staged": "2026-12-31T02:03:55.056Z",
+      "downloads": [],
+      "whereToLook": "Take some bait down to the water. If you catch supper, save me a plate.",
+      "whatsNew": [
+        "Each fish has a favorite bait. Fishing takes an hour, and you can cook what you catch.",
+        "Town stories now open in the conversation panel, with room to read before you choose what to do.",
+        "People you meet can hand you something or leave town as a result of your choice.",
+        "Bosses watch for an opening before they strike.",
+        "Look for new stories at home, in villages and around the campfire.",
+        "Sit down for a game of Planks at the inn. Watch what the other player does with the dice."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "e23397d4eaafebd6c7425e1da6b9b7b9a0d1098c",
       "branch": "chore/trial-1467",
       "version": "0.1.11.197",
@@ -35,25 +54,6 @@
         "Choose the town carefully. If it falls, the gold held there is at risk. A family heir can inherit the account.",
         "Pick up skill training where you left off when you load a save. Past work counts toward your next guild exam.",
         "Look for harvest fairs, wedding invitations and search parties. An invitation can pass if you leave it too long."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "25f3777022d3c5e5ad7261cb06e6414649add2b8",
-      "branch": "chore/trial-1465",
-      "version": "0.1.11.195",
-      "lifetimeBuild": 1465,
-      "id": "97c08049e90cb0b57ad4",
-      "staged": "2026-12-31T00:18:50.898Z",
-      "downloads": [],
-      "whereToLook": "Ask a local what to see, read the notice board, then see how your company handles a fight on its own.",
-      "whatsNew": [
-        "Directions name the place once. A bookseller can help you find a copy of a book the guild has bought up.",
-        "Friends and foes weigh who needs help and who is close to falling. In Auto, your hero can give orders too.",
-        "The skill map responds to the keys shown on Choose and Go on. Card text and victory buttons have more room.",
-        "The fight log tells you when a mana stone cracks. Each class ability has its own picture.",
-        "A guest partway through a meal at the inn stays at the table when you load the game.",
-        "Loading a save no longer marks a scholar's quest complete when you never took the job."
       ]
     }
   ]
