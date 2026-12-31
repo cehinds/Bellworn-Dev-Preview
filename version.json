@@ -1,16 +1,19 @@
 {
   "channel": "dev",
-  "source": "210c50bda7db2e16512cc3eb7e08e03833de0e75",
-  "branch": "chore/trial-1464",
-  "version": "0.1.11.194",
-  "lifetimeBuild": 1464,
-  "id": "2d05d11d3a9541d2ffed",
-  "staged": "2026-12-30T23:40:55.586Z",
+  "source": "25f3777022d3c5e5ad7261cb06e6414649add2b8",
+  "branch": "chore/trial-1465",
+  "version": "0.1.11.195",
+  "lifetimeBuild": 1465,
+  "id": "97c08049e90cb0b57ad4",
+  "staged": "2026-12-31T00:18:50.898Z",
   "downloads": [],
-  "whereToLook": "Check the board in the town square for the next vote. Open the guild accounts and see if the sums add up.",
+  "whereToLook": "Ask a local what to see, read the notice board, then see how your company handles a fight on its own.",
   "whatsNew": [
-    "The square now posts the council vote and the next court day.",
-    "Guild accounts have a page of their own. Read the full list, then take a closer look if something seems off.",
-    "A spell you’ve made your own keeps its original shape and effect when you cast it or hold it."
+    "Directions name the place once. A bookseller can help you find a copy of a book the guild has bought up.",
+    "Friends and foes weigh who needs help and who is close to falling. In Auto, your hero can give orders too.",
+    "The skill map responds to the keys shown on Choose and Go on. Card text and victory buttons have more room.",
+    "The fight log tells you when a mana stone cracks. Each class ability has its own picture.",
+    "A guest partway through a meal at the inn stays at the table when you load the game.",
+    "Loading a save no longer marks a scholar's quest complete when you never took the job."
   ]
 }
