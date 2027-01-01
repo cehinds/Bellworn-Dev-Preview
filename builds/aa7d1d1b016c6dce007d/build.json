@@ -1,0 +1,170 @@
+{
+  "loader": "tri1506.loader.js",
+  "framework": "tri1506.framework.js.unityweb",
+  "wasm": "tri1506.wasm.unityweb",
+  "version": "0.1.12.35",
+  "lifetimeBuild": 1506,
+  "data": "tri1506.data.unityweb",
+  "dataBytes": 425441200,
+  "parts": [
+    "tri1506.data.unityweb.000.bin",
+    "tri1506.data.unityweb.001.bin",
+    "tri1506.data.unityweb.002.bin",
+    "tri1506.data.unityweb.003.bin",
+    "tri1506.data.unityweb.004.bin",
+    "tri1506.data.unityweb.005.bin",
+    "tri1506.data.unityweb.006.bin",
+    "tri1506.data.unityweb.007.bin",
+    "tri1506.data.unityweb.008.bin",
+    "tri1506.data.unityweb.009.bin",
+    "tri1506.data.unityweb.010.bin",
+    "tri1506.data.unityweb.011.bin",
+    "tri1506.data.unityweb.012.bin",
+    "tri1506.data.unityweb.013.bin",
+    "tri1506.data.unityweb.014.bin",
+    "tri1506.data.unityweb.015.bin",
+    "tri1506.data.unityweb.016.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    22788016
+  ],
+  "partSha256": [
+    "b5f152550d34321d7a13bce5a178e9395b08d930de9146594c6945f6aadc6cd1",
+    "5b43784861fda09f3a5dcfeb8255a1debb59d1ad08394d7a7e4982262a9800cd",
+    "f4bd5bdcab4f6cf44bf869516550baf4cb4ed5ea1c6e00094afcc10de4d12842",
+    "b949d1f81d6db3564f6e527e81f70fc075086ca318d2b4564579fc1653972298",
+    "80fea83a3ddecfb7846185cb9b94f1b3b5c7519a5219622841fe8f9744182abd",
+    "cb19748b8120f95aaf3490fa8af2fa58bc6e0039e8f338be1112792ba3ad91bc",
+    "7ddafa3f1fba8f5a86aed730e5e4153637810c58412deef426e7f242000469eb",
+    "84537cc7df99fadd99effa53e949ac4b1dc4952a049050f6020a53f2a0fb13e5",
+    "00702758381d429b33d252876e450ac2bec798c88e8bf82dcbc833b9ede78ddb",
+    "18a70e4028ff57804931e3832c15aa981535f807b24786a8f782d63d56555647",
+    "d586c1c8ff9dc9f68d1ff70215f4bfc3a5b3cab38f6814aaf618ff291b84817b",
+    "c22a268e95f65ad4fe927edbb62d9f99d27becffcc82975734dac3632f8abd23",
+    "055692fa73618dc43d9c295b9c7dddd53d862e27aa574726a80abd11c59944a1",
+    "7a6d752829da3955333e851c0f4e2fbe82e2c4f10fbaf5d1a193868868560fb5",
+    "96bcbfc9ee7984fa28fd2a02860acb9f77044cf8d5ced683d02c32b6597974ff",
+    "f8ade630f34701b21c6d5cc42ed5149db702e0b1e5f9e65c770765d1827af633",
+    "8bcba9d30630f5f8d537e7c527585ebfb2c429a0ec1767253f1643a09d82ddeb"
+  ],
+  "id": "aa7d1d1b016c6dce007d",
+  "channel": "dev",
+  "source": "99cd09c72437ab05796df10b041d780f023aa934",
+  "branch": "chore/trial-1506",
+  "staged": "2027-01-01T17:44:46.758Z",
+  "downloads": [],
+  "whereToLook": "Set text size to Largest. Gain Block while a foe stands on the left and check the damage number beside your shield.",
+  "whatsNew": [
+    "Enemy damage numbers stay clear of your health and Block, even as the camera moves in or a second foe joins the fight.",
+    "Intent labels move to the other side when they would cover your shield or temporary HP."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "aa7d1d1b016c6dce007d",
+    "rawSha256": "a576c0a9659618eeeeebe472707b21717a2d4d7b3c45c90074fc5bf23a76208d",
+    "dataBytes": 425441200,
+    "parts": [
+      {
+        "sha256": "b5f152550d34321d7a13bce5a178e9395b08d930de9146594c6945f6aadc6cd1",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "5b43784861fda09f3a5dcfeb8255a1debb59d1ad08394d7a7e4982262a9800cd",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f4bd5bdcab4f6cf44bf869516550baf4cb4ed5ea1c6e00094afcc10de4d12842",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b949d1f81d6db3564f6e527e81f70fc075086ca318d2b4564579fc1653972298",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "80fea83a3ddecfb7846185cb9b94f1b3b5c7519a5219622841fe8f9744182abd",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "cb19748b8120f95aaf3490fa8af2fa58bc6e0039e8f338be1112792ba3ad91bc",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "7ddafa3f1fba8f5a86aed730e5e4153637810c58412deef426e7f242000469eb",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "84537cc7df99fadd99effa53e949ac4b1dc4952a049050f6020a53f2a0fb13e5",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "00702758381d429b33d252876e450ac2bec798c88e8bf82dcbc833b9ede78ddb",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "18a70e4028ff57804931e3832c15aa981535f807b24786a8f782d63d56555647",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d586c1c8ff9dc9f68d1ff70215f4bfc3a5b3cab38f6814aaf618ff291b84817b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c22a268e95f65ad4fe927edbb62d9f99d27becffcc82975734dac3632f8abd23",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "055692fa73618dc43d9c295b9c7dddd53d862e27aa574726a80abd11c59944a1",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "7a6d752829da3955333e851c0f4e2fbe82e2c4f10fbaf5d1a193868868560fb5",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "96bcbfc9ee7984fa28fd2a02860acb9f77044cf8d5ced683d02c32b6597974ff",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f8ade630f34701b21c6d5cc42ed5149db702e0b1e5f9e65c770765d1827af633",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "8bcba9d30630f5f8d537e7c527585ebfb2c429a0ec1767253f1643a09d82ddeb",
+        "bytes": 22788016,
+        "shared": false
+      }
+    ]
+  }
+}
