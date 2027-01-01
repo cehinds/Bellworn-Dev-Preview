@@ -1,19 +1,19 @@
 {
   "channel": "dev",
-  "source": "08722b9ffe2e8ac9ad8e3257c9d4b77067431784",
-  "branch": "chore/trial-1509",
-  "version": "0.1.12.38",
-  "lifetimeBuild": 1509,
-  "id": "5fe6f73f2b73e1e54918",
-  "staged": "2027-01-01T20:13:56.192Z",
+  "source": "e3335040bf4c9788846598d4921eaaf4571bc8a1",
+  "branch": "chore/trial-1510",
+  "version": "0.1.12.39",
+  "lifetimeBuild": 1510,
+  "id": "5f49c8fdce4a7227c6b8",
+  "staged": "2027-01-01T20:53:54.010Z",
   "downloads": [],
-  "whereToLook": "Press T to train. Try a physical skill, then a spell. Compare each bar and the price shown when the spell asks you to go on.",
+  "whereToLook": "Try the new eye, cloth and trim colors in Appearance. Then ask about someone named in a quest and follow the last-seen mark.",
   "whatsNew": [
-    "Physical skills use Exertion. Spells use Concentration. Training stops before an exhausted hero can pay for another round.",
-    "Watch for an enemy's plan. Break it with the indicated stance or damage type to gain 1 stamina and leave the foe exposed.",
-    "Card upgrades offer one to four choices, usually one or two. The selected card rises with a gold outline.",
-    "Rent a room by the month. Your home and rented room appear on the map. Walk up to a speaker to talk.",
-    "The Mage starts in the old robes. Find Highseer’s Regalia later. Controller Y in fights no longer hides all tips.",
-    "Earlier saves keep their gear and mastery. A battle in progress may restart under the new rules."
+    "Choose eye color, cloth and trim for your hero. The colors carry over when you change armor.",
+    "Ask around for people a quest names. Check the newest lead on the map. Older pins stay cleared after a visit.",
+    "A monthly room covers the nights you paid for. You can still ask for a room for the whole party.",
+    "A blocked walk to the cook or grandfather keeps the inn table from starting a conversation across the room.",
+    "Enemies can break off a plan to help a friend. Combat forecasts keep their own Burn timers.",
+    "The late dream fights have been adjusted for the Warrior, Rogue and Mage."
   ]
 }

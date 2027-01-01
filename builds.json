@@ -2,6 +2,25 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "e3335040bf4c9788846598d4921eaaf4571bc8a1",
+      "branch": "chore/trial-1510",
+      "version": "0.1.12.39",
+      "lifetimeBuild": 1510,
+      "id": "5f49c8fdce4a7227c6b8",
+      "staged": "2027-01-01T20:53:54.010Z",
+      "downloads": [],
+      "whereToLook": "Try the new eye, cloth and trim colors in Appearance. Then ask about someone named in a quest and follow the last-seen mark.",
+      "whatsNew": [
+        "Choose eye color, cloth and trim for your hero. The colors carry over when you change armor.",
+        "Ask around for people a quest names. Check the newest lead on the map. Older pins stay cleared after a visit.",
+        "A monthly room covers the nights you paid for. You can still ask for a room for the whole party.",
+        "A blocked walk to the cook or grandfather keeps the inn table from starting a conversation across the room.",
+        "Enemies can break off a plan to help a friend. Combat forecasts keep their own Burn timers.",
+        "The late dream fights have been adjusted for the Warrior, Rogue and Mage."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "08722b9ffe2e8ac9ad8e3257c9d4b77067431784",
       "branch": "chore/trial-1509",
       "version": "0.1.12.38",
@@ -36,21 +55,6 @@
         "Hold your guard against a charging foe. A charge now counts as an Attack, even when the foe's strongest blow is a Smash.",
         "Magic shields and frost walls face the same way as the fighter they protect.",
         "A fight saved under earlier rules may restart when you continue. You keep your inventory and mastery."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "b97ba07ec5148427085fb079f8f5ee322967a7a3",
-      "branch": "chore/trial-1507",
-      "version": "0.1.12.36",
-      "lifetimeBuild": 1507,
-      "id": "869f9c6145c51cf31439",
-      "staged": "2027-01-01T18:48:15.648Z",
-      "downloads": [],
-      "whereToLook": "Choose a Crimson flask in a fight. Click a foe, then click your hero or your portrait in the turn order. Check the name before Use.",
-      "whatsNew": [
-        "Clicking your hero with a Crimson flask selects you, even with an enemy behind you. You can still choose a friend or foe.",
-        "If enemy details leave no room for the combat log, its hidden buttons no longer catch clicks meant for the fight."
       ]
     }
   ]
