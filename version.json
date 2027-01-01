@@ -1,18 +1,19 @@
 {
   "channel": "dev",
-  "source": "ba1300f51e924339eff5872ff1ae58b3edfcd5a8",
-  "branch": "chore/trial-1483",
-  "version": "0.1.12.12",
-  "lifetimeBuild": 1483,
-  "id": "e59dd4e8f545db1c48d3",
-  "staged": "2026-12-31T21:07:37.233Z",
+  "source": "f58800b519b1a30bf7c14c5a58197afa88651b1a",
+  "branch": "chore/trial-1484",
+  "version": "0.1.12.13",
+  "lifetimeBuild": 1484,
+  "id": "c43f768abe2321328383",
+  "staged": "2027-01-01T00:24:27.541Z",
   "downloads": [],
-  "whereToLook": "Start a journey as a Mage. Choose your first spell on the hill, then look for the magenta marks on your map.",
+  "whereToLook": "Start as a Rogue. Switch the left dagger to a Boot Knife, then try the longbow and see how your starting cards change.",
   "whatsNew": [
-    "The Mage has 3 SP a turn on the hill, before fear takes its toll. The Burnt Pilgrim at the Grey Knight’s side has 4 less health.",
-    "Quest goals appear in magenta on the small map or its rim. When the next step comes, it takes the old one’s place.",
-    "When you register, you give your name and home together. You only have to say where you’re from once.",
-    "Your companions tend to their needs on breaks and tell you when it’s time to go. Check their small portraits to see how they feel.",
-    "Look for the new map table at the guild. Usable things have outlines, and quest objects carry the colour of their quest."
+    "Choose a weapon for each hand or use both hands for a longbow. A paired set still has one price and one smith’s mark.",
+    "Armor and shields can give Block each turn or answer a blow. Fight or take lessons to learn unfamiliar gear.",
+    "At the bread cart, watch the Grey wolf. Hit it to free your companion, or kick the fire over while the wolf holds on.",
+    "Try the Mage’s opening ward on the hill. Each new skill shows which plain card it replaces.",
+    "A returning heir can collect pay for a finished job. Passing the journey on clears unfinished work from the old journal.",
+    "Dice and card games use sculpted pieces. You can leave the guild greeting and ask about joining again later."
   ]
 }
