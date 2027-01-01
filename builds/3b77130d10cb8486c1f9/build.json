@@ -1,0 +1,170 @@
+{
+  "loader": "tri1504.loader.js",
+  "framework": "tri1504.framework.js.unityweb",
+  "wasm": "tri1504.wasm.unityweb",
+  "version": "0.1.12.33",
+  "lifetimeBuild": 1504,
+  "data": "tri1504.data.unityweb",
+  "dataBytes": 425446097,
+  "parts": [
+    "tri1504.data.unityweb.000.bin",
+    "tri1504.data.unityweb.001.bin",
+    "tri1504.data.unityweb.002.bin",
+    "tri1504.data.unityweb.003.bin",
+    "tri1504.data.unityweb.004.bin",
+    "tri1504.data.unityweb.005.bin",
+    "tri1504.data.unityweb.006.bin",
+    "tri1504.data.unityweb.007.bin",
+    "tri1504.data.unityweb.008.bin",
+    "tri1504.data.unityweb.009.bin",
+    "tri1504.data.unityweb.010.bin",
+    "tri1504.data.unityweb.011.bin",
+    "tri1504.data.unityweb.012.bin",
+    "tri1504.data.unityweb.013.bin",
+    "tri1504.data.unityweb.014.bin",
+    "tri1504.data.unityweb.015.bin",
+    "tri1504.data.unityweb.016.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    22792913
+  ],
+  "partSha256": [
+    "8af86c6d98f6fc1df344be1238a1d4c130e3066e3d45a0ce1898163427582b30",
+    "3d1fa4a2bc4fb943b03d5fe4f79950b521e03351db80fbcd9999b1c313229ee8",
+    "d508ee8d0687f2059cbfef44a6dc80acf09b9e7fefbbd594710e326868ca50bf",
+    "140be7c030da078576f92381a0f00ae0242a568dd3a73a01aff76cf66eb3f70a",
+    "74b208ed00bef8732503fa46892519461bf4990dc6a0ea2ea69b63182ff57fee",
+    "edfa5926c47d6e578d0fcaa6a75392f238c7aab12d620011a2dd6adcebf87f75",
+    "40e98ffb676060c5c275a8e2531526e5a80821106fa92b92f67b304812123180",
+    "0ae8fbdaa5dd1b0cd516caf36602f841be47aacceea6e74ac957b8b2ebd28b80",
+    "3cadacf4914887892120db7ecf9f7c4e9a67041e5444f1efac7fe68fc46cee61",
+    "87202aaf65b4f83109babfe0e4f4471f2b90a4d8445ae1adb8e26812ec965cf2",
+    "ed26238201744a3a2e13d12f0e239553fb6ac3f7814cb69f6255e3a96cf5055b",
+    "4b9b369a8946555c51def3f9a695c833ee286a3f13ec033a537649a6753dae3a",
+    "3a015b5cccf970045ea6df720e0e050f03ef11e5cbd9c19da30699fb708f8384",
+    "da20b83f403f54e0b153096316b6428525bcefea095f6279b22c5597347af84c",
+    "95d919f0d5854e67286e20f7dd9a9f185a332953981a7352f729926553efb865",
+    "eedf75271f0fa94476618ca27e7dd86d47543a4000c9b42309768b3e1c9fbcfc",
+    "23298820fc88a360fd7143be2082d0fb3c8ea9a55039f692c52fc8b24bda9091"
+  ],
+  "id": "3b77130d10cb8486c1f9",
+  "channel": "dev",
+  "source": "f5918959ccaf25babd355216c93ce7fa453bb121",
+  "branch": "chore/trial-1504",
+  "staged": "2027-01-01T16:12:53.639Z",
+  "downloads": [],
+  "whereToLook": "On the hill, play a card and open the combat log. Check the place above the exchange and beside the fight in the list.",
+  "whatsNew": [
+    "The opening fight now names the hill above the city. The same place appears when you return there in a Blood Trial dream.",
+    "The hill fight no longer shows a false midnight. Fights on your journey keep their day and time."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "3b77130d10cb8486c1f9",
+    "rawSha256": "643ff36f6387cdc04b7dad9fe694adbfbfbe3ca9572285b3e64c1bf663d95786",
+    "dataBytes": 425446097,
+    "parts": [
+      {
+        "sha256": "8af86c6d98f6fc1df344be1238a1d4c130e3066e3d45a0ce1898163427582b30",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "3d1fa4a2bc4fb943b03d5fe4f79950b521e03351db80fbcd9999b1c313229ee8",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d508ee8d0687f2059cbfef44a6dc80acf09b9e7fefbbd594710e326868ca50bf",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "140be7c030da078576f92381a0f00ae0242a568dd3a73a01aff76cf66eb3f70a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "74b208ed00bef8732503fa46892519461bf4990dc6a0ea2ea69b63182ff57fee",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "edfa5926c47d6e578d0fcaa6a75392f238c7aab12d620011a2dd6adcebf87f75",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "40e98ffb676060c5c275a8e2531526e5a80821106fa92b92f67b304812123180",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "0ae8fbdaa5dd1b0cd516caf36602f841be47aacceea6e74ac957b8b2ebd28b80",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "3cadacf4914887892120db7ecf9f7c4e9a67041e5444f1efac7fe68fc46cee61",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "87202aaf65b4f83109babfe0e4f4471f2b90a4d8445ae1adb8e26812ec965cf2",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ed26238201744a3a2e13d12f0e239553fb6ac3f7814cb69f6255e3a96cf5055b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "4b9b369a8946555c51def3f9a695c833ee286a3f13ec033a537649a6753dae3a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "3a015b5cccf970045ea6df720e0e050f03ef11e5cbd9c19da30699fb708f8384",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "da20b83f403f54e0b153096316b6428525bcefea095f6279b22c5597347af84c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "95d919f0d5854e67286e20f7dd9a9f185a332953981a7352f729926553efb865",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "eedf75271f0fa94476618ca27e7dd86d47543a4000c9b42309768b3e1c9fbcfc",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "23298820fc88a360fd7143be2082d0fb3c8ea9a55039f692c52fc8b24bda9091",
+        "bytes": 22792913,
+        "shared": false
+      }
+    ]
+  }
+}

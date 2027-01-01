@@ -1,16 +1,15 @@
 {
   "channel": "dev",
-  "source": "3f84b89bac8266abfa1fff659e155808fa5bb970",
-  "branch": "chore/trial-1503",
-  "version": "0.1.12.32",
-  "lifetimeBuild": 1503,
-  "id": "0d7b9918428c83d26383",
-  "staged": "2027-01-01T15:42:21.590Z",
+  "source": "f5918959ccaf25babd355216c93ce7fa453bb121",
+  "branch": "chore/trial-1504",
+  "version": "0.1.12.33",
+  "lifetimeBuild": 1504,
+  "id": "3b77130d10cb8486c1f9",
+  "staged": "2027-01-01T16:12:53.639Z",
   "downloads": [],
-  "whereToLook": "Use a Small combat log and raise the text size. Try Exposing Slash on the Grey Knight, then open the log to read the whole exchange.",
+  "whereToLook": "On the hill, play a card and open the combat log. Check the place above the exchange and beside the fight in the list.",
   "whatsNew": [
-    "Long combat messages now keep the opening words in view. An ellipsis shows when there’s more to read.",
-    "Click a line or choose Open during the fight to see the complete entry.",
-    "When you scroll back, the newer marker has its own space. In very tight corners, the words take priority."
+    "The opening fight now names the hill above the city. The same place appears when you return there in a Blood Trial dream.",
+    "The hill fight no longer shows a false midnight. Fights on your journey keep their day and time."
   ]
 }
