@@ -1,18 +1,17 @@
 {
   "channel": "dev",
-  "source": "92b82da53dd48fd6212d9c58978ac439e3521e59",
-  "branch": "chore/trial-1494",
-  "version": "0.1.12.23",
-  "lifetimeBuild": 1494,
-  "id": "589e52d11c7ed9c59e08",
-  "staged": "2027-01-01T09:56:28.874Z",
+  "source": "b2e6c0aeacf639d105cb5e55c7182c988cf2de1b",
+  "branch": "chore/trial-1495",
+  "version": "0.1.12.24",
+  "lifetimeBuild": 1495,
+  "id": "9928082b2e3ede55b48b",
+  "staged": "2027-01-01T10:19:21.976Z",
   "downloads": [],
-  "whereToLook": "Break a foe’s guard, then have a friend lead a strike against them. Look for your friend’s face on the new card.",
+  "whereToLook": "Choose a Warrior with the Pilgrim Longsword. Try the Gilt Primer in your left hand and check both items on Confirm.",
   "whatsNew": [
-    "Spend one stamina to land a team finisher. Your friend’s trade shapes the move, and their personality decides how it ends.",
-    "After your first few fights, watch for a dare beneath your health bar. You can earn a reward without risking anything.",
-    "Dares can ask you to spare a foe, break a spell or win before the candle burns out. A friend who dares you grows closer if you win.",
-    "If the Bell Giant has no patrol route, a defeat now wakes you on a clear stretch of road away from him when one is nearby.",
-    "Early elite spellcasters now follow the same damage limit as other foes in your first few fights."
+    "Your weapon and skill cards keep the same names from character creation into your first fight.",
+    "Confirm shows your left-hand item. The Gilt Primer tells you how many spells it holds and warns you if you have no mana.",
+    "Dares name foes already in the fight. A champion rematch no longer offers a prize you already earned.",
+    "In a team finisher, your friend uses their strongest attack that can reach the marked foe. If none can, you keep your stamina."
   ]
 }

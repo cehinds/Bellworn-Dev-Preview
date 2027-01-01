@@ -1,0 +1,172 @@
+{
+  "loader": "tri1495.loader.js",
+  "framework": "tri1495.framework.js.unityweb",
+  "wasm": "tri1495.wasm.unityweb",
+  "version": "0.1.12.24",
+  "lifetimeBuild": 1495,
+  "data": "tri1495.data.unityweb",
+  "dataBytes": 425047661,
+  "parts": [
+    "tri1495.data.unityweb.000.bin",
+    "tri1495.data.unityweb.001.bin",
+    "tri1495.data.unityweb.002.bin",
+    "tri1495.data.unityweb.003.bin",
+    "tri1495.data.unityweb.004.bin",
+    "tri1495.data.unityweb.005.bin",
+    "tri1495.data.unityweb.006.bin",
+    "tri1495.data.unityweb.007.bin",
+    "tri1495.data.unityweb.008.bin",
+    "tri1495.data.unityweb.009.bin",
+    "tri1495.data.unityweb.010.bin",
+    "tri1495.data.unityweb.011.bin",
+    "tri1495.data.unityweb.012.bin",
+    "tri1495.data.unityweb.013.bin",
+    "tri1495.data.unityweb.014.bin",
+    "tri1495.data.unityweb.015.bin",
+    "tri1495.data.unityweb.016.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    22394477
+  ],
+  "partSha256": [
+    "1e9c42a2eb06a5e85f56bef68385e07ffc7f37f070cbc01f3120319fcec0166c",
+    "7e587a12294b8a0ef49b97e88259318fe5852b11b9e8f597b3515fb83642ed23",
+    "4134bad0e8875e9c6779722b20a53ad56a9d951598fbf899cb958cca2a0712f0",
+    "0e780ba287283ccbdccc52aa07a134bb084de3555511d45820aabdb88891f317",
+    "d15c73225027ed4a2c35d397d03b4288b5b2a2e1857d3f73d9c6fcbcb30bc1b1",
+    "f287bf6b2b55f3c311a07a829cecdeff860edd009255360636b66981020956ae",
+    "c9db6a0e0bc4c8dcb3192ba23d788b43eb5a149a152840afaf805f3aec192f87",
+    "f26794d71094ef303e9280f2e6de7eba8fb770e9af5fc55c88b75b9e84a9ef92",
+    "8a452c7a7eba4e131935f889ca899deb6c3bca0db7777ab96ebd5d358dfa9eda",
+    "a65fa57c2d3f9864a862cb65a61e849626e5c4592369a57997f43a52e6fee9ef",
+    "544e4c0461c7646db5bad628b5283872b003fe49bf7fa55f83ff0a5f72266f76",
+    "e30dd6f554ee6dec23a54d817034c4307c2b624858d69e45b48b12bc39b21487",
+    "adb519929d40045850a5c6d5f89efbd8a6c9b4cefb9c41532260160a0d83546d",
+    "6463f02db8f5fec8f9a8141f75f5ba7252fe35302a3b09b316ed8bddb96dba98",
+    "5457b95613c5f4d7421ef18c06735410e92de2b255abcb543088945364c11b9d",
+    "7c79bd0129f413fb0ec81977fb80b212caec91b8b1380fc51fe6e9c6938ea956",
+    "55c523feecb26cc3e70fd67281254e8d07bdbe1af34c918d3b7512c6dadef940"
+  ],
+  "id": "9928082b2e3ede55b48b",
+  "channel": "dev",
+  "source": "b2e6c0aeacf639d105cb5e55c7182c988cf2de1b",
+  "branch": "chore/trial-1495",
+  "staged": "2027-01-01T10:19:21.976Z",
+  "downloads": [],
+  "whereToLook": "Choose a Warrior with the Pilgrim Longsword. Try the Gilt Primer in your left hand and check both items on Confirm.",
+  "whatsNew": [
+    "Your weapon and skill cards keep the same names from character creation into your first fight.",
+    "Confirm shows your left-hand item. The Gilt Primer tells you how many spells it holds and warns you if you have no mana.",
+    "Dares name foes already in the fight. A champion rematch no longer offers a prize you already earned.",
+    "In a team finisher, your friend uses their strongest attack that can reach the marked foe. If none can, you keep your stamina."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "9928082b2e3ede55b48b",
+    "rawSha256": "344f906a0b16c7b9212dda8c48ce7a0cde64e94274d557aea6cf08eaffbc0ae9",
+    "dataBytes": 425047661,
+    "parts": [
+      {
+        "sha256": "1e9c42a2eb06a5e85f56bef68385e07ffc7f37f070cbc01f3120319fcec0166c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "7e587a12294b8a0ef49b97e88259318fe5852b11b9e8f597b3515fb83642ed23",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "4134bad0e8875e9c6779722b20a53ad56a9d951598fbf899cb958cca2a0712f0",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "0e780ba287283ccbdccc52aa07a134bb084de3555511d45820aabdb88891f317",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d15c73225027ed4a2c35d397d03b4288b5b2a2e1857d3f73d9c6fcbcb30bc1b1",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f287bf6b2b55f3c311a07a829cecdeff860edd009255360636b66981020956ae",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c9db6a0e0bc4c8dcb3192ba23d788b43eb5a149a152840afaf805f3aec192f87",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f26794d71094ef303e9280f2e6de7eba8fb770e9af5fc55c88b75b9e84a9ef92",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "8a452c7a7eba4e131935f889ca899deb6c3bca0db7777ab96ebd5d358dfa9eda",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "a65fa57c2d3f9864a862cb65a61e849626e5c4592369a57997f43a52e6fee9ef",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "544e4c0461c7646db5bad628b5283872b003fe49bf7fa55f83ff0a5f72266f76",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e30dd6f554ee6dec23a54d817034c4307c2b624858d69e45b48b12bc39b21487",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "adb519929d40045850a5c6d5f89efbd8a6c9b4cefb9c41532260160a0d83546d",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "6463f02db8f5fec8f9a8141f75f5ba7252fe35302a3b09b316ed8bddb96dba98",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "5457b95613c5f4d7421ef18c06735410e92de2b255abcb543088945364c11b9d",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "7c79bd0129f413fb0ec81977fb80b212caec91b8b1380fc51fe6e9c6938ea956",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "55c523feecb26cc3e70fd67281254e8d07bdbe1af34c918d3b7512c6dadef940",
+        "bytes": 22394477,
+        "shared": false
+      }
+    ]
+  }
+}

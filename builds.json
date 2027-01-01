@@ -2,6 +2,23 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "b2e6c0aeacf639d105cb5e55c7182c988cf2de1b",
+      "branch": "chore/trial-1495",
+      "version": "0.1.12.24",
+      "lifetimeBuild": 1495,
+      "id": "9928082b2e3ede55b48b",
+      "staged": "2027-01-01T10:19:21.976Z",
+      "downloads": [],
+      "whereToLook": "Choose a Warrior with the Pilgrim Longsword. Try the Gilt Primer in your left hand and check both items on Confirm.",
+      "whatsNew": [
+        "Your weapon and skill cards keep the same names from character creation into your first fight.",
+        "Confirm shows your left-hand item. The Gilt Primer tells you how many spells it holds and warns you if you have no mana.",
+        "Dares name foes already in the fight. A champion rematch no longer offers a prize you already earned.",
+        "In a team finisher, your friend uses their strongest attack that can reach the marked foe. If none can, you keep your stamina."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "92b82da53dd48fd6212d9c58978ac439e3521e59",
       "branch": "chore/trial-1494",
       "version": "0.1.12.23",
@@ -34,21 +51,6 @@
         "Your hill weapon is a rare version of the one you chose. Afterward, take your pack in the hospital to put your armor back on.",
         "Some enemies bluff about their next move. Watch for a new rule when a boss enters another phase.",
         "The guild tells you what membership costs. You get a chance to check a contract before accepting it."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "21b80ebe0d528ce657ecde151ba15133b57af705",
-      "branch": "chore/trial-1492",
-      "version": "0.1.12.21",
-      "lifetimeBuild": 1492,
-      "id": "a8ad037648919466127e",
-      "staged": "2027-01-01T06:50:51.098Z",
-      "downloads": [],
-      "whereToLook": "On Skills, choose your cards one at a time. Try moving among the small cards with the arrow keys.",
-      "whatsNew": [
-        "A gold border marks the card you’re considering. Your next empty slot shows it alongside the weapon card and earlier picks.",
-        "Use Select to keep the highlighted card. With the mouse, click once to preview a different card and again to take it."
       ]
     }
   ]
