@@ -2,6 +2,24 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "330361fe5ace655ef8bdb945da743eab05ac0138",
+      "branch": "chore/trial-1487",
+      "version": "0.1.12.16",
+      "lifetimeBuild": 1487,
+      "id": "fd22097d66fa2b512077",
+      "staged": "2027-01-01T03:43:07.093Z",
+      "downloads": [],
+      "whereToLook": "On the Skills screen, use the arrows to browse spells. Your starting deck stays the same until you pick a card.",
+      "whatsNew": [
+        "The Skills arrows now turn the page. Your hero’s boots and weapon stay clear of the cards.",
+        "Open quest scrolls, guild cards and blueprints from your pack. Close one to return to the same row.",
+        "Held cards count down the turns left. Fight logs take less space in your save.",
+        "Five class trials have new targets. A trial already in progress keeps its original rules.",
+        "If your helper dies before you get back, the errand stays open. You can ask someone else for help."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "3c6a41d567c581405ab4f829d4299a32234abeb1",
       "branch": "chore/trial-1486",
       "version": "0.1.12.15",
@@ -36,25 +54,6 @@
         "The Witness, Drake and Sexton have more health if at least two companions have reached the boss’s level.",
         "Some robbers lure guards away or stake out a narrow track. Watch who stays behind when the shouting starts.",
         "A shield keeps the wear from bracing even after you switch swords. A matched set takes that wear only once."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "f58800b519b1a30bf7c14c5a58197afa88651b1a",
-      "branch": "chore/trial-1484",
-      "version": "0.1.12.13",
-      "lifetimeBuild": 1484,
-      "id": "c43f768abe2321328383",
-      "staged": "2027-01-01T00:24:27.541Z",
-      "downloads": [],
-      "whereToLook": "Start as a Rogue. Switch the left dagger to a Boot Knife, then try the longbow and see how your starting cards change.",
-      "whatsNew": [
-        "Choose a weapon for each hand or use both hands for a longbow. A paired set still has one price and one smith’s mark.",
-        "Armor and shields can give Block each turn or answer a blow. Fight or take lessons to learn unfamiliar gear.",
-        "At the bread cart, watch the Grey wolf. Hit it to free your companion, or kick the fire over while the wolf holds on.",
-        "Try the Mage’s opening ward on the hill. Each new skill shows which plain card it replaces.",
-        "A returning heir can collect pay for a finished job. Passing the journey on clears unfinished work from the old journal.",
-        "Dice and card games use sculpted pieces. You can leave the guild greeting and ask about joining again later."
       ]
     }
   ]

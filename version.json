@@ -1,19 +1,18 @@
 {
   "channel": "dev",
-  "source": "3c6a41d567c581405ab4f829d4299a32234abeb1",
-  "branch": "chore/trial-1486",
-  "version": "0.1.12.15",
-  "lifetimeBuild": 1486,
-  "id": "ff207a174859abd99ba0",
-  "staged": "2027-01-01T03:07:48.794Z",
+  "source": "330361fe5ace655ef8bdb945da743eab05ac0138",
+  "branch": "chore/trial-1487",
+  "version": "0.1.12.16",
+  "lifetimeBuild": 1487,
+  "id": "fd22097d66fa2b512077",
+  "staged": "2027-01-01T03:43:07.093Z",
   "downloads": [],
-  "whereToLook": "Check a healing skill’s stamina cost before you play it. After the fight, read a quest scroll and see what the giver pays.",
+  "whereToLook": "On the Skills screen, use the arrows to browse spells. Your starting deck stays the same until you pick a card.",
   "whatsNew": [
-    "Strong healing and mana skills cost more stamina. Practice reduces the strain and lets you use them again in the same fight.",
-    "Tired guards can help. Your party can go around stakes, and a runner who fled the fight stays gone.",
-    "Quest scrolls put the job and its pay together. When you turn one in, the giver tells you what you earned.",
-    "A foe that resists part of a spell can still suffer the rest. Watch for the status that got through.",
-    "Level-six lairs and Tide are easier to survive. Veterans make the Witness, Drake and Sexton tougher.",
-    "When you resume a fight saved before the healing changes, you keep the old costs until that fight ends."
+    "The Skills arrows now turn the page. Your hero’s boots and weapon stay clear of the cards.",
+    "Open quest scrolls, guild cards and blueprints from your pack. Close one to return to the same row.",
+    "Held cards count down the turns left. Fight logs take less space in your save.",
+    "Five class trials have new targets. A trial already in progress keeps its original rules.",
+    "If your helper dies before you get back, the errand stays open. You can ask someone else for help."
   ]
 }

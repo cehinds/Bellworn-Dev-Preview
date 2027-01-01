@@ -1,0 +1,173 @@
+{
+  "loader": "tri1487.loader.js",
+  "framework": "tri1487.framework.js.unityweb",
+  "wasm": "tri1487.wasm.unityweb",
+  "version": "0.1.12.16",
+  "lifetimeBuild": 1487,
+  "data": "tri1487.data.unityweb",
+  "dataBytes": 420541218,
+  "parts": [
+    "tri1487.data.unityweb.000.bin",
+    "tri1487.data.unityweb.001.bin",
+    "tri1487.data.unityweb.002.bin",
+    "tri1487.data.unityweb.003.bin",
+    "tri1487.data.unityweb.004.bin",
+    "tri1487.data.unityweb.005.bin",
+    "tri1487.data.unityweb.006.bin",
+    "tri1487.data.unityweb.007.bin",
+    "tri1487.data.unityweb.008.bin",
+    "tri1487.data.unityweb.009.bin",
+    "tri1487.data.unityweb.010.bin",
+    "tri1487.data.unityweb.011.bin",
+    "tri1487.data.unityweb.012.bin",
+    "tri1487.data.unityweb.013.bin",
+    "tri1487.data.unityweb.014.bin",
+    "tri1487.data.unityweb.015.bin",
+    "tri1487.data.unityweb.016.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    17888034
+  ],
+  "partSha256": [
+    "85b8a82e00c646dbf0e344dacd5ac75c173da1432eaf2400c78aca896362f64a",
+    "50346e2844b394d0ec9593942536e8e26c12a31401c004a1c5d8b7bee3e06508",
+    "7d850ac590821ca648cef6ac3d51886c05c8805083f22d60064b18d553006c2e",
+    "15ba71750cd57b49a7b31ee9976467bb79a26c841ec6381ec509b1e398069457",
+    "60816534c17fdcee61200b3ead06bb82cf8ddc6da61b4407efc289b7d0fabba2",
+    "8846081ee1c941eb37bfc3a16e8fad937f9a35dbb62118043184e4aeb2caa981",
+    "c61508789384f0e7ce3fbffa8b35e2a11d336157649d04fe06ea2e614c2c6364",
+    "e3f9268335fe4684832b087cb14b830fe24c0126667d73ddafbd137b7c77cdd9",
+    "9b81e15c7e4c56508b120f99ddc895d21b17d5661d8f9e56b02ea8c18ab20f8f",
+    "f449d71cb6e9061fb5c7485c6d8c5344a88b3900f2baff89d221b4d1503a4f20",
+    "300c1712508b100a5e5e8a2ba863a1faa2c713843488948662da2c5e736bbae9",
+    "1f81419e283a0dc347b4aaf1f0303ef4c94fc35b14706b70e6f1ac6d431adc62",
+    "e83de87ecb5c861809e25428301f476bb18dfcb5718d707c9188cd0b1a3f6a10",
+    "e4d019e1de644376a69f48d4c802fbdce1c4ebbb97684c17c7114c9cd3219910",
+    "22fbdc66b68bc2a81632b5956ed2452c76cc00a46578dd8a75ee116f47725a1d",
+    "ad7fd1a47835422a615c9daee4860e696c252d05aebdf463e74e135a2ad71bba",
+    "7666ae6e1ae0110cf5c67ed9e03c775a2ad29cb862633545e734bab09a3e0f60"
+  ],
+  "id": "fd22097d66fa2b512077",
+  "channel": "dev",
+  "source": "330361fe5ace655ef8bdb945da743eab05ac0138",
+  "branch": "chore/trial-1487",
+  "staged": "2027-01-01T03:43:07.093Z",
+  "downloads": [],
+  "whereToLook": "On the Skills screen, use the arrows to browse spells. Your starting deck stays the same until you pick a card.",
+  "whatsNew": [
+    "The Skills arrows now turn the page. Your hero’s boots and weapon stay clear of the cards.",
+    "Open quest scrolls, guild cards and blueprints from your pack. Close one to return to the same row.",
+    "Held cards count down the turns left. Fight logs take less space in your save.",
+    "Five class trials have new targets. A trial already in progress keeps its original rules.",
+    "If your helper dies before you get back, the errand stays open. You can ask someone else for help."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "fd22097d66fa2b512077",
+    "rawSha256": "9dede45057b2189142b23e978129f292a7b298e41e89d471e9a72164667bb56f",
+    "dataBytes": 420541218,
+    "parts": [
+      {
+        "sha256": "85b8a82e00c646dbf0e344dacd5ac75c173da1432eaf2400c78aca896362f64a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "50346e2844b394d0ec9593942536e8e26c12a31401c004a1c5d8b7bee3e06508",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "7d850ac590821ca648cef6ac3d51886c05c8805083f22d60064b18d553006c2e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "15ba71750cd57b49a7b31ee9976467bb79a26c841ec6381ec509b1e398069457",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "60816534c17fdcee61200b3ead06bb82cf8ddc6da61b4407efc289b7d0fabba2",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "8846081ee1c941eb37bfc3a16e8fad937f9a35dbb62118043184e4aeb2caa981",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c61508789384f0e7ce3fbffa8b35e2a11d336157649d04fe06ea2e614c2c6364",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e3f9268335fe4684832b087cb14b830fe24c0126667d73ddafbd137b7c77cdd9",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "9b81e15c7e4c56508b120f99ddc895d21b17d5661d8f9e56b02ea8c18ab20f8f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f449d71cb6e9061fb5c7485c6d8c5344a88b3900f2baff89d221b4d1503a4f20",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "300c1712508b100a5e5e8a2ba863a1faa2c713843488948662da2c5e736bbae9",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1f81419e283a0dc347b4aaf1f0303ef4c94fc35b14706b70e6f1ac6d431adc62",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e83de87ecb5c861809e25428301f476bb18dfcb5718d707c9188cd0b1a3f6a10",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e4d019e1de644376a69f48d4c802fbdce1c4ebbb97684c17c7114c9cd3219910",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "22fbdc66b68bc2a81632b5956ed2452c76cc00a46578dd8a75ee116f47725a1d",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ad7fd1a47835422a615c9daee4860e696c252d05aebdf463e74e135a2ad71bba",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "7666ae6e1ae0110cf5c67ed9e03c775a2ad29cb862633545e734bab09a3e0f60",
+        "bytes": 17888034,
+        "shared": false
+      }
+    ]
+  }
+}
