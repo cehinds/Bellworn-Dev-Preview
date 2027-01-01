@@ -2,6 +2,25 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "ad30adb8d672850e0041345cdca2d6fa16bbc01c",
+      "branch": "chore/trial-1485",
+      "version": "0.1.12.14",
+      "lifetimeBuild": 1485,
+      "id": "46338d9cddbdd444046b",
+      "staged": "2027-01-01T01:54:32.645Z",
+      "downloads": [],
+      "whereToLook": "Start a Rogue with a Raven Dagger and a Boot Knife. Check Slipstep on the Skills page, then count your ten cards on the hill.",
+      "whatsNew": [
+        "Every hero starts with ten cards. A different left-hand weapon found later can add a card to the draw pile without changing your first hand.",
+        "The Skills page shows the Block and damage of your chosen cards. Spellbooks and accessories have their own labels.",
+        "Auto can attack a foe it can afford to hit, even when the selected target would cost more stamina or mana.",
+        "The Witness, Drake and Sexton have more health if at least two companions have reached the boss’s level.",
+        "Some robbers lure guards away or stake out a narrow track. Watch who stays behind when the shouting starts.",
+        "A shield keeps the wear from bracing even after you switch swords. A matched set takes that wear only once."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "f58800b519b1a30bf7c14c5a58197afa88651b1a",
       "branch": "chore/trial-1484",
       "version": "0.1.12.13",
@@ -35,23 +54,6 @@
         "When you register, you give your name and home together. You only have to say where you’re from once.",
         "Your companions tend to their needs on breaks and tell you when it’s time to go. Check their small portraits to see how they feel.",
         "Look for the new map table at the guild. Usable things have outlines, and quest objects carry the colour of their quest."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "6ceba1469903a381451386929a616c2685951479",
-      "branch": "chore/trial-1482",
-      "version": "0.1.12.11",
-      "lifetimeBuild": 1482,
-      "id": "cd04d1edc82ab672cbb6",
-      "staged": "2026-12-31T19:58:09.179Z",
-      "downloads": [],
-      "whereToLook": "Build a school or a company house away from Bellhaven. Step inside and check your town on the map.",
-      "whatsNew": [
-        "You can set up a school, hire a company or start a ball team on open ground in other towns.",
-        "In Bellhaven, company guards leave their posts when you send them to war. You can hire again when they come home.",
-        "At a workshop, Max tells you how many supplies you can carry, pay for and buy from the stock on hand.",
-        "Clothiers and bulk merchants mark prices you can afford. In battle, Auto takes account of Slag you’ve already scraped off."
       ]
     }
   ]

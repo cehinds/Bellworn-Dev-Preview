@@ -1,19 +1,19 @@
 {
   "channel": "dev",
-  "source": "f58800b519b1a30bf7c14c5a58197afa88651b1a",
-  "branch": "chore/trial-1484",
-  "version": "0.1.12.13",
-  "lifetimeBuild": 1484,
-  "id": "c43f768abe2321328383",
-  "staged": "2027-01-01T00:24:27.541Z",
+  "source": "ad30adb8d672850e0041345cdca2d6fa16bbc01c",
+  "branch": "chore/trial-1485",
+  "version": "0.1.12.14",
+  "lifetimeBuild": 1485,
+  "id": "46338d9cddbdd444046b",
+  "staged": "2027-01-01T01:54:32.645Z",
   "downloads": [],
-  "whereToLook": "Start as a Rogue. Switch the left dagger to a Boot Knife, then try the longbow and see how your starting cards change.",
+  "whereToLook": "Start a Rogue with a Raven Dagger and a Boot Knife. Check Slipstep on the Skills page, then count your ten cards on the hill.",
   "whatsNew": [
-    "Choose a weapon for each hand or use both hands for a longbow. A paired set still has one price and one smith’s mark.",
-    "Armor and shields can give Block each turn or answer a blow. Fight or take lessons to learn unfamiliar gear.",
-    "At the bread cart, watch the Grey wolf. Hit it to free your companion, or kick the fire over while the wolf holds on.",
-    "Try the Mage’s opening ward on the hill. Each new skill shows which plain card it replaces.",
-    "A returning heir can collect pay for a finished job. Passing the journey on clears unfinished work from the old journal.",
-    "Dice and card games use sculpted pieces. You can leave the guild greeting and ask about joining again later."
+    "Every hero starts with ten cards. A different left-hand weapon found later can add a card to the draw pile without changing your first hand.",
+    "The Skills page shows the Block and damage of your chosen cards. Spellbooks and accessories have their own labels.",
+    "Auto can attack a foe it can afford to hit, even when the selected target would cost more stamina or mana.",
+    "The Witness, Drake and Sexton have more health if at least two companions have reached the boss’s level.",
+    "Some robbers lure guards away or stake out a narrow track. Watch who stays behind when the shouting starts.",
+    "A shield keeps the wear from bracing even after you switch swords. A matched set takes that wear only once."
   ]
 }

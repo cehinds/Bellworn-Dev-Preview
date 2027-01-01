@@ -1,0 +1,44 @@
+{
+  "about": "Thanks and grudges, weeks or months later (Combat/Payback.cs, Docs/Payback.md). {why} is what they remember, a whole sentence. {ago}: how long ago it was. {name}: whoever works at the counter. The scenes are rows of happenings.json with a part that is thankful, resentful, used, blessed or mended.",
+  "rules": { "speaks": 12, "acts": 20, "again": 30, "full": 160, "least": 12, "trade": 30, "toll": 25, "lean": 30, "holds": 60, "extreme": 45, "turns": 25, "off": 20, "dearer": 30 },
+  "ago": [ "a few weeks ago", "a month ago", "months ago", "more than a year ago" ],
+  "says": [
+    { "kind": "thankful", "of": [
+      "{why} That was {ago}, and I still think about it.",
+      "I was telling somebody about you. {why} They didn’t believe me.",
+      "{why} I never thanked you properly. So, thank you.",
+      "{why} You’ve probably forgotten. I haven’t."
+    ] },
+    { "kind": "resentful", "of": [
+      "{why} That was {ago}. Did you think I’d forget?",
+      "I know who you are. {why}",
+      "{why} I’ve had plenty of time to think about it.",
+      "You’ve got some nerve, saying hello. {why}"
+    ] },
+    { "kind": "used", "of": [
+      "My good friend! {why} I tell everybody how close we are. Everybody.",
+      "{why} So I said to myself, that’s somebody who can’t say no.",
+      "There you are! {why} People lend me things now, when I say your name."
+    ] },
+    { "kind": "blessed", "of": [
+      "{why} I’ve told the whole street. Twice.",
+      "{why} That was {ago}. I’m still trying to think of something big enough.",
+      "Sit down, sit down! {why} You don’t pay for anything while I’m here."
+    ] },
+    { "kind": "mended", "of": [
+      "{why} I hated you for it. Then something good came of it, and now I don’t know what to do with my face.",
+      "{why} That was {ago}. It’s odd, but I sleep better since.",
+      "I had a speech ready for you. {why} I don’t need it any more."
+    ] }
+  ],
+  "counter": [
+    { "kind": "thankful", "of": [
+      "“{name} works here, and told me about you. You’re paying less today. Don’t argue.”",
+      "“You’re the one {name} talks about! Then I can’t charge you what I charge the others.”"
+    ] },
+    { "kind": "resentful", "of": [
+      "“{name} works here, and told me about you. It costs more today. You know why.”",
+      "“You’re the one {name} talks about. The others get a better price. They were nicer to {name}.”"
+    ] }
+  ]
+}
