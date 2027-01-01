@@ -2,6 +2,24 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "a4de410c456ebe036b85cded5594f338ebf5649a",
+      "branch": "chore/trial-1500",
+      "version": "0.1.12.29",
+      "lifetimeBuild": 1500,
+      "id": "1e610150225e407a26c9",
+      "staged": "2027-01-01T13:55:29.726Z",
+      "downloads": [],
+      "whereToLook": "Take the steward’s letter to Highwater. Watch for smoke or crows along the way, then ask a carriage driver about the fare.",
+      "whatsNew": [
+        "On new journeys, towns vary in size and the stream at the robbers’ camp runs from a pool to the nearest river.",
+        "Roads leave a straight stretch for carriages near the gate. Short and winding routes to Highwater can reveal a second optional sight.",
+        "New journeys give hidden finds a second chance to appear on empty ground. Older journeys keep their familiar places.",
+        "Carriage drivers and road pedlars leave the scribe lesson for someone who teaches skills.",
+        "During a busy fight, the words for each hit, block and counter make room for one another."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "6e688577f90ba9d41937bdb7c52fa82af95313f4",
       "branch": "chore/trial-1499",
       "version": "0.1.12.28",
@@ -33,25 +51,6 @@
         "Watch what a foe is preparing. A full guard can protect your last card from the Hollow Sexton, and a hard blow can win it back.",
         "Your first skill trained from scratch grows three times faster in a fight until level one. Later skills grow at their usual pace.",
         "Leaders leave space by doors for you to follow. In new journeys, relocating patrols stay clear of lairs."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "965fa709211d890811c6c61d94b081f83e21cfaf",
-      "branch": "chore/trial-1497",
-      "version": "0.1.12.26",
-      "lifetimeBuild": 1497,
-      "id": "08b90080bc3fb3cd6e1c",
-      "staged": "2027-01-01T11:50:31.585Z",
-      "downloads": [],
-      "whereToLook": "Choose each starting spell, then check your Deck. Try a short rest with your company and walk up to a locked door.",
-      "whatsNew": [
-        "Your first deck keeps the spells you picked. Storm Bolt and Ward gain more from Mind and class gifts.",
-        "Nearby fighters can join battles in camps, dungeons and streets. They judge the foes who turn up, even at night.",
-        "Foes stay through class trials. Clerics heal more with Say It Together. Lean on Me heals the party on a full block.",
-        "Rest opens at one hour. Meditate restores 1 mana in two hours. Other rest restores 1 in four. Companions can rest indoors.",
-        "Locked doors warn you when they stop you. Hospital staff look for space clear of chests beside your cot.",
-        "On a controller, press the left stick for the Grimoire and X to arrange your deck. New lessons explain dares and team finishers."
       ]
     }
   ]

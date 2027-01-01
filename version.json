@@ -1,16 +1,18 @@
 {
   "channel": "dev",
-  "source": "6e688577f90ba9d41937bdb7c52fa82af95313f4",
-  "branch": "chore/trial-1499",
-  "version": "0.1.12.28",
-  "lifetimeBuild": 1499,
-  "id": "f2c009d705c03ce0d55b",
-  "staged": "2027-01-01T13:07:07.048Z",
+  "source": "a4de410c456ebe036b85cded5594f338ebf5649a",
+  "branch": "chore/trial-1500",
+  "version": "0.1.12.29",
+  "lifetimeBuild": 1500,
+  "id": "1e610150225e407a26c9",
+  "staged": "2027-01-01T13:55:29.726Z",
   "downloads": [],
-  "whereToLook": "Follow a road into a walled town on a new journey. In a party fight, check the turn order after a companion takes a hit to a weakness.",
+  "whereToLook": "Take the steward’s letter to Highwater. Watch for smoke or crows along the way, then ask a carriage driver about the fare.",
   "whatsNew": [
-    "On new maps, roads bend toward town gates where the terrain allows. Existing journeys keep their roads.",
-    "A carriage driver can set up just beyond the bend. This restores missing routes and encounters on the road to Highwater.",
-    "A combat preview now remembers which companions already lost time to a weak spot this turn."
+    "On new journeys, towns vary in size and the stream at the robbers’ camp runs from a pool to the nearest river.",
+    "Roads leave a straight stretch for carriages near the gate. Short and winding routes to Highwater can reveal a second optional sight.",
+    "New journeys give hidden finds a second chance to appear on empty ground. Older journeys keep their familiar places.",
+    "Carriage drivers and road pedlars leave the scribe lesson for someone who teaches skills.",
+    "During a busy fight, the words for each hit, block and counter make room for one another."
   ]
 }

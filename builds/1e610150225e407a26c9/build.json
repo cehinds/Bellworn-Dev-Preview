@@ -1,0 +1,173 @@
+{
+  "loader": "tri1500.loader.js",
+  "framework": "tri1500.framework.js.unityweb",
+  "wasm": "tri1500.wasm.unityweb",
+  "version": "0.1.12.29",
+  "lifetimeBuild": 1500,
+  "data": "tri1500.data.unityweb",
+  "dataBytes": 425459085,
+  "parts": [
+    "tri1500.data.unityweb.000.bin",
+    "tri1500.data.unityweb.001.bin",
+    "tri1500.data.unityweb.002.bin",
+    "tri1500.data.unityweb.003.bin",
+    "tri1500.data.unityweb.004.bin",
+    "tri1500.data.unityweb.005.bin",
+    "tri1500.data.unityweb.006.bin",
+    "tri1500.data.unityweb.007.bin",
+    "tri1500.data.unityweb.008.bin",
+    "tri1500.data.unityweb.009.bin",
+    "tri1500.data.unityweb.010.bin",
+    "tri1500.data.unityweb.011.bin",
+    "tri1500.data.unityweb.012.bin",
+    "tri1500.data.unityweb.013.bin",
+    "tri1500.data.unityweb.014.bin",
+    "tri1500.data.unityweb.015.bin",
+    "tri1500.data.unityweb.016.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    22805901
+  ],
+  "partSha256": [
+    "666bdf18e183d53938e0289c1c9db4c24bacbd62bc11966d32b74f8ff51e43a9",
+    "b5e1237d64d4d6e058284d242ba00294744c95a300831595df01a3afdcc53849",
+    "073f8f4a50396d8181e661c0d11ff3c14bbae8d059df4c613820111120747237",
+    "4ad52ae14237027365108b677d75c37a07b5d2271474443189f5331af23ebefa",
+    "110ff72663e0b46f30f725ce01db1f3bf335eb470c9e96e82a0a1ead8e04b2b5",
+    "bc748619e90a3f99a1995e5134c2062996ff3aabe91b9f2c560da19b6c94428d",
+    "624642fca0d1e815249ac66becd77371ba4e54d600d583701f9b77fc5b7de886",
+    "50ce759dbc6c07d381a7e8a8e8096e330a40ca907130314866048d8c69c34622",
+    "d35f8d29ee42e9e0da31bf169e3c2accc5e3216e01ac14862f38a14e211fdbcf",
+    "9e0a7d9b1e34481a701d67e27796a727d013235c39a00a49106390bc986b7ae9",
+    "06aa4a638857891a1af18dad4dfc40338763cd9ad55ade97be1bce6bce8b2986",
+    "afdfda030828fcc9ad8ead4179fc68c8abe356bde3e5fe1f804bc33bea0b20dd",
+    "417c52ee7bfd0282e1c93eadd6e1df7fd47eac488ec5194043350213f8d2c7ba",
+    "52b94a26813d15536d2b02ad08781973813906d046f3ebc2f34fd40d831c477c",
+    "4a6dd24c99b4e73a0b1e4c5e029cadc38e38eadb7d289f855f841398935962b7",
+    "cfb3b4fc749d982a578e464a38b50296e933a5bdbc77a19fca0c8364a766f3ad",
+    "ede95391467cbb78aeedc5dd4dbe1de9faecc2e8a5da3f69c9d0d64b1b3361c0"
+  ],
+  "id": "1e610150225e407a26c9",
+  "channel": "dev",
+  "source": "a4de410c456ebe036b85cded5594f338ebf5649a",
+  "branch": "chore/trial-1500",
+  "staged": "2027-01-01T13:55:29.726Z",
+  "downloads": [],
+  "whereToLook": "Take the steward’s letter to Highwater. Watch for smoke or crows along the way, then ask a carriage driver about the fare.",
+  "whatsNew": [
+    "On new journeys, towns vary in size and the stream at the robbers’ camp runs from a pool to the nearest river.",
+    "Roads leave a straight stretch for carriages near the gate. Short and winding routes to Highwater can reveal a second optional sight.",
+    "New journeys give hidden finds a second chance to appear on empty ground. Older journeys keep their familiar places.",
+    "Carriage drivers and road pedlars leave the scribe lesson for someone who teaches skills.",
+    "During a busy fight, the words for each hit, block and counter make room for one another."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "1e610150225e407a26c9",
+    "rawSha256": "307fd983b2ee590af27606aed38d040021906f16f439301d8744e4fe0f4e0b9b",
+    "dataBytes": 425459085,
+    "parts": [
+      {
+        "sha256": "666bdf18e183d53938e0289c1c9db4c24bacbd62bc11966d32b74f8ff51e43a9",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b5e1237d64d4d6e058284d242ba00294744c95a300831595df01a3afdcc53849",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "073f8f4a50396d8181e661c0d11ff3c14bbae8d059df4c613820111120747237",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "4ad52ae14237027365108b677d75c37a07b5d2271474443189f5331af23ebefa",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "110ff72663e0b46f30f725ce01db1f3bf335eb470c9e96e82a0a1ead8e04b2b5",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "bc748619e90a3f99a1995e5134c2062996ff3aabe91b9f2c560da19b6c94428d",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "624642fca0d1e815249ac66becd77371ba4e54d600d583701f9b77fc5b7de886",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "50ce759dbc6c07d381a7e8a8e8096e330a40ca907130314866048d8c69c34622",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d35f8d29ee42e9e0da31bf169e3c2accc5e3216e01ac14862f38a14e211fdbcf",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "9e0a7d9b1e34481a701d67e27796a727d013235c39a00a49106390bc986b7ae9",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "06aa4a638857891a1af18dad4dfc40338763cd9ad55ade97be1bce6bce8b2986",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "afdfda030828fcc9ad8ead4179fc68c8abe356bde3e5fe1f804bc33bea0b20dd",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "417c52ee7bfd0282e1c93eadd6e1df7fd47eac488ec5194043350213f8d2c7ba",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "52b94a26813d15536d2b02ad08781973813906d046f3ebc2f34fd40d831c477c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "4a6dd24c99b4e73a0b1e4c5e029cadc38e38eadb7d289f855f841398935962b7",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "cfb3b4fc749d982a578e464a38b50296e933a5bdbc77a19fca0c8364a766f3ad",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ede95391467cbb78aeedc5dd4dbe1de9faecc2e8a5da3f69c9d0d64b1b3361c0",
+        "bytes": 22805901,
+        "shared": false
+      }
+    ]
+  }
+}
