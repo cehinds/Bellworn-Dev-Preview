@@ -1,18 +1,16 @@
 {
   "channel": "dev",
-  "source": "5405e016bade54e111f07d762b134b21609e68d6",
-  "branch": "chore/trial-1501",
-  "version": "0.1.12.30",
-  "lifetimeBuild": 1501,
-  "id": "5095171b41db94ebbc3b",
-  "staged": "2027-01-01T14:40:37.374Z",
+  "source": "99ae4ad29f2b28c001ef5664364d47463fd1fe3f",
+  "branch": "chore/trial-1502",
+  "version": "0.1.12.31",
+  "lifetimeBuild": 1502,
+  "id": "72f9190ff7b26a080406",
+  "staged": "2027-01-01T15:11:05.364Z",
   "downloads": [],
-  "whereToLook": "Turn on the combat log and watch a busy exchange. Follow the next attack above your hero as the hits land.",
+  "whereToLook": "Watch your stamina with Somebody Else’s Pocket or Rung and Paid For. Try a Bloodied trial with a teacher on the road.",
   "whatsNew": [
-    "Damage numbers and status names move clear of the combat log and the signs above your hero.",
-    "Bellhaven’s riverbanks slope more gently. A wild chest leaves room to stand beside it even when a bank blocks its usual spot.",
-    "When a foe calls for a beast, you get a turn before it can arrive. The Barbarian’s trial now starts you at 15% health.",
-    "Crowded lands have more room for ways down to Downholm and Evenfall. Holy places can fit into tighter corners of town.",
-    "The wandering giant can take the long way around a town to avoid cutting through its neighbor."
+    "Both cards can appear while you still have the 3 stamina to play them. They also appear when your mana runs low.",
+    "New Bloodied trials for classes found on your journey begin at 16% health, down from 18%.",
+    "If you saved during a trial, that attempt keeps its original starting health. The new amount applies on your next attempt."
   ]
 }

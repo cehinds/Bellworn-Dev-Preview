@@ -2,6 +2,22 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "99ae4ad29f2b28c001ef5664364d47463fd1fe3f",
+      "branch": "chore/trial-1502",
+      "version": "0.1.12.31",
+      "lifetimeBuild": 1502,
+      "id": "72f9190ff7b26a080406",
+      "staged": "2027-01-01T15:11:05.364Z",
+      "downloads": [],
+      "whereToLook": "Watch your stamina with Somebody Else’s Pocket or Rung and Paid For. Try a Bloodied trial with a teacher on the road.",
+      "whatsNew": [
+        "Both cards can appear while you still have the 3 stamina to play them. They also appear when your mana runs low.",
+        "New Bloodied trials for classes found on your journey begin at 16% health, down from 18%.",
+        "If you saved during a trial, that attempt keeps its original starting health. The new amount applies on your next attempt."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "5405e016bade54e111f07d762b134b21609e68d6",
       "branch": "chore/trial-1501",
       "version": "0.1.12.30",
@@ -34,22 +50,6 @@
         "New journeys give hidden finds a second chance to appear on empty ground. Older journeys keep their familiar places.",
         "Carriage drivers and road pedlars leave the scribe lesson for someone who teaches skills.",
         "During a busy fight, the words for each hit, block and counter make room for one another."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "6e688577f90ba9d41937bdb7c52fa82af95313f4",
-      "branch": "chore/trial-1499",
-      "version": "0.1.12.28",
-      "lifetimeBuild": 1499,
-      "id": "f2c009d705c03ce0d55b",
-      "staged": "2027-01-01T13:07:07.048Z",
-      "downloads": [],
-      "whereToLook": "Follow a road into a walled town on a new journey. In a party fight, check the turn order after a companion takes a hit to a weakness.",
-      "whatsNew": [
-        "On new maps, roads bend toward town gates where the terrain allows. Existing journeys keep their roads.",
-        "A carriage driver can set up just beyond the bend. This restores missing routes and encounters on the road to Highwater.",
-        "A combat preview now remembers which companions already lost time to a weak spot this turn."
       ]
     }
   ]
