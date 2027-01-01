@@ -1,0 +1,182 @@
+{
+  "loader": "tri1511.loader.js",
+  "framework": "tri1511.framework.js.unityweb",
+  "wasm": "tri1511.wasm.unityweb",
+  "version": "0.1.12.40",
+  "lifetimeBuild": 1511,
+  "data": "tri1511.data.unityweb",
+  "dataBytes": 428388460,
+  "parts": [
+    "tri1511.data.unityweb.000.bin",
+    "tri1511.data.unityweb.001.bin",
+    "tri1511.data.unityweb.002.bin",
+    "tri1511.data.unityweb.003.bin",
+    "tri1511.data.unityweb.004.bin",
+    "tri1511.data.unityweb.005.bin",
+    "tri1511.data.unityweb.006.bin",
+    "tri1511.data.unityweb.007.bin",
+    "tri1511.data.unityweb.008.bin",
+    "tri1511.data.unityweb.009.bin",
+    "tri1511.data.unityweb.010.bin",
+    "tri1511.data.unityweb.011.bin",
+    "tri1511.data.unityweb.012.bin",
+    "tri1511.data.unityweb.013.bin",
+    "tri1511.data.unityweb.014.bin",
+    "tri1511.data.unityweb.015.bin",
+    "tri1511.data.unityweb.016.bin",
+    "tri1511.data.unityweb.017.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    569452
+  ],
+  "partSha256": [
+    "9f94a6bc77e1d24304bc3f15abdfba74ec88c97c5026d6fe45a2bb3ebf1006ae",
+    "a5a5d9ad6ba15a56aa5af5d3dd266fa3ced278116141dfe741be9a63d07e2986",
+    "e830627e0a6123ac8f6225d6547f7967f19bc071468c18b67b6829c834fe6379",
+    "1d98485ad115e0f5a4fd852c8e2ee05f3916f3cdd418b7a3b48979bf8dd2be5e",
+    "40c1057dc5aec16fd764bd6194b9fbf11479bb794773994761a56efdc70fbe95",
+    "98a00fbca0172387254fdff5e8ebe6ac9faec3304116892b408855e5a0e33b0e",
+    "d9006ce79ba22be519d58510d2c30d48997cd6b0dafee1df8b51dcbe407f6687",
+    "c61654e0c8c71b5b91d3115368c885b896313d623fcd0d002bd08f48aece343d",
+    "fb175a2661a9d845da5ff43407936517e0441e47894ba311c5c5b4db91360629",
+    "518cd852f2814b03e2d0ae51d24efbe891e27a610a1e22d2df6b5fe0a1902662",
+    "3ec384008ca06d3547a54c732a8f619f41cbdd04ab42fabb8939adf03bc1947a",
+    "7a1d42162ce25ec0b83973ac1e09f1957e8c79ae2c4e81225790e6184809ce2b",
+    "c0cd84706c5249b31d205e9f6ce777c9ef8fd490c1ae8a5cd20508cd8f935695",
+    "06e5d6990b95ad14020fa35b0172d7fcf69ff502eb3ddd4cd507b61b425c44c6",
+    "a6416ef56da899f18e2cc7857ca3efd8bb3c23a6db2eaf14c73ed6f40e1b939b",
+    "9ea230e3d0e1975981d25f875dbb58254e921f1f8f8b34ae90fb6cbf730180df",
+    "17b086b9bf952beeb60d2a2049c5ab1744281425698e1e57502111b7ea66eef2",
+    "9500d1e85cd06b66e0b3baa4a476c0cf8e2ace331350180646306bd1624f5f71"
+  ],
+  "id": "f9a72a1b6eb2ccc51258",
+  "channel": "dev",
+  "source": "e3b897dc1cc4e101150315213b62ba328b458640",
+  "branch": "chore/trial-1511",
+  "staged": "2027-01-01T21:51:41.557Z",
+  "downloads": [],
+  "whereToLook": "Ask the way to two places. Choose Lead me there for a third place. Check that both pins stay until you arrive.",
+  "whatsNew": [
+    "Ask for directions to a building, a quest destination or another town. Local answers stay on your map when you switch routes.",
+    "Read signs from the street or the map. A short path through each open doorway shows the way out.",
+    "Visit a waterside town to see the quays, bridges and furnished rooms. Watch the land change with the seasons.",
+    "Choose from five more faces. Townspeople have the same range of faces and hair as heroes.",
+    "Set view distance under Picture. Under Controls, adjust sprint, camera movement, vibration and stick dead zone.",
+    "Ask how someone is feeling. In a fight, friends can pull one another out from under a beast."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "f9a72a1b6eb2ccc51258",
+    "rawSha256": "81186011f6e93fb4b933900dceb5c0d4fcc81790f26ca10b2391133bec39865b",
+    "dataBytes": 428388460,
+    "parts": [
+      {
+        "sha256": "9f94a6bc77e1d24304bc3f15abdfba74ec88c97c5026d6fe45a2bb3ebf1006ae",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "a5a5d9ad6ba15a56aa5af5d3dd266fa3ced278116141dfe741be9a63d07e2986",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e830627e0a6123ac8f6225d6547f7967f19bc071468c18b67b6829c834fe6379",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1d98485ad115e0f5a4fd852c8e2ee05f3916f3cdd418b7a3b48979bf8dd2be5e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "40c1057dc5aec16fd764bd6194b9fbf11479bb794773994761a56efdc70fbe95",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "98a00fbca0172387254fdff5e8ebe6ac9faec3304116892b408855e5a0e33b0e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d9006ce79ba22be519d58510d2c30d48997cd6b0dafee1df8b51dcbe407f6687",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c61654e0c8c71b5b91d3115368c885b896313d623fcd0d002bd08f48aece343d",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "fb175a2661a9d845da5ff43407936517e0441e47894ba311c5c5b4db91360629",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "518cd852f2814b03e2d0ae51d24efbe891e27a610a1e22d2df6b5fe0a1902662",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "3ec384008ca06d3547a54c732a8f619f41cbdd04ab42fabb8939adf03bc1947a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "7a1d42162ce25ec0b83973ac1e09f1957e8c79ae2c4e81225790e6184809ce2b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c0cd84706c5249b31d205e9f6ce777c9ef8fd490c1ae8a5cd20508cd8f935695",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "06e5d6990b95ad14020fa35b0172d7fcf69ff502eb3ddd4cd507b61b425c44c6",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "a6416ef56da899f18e2cc7857ca3efd8bb3c23a6db2eaf14c73ed6f40e1b939b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "9ea230e3d0e1975981d25f875dbb58254e921f1f8f8b34ae90fb6cbf730180df",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "17b086b9bf952beeb60d2a2049c5ab1744281425698e1e57502111b7ea66eef2",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "9500d1e85cd06b66e0b3baa4a476c0cf8e2ace331350180646306bd1624f5f71",
+        "bytes": 569452,
+        "shared": false
+      }
+    ]
+  }
+}

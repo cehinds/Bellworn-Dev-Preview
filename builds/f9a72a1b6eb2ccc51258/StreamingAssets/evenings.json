@@ -1,0 +1,1634 @@
+{
+  "happenings": [
+    { "id": "won.third", "when": "won", "who": "table",
+      "hook": "{company} are telling the same story for the third time.",
+      "opens": "“…so {second} goes through the floor. And the thing looks down the hole at us, and I swear it looked sorry.”",
+      "choices": [
+        { "say": "Ask what it was like to fight", "note": "They were there. You weren’t.", "does": ["lore", "warm"], "reply": "“Fast, then it stops, then fast again. When it stops, watch out. It’s deciding what to do.”" },
+        { "say": "Drink to the floor", "note": "It did its best.", "price": 30, "does": ["warm", "cheer"], "reply": "“To the floor!”" },
+        { "say": "“I’ve had worse.”", "note": "Your own friends will enjoy it more than they do.", "does": ["cool", "friends"], "reply": "“Have you? Go and tell it over there, then.” Behind you somebody from your own table laughs into their cup." } ] },
+    { "id": "won.receipt", "when": "won", "who": "table",
+      "hook": "{company} have been paid, and it shows.",
+      "opens": "“Sit, sit. We got paid, so tonight {second} is buying.”",
+      "choices": [
+        { "say": "Let them feed you", "note": "A bowl of whatever they’re having.", "does": ["stew", "warm"], "reply": "“Eat while we’ve still got money. Tomorrow it goes to the smith.”" },
+        { "say": "Ask how the work went", "note": "The part they leave out of the song.", "does": ["lore", "warm"], "reply": "“Badly, until it went well. Don’t stand where I stood.”" } ] },
+    { "id": "beaten.middle", "when": "beaten", "who": "table",
+      "hook": "{company} are very quiet tonight.",
+      "opens": "“We lost, out there. The thing we were after knew the road better than we did. Nobody’s fault. Some of it was mine.”",
+      "choices": [
+        { "say": "Ask what they’d do differently", "note": "Somebody will have to go back there.", "does": ["lore", "warm"], "reply": "“Not go in through the middle. They let us have the middle. We should have wondered why.”" },
+        { "say": "Sit with them and say nothing", "note": "", "does": ["warm"], "reply": "After a while someone pushes a bowl your way. “…Thanks. Most people just want the story.”" },
+        { "say": "“Somebody should take that notice.”", "note": "You may be right. It’s how it sounds.", "does": ["cool"], "reply": "“Somebody should. The board’s there.”" } ] },
+    { "id": "beaten.boots", "when": "beaten", "who": "table",
+      "hook": "Somebody at {company}’s table still has their boots on.",
+      "opens": "“If I take them off, we’re home. And then it’s over, and we lost.”",
+      "choices": [
+        { "say": "Help with the laces", "note": "", "does": ["warm"], "reply": "“…The left one sticks.” The boot comes off. Nobody says anything." },
+        { "say": "Stand them a cup", "note": "For the walk back, which counts too.", "price": 30, "does": ["warm", "cheer"], "reply": "“To getting back. Nobody pays you for that part.”" } ] },
+    { "id": "missing.cup", "when": "missing", "who": "table",
+      "hook": "There’s a full cup at that table, and nobody sitting behind it.",
+      "opens": "“Please don’t sit there. That was a friend’s place, and they’re not coming back.”",
+      "choices": [
+        { "say": "Ask who sat there", "note": "", "does": ["warm"], "reply": "“Talked through every watch. We used to beg them to be quiet.”" },
+        { "say": "Fill the cup again", "note": "To the brim.", "price": 30, "does": ["warm", "cheer"], "reply": "“To the brim. Good. That’s how they liked it.”" },
+        { "say": "Leave them be", "note": "", "does": [], "reply": "They nod to you." } ] },
+    { "id": "quarrel.notice", "when": "bold", "who": "quarrel",
+      "hook": "Somebody has jumped to their feet.",
+      "opens": "“Say it again.” {name} of {company} is on their feet. “Say we took that notice from under you.” {rival} of {other} says it again, and louder.",
+      "choices": [
+        { "say": "“They saw it first. I was there.”", "note": "{company} will remember it. So will {other}.", "does": ["warm", "otherCool"], "reply": "“Thank you.” {rival} gives you a long look, and sits down." },
+        { "say": "“{other} have a point.”", "note": "{other} will remember it. So will {company}.", "does": ["cool", "otherWarm"], "reply": "“Do they.” {name} sits down slowly. At the other table someone pushes a stool out for you." },
+        { "say": "Buy both tables a cup", "note": "It’s hard to shout and swallow.", "price": 60, "does": ["warm", "otherWarm", "cheer"], "reply": "A long silence, then drinking. “…The next job’s ours, though,” says {name}. “The one after,” says {rival}." },
+        { "say": "Watch", "note": "", "does": [], "reply": "A chair goes over. The clerk looks up. They both pick the chair up again, very neatly." } ] },
+    { "id": "quarrel.bunk", "when": "any", "who": "quarrel",
+      "hook": "Two tables want the same bunk.",
+      "opens": "“The one by the fire. Our cloaks were on it.” “Your cloaks,” says {rival} of {other}, “were on the floor. Where we put them.”",
+      "choices": [
+        { "say": "“Whoever came home last gets the fire.”", "note": "It’s fair. {company} came in later.", "does": ["warm", "otherCool"], "reply": "“There! Told you!” {rival} grumbles." },
+        { "say": "“{other} had it. Cloaks don’t sleep.”", "note": "It’s fair the other way round, too.", "does": ["cool", "otherWarm"], "reply": "“Cloaks don’t sleep,” says {rival}, delighted. You’ll be hearing that again." },
+        { "say": "“I’ve slept in it. It’s got fleas.”", "note": "It hasn’t.", "does": ["friends"], "reply": "They both look at the stairs. Nobody sleeps by the fire tonight, and your own table is trying not to laugh." } ] },
+    { "id": "proud.mud", "when": "proud", "who": "table",
+      "hook": "{company} are talking about you.",
+      "opens": "“We were only saying. You’ve still got your home town’s mud on those boots.”",
+      "choices": [
+        { "say": "“So have you. Yours is just older.”", "note": "", "does": ["warm"], "reply": "It goes very quiet. Then somebody laughs so hard the soup spills." },
+        { "say": "“It’s good mud.”", "note": "Loud enough for your own table.", "does": ["friends"], "reply": "“To good mud!” somebody at your table shouts. Strangers drink to it without knowing why." },
+        { "say": "Go on eating", "note": "", "does": [], "reply": "“Hm,” they say, after a while, and leave it at that." } ] },
+    { "id": "friend.share", "when": "friend", "who": "table",
+      "hook": "{company} have kept something for you.",
+      "opens": "“Your share. You talked us out of taking the left road, remember? The left road washed away.”",
+      "choices": [
+        { "say": "Take it", "note": "They’d mind if you didn’t.", "gold": 8, "does": ["warm"], "reply": "“Good. Now we’re even.”" },
+        { "say": "Put it on the table for everybody", "note": "", "does": ["warm", "cheer", "friends"], "reply": "“To the right road!” It comes to one cup each, and a small one for the clerk." } ] },
+    { "id": "nervous.doors", "when": "nervous", "who": "table",
+      "hook": "Somebody at the table of {company} is counting under their breath.",
+      "opens": "“Nine. Ten. Ten ways out of here. There were ten yesterday. I like to be sure.”",
+      "choices": [
+        { "say": "Count them again together", "note": "", "does": ["warm"], "reply": "“…Eleven. You counted the hatch. Nobody counts the hatch!” They look better than they have all evening." },
+        { "say": "Ask what they’re afraid of", "note": "Fear is mostly knowing something.", "does": ["lore", "warm"], "reply": "“What it does when it’s cornered. So don’t corner it. Always leave it a way out.”" } ] },
+    { "id": "bold.scar", "when": "bold", "who": "table",
+      "hook": "A sleeve is being rolled up at the table of {company}.",
+      "opens": "“Want to see a scar? There’s a lesson in it.”",
+      "choices": [
+        { "say": "“Show me.”", "note": "", "does": ["lore", "warm"], "reply": "“See how it goes round the arm? It turned. They all turn at the last moment. Nobody warns you.”" },
+        { "say": "“I’ll show you mine.”", "note": "It’s smaller. Say it’s smaller.", "does": ["warm", "friends"], "reply": "“That? That’s a goose bite.” It was a goose. Your friends will never let you forget it." } ] },
+    { "id": "calm.cup", "when": "calm", "who": "table",
+      "hook": "Somebody from {company} has been watching your hands.",
+      "opens": "“You hold that cup like you hold a blade. Too tight.”",
+      "choices": [
+        { "say": "Ask to be shown", "note": "", "does": ["lore", "warm"], "reply": "“Loose, like this. Now I pull… see? You keep it if you hold it loose. The big ones pull too. Let them, and move with it.”" },
+        { "say": "“It might.”", "note": "", "does": ["warm"], "reply": "They think about that for a while. “Yes,” they say. “All right. Maybe.”" } ] },
+    { "id": "closed.salt", "when": "closed", "who": "table",
+      "hook": "{company} haven’t said a word since the soup.",
+      "opens": "They make room for you and push the salt over. That’s all.",
+      "choices": [
+        { "say": "Eat, and say nothing", "note": "", "does": ["warm"], "reply": "When the bowls are empty, one of them nods. “Good talk.”" },
+        { "say": "Ask if something’s wrong", "note": "", "does": [], "reply": "“No,” they say, surprised. “We’re happy.”" } ] },
+    { "id": "open.song", "when": "open", "who": "table",
+      "hook": "{company} have started a song.",
+      "opens": "It’s an old one. Everybody knows the first verse, and nobody agrees on the second. “You! You look like you know the second!”",
+      "choices": [
+        { "say": "Sing the second verse", "note": "Any second verse.", "does": ["warm", "friends"], "reply": "It isn’t the right one, but it’s better. By the third time round the whole hall is singing it." },
+        { "say": "Beat the time on the table", "note": "", "does": ["warm", "cheer"], "reply": "“That’s it! Keep that up! {second}, listen, that’s how it goes!”" },
+        { "say": "Only listen", "note": "", "does": [], "reply": "It ends like they all do, with somebody not coming home and everybody singing it cheerfully." } ] },
+    { "id": "friends.sword", "when": "any", "who": "friend",
+      "hook": "{name} is looking at the sword over the bar.",
+      "opens": "“{second} says it’s nailed up. I say it’s just heavy. Give me a leg up.”",
+      "choices": [
+        { "say": "Give them a leg up", "note": "The clerk is right there.", "does": ["friends"], "reply": "It’s nailed. Now the whole hall knows, and the clerk is writing something down." },
+        { "say": "“It’s nailed.”", "note": "", "does": [], "reply": "“You’re no fun,” says {name}, and keeps looking at it." } ] },
+    { "id": "friends.map", "when": "any", "who": "friend",
+      "hook": "{name} has a finger on the table and their eyes shut.",
+      "opens": "“Say this table’s the world. Point somewhere. When we’ve saved enough, that’s where we go.”",
+      "choices": [
+        { "say": "Point at the edge", "note": "Where the sea would be.", "does": ["friends"], "reply": "“The sea! I’ve never seen it.”" },
+        { "say": "Point at the bread", "note": "Mountains, clearly.", "does": ["friends"], "reply": "“The mountains. Cold, and full of things that bite.” A pause. “…All right, yes.”" },
+        { "say": "Point at your own cup", "note": "", "does": ["friends"], "reply": "“That’s here. That’s cheating. That’s very sweet, but it’s cheating.”" } ] },
+    { "id": "friends.watch", "when": "any", "who": "friend",
+      "hook": "{name} wants something settled.",
+      "opens": "“Who snores? Be honest. {second} says it’s me. I say it’s {second}, and a bit you.”",
+      "choices": [
+        { "say": "“It’s you.”", "note": "", "does": ["friends"], "reply": "“I knew it! I heard it myself once. I thought it was wolves.”" },
+        { "say": "“It’s all of us. At once.”", "note": "", "does": ["friends"], "reply": "“Maybe that’s why nothing attacks us,” says {second}, slowly." } ] },
+    { "id": "house.pepper", "when": "any", "who": "house", "title": "The cook",
+      "hook": "The cook has come out with a spoon.",
+      "opens": "“You. You’ve got an honest face. Is this too much pepper?” It is mostly pepper.",
+      "choices": [
+        { "say": "“It’s perfect.”", "note": "", "does": ["stew"], "reply": "“HA!” The cook goes back in, shouting. A whole bowl of it arrives, and now you have to eat it." },
+        { "say": "“It’s too much.”", "note": "", "does": ["broth"], "reply": "“…Nobody else would tell me.” Later a bowl of barley broth turns up at your elbow, and nobody asks you to pay." },
+        { "say": "“What’s in it?”", "note": "", "does": [], "reply": "“If I told you, you’d be the cook.”" } ] },
+    { "id": "house.dice", "when": "any", "who": "table",
+      "hook": "{name} is rattling a cup of dice.",
+      "opens": "“Planks. We take turns laying them, and the river’s twenty-one across. Longest bridge wins. One plank too many and you’re in. Well?”",
+      "choices": [
+        { "say": "“I’m in.”", "note": "", "does": ["game"], "reply": "" },
+        { "say": "“Not tonight.”", "note": "", "does": [], "reply": "“Sensible,” says {name}. “Boring. But sensible.”" } ] },
+    { "id": "brawl.stew", "when": "any", "who": "quarrel",
+      "hook": "A bowl flies across the hall.",
+      "opens": "It hits the wall above {rival} of {other}. Then every bench goes back at once.",
+      "choices": [
+        { "say": "Get under the table", "note": "", "does": ["friends"], "reply": "It’s crowded down there. Somebody has brought bread. You all come out when it goes quiet." },
+        { "say": "Stand between them", "note": "You’ll be hit by both.", "does": ["warm", "otherWarm"], "reply": "You get an elbow from each side. “Sorry,” says {name}. “Sorry,” says {rival}. It’s hard to go on after that." },
+        { "say": "Hand {name} another bowl", "note": "It’s not helping. It’s very funny.", "does": ["warm", "otherCool", "friends"], "reply": "It’s a better throw than the first one. The whole hall goes “OH!”" } ] },
+    { "id": "brawl.song", "when": "proud", "who": "quarrel",
+      "hook": "Two tables are singing, and not the same song.",
+      "opens": "{company} sing louder. {other} sing louder than that. Somebody stands on a bench. Somebody stands on a table. The bench goes first.",
+      "choices": [
+        { "say": "Sing with {company}", "note": "", "does": ["warm", "otherCool"], "reply": "You win. Your throat hurts till morning." },
+        { "say": "Sing with {other}", "note": "", "does": ["otherWarm", "cool"], "reply": "{rival} throws an arm around you and nearly takes your head off." },
+        { "say": "Start a third song", "note": "A short one. With a chorus.", "does": ["friends", "warm", "otherWarm"], "reply": "Nobody knows it. Halfway through, everybody does." } ] },
+    { "id": "brawl.arm", "when": "bold", "who": "quarrel",
+      "hook": "The cups are being moved off a table.",
+      "opens": "“Left arm,” says {name}. “My right one’s for work.” {rival} of {other} is already rolling a sleeve up. People are climbing on the benches to see.",
+      "choices": [
+        { "say": "Shout for {name}", "note": "", "does": ["warm", "otherCool"], "reply": "It takes three breaths and one broken plate. {name} holds the wrong arm up." },
+        { "say": "Shout for {rival}", "note": "", "does": ["otherWarm", "cool"], "reply": "{rival} wins, and then can’t open their hand. “Worth it,” they say, through their teeth." },
+        { "say": "Shout for the table", "note": "", "does": ["friends"], "reply": "The table loses. It takes both of them to put the leg back on." } ] },
+    { "id": "house.shout", "when": "any", "who": "house", "title": "The cook",
+      "hook": "Somebody is shouting in the kitchen.",
+      "opens": "The door bangs open. “WHO,” says the cook, “has had a SPOON in my SAUCE?” Nobody moves. Forty people look at their plates.",
+      "choices": [
+        { "say": "“It was me.”", "note": "", "does": ["stew"], "reply": "“Was it good?” It was. “HA! Sit. SIT.” You get a bowl with your name shouted over it." },
+        { "say": "Point at the dog", "note": "It has sauce on its nose anyway.", "does": [], "reply": "The dog wags its tail. The cook looks at it for a long time. “He’s got better manners than you lot,” and the door bangs shut." },
+        { "say": "Look at your plate", "note": "", "does": [], "reply": "“I’ll FIND OUT,” says the door." } ] },
+    { "id": "house.onions", "when": "any", "who": "house", "title": "The cook",
+      "hook": "The cook wants hands.",
+      "opens": "“You! And you! Nobody in this hall has ever peeled an ONION?” A sack lands on the table. It’s a big sack.",
+      "choices": [
+        { "say": "Peel", "note": "", "does": ["friends", "broth"], "reply": "By the end the whole table is crying and laughing at once. Soup turns up without anybody ordering it." },
+        { "say": "Say you’ve hurt your hand", "note": "", "does": [], "reply": "“Which one?” You both look at it. “Hm,” says the cook, and gives your neighbor two knives." } ] },
+    { "id": "house.pot", "when": "any", "who": "house", "title": "The cook",
+      "hook": "There’s a crash behind the kitchen door, and then a silence.",
+      "opens": "Then the cook says, quite quietly, “That was the big pot.”",
+      "choices": [
+        { "say": "Go in and help", "note": "", "does": ["stew"], "reply": "You mop. The cook tells you where the pot came from, and who carried it here on their back. There’s stew left in the small one." },
+        { "say": "Start clapping", "note": "", "does": ["friends"], "reply": "The hall joins in. The cook comes out, red in the face, and takes a bow with the handle." } ] },
+    { "id": "house.ledger", "when": "any", "who": "house", "title": "The cat",
+      "hook": "There’s a cat asleep on the ledger.",
+      "opens": "The clerk is standing behind the desk with a pen in the air. “It’s been there since noon. I’ve got nine people to pay.” The cat is lying on all nine.",
+      "choices": [
+        { "say": "Lift the cat off", "note": "", "does": [], "reply": "It goes as long as a scarf, and then it’s back. It has a paw on your sleeve now. You’re on the ledger too." },
+        { "say": "Warm a spot by the fire", "note": "It would have to be your cloak.", "does": [], "reply": "You put your cloak down. The cat looks at it, and at you, and goes. The clerk writes very fast." },
+        { "say": "“Pay them tomorrow.”", "note": "", "does": ["friends"], "reply": "“It says that too,” says the clerk. The whole hall drinks to the cat." } ] },
+    { "id": "house.paws", "when": "any", "who": "house", "title": "The cat",
+      "hook": "The clerk is holding a page up to the candle.",
+      "opens": "“According to this,” the clerk says, “we owe the tanner four paws.” They’re very neat paws. They walk straight across the month.",
+      "choices": [
+        { "say": "“Pay in fish.”", "note": "", "does": ["friends"], "reply": "“Don’t say that so loud.” Too late. Something has sat up on the shelf." },
+        { "say": "Offer to copy the page out", "note": "", "does": [], "reply": "You copy, the clerk reads aloud, and the cat sits on whatever is finished. It takes till the candles are short." } ] },
+    { "id": "house.mouse", "when": "any", "who": "house", "title": "The cat",
+      "hook": "Something small runs along the long table.",
+      "opens": "A mouse. Behind it comes the cat, through the soup, the cards and somebody’s sleeve. Every cup in its way goes over.",
+      "choices": [
+        { "say": "Save the soup", "note": "", "does": ["broth"], "reply": "You get the pot up in time. The cook has seen it. A bowl of broth is pushed at you, and nothing is said." },
+        { "say": "Save the mouse", "note": "", "does": ["friends"], "reply": "It sits in your hood, breathing. Your own table swears it never saw a thing. The cat looks at all of you, one by one." },
+        { "say": "Save your cup", "note": "", "does": [], "reply": "One cup is left standing in the whole hall, and it’s yours." } ] },
+    { "id": "friends.rhyme", "when": "any", "who": "friend",
+      "hook": "{name} is making up a verse about you.",
+      "opens": "“…and the something fell down, and the hero fell too. I need a word for the last line. {second} says ‘poo’.”",
+      "choices": [
+        { "say": "Give them a better word", "note": "", "does": ["friends"], "reply": "It’s much worse. They sing it all evening." },
+        { "say": "“I didn’t fall.”", "note": "", "does": ["friends"], "reply": "“You did,” says {second}. “Twice. It’s in the second verse.”" } ] },
+    { "id": "won.drum", "when": "won", "who": "table",
+      "hook": "{company} are drumming on the table.",
+      "opens": "They won, so it’s boots and fists and one very good ladle. {second} is shouting the names of everybody who came home. After every name the hall shouts it back.",
+      "choices": [
+        { "say": "Shout with them", "note": "", "does": ["warm", "friends"], "reply": "At the end they shout yours. You weren’t even there. “Next time,” says {name}." },
+        { "say": "Buy the drummer a cup", "note": "Drumming is dry work.", "price": 30, "does": ["warm", "cheer"], "reply": "“To the ladle!”" },
+        { "say": "Listen for a name that’s missing", "note": "", "does": ["lore", "warm"], "reply": "There isn’t one tonight. {name} sees you counting. “We counted too,” they say. “The thing hid under the bridge. We hid better.”" } ] }
+  ],
+  "planks": {
+    "river": 21, "begin": 2, "rounds": 6, "stakes": [2, 5, 10],
+    "line": 17, "bold": 2, "nervous": -1, "cheats": 40, "dares": 45, "fidgets": 50,
+    "rule": "Lay planks across the river, turn about. The longer bridge wins. Go past the far bank and you’re in the water.",
+    "words": {
+      "play": "Play planks",
+      "playNote": "A river, two bridges and a die. Choose who to play.",
+      "nobody": "Nobody near you is free for a game.",
+      "enough": "You’ve had your games for today.",
+      "sulks": "Not after what you called them today.",
+      "coins": "For a few coins.",
+      "cups": "Whoever loses clears the cups.",
+      "call": "“I saw that.”",
+      "callNote": "Call it cheating. If you’re wrong, the game is theirs.",
+      "callLate": "The game is over, but their hands are still on the table.",
+      "wronged": [
+        "“Look for yourself. Go on.” There’s nothing to find, and everybody has turned round.",
+        "“Me?” {name} holds up both hands. They’re empty, and a little hurt.",
+        "“That’s just how I sit,” says {name}. It is. You can see it now."
+      ]
+    },
+    "tricks": [
+      { "id": "thumb", "known": "Watch the thumb.", "greets": "“Thumbs where you can see them,” says somebody behind you. “Yes, yes.”",
+        "innocent": ["{name} warms the die between two thumbs and lets it roll.", "A thumb rubs the die for luck. Then it rolls right across the table."],
+        "tells": ["The die stops against {name}’s thumb, and the thumb stays there.", "The die has nearly stopped when a thumb helps it over."],
+        "caught": ["The thumb goes back into its fist. “It’s got a mind of its own.”", "“What thumb?” says {name}. Then, “Oh. That thumb.”"] },
+      { "id": "sleeve", "known": "Watch the sleeve.", "greets": "The sleeves are rolled up before you’ve said a word. “Happy?”",
+        "innocent": ["{name} shakes back a sleeve. There’s only an elbow in it.", "A sleeve trails through the beer. {name} wrings it out and throws."],
+        "tells": ["The die that lands is a shade paler than the one {name} picked up.", "Something clicks in {name}’s sleeve just before the die lands."],
+        "caught": ["Two dice fall out of the sleeve, then a third. “I wondered where those were.”", "“That’s my spare,” says {name}. “For emergencies.”"] },
+      { "id": "count", "known": "Count along.", "greets": "“You count,” says {name}, and pushes the planks over. “Save us both the trouble.”",
+        "innocent": ["{name} counts the planks out loud, slowly, then once more to be sure.", "{name} loses count, sighs, and starts again from one."],
+        "tells": ["{name} counts the planks out loud, and leaves out a number.", "{name} counts one plank twice, and coughs over it."],
+        "caught": ["“Is there a number between those two? Well, I never.”", "“I never had much schooling,” says {name}, who keeps ledgers."] },
+      { "id": "door", "known": "Don’t look at the door.", "greets": "{name} opens their mouth. “I’m not looking at the door,” you say. It closes again.",
+        "innocent": ["Somebody comes in, and {name} looks up. The die waits until you’re both back.", "{name} glances at the door, holds the die up to the light, and throws."],
+        "tells": ["“Isn’t that somebody you know?” It isn’t. When you look back, the die is lying still.", "“Mind your cup!” Your cup is fine. The die has been thrown meanwhile."],
+        "caught": ["“You didn’t look.” {name} is almost proud of you. “Everybody looks.”", "“There was somebody. Tall. You’ve just missed them.”"] },
+      { "id": "floor", "known": "Keep the die on the table.", "greets": "{name} has brought a bowl to throw in. “So nothing falls down. By accident.”",
+        "innocent": ["The die drops to the floor. {name} leaves it lying, and you both bend down to read it.", "The die nearly goes over the edge. {name} catches it and throws again where you can see."],
+        "tells": ["The die drops to the floor. {name} is up again with it before you’ve bent down. “A good one!”", "The die rolls off the table. {name} calls the number from down there."],
+        "caught": ["You both look under the table. The die down there says something else.", "“It’s dark down there,” says {name}. “I may have read it wrong.”"] },
+      { "id": "knee", "known": "Lean on the table.", "greets": "You put your elbows on the table and lean. {name} looks at them sadly.",
+        "innocent": ["{name}’s knee bounces under the table. It was bouncing before you sat down.", "A knee knocks the table while you’re both reaching for the cups. Nobody has thrown yet."],
+        "tells": ["The die lies still. Then the table jumps, and the die turns over once more.", "A knee knocks the table, and the die changes its mind."],
+        "caught": ["“Old wound,” says {name}, and rubs the wrong knee.", "“It’s the table. It’s never liked you.”"] }
+    ],
+    "manners": [
+      { "when": "bold",
+        "lays": ["“Again. Obviously again.”", "“I’ve never drowned yet.”", "“Give it here.”"],
+        "stops": ["“That’ll do. I hate it, but that’ll do.”"],
+        "sinks": ["“…Ha! Straight in! Boots and all!”"],
+        "wins": ["“Dry as a bone! Pay up!”"],
+        "loses": ["“I slowed down. That’s what did it.”"] },
+      { "when": "nervous",
+        "lays": ["“One more. Only one. Oh, I don’t like this.”", "“Is it creaking? It’s creaking.”"],
+        "stops": ["“No. No more. I can see the other side from here.”"],
+        "sinks": ["“I knew it. I said so. Did I not say so?”"],
+        "wins": ["“I won? Are you sure? Count it again.”"],
+        "loses": ["“That’s fair. About what I expected.”"] },
+      { "when": "any",
+        "lays": ["“And another.”", "“My turn. Move your cup.”", "“That’ll hold.”"],
+        "stops": ["“I’ll stand on that.”"],
+        "sinks": ["“Splash,” they say, and push the dice away."],
+        "wins": ["“Dry feet. Thank you kindly.”"],
+        "loses": ["“Well played. I’ll win it back tomorrow.”"] }
+    ]
+  },
+"table": {
+ "offers": 3,
+ "caughtOften": 2,
+ "practiceGames": 2,
+ "mindPractice": 60,
+ "noticePractice": 12,
+ "storyAfter": [
+  3,
+  8
+ ],
+ "games": [
+  {
+   "id": "planks",
+   "name": "Planks",
+   "kind": "Dice",
+   "practice": "notice",
+   "most": 1,
+   "likes": [
+    "Artisan",
+    "Steward"
+   ],
+   "proposes": [
+    "“Planks? You can go first. I’m generous.”",
+    "“A river, two bridges and a die. You know it?”"
+   ],
+   "houses": [
+    {
+     "id": "",
+     "says": ""
+    }
+   ],
+   "sign": "crate"
+  },
+  {
+   "id": "embers",
+   "name": "Embers",
+   "kind": "Dice",
+   "practice": "notice",
+   "most": 3,
+   "likes": [
+    "Warden",
+    "Pathfinder",
+    "Reaver",
+    "Fighter"
+   ],
+   "proposes": [
+    "“Embers. It’s cold enough.”",
+    "“Six dice and no sense. Embers?”",
+    "“Let’s have a fire on the table. Embers.”"
+   ],
+   "houses": [
+    {
+     "id": "",
+     "says": ""
+    },
+    {
+     "id": "short",
+     "says": "“We play to a hundred here. Some of us work.”",
+     "sign": "dash"
+    },
+    {
+     "id": "stoke",
+     "says": "“Whoever’s next can take over the last one’s fire. Fair warning.”",
+     "sign": "firepot"
+    },
+    {
+     "id": "damp",
+     "says": "“It’s damp. Fives don’t glow tonight.”",
+     "when": [
+      "rain",
+      "camp",
+      "outside+evening"
+     ],
+     "sign": "flask"
+    }
+   ],
+   "sign": "firepot"
+  },
+  {
+   "id": "liar",
+   "name": "Liar’s Cup",
+   "kind": "Dice",
+   "practice": "speech",
+   "most": 3,
+   "likes": [
+    "Merchant",
+    "Rogue",
+    "Pathfinder"
+   ],
+   "proposes": [
+    "“Liar’s Cup. And look me in the eye.”",
+    "“Everybody take a cup. Nobody be honest.”",
+    "“Do you lie well? Good. Sit down.”"
+   ],
+   "houses": [
+    {
+     "id": "",
+     "says": "“Ones count as anything. You knew that.”"
+    },
+    {
+     "id": "plain",
+     "says": "“No wild ones at this table. A one’s a one.”",
+     "sign": "stop"
+    },
+    {
+     "id": "open",
+     "says": "“One die each stays out where I can see it.”",
+     "when": [
+      "first",
+      "caught",
+      "nervous",
+      "honest"
+     ],
+     "sign": "eye"
+    }
+   ],
+   "sign": "eye"
+  },
+  {
+   "id": "bells",
+   "name": "Bells",
+   "kind": "Cards",
+   "practice": "mind",
+   "most": 3,
+   "likes": [
+    "Steward",
+    "Artisan",
+    "Healer",
+    "Apprentice"
+   ],
+   "proposes": [
+    "“We’re one short for Bells. You’ll do.”",
+    "“Bells? I’ve just shuffled.”",
+    "“Bells. Quietly, I’ve a headache.”"
+   ],
+   "houses": [
+    {
+     "id": "",
+     "says": ""
+    },
+    {
+     "id": "alike",
+     "says": "“Three alike count thirty with us.”",
+     "sign": "deck"
+    },
+    {
+     "id": "once",
+     "says": "“One bell each. I’d like to see my bed.”",
+     "when": [
+      "late",
+      "tired",
+      "day+strangers"
+     ],
+     "sign": "rest"
+    }
+   ],
+   "sign": "favorite"
+  },
+  {
+   "id": "roads",
+   "name": "Crossroads",
+   "kind": "Cards",
+   "practice": "mind",
+   "most": 3,
+   "likes": [
+    "Archivist",
+    "Arcanist",
+    "Starseer",
+    "Merchant"
+   ],
+   "proposes": [
+    "“Crossroads. Think before you speak.”",
+    "“Crossroads, if you can count to five.”",
+    "“I’ll deal. Crossroads.”"
+   ],
+   "houses": [
+    {
+     "id": "",
+     "says": ""
+    },
+    {
+     "id": "dark",
+     "says": "“The last hand we call in the dark. No looking.”",
+     "sign": "door"
+    },
+    {
+     "id": "level",
+     "says": "“No suit beats another tonight.”",
+     "when": [
+      "calm",
+      "friends",
+      "full+strangers"
+     ],
+     "sign": "bench"
+    }
+   ],
+   "sign": "dash"
+  }
+ ],
+ "tells": [
+  {
+   "does": "{name} turns the cup half round.",
+   "known": "The cup turns when it’s a lie."
+  },
+  {
+   "does": "{name} looks at you a little too long.",
+   "known": "A long look means a lie."
+  },
+  {
+   "does": "{name} drinks, but the mug is empty.",
+   "known": "An empty mug means a lie."
+  },
+  {
+   "does": "{name} says it very quickly.",
+   "known": "Too quick means a lie."
+  },
+  {
+   "does": "{name} straightens the coins.",
+   "known": "Straight coins mean a lie."
+  },
+  {
+   "does": "{name} breathes in first, and holds it.",
+   "known": "A held breath means a lie."
+  },
+  {
+   "does": "{name} smiles at nobody.",
+   "known": "That smile means a lie."
+  }
+ ],
+ "fidgets": [
+  "{name} hums.",
+  "{name} taps the table.",
+  "{name} scratches an ear.",
+  "{name} rubs both hands warm.",
+  "{name} yawns.",
+  "{name} pushes the candle aside.",
+  "{name} counts under their breath."
+ ],
+ "stories": [
+  {
+   "id": "bridge",
+   "roles": [
+    "Artisan"
+   ],
+   "tells": "“My father built real ones. Bridges. One of them’s still up.” {name} looks pleased, then doesn’t.",
+   "ask": "“Which bridge did your father build?”",
+   "answer": "“The low one, past the mill. There’s a stone on the left side with my hand in it. I was four. I go and check that it’s still bigger.”"
+  },
+  {
+   "id": "scales",
+   "roles": [
+    "Merchant"
+   ],
+   "tells": "“I had a brother in the trade. Best scales in town.” {name} deals again. “They were off by a thumb.”",
+   "ask": "“What happened to your brother’s shop?”",
+   "answer": "“I told on him.” It takes a while. “He sends me a letter each winter. There’s never anything in it. Just the paper.”"
+  },
+  {
+   "id": "wall",
+   "roles": [
+    "Warden",
+    "Reaver",
+    "Fighter"
+   ],
+   "tells": "“We played this on the wall, nights. There were five of us.” {name} looks round the table. “It’s better with four.”",
+   "ask": "“Who was the fifth, on the wall?”",
+   "answer": "“Hal. Couldn’t lie to save his life.” {name} hears it and shakes their head. “No. That’s not how I meant it.”"
+  },
+  {
+   "id": "map",
+   "roles": [
+    "Pathfinder"
+   ],
+   "tells": "“I drew a map once with a lake on it. There’s no lake.” {name} grins. “They’ve named an inn after it.”",
+   "ask": "“Why did you draw a lake that isn’t there?”",
+   "answer": "“I was lost for three days. I wasn’t going to write that down, was I? So I wrote ‘went round the lake.’”"
+  },
+  {
+   "id": "letters",
+   "roles": [
+    "Archivist",
+    "Arcanist",
+    "Apprentice",
+    "Starseer"
+   ],
+   "tells": "“I learned my numbers from cards. The school wanted money.” {name} squares the deck. “Don’t tell the school.”",
+   "ask": "“Who taught you your numbers?”",
+   "answer": "“An old man who swept the inn. He cheated, so I had to learn fast. I read to him now, when his eyes are bad. I leave out the sad parts.”"
+  },
+  {
+   "id": "keys",
+   "roles": [
+    "Steward"
+   ],
+   "tells": "“Thirty-one keys on this ring, and I know what thirty of them open.” {name} pats it.",
+   "ask": "“Did you ever find the door for that last key?”",
+   "answer": "“I did. It’s a cupboard. There was one shoe in it.” {name} leans closer. “I’ve told nobody. They’d stop being careful round me.”"
+  },
+  {
+   "id": "remedy",
+   "roles": [
+    "Healer"
+   ],
+   "tells": "“I only play with people who are well,” says {name}. “It’s the one hour nobody shows me a foot.”",
+   "ask": "“When did you last have a day off?”",
+   "answer": "“There was a wedding, two springs ago. Somebody fell off the table.” {name} laughs. “I enjoyed it until then. You’re kind to ask.”"
+  },
+  {
+   "id": "sister",
+   "tells": "“You hold them like my sister did,” says {name}. “Right up at your nose.”",
+   "ask": "“Tell me about your sister.”",
+   "answer": "“She went north with a cook. We said some things at the door.” {name} looks at the floor. “I’ve kept her half of the deck.”"
+  },
+  {
+   "id": "ring",
+   "tells": "{name} rubs a pale mark on one finger. “I put a ring on the table once. I had a very good hand.”",
+   "ask": "“Did you ever get your ring back?”",
+   "answer": "“She won it. Then she married me with it.” {name} holds up the bare finger. “It’s only at the smith’s. I’ve got fat.”"
+  },
+  {
+   "id": "dog",
+   "tells": "“I had a dog who could tell when I was lying,” says {name}. “Terrible at this table. Lovely dog.”",
+   "ask": "“What was your dog called?”",
+   "answer": "“Mayor. So I could shout it in the street.” {name} is still laughing when it turns into something else. “Eleven years. That’s a lot of dog.”"
+  },
+  {
+   "id": "sea",
+   "tells": "“When I’ve won enough I’m going to see the sea.” {name} counts the coins. “One wheel of the cart, so far.”",
+   "ask": "“Are you still saving for the sea?”",
+   "answer": "“I spent it. The neighbors’ roof came in.” {name} shrugs. “It’s been there a while, the sea. It’ll keep.”"
+  },
+  {
+   "id": "storm",
+   "tells": "{name} stops at a gust in the chimney, cards in the air. “Go on,” they say after a moment. “It’s only wind.”",
+   "ask": "“What is it about the wind?”",
+   "answer": "“I was out in the bad one, under a cart, with two sheep and a tax man.” {name} almost smiles. “We don’t talk, him and me. But he’s never once sent me a bill.”"
+  }
+ ],
+ "words": {
+  "play": "Play a game",
+  "playNote": "Dice or cards, with whoever is about.",
+  "everybody": "Everybody here",
+  "together": "All at one table.",
+  "propose": "{game} it is.",
+  "other": "Rather {game}?",
+  "noCoin": "You haven’t the coin for it.",
+  "lastCups": "You clear the cups tonight.",
+  "wonCups": "Somebody else clears the cups tonight.",
+  "leave": "Get up",
+  "stay": "Stay in the game",
+  "said": [
+   {
+    "when": "out",
+    "lines": [
+     "“Out. Of course it’s out.”",
+     "“Who breathed on it?”",
+     "“Well. That was warm while it lasted.”"
+    ]
+   },
+   {
+    "when": "takeover",
+    "lines": [
+     "“Don’t let that go cold. I’ll have it.”",
+     "“That’s a good fire. Move over.”"
+    ]
+   },
+   {
+    "when": "bank",
+    "lines": [
+     "“That’ll keep me warm.”",
+     "“Enough. Write it down.”",
+     "“I’ll stop while I’m clever.”"
+    ]
+   },
+   {
+    "when": "again",
+    "lines": [
+     "“It’s still burning.”",
+     "“Again.”",
+     "“One more. Don’t look at me like that.”"
+    ]
+   },
+   {
+    "when": "liar",
+    "lines": [
+     "“Liar!”",
+     "“No. Cups up.”",
+     "“You’re lying. Beautifully, but you are.”"
+    ]
+   },
+   {
+    "when": "knock",
+    "lines": [
+     "A knock on the table. “Last cards.”",
+     "“Knock, knock.”"
+    ]
+   },
+   {
+    "when": "take",
+    "lines": [
+     "“I’ll have that one.”",
+     "“Are you sure you don’t want this?”"
+    ]
+   },
+   {
+    "when": "draw",
+    "lines": [
+     "“From the deck.”",
+     "“Hm.”",
+     "“Let’s see.”"
+    ]
+   },
+   {
+    "when": "won",
+    "lines": [
+     "“Ha! Again?”",
+     "“I’ll try not to mention it. Much.”",
+     "“You nearly had me.”"
+    ]
+   },
+   {
+    "when": "lost",
+    "lines": [
+     "“Well played. I hate it.”",
+     "“You’ve done this before.”",
+     "“One more. I was only warming up.”"
+    ]
+   }
+  ]
+ },
+ "night": {
+  "houseChance": 60,
+  "extraStakes": 2,
+  "mostStake": 40,
+  "joinBase": 12,
+  "joinFriend": 25,
+  "joinDice": 40,
+  "joinFond": 15,
+  "joinLow": 30,
+  "joinTrust": 6,
+  "mostJoin": 2,
+  "momentChance": 65,
+  "momentsADay": 3,
+  "momentFrom": 2,
+  "momentTo": 5,
+  "momentsKept": 9,
+  "leadAfter": 3,
+  "coldAt": -2,
+  "fondFrom": 2,
+  "favorCoins": 8,
+  "oweDays": 6,
+  "choreMinutes": 60,
+  "sore": 26,
+  "glad": 18,
+  "easy": 10,
+  "stakes": [
+   {
+    "id": "cups",
+    "name": "The cups",
+    "won": "Somebody else clears the cups.",
+    "lost": "You clear the cups.",
+    "even": "You clear them together.",
+    "when": [],
+    "sign": "flask"
+   },
+   {
+    "id": "drink",
+    "name": "A round of ale",
+    "won": "A full mug, from {name}.",
+    "lost": "You pay for the ale.",
+    "even": "Everybody pays their own.",
+    "when": [
+     "evening",
+     "bold",
+     "sure",
+     "friends",
+     "gambler"
+    ],
+    "sign": "flask"
+   },
+   {
+    "id": "tale",
+    "name": "A bit of gossip",
+    "won": "{tale}",
+    "lost": "You tell the one about the goose. It’ll be all over town.",
+    "even": "Nobody tells anything.",
+    "when": [
+     "first",
+     "day",
+     "late",
+     "honest",
+     "strangers"
+    ],
+    "sign": "talk"
+   },
+   {
+    "id": "favor",
+    "name": "A favor",
+    "won": "“I owe you one,” says {name}.",
+    "lost": "“You owe me one,” says {name}, very pleased.",
+    "even": "Nobody owes anybody.",
+    "when": [
+     "fond",
+     "heroWon",
+     "heroLost",
+     "friend",
+     "calm",
+     "couple+evening"
+    ],
+    "sign": "favorite"
+   }
+  ],
+  "greets": [
+   {
+    "when": [
+     "heroStreak"
+    ],
+    "lines": [
+     "“You again. I’ve hidden my purse.”",
+     "“I’ve been practicing. Alone. It didn’t help.”"
+    ]
+   },
+   {
+    "when": [
+     "heroStreak+angry"
+    ],
+    "lines": [
+     "“Sit down. I’m not getting up until I’ve won one.”"
+    ]
+   },
+   {
+    "when": [
+     "theirStreak"
+    ],
+    "lines": [
+     "“Back for more? I’ll be gentle.”",
+     "“I feel bad, taking it every time. Not very bad.”"
+    ]
+   },
+   {
+    "when": [
+     "heroWon"
+    ],
+    "lines": [
+     "“You had all the luck last time.”",
+     "“Last time doesn’t count. The sun was in my eyes.”"
+    ]
+   },
+   {
+    "when": [
+     "heroLost"
+    ],
+    "lines": [
+     "“Come to win it back?”",
+     "“I remember last time. I tell people about it.”"
+    ]
+   },
+   {
+    "when": [
+     "left"
+    ],
+    "lines": [
+     "“Will you stay to the end this time?”",
+     "“You got up in the middle, last time. We finished without you.”"
+    ]
+   },
+   {
+    "when": [
+     "caught"
+    ],
+    "lines": [
+     "“You look at my hands a lot. Stop that.”"
+    ]
+   },
+   {
+    "when": [
+     "theyOwe"
+    ],
+    "lines": [
+     "“I know, I know. I owe you one.”"
+    ]
+   },
+   {
+    "when": [
+     "heroOwes"
+    ],
+    "lines": [
+     "“You still owe me one, don’t forget.”"
+    ]
+   },
+   {
+    "when": [
+     "first"
+    ],
+    "lines": [
+     "“I don’t think we’ve played before.”",
+     "“New hands at the table. Good.”"
+    ]
+   },
+   {
+    "when": [
+     "angry"
+    ],
+    "lines": [
+     "“I’ve had a day. Let’s hit the table with something.”"
+    ]
+   },
+   {
+    "when": [
+     "sad"
+    ],
+    "lines": [
+     "“Yes. Let’s do something that isn’t thinking.”"
+    ]
+   },
+   {
+    "when": [
+     "afraid"
+    ],
+    "lines": [
+     "“Can I sit with my back to the wall?”"
+    ]
+   },
+   {
+    "when": [
+     "sure"
+    ],
+    "lines": [
+     "“I can’t lose today. Ask anybody.”"
+    ]
+   },
+   {
+    "when": [
+     "rain+camp",
+     "rain+outside"
+    ],
+    "lines": [
+     "“Hold the cards under your coat, it’s raining on them.”"
+    ]
+   },
+   {
+    "when": [
+     "rain"
+    ],
+    "lines": [
+     "“Nobody’s going anywhere in this rain.”"
+    ]
+   },
+   {
+    "when": [
+     "late"
+    ],
+    "lines": [
+     "“One game. And then I’m really going to bed.”"
+    ]
+   },
+   {
+    "when": [
+     "camp"
+    ],
+    "lines": [
+     "“Use the flat stone. Not that one, I’m sitting on that one.”"
+    ]
+   },
+   {
+    "when": [
+     "quarrel+full"
+    ],
+    "lines": [
+     "“I’ll sit here. Not there. Here.”"
+    ]
+   },
+   {
+    "when": [
+     "friends+full"
+    ],
+    "lines": [
+     "“The whole lot of us. Somebody’s going to cry.”"
+    ]
+   }
+  ],
+  "joins": [
+   {
+    "when": [],
+    "lines": [
+     "“Is there room for one more?”",
+     "“Deal me in.”"
+    ]
+   },
+   {
+    "when": [
+     "friend"
+    ],
+    "lines": [
+     "“You’re not starting without me.”",
+     "“Move over. I’m sitting next to you.”"
+    ]
+   },
+   {
+    "when": [
+     "gambler"
+    ],
+    "lines": [
+     "“Did somebody say dice?” {name} is already sitting down.",
+     "“I was only passing. Is that seat free?”"
+    ]
+   },
+   {
+    "when": [
+     "bold"
+    ],
+    "lines": [
+     "“I’ll beat the lot of you.”"
+    ]
+   },
+   {
+    "when": [
+     "nervous"
+    ],
+    "lines": [
+     "“I could just watch. Or, well. I could play.”"
+    ]
+   },
+   {
+    "when": [
+     "sure"
+    ],
+    "lines": [
+     "“I’m lucky today. Let me in before it wears off.”"
+    ]
+   },
+   {
+    "when": [
+     "heroStreak"
+    ],
+    "lines": [
+     "“Somebody has to stop you.”"
+    ]
+   },
+   {
+    "when": [
+     "rain"
+    ],
+    "lines": [
+     "“I’m wet, I’m bored, and I’m in.”"
+    ]
+   }
+  ],
+  "moments": [
+   {
+    "id": "mug",
+    "who": "one",
+    "when": [
+     "inn",
+     "hall"
+    ],
+    "opens": "{name}’s mug goes over.",
+    "choices": [
+     {
+      "say": "Save the cards",
+      "reply": "“Quick hands,” says {name}.",
+      "does": [
+       "warm"
+      ]
+     },
+     {
+      "say": "Laugh",
+      "reply": "Now everybody does.",
+      "does": [
+       "easy"
+      ]
+     },
+     {
+      "say": "“That was mine!”",
+      "reply": "{name} gets you another.",
+      "does": [
+       "mug"
+      ]
+     }
+    ],
+    "sign": "flask"
+   },
+   {
+    "id": "dog",
+    "who": "one",
+    "when": [
+     "inn",
+     "house",
+     "outside"
+    ],
+    "opens": "A dog under the table. {name} is feeding it.",
+    "choices": [
+     {
+      "say": "Feed it too",
+      "reply": "It stays for the whole game.",
+      "does": [
+       "warm"
+      ]
+     },
+     {
+      "say": "“Whose is it?”",
+      "reply": "“Nobody’s.” The dog knows better.",
+      "does": [
+       "easy"
+      ]
+     }
+    ],
+    "sign": "beast"
+   },
+   {
+    "id": "cards",
+    "who": "one",
+    "when": [
+     "hidden"
+    ],
+    "opens": "{name} leans back. You could see everything.",
+    "choices": [
+     {
+      "say": "Look",
+      "reply": "It’s right there.",
+      "does": [
+       "peek"
+      ]
+     },
+     {
+      "say": "“I can see that.”",
+      "reply": "“That was decent of you.”",
+      "does": [
+       "warm"
+      ]
+     }
+    ],
+    "sign": "eye"
+   },
+   {
+    "id": "higher",
+    "who": "one",
+    "when": [
+     "coins+bold",
+     "coins+sure",
+     "coins+gambler",
+     "coins+angry"
+    ],
+    "opens": "{name} pushes more coins to the middle.",
+    "choices": [
+     {
+      "say": "Put in as much",
+      "reply": "Now everybody is looking.",
+      "does": [
+       "raise"
+      ]
+     },
+     {
+      "say": "“It’s fine as it is.”",
+      "reply": "“Suit yourself.”",
+      "does": []
+     }
+    ],
+    "sign": "bag"
+   },
+   {
+    "id": "nudge",
+    "who": "friend",
+    "when": [
+     "hidden+mixed",
+     "hidden+fond"
+    ],
+    "opens": "{name} kicks you under the table.",
+    "choices": [
+     {
+      "say": "Kick back",
+      "reply": "“Ow,” says {name}, to nobody.",
+      "does": [
+       "warm",
+       "easy"
+      ]
+     },
+     {
+      "say": "“What was that for?”",
+      "reply": "“Nothing.” {name} goes red.",
+      "does": []
+     }
+    ],
+    "sign": "boot"
+   },
+   {
+    "id": "bet",
+    "who": "one",
+    "when": [
+     "full+inn",
+     "full+hall"
+    ],
+    "opens": "The next table is betting on you.",
+    "choices": [
+     {
+      "say": "Bow",
+      "reply": "They cheer. {name} grins.",
+      "does": [
+       "easy"
+      ]
+     },
+     {
+      "say": "“Who’s ahead?”",
+      "reply": "“Not you,” says {name}.",
+      "does": [
+       "glad"
+      ]
+     }
+    ],
+    "sign": "company"
+   },
+   {
+    "id": "needle",
+    "who": "two",
+    "when": [
+     "quarrel"
+    ],
+    "opens": "“You play like you cook,” {name} tells {other}.",
+    "choices": [
+     {
+      "say": "Side with {other}",
+      "reply": "{other} moves a little closer to you.",
+      "does": [
+       "warmOther",
+       "cool"
+      ]
+     },
+     {
+      "say": "“I like the cooking.”",
+      "reply": "{other} snorts. {name} deals.",
+      "does": [
+       "easy"
+      ]
+     },
+     {
+      "say": "Say nothing",
+      "reply": "They play on, harder than they need to.",
+      "does": [
+       "sore"
+      ]
+     }
+    ],
+    "sign": "talk"
+   },
+   {
+    "id": "whisper",
+    "who": "two",
+    "when": [
+     "close"
+    ],
+    "opens": "{name} whispers to {other}. Both look at you.",
+    "choices": [
+     {
+      "say": "“I heard that.”",
+      "reply": "You didn’t. {other} goes pink.",
+      "does": [
+       "easy"
+      ]
+     },
+     {
+      "say": "Whisper “soup”",
+      "reply": "{other} has to put everything down.",
+      "does": [
+       "warmOther"
+      ]
+     }
+    ],
+    "sign": "talk"
+   },
+   {
+    "id": "angry",
+    "who": "one",
+    "when": [
+     "angry"
+    ],
+    "opens": "{name} hits the table. The cups jump.",
+    "choices": [
+     {
+      "say": "“Bad day?”",
+      "reply": "“The worst.” You hear all of it.",
+      "does": [
+       "warm",
+       "easy"
+      ]
+     },
+     {
+      "say": "Wait",
+      "reply": "“Sorry. Whose turn is it?”",
+      "does": [
+       "easy"
+      ]
+     },
+     {
+      "say": "“Mind the table.”",
+      "reply": "“It isn’t the table I’m angry with.”",
+      "does": [
+       "sore"
+      ]
+     }
+    ],
+    "sign": "fist"
+   },
+   {
+    "id": "sad",
+    "who": "one",
+    "when": [
+     "sad"
+    ],
+    "opens": "{name} is looking at the candle, not the game.",
+    "choices": [
+     {
+      "say": "Wait",
+      "reply": "“Sorry. I was somewhere else.”",
+      "does": [
+       "warm"
+      ]
+     },
+     {
+      "say": "“Your turn.”",
+      "reply": "{name} plays without looking.",
+      "does": []
+     }
+    ],
+    "sign": "rest"
+   },
+   {
+    "id": "afraid",
+    "who": "one",
+    "when": [
+     "afraid"
+    ],
+    "opens": "A door bangs. {name} is half out of the seat.",
+    "choices": [
+     {
+      "say": "“Only the wind.”",
+      "reply": "“I know.” {name} sits closer to you.",
+      "does": [
+       "warm",
+       "easy"
+      ]
+     },
+     {
+      "say": "Watch the door too",
+      "reply": "It stays a door.",
+      "does": [
+       "easy"
+      ]
+     }
+    ],
+    "sign": "door"
+   },
+   {
+    "id": "asleep",
+    "who": "one",
+    "when": [
+     "tired",
+     "late"
+    ],
+    "opens": "{name}’s chin sinks, and stops just above the table.",
+    "choices": [
+     {
+      "say": "Play quietly",
+      "reply": "“I wasn’t asleep,” says {name}.",
+      "does": [
+       "warm"
+      ]
+     },
+     {
+      "say": "Tap the table",
+      "reply": "“Mine!” shouts {name}.",
+      "does": [
+       "easy"
+      ]
+     }
+    ],
+    "sign": "rest"
+   },
+   {
+    "id": "hands",
+    "who": "one",
+    "when": [
+     "dice+nervous",
+     "cards+nervous"
+    ],
+    "opens": "{name} sees you watching, and sits on both hands.",
+    "choices": [
+     {
+      "say": "“You do that when you lie.”",
+      "reply": "“I do not!” Then the hands do it.",
+      "does": [
+       "learn"
+      ]
+     },
+     {
+      "say": "Look away",
+      "reply": "{name} breathes again.",
+      "does": [
+       "easy"
+      ]
+     }
+    ],
+    "sign": "glove"
+   },
+   {
+    "id": "rain",
+    "who": "one",
+    "when": [
+     "rain+camp",
+     "rain+outside"
+    ],
+    "opens": "Rain drips on the middle of the table.",
+    "choices": [
+     {
+      "say": "Hold up your cloak",
+      "reply": "{name} takes the other end.",
+      "does": [
+       "warm"
+      ]
+     },
+     {
+      "say": "Play on",
+      "reply": "Everything is wet. Nobody minds.",
+      "does": [
+       "easy"
+      ]
+     }
+    ],
+    "sign": "cloak"
+   },
+   {
+    "id": "fire",
+    "who": "one",
+    "when": [
+     "camp"
+    ],
+    "opens": "The fire is nearly out.",
+    "choices": [
+     {
+      "say": "Fetch wood",
+      "reply": "Everybody swears nobody looked.",
+      "does": [
+       "warm"
+      ]
+     },
+     {
+      "say": "Look at {name}",
+      "reply": "{name} brings one very small stick.",
+      "does": [
+       "easy"
+      ]
+     }
+    ],
+    "sign": "firepot"
+   },
+   {
+    "id": "song",
+    "who": "one",
+    "when": [
+     "inn+evening",
+     "hall+evening"
+    ],
+    "opens": "Somebody sings. {name} hums along, all wrong.",
+    "choices": [
+     {
+      "say": "Sing too",
+      "reply": "You’re worse. The whole table joins in.",
+      "does": [
+       "warm"
+      ]
+     },
+     {
+      "say": "“You’re flat.”",
+      "reply": "{name} hums louder.",
+      "does": [
+       "easy"
+      ]
+     }
+    ],
+    "sign": "talk"
+   },
+   {
+    "id": "story",
+    "who": "one",
+    "when": [
+     "heroStreak",
+     "heroWon"
+    ],
+    "opens": "“Do you ever lose?” asks {name}.",
+    "choices": [
+     {
+      "say": "“More than you’d think.”",
+      "reply": "{name} looks at you. “Hm. Good.”",
+      "does": [
+       "warm"
+      ]
+     },
+     {
+      "say": "“Not to you.”",
+      "reply": "{name} rolls up a sleeve.",
+      "does": [
+       "glad"
+      ]
+     }
+    ],
+    "sign": "crown"
+   },
+   {
+    "id": "pity",
+    "who": "one",
+    "when": [
+     "theirStreak"
+    ],
+    "opens": "“I could look away for a moment,” says {name}.",
+    "choices": [
+     {
+      "say": "“Don’t you dare.”",
+      "reply": "“Good.”",
+      "does": [
+       "warm"
+      ]
+     },
+     {
+      "say": "“Go on, then.”",
+      "reply": "{name} looks away.",
+      "does": [
+       "peek"
+      ]
+     }
+    ],
+    "sign": "eye"
+   },
+   {
+    "id": "debt",
+    "who": "one",
+    "when": [
+     "theyOwe",
+     "heroOwes"
+    ],
+    "opens": "“There’s a favor open between us, you and me. I haven’t forgotten it.”",
+    "choices": [
+     {
+      "say": "“Neither have I.”",
+      "reply": "“No. I didn’t think so.”",
+      "does": []
+     },
+     {
+      "say": "“There’s no hurry.”",
+      "reply": "{name} looks glad you said it.",
+      "does": [
+       "warm"
+      ]
+     }
+    ],
+    "sign": "favorite"
+   },
+   {
+    "id": "child",
+    "who": "one",
+    "when": [
+     "inn+day",
+     "house",
+     "outside+day"
+    ],
+    "opens": "A small girl tells everybody what {name} is holding.",
+    "choices": [
+     {
+      "say": "Give her a die",
+      "reply": "She stops talking. {name} mouths “thank you.”",
+      "does": [
+       "warm"
+      ]
+     },
+     {
+      "say": "“And mine?”",
+      "reply": "She looks. “Oh dear.”",
+      "does": [
+       "glad"
+      ]
+     }
+    ],
+    "sign": "person"
+   }
+  ],
+  "chores": [
+   {
+    "roles": [],
+    "asks": "“That wood won’t carry itself.”",
+    "did": "You carry wood. {name} calls it even."
+   },
+   {
+    "roles": [],
+    "asks": "“Hold the ladder for me.”",
+    "did": "{name} hits a thumb twice and the nail once. You’re even."
+   },
+   {
+    "roles": [
+     "Merchant"
+    ],
+    "asks": "“Forty sacks. Count them for me.”",
+    "did": "Thirty-nine. {name} makes you count again. You’re even."
+   },
+   {
+    "roles": [
+     "Warden",
+     "Fighter",
+     "Reaver"
+    ],
+    "asks": "“The straps need oil.”",
+    "did": "Your hands shine. {name} can’t complain."
+   },
+   {
+    "roles": [
+     "Archivist",
+     "Arcanist",
+     "Apprentice",
+     "Starseer"
+    ],
+    "asks": "“That shelf is in no order at all.”",
+    "did": "You sort by title, {name} sorts back by size. You’re even."
+   },
+   {
+    "roles": [
+     "Healer"
+    ],
+    "asks": "“I need bandages rolled. Tight.”",
+    "did": "{name} unrolls only two of them. You’re even."
+   },
+   {
+    "roles": [
+     "Artisan",
+     "Steward"
+    ],
+    "asks": "“Hold the other end of something.”",
+    "did": "It’s very long. You’re even."
+   }
+  ],
+  "words": {
+   "owed": "“You owe me one. That first, then we’ll play.”",
+   "tired": "Too tired to hold a cup straight.",
+   "sad": "“Not tonight. You play.”",
+   "cold": "“I choose who I sit with.”",
+   "odds": "{name} won’t sit with {other}.",
+   "room": "Make room for {name}",
+   "leadAsks": "“You always win. Give us a little to start with?”",
+   "leadGives": "“This is getting sad. Want a little to start with?”",
+   "leadYes": "“Fair enough.”",
+   "leadNo": "“No, we start even.”",
+   "twice": "“Again, for twice that.”",
+   "friendPurse": "{name} hasn’t the coin for it.",
+   "callIn": "“About that favor you owe me.”",
+   "askTale": "“{other}? Play with them some time, and watch. {known}”",
+   "askWord": "“Put in a good word for me.”",
+   "askCoin": "“I’m short of coin.”",
+   "saidWord": "“With {other}? I can do that. I’ll say you clean up after yourself.”",
+   "saidCoin": "“Here. Don’t lose it at a table.”",
+   "noTale": "“I thought I had something. It’s gone.”",
+   "owe": "“I still owe you one.”",
+   "doIt": "Do it now",
+   "payIt": "Give them coins instead",
+   "paid": "“That’ll do,” says {name}, and counts it. You’re even.",
+   "wagerLeft": "Getting up counts as losing",
+   "wantTale": "“Tell me something about somebody.”"
+  }
+ }
+}
+}

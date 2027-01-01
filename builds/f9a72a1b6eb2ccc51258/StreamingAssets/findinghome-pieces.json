@@ -1,0 +1,100 @@
+{
+ "about": "Second file for finding home. pieces: what any resident may know, by kind of piece. overheard: said aloud near the hospital or guild hall. comesUp: walks up to the hero. holdsBack: knows, won't say yet. {place}, {region}, {side} a direction, {mark} a landmark on the way, {road}, {party} the adventurers going there, {day}. moods as in findinghome.json. Version one: pieces, overheard, comesUp, holdsBack, marks, late. Later: arrival, survivors.",
+ "overheard": [
+  "“{place}. That was it! It’s been on my tongue all week.”",
+  "“There was a town {side} of here. I’m telling you. There was a town.”",
+  "“Hold this to the light. Where’s my aunt writing from? The ink’s faded here.”",
+  "“I want my money back. I can see the counter through the town on this map.”"
+ ],
+ "comesUp": {
+  "open": ["“You’re the one asking about {place}, aren’t you?”", "“I’ve been trying to remember something for you.”"],
+  "short": ["“You. {place}. I know a bit.”"],
+  "wary": ["“Don’t look round. You asked about {place}.”"]
+ },
+ "holdsBack": {
+  "open": ["“There’s something about that name. Let me finish here first.”"],
+  "short": ["“Maybe. I’m working.”"],
+  "wary": ["“If they ask who came, what do I say?”"]
+ },
+ "pieces": {
+  "where": {
+   "open": [["“Go {side} past {mark}. I lost its name. I kept the smell of rain.”"], ["“It’s in {region}. My father walked there for work. Two days, he said.”"]],
+   "short": [["“{region}. That’s all I’ve got.”"]],
+   "wary": [["“Look {side}. You didn’t hear it from me.”"]]
+  },
+  "way": {
+   "open": [["“Leave {road}. Behind {mark}, follow the cart ruts grown thick with grass.”"]],
+   "short": [["“Cart track. Behind {mark}.”"]],
+   "wary": [["“There’s a track the smugglers use. I’ve heard. From somebody.”"]]
+  },
+  "state": {
+   "open": [["“The birds don’t fly over it. I used to watch them turn.”"], ["“Somebody’s still there. I saw smoke from one chimney. One.”"]],
+   "short": [["“It’s bad there. Bring food.”"]],
+   "wary": [["“People went to look. One came back, and couldn’t say what for.”"]]
+  },
+  "company": {
+   "open": [["“Ask {party}. They follow a rumour of gold that way on {day}.”"]],
+   "short": [["“{party}. They leave on {day}.”"]],
+   "wary": [["“{party} want to dig there. If it was your home, I’d go with them. To watch them.”"]]
+  }
+ },
+ "marks": ["“Give me your map. There. No, a bit left. There.”"],
+ "together": "Now I know where to go.",
+ "late": {
+  "early": ["“If a light still burns there, it won’t burn long.”"],
+  "mid": ["“I saw smoke {side} of here last month. Not lately.”"],
+  "very": ["“Nobody’s come from that way in a long time.”"]
+ },
+ "arrival": {
+  "holding": ["“Stop there! … Wait. I know that walk.”"],
+  "half": ["“We laid the table. Then I looked up, and it was only me.”"],
+  "taken": ["“Lost? There’s nothing here. Never was. Move on.”"],
+  "strangers": ["“This is our house. My grandmother was born in that room.”", "“Why have you got a key?”"],
+  "ash": ["“You’re the first one who came back.”"]
+ },
+ "again": {
+  "holding": ["“All quiet so far. Go on in, I’ve got the road.”"],
+  "half": ["“There’s soup left. I still make too much.”"],
+  "taken": ["“You again? I told you. There’s nothing here.”"],
+  "strangers": ["“You again. Well, wipe your feet.”"],
+  "ash": ["“I thought I’d dreamed you.”"]
+ },
+ "moved": {
+  "note": "Somebody from home lives in {town} now.",
+  "avenger": { "calls": ["“You! I’d know that walk anywhere.”"], "first": ["“Nobody at home would go after it with me. Here I can buy iron, at least. I’ve still got the tooth.”"], "goes": ["“I’m having a spear made. It isn’t ready either.”"],
+      "told": ["“One of us took the tooth to {town}, to buy iron. I couldn’t talk them out of it.”"], "sign": ["The whetstone is gone from its hook. Under it, scratched deep: {town}."] },
+  "rebuilder": { "calls": ["“Wait. Wait! You’re from home.”"], "first": ["“The wall came down again. I’m laying bricks for other people now. It pays, and I hate it.”"], "goes": ["“I’ll be on the scaffolding. Shout up.”"],
+      "told": ["“Our mason went to {town}. There’s work there, and walls that stay up.”"], "sign": ["A trowel stuck in the wall. On the handle somebody has burned a word: {town}."] },
+  "guilty": { "calls": ["“Oh. It’s you. It is you, isn’t it?”"], "first": ["“I waited as long as I could. Then there was nobody left to cook for. I wash sheets at the hospital here.”"], "goes": ["“Of course. You know where I am. I don’t go out much.”"],
+      "told": ["“The one who did the cooking is in {town} now. Be kind, will you?”"], "sign": ["The pots are scrubbed and stacked. A note under the last one says: {town}. I’m sorry."] },
+  "seeker": { "calls": ["“You there! Did you come by the home road?”"], "first": ["“The gray cart stopped here. A stable boy heard the bell. So I ask at every gate, every morning.”"], "goes": ["“Then listen for a bell, wherever you’re going.”"],
+      "told": ["“One went after the gray cart. {town}, last we heard.”"], "sign": ["Two wheel ruts in chalk on the door, and a bell. Beside them: {town}."] }
+ },
+ "folk": {
+  "ask": "What are you hoping for?",
+  "again": ["“I had a wash and a hot meal. I’m no good at sitting still.”", "“There you are. I kept my pack by the door.”"]
+ },
+ "wallHelp": {
+  "topic": "Can I help with the wall?",
+  "ask": "“I can get a prop under it if somebody holds it steady. Will you put your shoulder here?”",
+  "yes": "Lean against the wall and hold it steady.",
+  "no": "I can’t stay.",
+  "later": "I’ll come back before the month turns.",
+  "accepted": "“There. Ease off a little. See? It holds. That gives us a chance.”",
+  "declined": "“Go, then. I’ll keep you a door.”",
+  "thanks": "“That prop’s still taking the weight. Thank you.”",
+  "stood": "“We got the wall up. Mind the mortar on your sleeve.”",
+  "taken": "“They came through before we could finish the wall. Keep your voice down.”"
+ },
+ "survivors": {
+  "avenger": { "role": "Reaver", "nature": [25, -5, -10, 30], "joins": ["“{name}. In case you’d forgotten. Which way?”"], "aim": ["“I want to stand over whatever made that tooth. After that you can ask me again.”"],
+      "first": ["“I know what did it. I’ve got its tooth. I want the rest.”"], "asks": ["“You were there too. Come and finish it with me.”"], "goes": ["“Then I’ll go alone. Don’t wake me if you mean to stop me.”"] },
+  "rebuilder": { "role": "Warden", "nature": [-10, 15, 0, 20], "joins": ["“{name}. I’ll come, but I’m looking at every roof on the way.”"], "aim": ["“People who’ll move out here. One good carpenter. Then I go home, and you carry the other end of the beam.”"],
+      "first": ["“Mind the wall. I only just got it to stand up.”"], "asks": ["“Twelve people and a roof before winter. That’s all a village is.”"], "goes": ["“Go, then. I’ll keep you a door.”"] },
+  "guilty": { "role": "Healer", "nature": [-15, 5, 25, -10], "joins": ["“You mean it? I’m {name}. Give me the heavy one.”"], "aim": ["“I’d like to be some use. That’s all. Is that all right?”"],
+      "first": ["“You shouldn’t have come. I mean, I’m glad. I mean …”"], "asks": ["“Let me carry something. Please. I’ll carry anything.”"], "goes": ["“I’ll be here. I’m always here now.”"],
+      "truth": ["“I heard them calling, and I ran. I’ve told everybody I was asleep.”"] },
+  "seeker": { "role": "Pathfinder", "nature": [0, 20, 5, 25], "joins": ["“{name}. If you hear a bell on the road, stop. Just stop.”"], "aim": ["“My brother. He’ll be taller now. He’d hate it if I didn’t know him.”"],
+      "first": ["“Did you pass a gray cart? With a bell on it?”"], "asks": ["“The gray cart took my brother away alive. So there’ll be others alive, too.”"], "goes": ["“There’s a carter leaving at noon. I’m not waiting again.”"] }
+ }
+}

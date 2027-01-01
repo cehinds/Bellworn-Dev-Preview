@@ -2,6 +2,25 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "e3b897dc1cc4e101150315213b62ba328b458640",
+      "branch": "chore/trial-1511",
+      "version": "0.1.12.40",
+      "lifetimeBuild": 1511,
+      "id": "f9a72a1b6eb2ccc51258",
+      "staged": "2027-01-01T21:51:41.557Z",
+      "downloads": [],
+      "whereToLook": "Ask the way to two places. Choose Lead me there for a third place. Check that both pins stay until you arrive.",
+      "whatsNew": [
+        "Ask for directions to a building, a quest destination or another town. Local answers stay on your map when you switch routes.",
+        "Read signs from the street or the map. A short path through each open doorway shows the way out.",
+        "Visit a waterside town to see the quays, bridges and furnished rooms. Watch the land change with the seasons.",
+        "Choose from five more faces. Townspeople have the same range of faces and hair as heroes.",
+        "Set view distance under Picture. Under Controls, adjust sprint, camera movement, vibration and stick dead zone.",
+        "Ask how someone is feeling. In a fight, friends can pull one another out from under a beast."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "e3335040bf4c9788846598d4921eaaf4571bc8a1",
       "branch": "chore/trial-1510",
       "version": "0.1.12.39",
@@ -36,25 +55,6 @@
         "Rent a room by the month. Your home and rented room appear on the map. Walk up to a speaker to talk.",
         "The Mage starts in the old robes. Find Highseer’s Regalia later. Controller Y in fights no longer hides all tips.",
         "Earlier saves keep their gear and mastery. A battle in progress may restart under the new rules."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "c577f3fd34cd016e0e6ba6e86724e53f952751cf",
-      "branch": "chore/trial-1508",
-      "version": "0.1.12.37",
-      "lifetimeBuild": 1508,
-      "id": "0308bcb20b54fd634513",
-      "staged": "2027-01-01T19:21:19.772Z",
-      "downloads": [],
-      "whereToLook": "In a fight, point at your hero with a foe behind you. Click to inspect yourself, then aim an attack at the foe.",
-      "whatsNew": [
-        "Your hero's health and effects appear when you hover over them. Switching from controller to mouse clears the previous foe's details.",
-        "You can take spears, mugs, wooden toys and lamps. Taking someone else's belongings can count as theft. A lamp goes dark when taken.",
-        "Exertion now adds Fatigue without draining mana, stamina or Concentration. Watch for a cracked eye when a hit could break your focus.",
-        "Hold your guard against a charging foe. A charge now counts as an Attack, even when the foe's strongest blow is a Smash.",
-        "Magic shields and frost walls face the same way as the fighter they protect.",
-        "A fight saved under earlier rules may restart when you continue. You keep your inventory and mastery."
       ]
     }
   ]
