@@ -1,0 +1,174 @@
+{
+  "loader": "tri1509.loader.js",
+  "framework": "tri1509.framework.js.unityweb",
+  "wasm": "tri1509.wasm.unityweb",
+  "version": "0.1.12.38",
+  "lifetimeBuild": 1509,
+  "data": "tri1509.data.unityweb",
+  "dataBytes": 426063900,
+  "parts": [
+    "tri1509.data.unityweb.000.bin",
+    "tri1509.data.unityweb.001.bin",
+    "tri1509.data.unityweb.002.bin",
+    "tri1509.data.unityweb.003.bin",
+    "tri1509.data.unityweb.004.bin",
+    "tri1509.data.unityweb.005.bin",
+    "tri1509.data.unityweb.006.bin",
+    "tri1509.data.unityweb.007.bin",
+    "tri1509.data.unityweb.008.bin",
+    "tri1509.data.unityweb.009.bin",
+    "tri1509.data.unityweb.010.bin",
+    "tri1509.data.unityweb.011.bin",
+    "tri1509.data.unityweb.012.bin",
+    "tri1509.data.unityweb.013.bin",
+    "tri1509.data.unityweb.014.bin",
+    "tri1509.data.unityweb.015.bin",
+    "tri1509.data.unityweb.016.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    23410716
+  ],
+  "partSha256": [
+    "8437019e44530eb30455e6bbfea7ea9a0973f332d2aaa009b78aad51f6565b07",
+    "3bbffaef208415f48ad666469608b57330207217cca1a65defb4e50b58872421",
+    "b3b2b988d41f5f3912ffadc8b4817ad7241fa86b65ce63bf7067bec1d9d76c8c",
+    "eb9609bca11834039275b316adeb4283d169c5a5bd74501679fb1770fcf11ead",
+    "da6398cedb6d787f7ffae513fe0dd93d707acbae3e473067366f199d5dbc5362",
+    "01d2a8e345120d00571672e6429466013f27314e756fbc09a46a396ce6500624",
+    "962bbc9feb23dedab32bd6b71dc483557a005fff19523887fec5ff05144debc6",
+    "3202f1cd106b190d9faa08c6a427b1436db7fa790cabe3ac1081f9104d37eb15",
+    "da8df46c9c718b5441a91801cb7c10fc450d02abd056b4cbf4590c3af807af22",
+    "4e7afc4a93f28ac62ab3591f5f194f76e9f7544b024c746a680d86f86e9eb313",
+    "b4509fe04e4493d46c527242b497a68106498aca214753099fbc04b221ca80fa",
+    "80b54d7c674b7559f77b980229abf11cc38f171c6a8e0b62259a50402cfb040a",
+    "29ae3c9af9225d72edac47660ac2adb076b67494d513e7393e292617586485bd",
+    "f5d9cbd0a04e4fb1037eaf86804e731f25cc65e87d9891fcdd3191aa6556190e",
+    "2b5155dc4de0fabd8aed9e5a7723ad66319de7aa83d6bcea82eef748c39814cc",
+    "310c2381ecd0c8c138deb46a445a4c1da72635fa4ab076d90111e1c0b45643d6",
+    "9f2994baa8caf36c65614d8949af43e22eb04f213e7de64487438a3a65619a7a"
+  ],
+  "id": "5fe6f73f2b73e1e54918",
+  "channel": "dev",
+  "source": "08722b9ffe2e8ac9ad8e3257c9d4b77067431784",
+  "branch": "chore/trial-1509",
+  "staged": "2027-01-01T20:13:56.192Z",
+  "downloads": [],
+  "whereToLook": "Press T to train. Try a physical skill, then a spell. Compare each bar and the price shown when the spell asks you to go on.",
+  "whatsNew": [
+    "Physical skills use Exertion. Spells use Concentration. Training stops before an exhausted hero can pay for another round.",
+    "Watch for an enemy's plan. Break it with the indicated stance or damage type to gain 1 stamina and leave the foe exposed.",
+    "Card upgrades offer one to four choices, usually one or two. The selected card rises with a gold outline.",
+    "Rent a room by the month. Your home and rented room appear on the map. Walk up to a speaker to talk.",
+    "The Mage starts in the old robes. Find Highseer’s Regalia later. Controller Y in fights no longer hides all tips.",
+    "Earlier saves keep their gear and mastery. A battle in progress may restart under the new rules."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "5fe6f73f2b73e1e54918",
+    "rawSha256": "0a089d058caa797f715dc4fa8e14d54d704376580a9b860c63262c516ef9d084",
+    "dataBytes": 426063900,
+    "parts": [
+      {
+        "sha256": "8437019e44530eb30455e6bbfea7ea9a0973f332d2aaa009b78aad51f6565b07",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "3bbffaef208415f48ad666469608b57330207217cca1a65defb4e50b58872421",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b3b2b988d41f5f3912ffadc8b4817ad7241fa86b65ce63bf7067bec1d9d76c8c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "eb9609bca11834039275b316adeb4283d169c5a5bd74501679fb1770fcf11ead",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "da6398cedb6d787f7ffae513fe0dd93d707acbae3e473067366f199d5dbc5362",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "01d2a8e345120d00571672e6429466013f27314e756fbc09a46a396ce6500624",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "962bbc9feb23dedab32bd6b71dc483557a005fff19523887fec5ff05144debc6",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "3202f1cd106b190d9faa08c6a427b1436db7fa790cabe3ac1081f9104d37eb15",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "da8df46c9c718b5441a91801cb7c10fc450d02abd056b4cbf4590c3af807af22",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "4e7afc4a93f28ac62ab3591f5f194f76e9f7544b024c746a680d86f86e9eb313",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b4509fe04e4493d46c527242b497a68106498aca214753099fbc04b221ca80fa",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "80b54d7c674b7559f77b980229abf11cc38f171c6a8e0b62259a50402cfb040a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "29ae3c9af9225d72edac47660ac2adb076b67494d513e7393e292617586485bd",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f5d9cbd0a04e4fb1037eaf86804e731f25cc65e87d9891fcdd3191aa6556190e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "2b5155dc4de0fabd8aed9e5a7723ad66319de7aa83d6bcea82eef748c39814cc",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "310c2381ecd0c8c138deb46a445a4c1da72635fa4ab076d90111e1c0b45643d6",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "9f2994baa8caf36c65614d8949af43e22eb04f213e7de64487438a3a65619a7a",
+        "bytes": 23410716,
+        "shared": false
+      }
+    ]
+  }
+}

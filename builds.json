@@ -2,6 +2,25 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "08722b9ffe2e8ac9ad8e3257c9d4b77067431784",
+      "branch": "chore/trial-1509",
+      "version": "0.1.12.38",
+      "lifetimeBuild": 1509,
+      "id": "5fe6f73f2b73e1e54918",
+      "staged": "2027-01-01T20:13:56.192Z",
+      "downloads": [],
+      "whereToLook": "Press T to train. Try a physical skill, then a spell. Compare each bar and the price shown when the spell asks you to go on.",
+      "whatsNew": [
+        "Physical skills use Exertion. Spells use Concentration. Training stops before an exhausted hero can pay for another round.",
+        "Watch for an enemy's plan. Break it with the indicated stance or damage type to gain 1 stamina and leave the foe exposed.",
+        "Card upgrades offer one to four choices, usually one or two. The selected card rises with a gold outline.",
+        "Rent a room by the month. Your home and rented room appear on the map. Walk up to a speaker to talk.",
+        "The Mage starts in the old robes. Find Highseer’s Regalia later. Controller Y in fights no longer hides all tips.",
+        "Earlier saves keep their gear and mastery. A battle in progress may restart under the new rules."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "c577f3fd34cd016e0e6ba6e86724e53f952751cf",
       "branch": "chore/trial-1508",
       "version": "0.1.12.37",
@@ -32,21 +51,6 @@
       "whatsNew": [
         "Clicking your hero with a Crimson flask selects you, even with an enemy behind you. You can still choose a friend or foe.",
         "If enemy details leave no room for the combat log, its hidden buttons no longer catch clicks meant for the fight."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "99cd09c72437ab05796df10b041d780f023aa934",
-      "branch": "chore/trial-1506",
-      "version": "0.1.12.35",
-      "lifetimeBuild": 1506,
-      "id": "aa7d1d1b016c6dce007d",
-      "staged": "2027-01-01T17:44:46.758Z",
-      "downloads": [],
-      "whereToLook": "Set text size to Largest. Gain Block while a foe stands on the left and check the damage number beside your shield.",
-      "whatsNew": [
-        "Enemy damage numbers stay clear of your health and Block, even as the camera moves in or a second foe joins the fight.",
-        "Intent labels move to the other side when they would cover your shield or temporary HP."
       ]
     }
   ]
