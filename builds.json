@@ -2,6 +2,24 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "b4ef52a16951d9c0f0dc18f47802118b4ae94104",
+      "branch": "chore/trial-1493",
+      "version": "0.1.12.22",
+      "lifetimeBuild": 1493,
+      "id": "ec92b61891758326fac5",
+      "staged": "2027-01-01T09:26:54.657Z",
+      "downloads": [],
+      "whereToLook": "Choose a Warrior with the Pilgrim Longsword. On the hill, try putting more stamina into Zornhau.",
+      "whatsNew": [
+        "Your outfit stays on through character creation. Your weapon’s skill comes first, and gold marks the card you’re choosing.",
+        "Zornhau gains 2 damage with each use in a fight. Extra stamina and mana make it hit harder.",
+        "Your hill weapon is a rare version of the one you chose. Afterward, take your pack in the hospital to put your armor back on.",
+        "Some enemies bluff about their next move. Watch for a new rule when a boss enters another phase.",
+        "The guild tells you what membership costs. You get a chance to check a contract before accepting it."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "21b80ebe0d528ce657ecde151ba15133b57af705",
       "branch": "chore/trial-1492",
       "version": "0.1.12.21",
@@ -28,21 +46,6 @@
       "whatsNew": [
         "The knight and the healer remember the weapon you carried on the hill, even after you change gear.",
         "Attack and Defend have a backdrop of worn stone. Look for a brighter blade edge, a new guard arc and sharper ice and flames."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "f45cc328bc3b5abc8fa756701f98a2b6330ed2c1",
-      "branch": "chore/trial-1490",
-      "version": "0.1.12.19",
-      "lifetimeBuild": 1490,
-      "id": "7a26acb2f584989f75fd",
-      "staged": "2027-01-01T05:31:56.600Z",
-      "downloads": [],
-      "whereToLook": "Try a new haircut on the Mage, return to Body, then compare your Class and Hill stats on Confirm.",
-      "whatsNew": [
-        "Confirm now shows health, stamina per turn and mana side by side for your chosen gear and the first fight.",
-        "The Mage takes off the hat in the Appearance portrait as well as the full-length view. Your outfit returns in Equipment."
       ]
     }
   ]
