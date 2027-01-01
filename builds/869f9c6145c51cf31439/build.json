@@ -1,0 +1,170 @@
+{
+  "loader": "tri1507.loader.js",
+  "framework": "tri1507.framework.js.unityweb",
+  "wasm": "tri1507.wasm.unityweb",
+  "version": "0.1.12.36",
+  "lifetimeBuild": 1507,
+  "data": "tri1507.data.unityweb",
+  "dataBytes": 425442482,
+  "parts": [
+    "tri1507.data.unityweb.000.bin",
+    "tri1507.data.unityweb.001.bin",
+    "tri1507.data.unityweb.002.bin",
+    "tri1507.data.unityweb.003.bin",
+    "tri1507.data.unityweb.004.bin",
+    "tri1507.data.unityweb.005.bin",
+    "tri1507.data.unityweb.006.bin",
+    "tri1507.data.unityweb.007.bin",
+    "tri1507.data.unityweb.008.bin",
+    "tri1507.data.unityweb.009.bin",
+    "tri1507.data.unityweb.010.bin",
+    "tri1507.data.unityweb.011.bin",
+    "tri1507.data.unityweb.012.bin",
+    "tri1507.data.unityweb.013.bin",
+    "tri1507.data.unityweb.014.bin",
+    "tri1507.data.unityweb.015.bin",
+    "tri1507.data.unityweb.016.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    22789298
+  ],
+  "partSha256": [
+    "a8a6466d437dff9d4097ddd7a746a8881ec63136368f869803263476d5f52fc9",
+    "37efb97ab545a02c47e9a1c08501a90b2d09c3aab517468d4b4032db483fc03d",
+    "5c8d404d20e13c62fef00a0cb6c9de5e7377d8da069001b33e5c613aa20f43c4",
+    "bdd62b7dfa313216a9be83e534a6bf8c5660a708d2c958f0b8bcbbd7146d2b12",
+    "dac192e45f38c3dea95eeca56899599f03be5fe085f21a28e981392e15924224",
+    "357bed47a2d4cd9a9b81d244d9a3a1c74267a638b045a5b5d38a8a16d25aa227",
+    "8bf879ed3234c219672e0ce6ceab8096f12e089394c2ee9dc10129dbd9ca6856",
+    "de9714047cbaf31daf9cdecf7301fc6f0886c24a1c9b5a6980385d50b05e1dd4",
+    "8de15bf7e97e11596389e234949c4778c0bd2daf6f0b0307e56675ec54ce55c0",
+    "2b7843ba9aa6f7fb43374dd3da2c36b981ef5f7e34020266046c7255d2fcf31c",
+    "d769825441425a337449178803917af710d9e117d2b43932bd6a4aaba7bcb821",
+    "3f2d9be00b26d4f454a2ca08a0d4034577fa95190183addd424ce6b2b382c6d2",
+    "8f1f4136a1759d333315213f96e37d55cfa669129b165086e99fe117998be52c",
+    "07586cfc83ef533a37bbe7642c4a25552204ed8428dc12233f7b8f6b55d9678c",
+    "93ed223b73b34f7db066290871f6794fcfa9a1404b599096406e87782565ed58",
+    "53b895a8653947b66696e47ae2c1c6bac0ec00a14e0494f15914d074ad2f9262",
+    "addcd5645078c5cc2308b37e31b61e3daa7d2d551df6b771d78adb46aee6860e"
+  ],
+  "id": "869f9c6145c51cf31439",
+  "channel": "dev",
+  "source": "b97ba07ec5148427085fb079f8f5ee322967a7a3",
+  "branch": "chore/trial-1507",
+  "staged": "2027-01-01T18:48:15.648Z",
+  "downloads": [],
+  "whereToLook": "Choose a Crimson flask in a fight. Click a foe, then click your hero or your portrait in the turn order. Check the name before Use.",
+  "whatsNew": [
+    "Clicking your hero with a Crimson flask selects you, even with an enemy behind you. You can still choose a friend or foe.",
+    "If enemy details leave no room for the combat log, its hidden buttons no longer catch clicks meant for the fight."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "869f9c6145c51cf31439",
+    "rawSha256": "c07e47f8aca6abae03d4e29f6a51f309e233bbe8b70c08495ecadf65c8100cda",
+    "dataBytes": 425442482,
+    "parts": [
+      {
+        "sha256": "a8a6466d437dff9d4097ddd7a746a8881ec63136368f869803263476d5f52fc9",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "37efb97ab545a02c47e9a1c08501a90b2d09c3aab517468d4b4032db483fc03d",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "5c8d404d20e13c62fef00a0cb6c9de5e7377d8da069001b33e5c613aa20f43c4",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "bdd62b7dfa313216a9be83e534a6bf8c5660a708d2c958f0b8bcbbd7146d2b12",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "dac192e45f38c3dea95eeca56899599f03be5fe085f21a28e981392e15924224",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "357bed47a2d4cd9a9b81d244d9a3a1c74267a638b045a5b5d38a8a16d25aa227",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "8bf879ed3234c219672e0ce6ceab8096f12e089394c2ee9dc10129dbd9ca6856",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "de9714047cbaf31daf9cdecf7301fc6f0886c24a1c9b5a6980385d50b05e1dd4",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "8de15bf7e97e11596389e234949c4778c0bd2daf6f0b0307e56675ec54ce55c0",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "2b7843ba9aa6f7fb43374dd3da2c36b981ef5f7e34020266046c7255d2fcf31c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d769825441425a337449178803917af710d9e117d2b43932bd6a4aaba7bcb821",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "3f2d9be00b26d4f454a2ca08a0d4034577fa95190183addd424ce6b2b382c6d2",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "8f1f4136a1759d333315213f96e37d55cfa669129b165086e99fe117998be52c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "07586cfc83ef533a37bbe7642c4a25552204ed8428dc12233f7b8f6b55d9678c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "93ed223b73b34f7db066290871f6794fcfa9a1404b599096406e87782565ed58",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "53b895a8653947b66696e47ae2c1c6bac0ec00a14e0494f15914d074ad2f9262",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "addcd5645078c5cc2308b37e31b61e3daa7d2d551df6b771d78adb46aee6860e",
+        "bytes": 22789298,
+        "shared": false
+      }
+    ]
+  }
+}

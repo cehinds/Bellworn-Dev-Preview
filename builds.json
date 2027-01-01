@@ -2,6 +2,21 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "b97ba07ec5148427085fb079f8f5ee322967a7a3",
+      "branch": "chore/trial-1507",
+      "version": "0.1.12.36",
+      "lifetimeBuild": 1507,
+      "id": "869f9c6145c51cf31439",
+      "staged": "2027-01-01T18:48:15.648Z",
+      "downloads": [],
+      "whereToLook": "Choose a Crimson flask in a fight. Click a foe, then click your hero or your portrait in the turn order. Check the name before Use.",
+      "whatsNew": [
+        "Clicking your hero with a Crimson flask selects you, even with an enemy behind you. You can still choose a friend or foe.",
+        "If enemy details leave no room for the combat log, its hidden buttons no longer catch clicks meant for the fight."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "99cd09c72437ab05796df10b041d780f023aa934",
       "branch": "chore/trial-1506",
       "version": "0.1.12.35",
@@ -28,21 +43,6 @@
       "whatsNew": [
         "The combat log names reinforcements when they join the fight. If you stop a call, that creature stays out of the log.",
         "A Briar Hart, Valkyrie Shade or Ashen Drake no longer leaves before it arrives. Old entries stay as written."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "f5918959ccaf25babd355216c93ce7fa453bb121",
-      "branch": "chore/trial-1504",
-      "version": "0.1.12.33",
-      "lifetimeBuild": 1504,
-      "id": "3b77130d10cb8486c1f9",
-      "staged": "2027-01-01T16:12:53.639Z",
-      "downloads": [],
-      "whereToLook": "On the hill, play a card and open the combat log. Check the place above the exchange and beside the fight in the list.",
-      "whatsNew": [
-        "The opening fight now names the hill above the city. The same place appears when you return there in a Blood Trial dream.",
-        "The hill fight no longer shows a false midnight. Fights on your journey keep their day and time."
       ]
     }
   ]

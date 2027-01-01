@@ -1,15 +1,15 @@
 {
   "channel": "dev",
-  "source": "99cd09c72437ab05796df10b041d780f023aa934",
-  "branch": "chore/trial-1506",
-  "version": "0.1.12.35",
-  "lifetimeBuild": 1506,
-  "id": "aa7d1d1b016c6dce007d",
-  "staged": "2027-01-01T17:44:46.758Z",
+  "source": "b97ba07ec5148427085fb079f8f5ee322967a7a3",
+  "branch": "chore/trial-1507",
+  "version": "0.1.12.36",
+  "lifetimeBuild": 1507,
+  "id": "869f9c6145c51cf31439",
+  "staged": "2027-01-01T18:48:15.648Z",
   "downloads": [],
-  "whereToLook": "Set text size to Largest. Gain Block while a foe stands on the left and check the damage number beside your shield.",
+  "whereToLook": "Choose a Crimson flask in a fight. Click a foe, then click your hero or your portrait in the turn order. Check the name before Use.",
   "whatsNew": [
-    "Enemy damage numbers stay clear of your health and Block, even as the camera moves in or a second foe joins the fight.",
-    "Intent labels move to the other side when they would cover your shield or temporary HP."
+    "Clicking your hero with a Crimson flask selects you, even with an enemy behind you. You can still choose a friend or foe.",
+    "If enemy details leave no room for the combat log, its hidden buttons no longer catch clicks meant for the fight."
   ]
 }
