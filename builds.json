@@ -2,6 +2,24 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "5405e016bade54e111f07d762b134b21609e68d6",
+      "branch": "chore/trial-1501",
+      "version": "0.1.12.30",
+      "lifetimeBuild": 1501,
+      "id": "5095171b41db94ebbc3b",
+      "staged": "2027-01-01T14:40:37.374Z",
+      "downloads": [],
+      "whereToLook": "Turn on the combat log and watch a busy exchange. Follow the next attack above your hero as the hits land.",
+      "whatsNew": [
+        "Damage numbers and status names move clear of the combat log and the signs above your hero.",
+        "Bellhaven’s riverbanks slope more gently. A wild chest leaves room to stand beside it even when a bank blocks its usual spot.",
+        "When a foe calls for a beast, you get a turn before it can arrive. The Barbarian’s trial now starts you at 15% health.",
+        "Crowded lands have more room for ways down to Downholm and Evenfall. Holy places can fit into tighter corners of town.",
+        "The wandering giant can take the long way around a town to avoid cutting through its neighbor."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "a4de410c456ebe036b85cded5594f338ebf5649a",
       "branch": "chore/trial-1500",
       "version": "0.1.12.29",
@@ -32,25 +50,6 @@
         "On new maps, roads bend toward town gates where the terrain allows. Existing journeys keep their roads.",
         "A carriage driver can set up just beyond the bend. This restores missing routes and encounters on the road to Highwater.",
         "A combat preview now remembers which companions already lost time to a weak spot this turn."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "ac0462d79a6eafbb71cdbcd3ba13f00500cb7a16",
-      "branch": "chore/trial-1498",
-      "version": "0.1.12.27",
-      "lifetimeBuild": 1498,
-      "id": "5910146b8633bb365831",
-      "staged": "2027-01-01T12:31:39.834Z",
-      "downloads": [],
-      "whereToLook": "Try the new weakness lesson. Open a pack, check who owns it, then follow a companion through a doorway.",
-      "whatsNew": [
-        "Open more containers, take loose items and sit on more seats. Taking something that belongs to someone else counts as theft.",
-        "A pack keeps what you left in it. If you carry an object away, you can no longer put things in the empty spot.",
-        "Hitting a weakness can delay a foe or interrupt a Smash. Basic actions follow the same timing rules as cards.",
-        "Watch what a foe is preparing. A full guard can protect your last card from the Hollow Sexton, and a hard blow can win it back.",
-        "Your first skill trained from scratch grows three times faster in a fight until level one. Later skills grow at their usual pace.",
-        "Leaders leave space by doors for you to follow. In new journeys, relocating patrols stay clear of lairs."
       ]
     }
   ]
