@@ -2,6 +2,25 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "c577f3fd34cd016e0e6ba6e86724e53f952751cf",
+      "branch": "chore/trial-1508",
+      "version": "0.1.12.37",
+      "lifetimeBuild": 1508,
+      "id": "0308bcb20b54fd634513",
+      "staged": "2027-01-01T19:21:19.772Z",
+      "downloads": [],
+      "whereToLook": "In a fight, point at your hero with a foe behind you. Click to inspect yourself, then aim an attack at the foe.",
+      "whatsNew": [
+        "Your hero's health and effects appear when you hover over them. Switching from controller to mouse clears the previous foe's details.",
+        "You can take spears, mugs, wooden toys and lamps. Taking someone else's belongings can count as theft. A lamp goes dark when taken.",
+        "Exertion now adds Fatigue without draining mana, stamina or Concentration. Watch for a cracked eye when a hit could break your focus.",
+        "Hold your guard against a charging foe. A charge now counts as an Attack, even when the foe's strongest blow is a Smash.",
+        "Magic shields and frost walls face the same way as the fighter they protect.",
+        "A fight saved under earlier rules may restart when you continue. You keep your inventory and mastery."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "b97ba07ec5148427085fb079f8f5ee322967a7a3",
       "branch": "chore/trial-1507",
       "version": "0.1.12.36",
@@ -28,21 +47,6 @@
       "whatsNew": [
         "Enemy damage numbers stay clear of your health and Block, even as the camera moves in or a second foe joins the fight.",
         "Intent labels move to the other side when they would cover your shield or temporary HP."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "1f636df044a55256c8827db6859ae4ee7e7fc9cd",
-      "branch": "chore/trial-1505",
-      "version": "0.1.12.34",
-      "lifetimeBuild": 1505,
-      "id": "f6e8f5b1326e2c75a575",
-      "staged": "2027-01-01T16:52:00.832Z",
-      "downloads": [],
-      "whereToLook": "Face a Briar Hermit and open the combat log after your first move. If the Hart answers the call, check the list again.",
-      "whatsNew": [
-        "The combat log names reinforcements when they join the fight. If you stop a call, that creature stays out of the log.",
-        "A Briar Hart, Valkyrie Shade or Ashen Drake no longer leaves before it arrives. Old entries stay as written."
       ]
     }
   ]

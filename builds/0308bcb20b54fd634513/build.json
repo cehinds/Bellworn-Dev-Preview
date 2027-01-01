@@ -1,0 +1,174 @@
+{
+  "loader": "tri1508.loader.js",
+  "framework": "tri1508.framework.js.unityweb",
+  "wasm": "tri1508.wasm.unityweb",
+  "version": "0.1.12.37",
+  "lifetimeBuild": 1508,
+  "data": "tri1508.data.unityweb",
+  "dataBytes": 425523801,
+  "parts": [
+    "tri1508.data.unityweb.000.bin",
+    "tri1508.data.unityweb.001.bin",
+    "tri1508.data.unityweb.002.bin",
+    "tri1508.data.unityweb.003.bin",
+    "tri1508.data.unityweb.004.bin",
+    "tri1508.data.unityweb.005.bin",
+    "tri1508.data.unityweb.006.bin",
+    "tri1508.data.unityweb.007.bin",
+    "tri1508.data.unityweb.008.bin",
+    "tri1508.data.unityweb.009.bin",
+    "tri1508.data.unityweb.010.bin",
+    "tri1508.data.unityweb.011.bin",
+    "tri1508.data.unityweb.012.bin",
+    "tri1508.data.unityweb.013.bin",
+    "tri1508.data.unityweb.014.bin",
+    "tri1508.data.unityweb.015.bin",
+    "tri1508.data.unityweb.016.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    22870617
+  ],
+  "partSha256": [
+    "91f0d15895d868c2a9b6dcf4f188fdd7fb25128a45409c81bb3bd548dc0da75f",
+    "1fae36de0f2611dc3d0faf7128152be085c4df2191d1bdefb35a122c3a809342",
+    "acf917a680a42a8c47347359421016fc02b2e184b8224b947f55c4a4f4832bac",
+    "e4cf21890e8f0d1ff86489859d8e064ec162f35b257a7ae1c3ec4e9cfb3da539",
+    "9731b01c3e29e12d263003240fed6d85957a59da60d5fe5c4aa257c331e368cb",
+    "1fbf9f57fa4126c3d5260e1d7b1c029d191beb6bd7e228e1478350ca73ed2d8e",
+    "c58bb26b05daa3560671d5af241a3d1aa1528a274b82e750317d48dfa658711d",
+    "d0cda33e98140e7f82563d50865ec6ef15ada7b57704355605098e1e30c8e80a",
+    "74de28049aad9f1f80756b997cfc20639bb2679ed33e4940d60bec3cfc44e3bb",
+    "84e11642b74d896df2c0daadb1579934c3cab0d54a1866ffa6514e362607cd32",
+    "0736992bfe4766c25e6e446219b0daf380faf75cf7c538a1a64de307e5c17629",
+    "f1fba3a39322d5c8aa3820c13a04417c5633377dd53dc086b335582ddeb8a33c",
+    "fb5ce79c423d05d255412c46c5a7cad9945b5034631ba6e4d64326acfab32dd9",
+    "0116f3af22f5a85910f8e0bf7f55b783413e0cb9aae67f3c8c4d938ad54ff5bf",
+    "afe7fb9b2d12923cb94096b4b96bb4a376f7ac0f2bc3707beb0ddc7ecaacaec3",
+    "24d1983bb84920e3b20897efde0d26e72a1f15842190fdbf0cf424c0dc74ffe9",
+    "d2825fb60c42d1b0c84c81ad029dc57a7a1e19b0a534662db39d38267b4420c4"
+  ],
+  "id": "0308bcb20b54fd634513",
+  "channel": "dev",
+  "source": "c577f3fd34cd016e0e6ba6e86724e53f952751cf",
+  "branch": "chore/trial-1508",
+  "staged": "2027-01-01T19:21:19.772Z",
+  "downloads": [],
+  "whereToLook": "In a fight, point at your hero with a foe behind you. Click to inspect yourself, then aim an attack at the foe.",
+  "whatsNew": [
+    "Your hero's health and effects appear when you hover over them. Switching from controller to mouse clears the previous foe's details.",
+    "You can take spears, mugs, wooden toys and lamps. Taking someone else's belongings can count as theft. A lamp goes dark when taken.",
+    "Exertion now adds Fatigue without draining mana, stamina or Concentration. Watch for a cracked eye when a hit could break your focus.",
+    "Hold your guard against a charging foe. A charge now counts as an Attack, even when the foe's strongest blow is a Smash.",
+    "Magic shields and frost walls face the same way as the fighter they protect.",
+    "A fight saved under earlier rules may restart when you continue. You keep your inventory and mastery."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "0308bcb20b54fd634513",
+    "rawSha256": "e41d00547b483db28adf5b27474f418c6fbeffb430993b637cd2616b60639254",
+    "dataBytes": 425523801,
+    "parts": [
+      {
+        "sha256": "91f0d15895d868c2a9b6dcf4f188fdd7fb25128a45409c81bb3bd548dc0da75f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1fae36de0f2611dc3d0faf7128152be085c4df2191d1bdefb35a122c3a809342",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "acf917a680a42a8c47347359421016fc02b2e184b8224b947f55c4a4f4832bac",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e4cf21890e8f0d1ff86489859d8e064ec162f35b257a7ae1c3ec4e9cfb3da539",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "9731b01c3e29e12d263003240fed6d85957a59da60d5fe5c4aa257c331e368cb",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1fbf9f57fa4126c3d5260e1d7b1c029d191beb6bd7e228e1478350ca73ed2d8e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c58bb26b05daa3560671d5af241a3d1aa1528a274b82e750317d48dfa658711d",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d0cda33e98140e7f82563d50865ec6ef15ada7b57704355605098e1e30c8e80a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "74de28049aad9f1f80756b997cfc20639bb2679ed33e4940d60bec3cfc44e3bb",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "84e11642b74d896df2c0daadb1579934c3cab0d54a1866ffa6514e362607cd32",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "0736992bfe4766c25e6e446219b0daf380faf75cf7c538a1a64de307e5c17629",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f1fba3a39322d5c8aa3820c13a04417c5633377dd53dc086b335582ddeb8a33c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "fb5ce79c423d05d255412c46c5a7cad9945b5034631ba6e4d64326acfab32dd9",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "0116f3af22f5a85910f8e0bf7f55b783413e0cb9aae67f3c8c4d938ad54ff5bf",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "afe7fb9b2d12923cb94096b4b96bb4a376f7ac0f2bc3707beb0ddc7ecaacaec3",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "24d1983bb84920e3b20897efde0d26e72a1f15842190fdbf0cf424c0dc74ffe9",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d2825fb60c42d1b0c84c81ad029dc57a7a1e19b0a534662db39d38267b4420c4",
+        "bytes": 22870617,
+        "shared": false
+      }
+    ]
+  }
+}
