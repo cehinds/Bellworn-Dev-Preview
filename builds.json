@@ -2,6 +2,25 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "0998e96e810a0df1b02b16dd583e3967fe413af6",
+      "branch": "chore/trial-1512",
+      "version": "0.1.12.41",
+      "lifetimeBuild": 1512,
+      "id": "12ef45733b235ca9de11",
+      "staged": "2027-01-01T22:33:14.634Z",
+      "downloads": [],
+      "whereToLook": "Ask for directions with a full map. Check that your current route stays active if there is no room for a new pin.",
+      "whatsNew": [
+        "Towns grow around their landmarks. Look for local stone and wood, street pumps facing the road and lamps clear of gateways.",
+        "See what each open stall sells on the map or beside the seller. Kitchen menus show a picture of every meal.",
+        "Rent the same room by the week. Those weeks now count toward becoming a regular at the house.",
+        "Take off your armor to see a plain shirt and shorts.",
+        "Widen the stick dead zone in Controls. Scrolling stops when the stick falls back inside it.",
+        "Return to a house you know. Its keeper remembers previous visits on this journey."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "e3b897dc1cc4e101150315213b62ba328b458640",
       "branch": "chore/trial-1511",
       "version": "0.1.12.40",
@@ -36,25 +55,6 @@
         "A blocked walk to the cook or grandfather keeps the inn table from starting a conversation across the room.",
         "Enemies can break off a plan to help a friend. Combat forecasts keep their own Burn timers.",
         "The late dream fights have been adjusted for the Warrior, Rogue and Mage."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "08722b9ffe2e8ac9ad8e3257c9d4b77067431784",
-      "branch": "chore/trial-1509",
-      "version": "0.1.12.38",
-      "lifetimeBuild": 1509,
-      "id": "5fe6f73f2b73e1e54918",
-      "staged": "2027-01-01T20:13:56.192Z",
-      "downloads": [],
-      "whereToLook": "Press T to train. Try a physical skill, then a spell. Compare each bar and the price shown when the spell asks you to go on.",
-      "whatsNew": [
-        "Physical skills use Exertion. Spells use Concentration. Training stops before an exhausted hero can pay for another round.",
-        "Watch for an enemy's plan. Break it with the indicated stance or damage type to gain 1 stamina and leave the foe exposed.",
-        "Card upgrades offer one to four choices, usually one or two. The selected card rises with a gold outline.",
-        "Rent a room by the month. Your home and rented room appear on the map. Walk up to a speaker to talk.",
-        "The Mage starts in the old robes. Find Highseer’s Regalia later. Controller Y in fights no longer hides all tips.",
-        "Earlier saves keep their gear and mastery. A battle in progress may restart under the new rules."
       ]
     }
   ]

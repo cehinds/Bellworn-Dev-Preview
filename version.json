@@ -1,19 +1,19 @@
 {
   "channel": "dev",
-  "source": "e3b897dc1cc4e101150315213b62ba328b458640",
-  "branch": "chore/trial-1511",
-  "version": "0.1.12.40",
-  "lifetimeBuild": 1511,
-  "id": "f9a72a1b6eb2ccc51258",
-  "staged": "2027-01-01T21:51:41.557Z",
+  "source": "0998e96e810a0df1b02b16dd583e3967fe413af6",
+  "branch": "chore/trial-1512",
+  "version": "0.1.12.41",
+  "lifetimeBuild": 1512,
+  "id": "12ef45733b235ca9de11",
+  "staged": "2027-01-01T22:33:14.634Z",
   "downloads": [],
-  "whereToLook": "Ask the way to two places. Choose Lead me there for a third place. Check that both pins stay until you arrive.",
+  "whereToLook": "Ask for directions with a full map. Check that your current route stays active if there is no room for a new pin.",
   "whatsNew": [
-    "Ask for directions to a building, a quest destination or another town. Local answers stay on your map when you switch routes.",
-    "Read signs from the street or the map. A short path through each open doorway shows the way out.",
-    "Visit a waterside town to see the quays, bridges and furnished rooms. Watch the land change with the seasons.",
-    "Choose from five more faces. Townspeople have the same range of faces and hair as heroes.",
-    "Set view distance under Picture. Under Controls, adjust sprint, camera movement, vibration and stick dead zone.",
-    "Ask how someone is feeling. In a fight, friends can pull one another out from under a beast."
+    "Towns grow around their landmarks. Look for local stone and wood, street pumps facing the road and lamps clear of gateways.",
+    "See what each open stall sells on the map or beside the seller. Kitchen menus show a picture of every meal.",
+    "Rent the same room by the week. Those weeks now count toward becoming a regular at the house.",
+    "Take off your armor to see a plain shirt and shorts.",
+    "Widen the stick dead zone in Controls. Scrolling stops when the stick falls back inside it.",
+    "Return to a house you know. Its keeper remembers previous visits on this journey."
   ]
 }

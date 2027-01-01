@@ -1,0 +1,46 @@
+{
+  "rules": {
+    "gearKnown": 22, "gearTaken": 14, "gearNeeded": 30,
+    "goodsKnown": 40, "goodsTaken": 25, "goodsNeeded": 50,
+    "asks": 95, "asksLeast": 80, "paysLeast": 80, "paysMost": 125, "trustStep": 4, "swayDivisor": 5, "refuseTrust": -3,
+    "crowd": [100, 75, 50, 30], "crowdDays": 7, "needDays": 30, "spareDays": 30, "sparePercent": 45, "purseDays": 5, "purseSpread": 25,
+    "lastCoinPercent": 50, "wornLeast": 40, "matterPrice": 3, "hungry": 45,
+    "plain": [{"rarity": "common", "gold": 60}, {"rarity": "uncommon", "gold": 110}, {"rarity": "rare", "gold": 200}, {"rarity": "epic", "gold": 320}]
+  },
+  "words": {
+    "option": "Trade", "optionNote": "", "purse": "{name}   ·   {gold} gold", "empty": "Nothing to spare today.", "nothing": "Nothing carried.",
+    "greet": ["“Let’s see what you’ve got.”", "“Show me. I’m only looking.”", "“I might have some coin on me.”", "“Put it down here, in the light.”"],
+    "needed": ["“That’s just what I needed.”", "“I’ve been looking for one of these.”", "“This one I’m keeping.”"],
+    "done": ["“Done.”", "“Fair enough.”", "“It’s a deal.”", "“I’ll find somebody for it.”"],
+    "noUse": "“What would I do with that?”", "tryOther": "“Not for me. Ask {who}.”", "enough": "“I’ve had enough of those for now.”", "hasOne": "“You sold me one already.”",
+    "noCoin": "“You’ve had my last coin.”", "tooDear": "“I can’t pay what that’s worth.”", "refuses": "“Not with you.”", "notYours": ""
+  },
+  "never": ["child", "crier", "boy", "girl"],
+  "trades": [
+    {"id": "smith", "who": "a smith", "words": ["smith", "armorer", "armourer", "forge"], "purse": 260, "most": 12,
+      "knows": ["twinDaggers", "greatsword", "swordShield", "mail", "leather", "tool"], "takes": ["stave", "material"], "needs": [], "spares": []},
+    {"id": "merchant", "who": "a merchant", "words": ["merchant", "trader", "pedlar", "peddler", "shopkeeper", "chandler", "vendor", "grocer"], "purse": 300, "most": 20,
+      "knows": ["trinket", "household", "paper", "book", "food", "flask", "throw", "herb", "material"],
+      "takes": ["twinDaggers", "greatsword", "swordShield", "stave", "spellBook", "unarmed", "mail", "leather", "cloth", "tool"], "needs": [], "spares": []},
+    {"id": "healer", "who": "a healer", "words": ["healer", "herbalist", "midwife", "surgeon", "apothecary", "priest", "acolyte", "monk"], "purse": 70, "most": 6,
+      "knows": ["herb", "flask", "cloth"], "takes": ["household", "book"], "needs": ["herb", "flask"], "spares": ["cloth"]},
+    {"id": "guard", "who": "somebody on the watch", "words": ["warden", "guard", "watch", "fighter", "soldier", "knight", "reaver", "captain", "sergeant", "sparring"], "purse": 120, "most": 3,
+      "knows": ["swordShield", "greatsword", "mail", "unarmed"], "takes": ["food", "leather"], "needs": ["swordShield", "greatsword", "mail", "flask"], "spares": ["swordShield", "greatsword", "mail"]},
+    {"id": "scout", "who": "a pathfinder", "words": ["pathfinder", "rogue", "hunter", "ranger", "scout", "trapper"], "purse": 105, "most": 4,
+      "knows": ["twinDaggers", "leather", "throw"], "takes": ["food", "material", "tool"], "needs": ["twinDaggers", "leather", "flask", "throw"], "spares": ["twinDaggers", "leather"]},
+    {"id": "arcanist", "who": "an arcanist", "words": ["arcanist", "starseer", "mage", "wizard", "enchanter", "scholar of"], "purse": 130, "most": 5,
+      "knows": ["stave", "spellBook", "cloth", "book", "herb"], "takes": ["trinket", "paper", "flask"], "needs": ["stave", "spellBook", "cloth"], "spares": ["stave", "spellBook", "cloth"]},
+    {"id": "scholar", "who": "somebody who reads", "words": ["archivist", "clerk", "scribe", "steward", "teacher", "scholar", "librarian", "copyist", "registrar"], "purse": 95, "most": 6,
+      "knows": ["book", "paper"], "takes": ["trinket", "household", "spellBook"], "needs": ["paper", "cloth"], "spares": ["spellBook"]},
+    {"id": "noble", "who": "somebody with money", "words": ["noble", "lord", "lady", "mayor", "baron", "councillor", "councilor", "banker", "treasur"], "purse": 240, "most": 3,
+      "knows": ["trinket"], "takes": ["swordShield", "household", "book"], "needs": ["trinket", "cloth"], "spares": ["trinket"]},
+    {"id": "cook", "who": "a cook", "words": ["innkeeper", "baker", "cook", "brewer", "butcher", "taverner", "kitchen"], "purse": 90, "most": 10,
+      "knows": ["food", "herb", "household"], "takes": ["material"], "needs": ["food", "household"], "spares": []},
+    {"id": "grower", "who": "a farmer", "words": ["farm", "herder", "shepherd", "miller", "fisher", "gardener", "drover", "croft"], "purse": 40, "most": 3,
+      "knows": ["tool"], "takes": ["leather", "herb", "household"], "needs": ["tool", "food"], "spares": []},
+    {"id": "maker", "who": "somebody with a workshop", "words": ["artisan", "weaver", "spinner", "dyer", "tailor", "carpenter", "mason", "cooper", "potter", "tanner", "craft", "apprentice", "lumberjack", "woodcutter", "miner", "worker", "glazier", "cobbler", "joiner"], "purse": 75, "most": 8,
+      "knows": ["material", "tool"], "takes": ["leather", "cloth", "household"], "needs": ["tool", "material"], "spares": []},
+    {"id": "folk", "who": "somebody in town", "words": [], "purse": 35, "most": 2,
+      "knows": [], "takes": ["food", "household", "cloth", "trinket", "flask"], "needs": [], "spares": []}
+  ]
+}
