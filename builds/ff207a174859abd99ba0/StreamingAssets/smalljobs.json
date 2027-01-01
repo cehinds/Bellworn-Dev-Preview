@@ -1,0 +1,107 @@
+{
+  "ask": "Anything small I could do?",
+  "askNote": "Easy work, and nobody’s in a hurry",
+  "asks": "“I always have a few small things. None of it is urgent. Take a week if you like.”",
+  "asksFirst": "“I always have a few small things. None of it is urgent. If you ask me, take the letter. It’s a nice walk and you’ll see something.”",
+  "recommended": "The steward would start here",
+  "other": "What else is there?",
+  "enough": "“You’ve got plenty to do already. Finish some of it, then come back.”",
+  "enoughNote": "Finish something first",
+  "yes": "I’ll do it",
+  "no": "Maybe later",
+  "go": "I’ll be off",
+  "another": "I could take another one",
+  "way": "It’s {way}. I’ll mark it for you.",
+  "border": "Show the soldiers at the border our seal on it, and they’ll let you through.",
+  "noHurry": "No hurry",
+  "finished": "About that small job",
+  "finishedNote": "It’s done",
+  "talk": "Stay and talk",
+  "leave": "Goodbye",
+  "back": "Tell the steward at the guild hall.",
+  "jobs": [
+    {
+      "id": "letter", "recommended": true, "title": "A letter for Highwater", "ask": "Take a letter to Highwater", "pay": 40,
+      "place": "atlas.riverGuild", "toward": "highwater", "seal": true, "point": ".desk", "done": "hand", "times": 1, "there": true, "lesson": "lesson.map",
+      "why": "The steward writes to Highwater’s guild every month.",
+      "words": "“This goes to my friend at the guild desk in Highwater. It’s the next town. Stay on the road and you can’t miss it. But look around on the way. There’s more out there than the road.”",
+      "taken": "“Here. Don’t get it wet. They’ll pay you at the desk over there.”",
+      "goal": "Bring the letter to the guild desk in Highwater.",
+      "given": "The steward of Highwater reads it standing up, laughs once and puts it away. “Two pages about the roof! Thank you. Did you see anything good on the way? People walk past old ruins and caves every day and never look in.”"
+    },
+    {
+      "id": "train", "title": "An hour in the yard", "ask": "Train in the yard", "pay": 15,
+      "place": "atlas.guild.yard", "point": "", "done": "train", "times": 3, "there": false, "lesson": "lesson.training",
+      "why": "The guild likes to know that new people can hold a weapon.",
+      "words": "“Everybody new spends an hour in the training yard. It’s behind the hall. Hit a dummy, or ask somebody out there to fight you. They’ll help if you ask.”",
+      "taken": "“Go through the hall and out to the yard. Come back when your arms hurt.”",
+      "goal": "Practice for a while in the training yard behind the guild hall.",
+      "given": "“You’re sweating. Good, that means you did it. Go back whenever you want, it’s free. The better you know a skill, the more it can turn into.”"
+    },
+    {
+      "id": "cook", "title": "Salt for the cook", "ask": "Bring the cook some salt", "pay": 10,
+      "place": "atlas.guild.kitchen", "point": ".cook", "done": "hand", "times": 1, "there": true, "lesson": "",
+      "why": "Supper is on the fire and the salt is on the wrong side of the hall.",
+      "words": "“The salt came to my desk again. Take it to the cook, would you? The kitchen is just off the hall. Have a look at the other rooms while you’re at it. They’re yours to use now.”",
+      "taken": "“Careful, the bag has a hole in it.”",
+      "goal": "Bring the salt to the cook in the guild kitchen.",
+      "given": "“Finally! I was about to serve it without.” The cook throws in a handful and doesn’t measure. “Have you seen the washroom yet? And the infirmary? Go and look. If you’re ever hurt, you’ll want to know where it is.”"
+    },
+    {
+      "id": "rest", "title": "A good night’s sleep", "ask": "Get some proper sleep", "pay": 10,
+      "place": "", "point": "", "done": "rest", "times": 240, "there": false, "lesson": "lesson.resting",
+      "why": "The steward thinks you look terrible.",
+      "words": "“You look terrible. Yes, I’ll pay you to sleep. It’s cheaper than carrying you home. Take a bed at an inn, or one of ours, or make camp if you’d rather be outside.”",
+      "taken": "“Off you go. And take your boots off this time.”",
+      "goal": "Sleep in a bed, or make camp on the road.",
+      "given": "“There you are. You look like a person again. If you stay in this town, think about a place of your own. Nobody can throw you out of your own bed.”"
+    },
+    {
+      "id": "work", "title": "A pair of hands", "ask": "Do a shift for somebody in town", "pay": 15,
+      "place": "atlas.homeInn", "point": ".host", "done": "work", "times": 1, "there": false, "lesson": "lesson.jobs",
+      "why": "Half the town is short of people, and they all ask the guild.",
+      "words": "“Everybody in town needs help and they all come to me. Go and work a shift. The inn takes anybody. The smith and the shops do too, if you’d like that better. You keep what they pay you, and I’ll add something.”",
+      "taken": "“Ask for work at the inn, or look under Jobs on the board to see who else wants somebody.”",
+      "goal": "Ask for work at the inn or a shop, and do a shift.",
+      "given": "“They told me already. You did fine. Stay with one of them for a while and they’ll trust you with more. Some people end up owning the place.”"
+    },
+    {
+      "id": "read", "title": "Something to read", "ask": "Read a book for me", "pay": 15,
+      "place": "atlas.homeMarket", "point": ".scribe", "done": "read", "times": 1, "there": false, "lesson": "",
+      "why": "The steward has no time to read and hates to admit it.",
+      "words": "“The bookseller in the market house has papers lying on the desk that anybody may read. I never get around to it. Read something to the end and tell me if it’s any good. And ask about maps. The bookseller knows how to get to places.”",
+      "taken": "“Any book will do, really. We have a shelf here, too.”",
+      "goal": "Read a book to the end, at the bookseller’s in the market house or from any shelf.",
+      "given": "“So it’s good? Then I’ll read it. One day.” The steward writes down the title. “Keep looking in books. Some of them say where things are, and some can teach you a skill.”"
+    },
+    {
+      "id": "names", "title": "Get to know people", "ask": "Talk to people in town", "pay": 15,
+      "place": "", "point": "", "done": "meet", "times": 3, "there": false, "lesson": "",
+      "why": "People hire somebody they have talked to.",
+      "words": "“Nobody here knows you yet. Go and say hello to a few people. Anybody you haven’t talked to. When they like you they lend you things, tell you things and sometimes come along.”",
+      "taken": "“Start with whoever looks bored. They’re glad when somebody asks.”",
+      "goal": "Talk to {left} you haven’t met yet.",
+      "left": [ "one more person", "two more people", "three people" ],
+      "given": "“Somebody just asked me who you are, so it works. Go back and see them again. People remember who comes back.”"
+    },
+    {
+      "id": "fish", "title": "Something for the pan", "ask": "Catch a fish", "pay": 20,
+      "place": "", "point": "", "done": "fish", "times": 1, "there": false, "lesson": "lesson.fishing",
+      "gives": [ { "id": "fishingrod", "count": 1 }, { "id": "worms", "count": 3 } ],
+      "why": "The steward would like to eat something that isn’t stew.",
+      "words": "“It’s been stew all week. Go outside the walls, find a river or a lake and catch something. I don’t need to eat it. I just want to know it can still be done. If you have no rod, take my old one.”",
+      "taken": "“Keep the rod. I never go any more. Look at the water before you pick your bait, it tells you what’s in there.”",
+      "goal": "Catch a fish in any river or lake.",
+      "given": "“You did it! No, you keep the fish. Cook it by a fire, it’s better fresh.”"
+    },
+    {
+      "id": "papers", "title": "Papers for the town hall", "ask": "Take papers to the town hall", "pay": 15,
+      "place": "atlas.home.townhall", "point": ".th.clerk.head", "done": "hand", "times": 1, "there": true, "lesson": "",
+      "why": "The town wants to know who works for the guild.",
+      "words": "“The town hall wants our list of names. Bring it to a clerk there. They’re only open by day.”",
+      "taken": "“Your name is on it too. Spelled right, I hope.”",
+      "goal": "Bring the papers to a clerk in the town hall. It’s open by day.",
+      "given": "The clerk finds your name and makes a small mark beside it. “Good, now you exist. If you ever want ground for a house, or a shop of your own, this is where you ask. It costs money. Most people start by saving.”"
+    }
+  ]
+}

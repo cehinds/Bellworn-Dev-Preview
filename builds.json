@@ -2,6 +2,25 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "3c6a41d567c581405ab4f829d4299a32234abeb1",
+      "branch": "chore/trial-1486",
+      "version": "0.1.12.15",
+      "lifetimeBuild": 1486,
+      "id": "ff207a174859abd99ba0",
+      "staged": "2027-01-01T03:07:48.794Z",
+      "downloads": [],
+      "whereToLook": "Check a healing skill’s stamina cost before you play it. After the fight, read a quest scroll and see what the giver pays.",
+      "whatsNew": [
+        "Strong healing and mana skills cost more stamina. Practice reduces the strain and lets you use them again in the same fight.",
+        "Tired guards can help. Your party can go around stakes, and a runner who fled the fight stays gone.",
+        "Quest scrolls put the job and its pay together. When you turn one in, the giver tells you what you earned.",
+        "A foe that resists part of a spell can still suffer the rest. Watch for the status that got through.",
+        "Level-six lairs and Tide are easier to survive. Veterans make the Witness, Drake and Sexton tougher.",
+        "When you resume a fight saved before the healing changes, you keep the old costs until that fight ends."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "ad30adb8d672850e0041345cdca2d6fa16bbc01c",
       "branch": "chore/trial-1485",
       "version": "0.1.12.14",
@@ -36,24 +55,6 @@
         "Try the Mage’s opening ward on the hill. Each new skill shows which plain card it replaces.",
         "A returning heir can collect pay for a finished job. Passing the journey on clears unfinished work from the old journal.",
         "Dice and card games use sculpted pieces. You can leave the guild greeting and ask about joining again later."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "ba1300f51e924339eff5872ff1ae58b3edfcd5a8",
-      "branch": "chore/trial-1483",
-      "version": "0.1.12.12",
-      "lifetimeBuild": 1483,
-      "id": "e59dd4e8f545db1c48d3",
-      "staged": "2026-12-31T21:07:37.233Z",
-      "downloads": [],
-      "whereToLook": "Start a journey as a Mage. Choose your first spell on the hill, then look for the magenta marks on your map.",
-      "whatsNew": [
-        "The Mage has 3 SP a turn on the hill, before fear takes its toll. The Burnt Pilgrim at the Grey Knight’s side has 4 less health.",
-        "Quest goals appear in magenta on the small map or its rim. When the next step comes, it takes the old one’s place.",
-        "When you register, you give your name and home together. You only have to say where you’re from once.",
-        "Your companions tend to their needs on breaks and tell you when it’s time to go. Check their small portraits to see how they feel.",
-        "Look for the new map table at the guild. Usable things have outlines, and quest objects carry the colour of their quest."
       ]
     }
   ]

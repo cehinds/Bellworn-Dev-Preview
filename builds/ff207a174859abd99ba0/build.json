@@ -1,0 +1,174 @@
+{
+  "loader": "tri1486.loader.js",
+  "framework": "tri1486.framework.js.unityweb",
+  "wasm": "tri1486.wasm.unityweb",
+  "version": "0.1.12.15",
+  "lifetimeBuild": 1486,
+  "data": "tri1486.data.unityweb",
+  "dataBytes": 420533718,
+  "parts": [
+    "tri1486.data.unityweb.000.bin",
+    "tri1486.data.unityweb.001.bin",
+    "tri1486.data.unityweb.002.bin",
+    "tri1486.data.unityweb.003.bin",
+    "tri1486.data.unityweb.004.bin",
+    "tri1486.data.unityweb.005.bin",
+    "tri1486.data.unityweb.006.bin",
+    "tri1486.data.unityweb.007.bin",
+    "tri1486.data.unityweb.008.bin",
+    "tri1486.data.unityweb.009.bin",
+    "tri1486.data.unityweb.010.bin",
+    "tri1486.data.unityweb.011.bin",
+    "tri1486.data.unityweb.012.bin",
+    "tri1486.data.unityweb.013.bin",
+    "tri1486.data.unityweb.014.bin",
+    "tri1486.data.unityweb.015.bin",
+    "tri1486.data.unityweb.016.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    17880534
+  ],
+  "partSha256": [
+    "013947e2faf19ade1699050e53979ff0332a229b9b9e53d2c1cd7c9abc055c8b",
+    "3a4d6d0c11472e712a238b0f5577a187317557b679d8308657a32a54aea9bc3c",
+    "536cdece12d40b888a7deb0cdd3034eaf1dfc5fc2ba387217c03d68015284a15",
+    "877118f2be7a2eb5ed1f3580ae6ad1869cb091845403dce84dd19285ec05e1ce",
+    "0188ef86ac72a0a255b57c9a2a0437ad1c132d527318fa3e88001a9fcf27239e",
+    "d923ec69f0e0b8f74865d7fa1b91169185cedc87523078cc184ed745aca33657",
+    "7a7206218da12d436fa5175775fe9a3270af97cebaa6aeba2ae4f446f957413e",
+    "8e0de59f234139cc52eda9483e701cda3c93517960e34ff49b7fc5af8c09fe7c",
+    "2053a409d05c0efd87802ce970d96329be87968fa8035e559642f2865f5a41e8",
+    "6504240a27faaa1bcdb8e5d84087c668283500d80a1d9a6de71796969f0c4336",
+    "c06bf83fe07ff94ec09baedfdc7c54245761868a7d9e52a3f9efb05660204afe",
+    "adb04bd23a4908ea9a32b2e2f63e30b9f5156c687f2f66eb954b2ce67a27109a",
+    "f73e76fc143aee951c377fad971c6f271b676304fd4e04e0d5a43dd9bf479f2a",
+    "f2c7279b8d0df929f5bc310b227e7c128a84a2fcaa7f6fab9c13b4a1fbfc5157",
+    "c9153c6c0c26552a7aafcf283f7a3cc98d2cdc1e7e5dc901f31ba003b9c317a2",
+    "6d431b6d7508b8d2b80bc1b43ae557ceb1b85582415bd4a7385937c6399f94e2",
+    "be8b92d374312ca2be559fd23476dc1dcdcad9d0805a34c1022fd4e765976aab"
+  ],
+  "id": "ff207a174859abd99ba0",
+  "channel": "dev",
+  "source": "3c6a41d567c581405ab4f829d4299a32234abeb1",
+  "branch": "chore/trial-1486",
+  "staged": "2027-01-01T03:07:48.794Z",
+  "downloads": [],
+  "whereToLook": "Check a healing skill’s stamina cost before you play it. After the fight, read a quest scroll and see what the giver pays.",
+  "whatsNew": [
+    "Strong healing and mana skills cost more stamina. Practice reduces the strain and lets you use them again in the same fight.",
+    "Tired guards can help. Your party can go around stakes, and a runner who fled the fight stays gone.",
+    "Quest scrolls put the job and its pay together. When you turn one in, the giver tells you what you earned.",
+    "A foe that resists part of a spell can still suffer the rest. Watch for the status that got through.",
+    "Level-six lairs and Tide are easier to survive. Veterans make the Witness, Drake and Sexton tougher.",
+    "When you resume a fight saved before the healing changes, you keep the old costs until that fight ends."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "ff207a174859abd99ba0",
+    "rawSha256": "08906b9d908a440668d708e9e65954731c64dfc273a720a4562bc2bdd1c4ee12",
+    "dataBytes": 420533718,
+    "parts": [
+      {
+        "sha256": "013947e2faf19ade1699050e53979ff0332a229b9b9e53d2c1cd7c9abc055c8b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "3a4d6d0c11472e712a238b0f5577a187317557b679d8308657a32a54aea9bc3c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "536cdece12d40b888a7deb0cdd3034eaf1dfc5fc2ba387217c03d68015284a15",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "877118f2be7a2eb5ed1f3580ae6ad1869cb091845403dce84dd19285ec05e1ce",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "0188ef86ac72a0a255b57c9a2a0437ad1c132d527318fa3e88001a9fcf27239e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d923ec69f0e0b8f74865d7fa1b91169185cedc87523078cc184ed745aca33657",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "7a7206218da12d436fa5175775fe9a3270af97cebaa6aeba2ae4f446f957413e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "8e0de59f234139cc52eda9483e701cda3c93517960e34ff49b7fc5af8c09fe7c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "2053a409d05c0efd87802ce970d96329be87968fa8035e559642f2865f5a41e8",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "6504240a27faaa1bcdb8e5d84087c668283500d80a1d9a6de71796969f0c4336",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c06bf83fe07ff94ec09baedfdc7c54245761868a7d9e52a3f9efb05660204afe",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "adb04bd23a4908ea9a32b2e2f63e30b9f5156c687f2f66eb954b2ce67a27109a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f73e76fc143aee951c377fad971c6f271b676304fd4e04e0d5a43dd9bf479f2a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f2c7279b8d0df929f5bc310b227e7c128a84a2fcaa7f6fab9c13b4a1fbfc5157",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c9153c6c0c26552a7aafcf283f7a3cc98d2cdc1e7e5dc901f31ba003b9c317a2",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "6d431b6d7508b8d2b80bc1b43ae557ceb1b85582415bd4a7385937c6399f94e2",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "be8b92d374312ca2be559fd23476dc1dcdcad9d0805a34c1022fd4e765976aab",
+        "bytes": 17880534,
+        "shared": false
+      }
+    ]
+  }
+}
