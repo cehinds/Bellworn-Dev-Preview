@@ -1,15 +1,15 @@
 {
   "channel": "dev",
-  "source": "f45cc328bc3b5abc8fa756701f98a2b6330ed2c1",
-  "branch": "chore/trial-1490",
-  "version": "0.1.12.19",
-  "lifetimeBuild": 1490,
-  "id": "7a26acb2f584989f75fd",
-  "staged": "2027-01-01T05:31:56.600Z",
+  "source": "871c8e586861b114dc5079ad5d0fb49806a61997",
+  "branch": "chore/trial-1491",
+  "version": "0.1.12.20",
+  "lifetimeBuild": 1491,
+  "id": "d41ae26977ffa0e81cde",
+  "staged": "2027-01-01T06:13:18.363Z",
   "downloads": [],
-  "whereToLook": "Try a new haircut on the Mage, return to Body, then compare your Class and Hill stats on Confirm.",
+  "whereToLook": "Inspect Attack and Defend in your hand. Bring a wand to the hill and watch what the Grey Knight reaches for.",
   "whatsNew": [
-    "Confirm now shows health, stamina per turn and mana side by side for your chosen gear and the first fight.",
-    "The Mage takes off the hat in the Appearance portrait as well as the full-length view. Your outfit returns in Equipment."
+    "The knight and the healer remember the weapon you carried on the hill, even after you change gear.",
+    "Attack and Defend have a backdrop of worn stone. Look for a brighter blade edge, a new guard arc and sharper ice and flames."
   ]
 }

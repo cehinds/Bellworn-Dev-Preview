@@ -1,0 +1,170 @@
+{
+  "loader": "tri1491.loader.js",
+  "framework": "tri1491.framework.js.unityweb",
+  "wasm": "tri1491.wasm.unityweb",
+  "version": "0.1.12.20",
+  "lifetimeBuild": 1491,
+  "data": "tri1491.data.unityweb",
+  "dataBytes": 420697795,
+  "parts": [
+    "tri1491.data.unityweb.000.bin",
+    "tri1491.data.unityweb.001.bin",
+    "tri1491.data.unityweb.002.bin",
+    "tri1491.data.unityweb.003.bin",
+    "tri1491.data.unityweb.004.bin",
+    "tri1491.data.unityweb.005.bin",
+    "tri1491.data.unityweb.006.bin",
+    "tri1491.data.unityweb.007.bin",
+    "tri1491.data.unityweb.008.bin",
+    "tri1491.data.unityweb.009.bin",
+    "tri1491.data.unityweb.010.bin",
+    "tri1491.data.unityweb.011.bin",
+    "tri1491.data.unityweb.012.bin",
+    "tri1491.data.unityweb.013.bin",
+    "tri1491.data.unityweb.014.bin",
+    "tri1491.data.unityweb.015.bin",
+    "tri1491.data.unityweb.016.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    18044611
+  ],
+  "partSha256": [
+    "7d5ce59a6b3e7e9671a0b35f481986a289122a0cd363a2c80dd5c1d7460cabd1",
+    "e609caad413855f6890e5a0f032b748b5e2686e532af77d4a8df026527504e0a",
+    "2567f9e6575d02fcd1a8e3c40a2810732eb0442950222341c61f82ad901afa8a",
+    "ffb1f17e981527053e6a85136bfb3160a5165276303a623db667500b4db69585",
+    "24c342dee4ab77fa08f5feb7b9be2180d267c07f1a25478cb0d6580e368088de",
+    "e5ce224d66fedb636174d233edf544a746762a657f64426f9cd59312c78cff42",
+    "59d142ea21103b2f33f9382d7bce485d8dbb1e6b0f00ea7e52fd7bc7013aa173",
+    "c16b75db94bce4fce20382170ea682faaec292bc4b76d59d14e218a722d42cd2",
+    "40e41705e96974ccb106218317d85c655da8a2b53b3d2d22e545cb08a7074e06",
+    "6700729731ccf9eb62101d58cf50156109e714fe0269742067051ad1eec6deda",
+    "59c34a0f816ceab032e9f551a0a61284f498729426af8a85e2d7444868a87407",
+    "192c36ef5ba5bde7eda2d20ab0966656ef31606ace3e6d279f88ca10660a6dfe",
+    "dc9df2e19d965030be00af8a1f28beb95be26c22d31d3231c38e7d2cf6deb1de",
+    "7950e7534094a0a0f8d629484c3d539341c805f8126c03ab24998ca2988aad05",
+    "29eacd001de932e14cb89b41101534704c328f3be6a04e36991f5ce59f86d825",
+    "c3089d0106ff5d4b3555bf00c2fdf7ac1566a330d499a389a47c3d86ca9f314b",
+    "43d870db43d4abf885e6f120e8d85655d5364d06034e85009be0968c825a877f"
+  ],
+  "id": "d41ae26977ffa0e81cde",
+  "channel": "dev",
+  "source": "871c8e586861b114dc5079ad5d0fb49806a61997",
+  "branch": "chore/trial-1491",
+  "staged": "2027-01-01T06:13:18.363Z",
+  "downloads": [],
+  "whereToLook": "Inspect Attack and Defend in your hand. Bring a wand to the hill and watch what the Grey Knight reaches for.",
+  "whatsNew": [
+    "The knight and the healer remember the weapon you carried on the hill, even after you change gear.",
+    "Attack and Defend have a backdrop of worn stone. Look for a brighter blade edge, a new guard arc and sharper ice and flames."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "d41ae26977ffa0e81cde",
+    "rawSha256": "bfad90ef3ff2c0db88f5784fc89d067c648d4cdee6c30d92512b83c81633f7ae",
+    "dataBytes": 420697795,
+    "parts": [
+      {
+        "sha256": "7d5ce59a6b3e7e9671a0b35f481986a289122a0cd363a2c80dd5c1d7460cabd1",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e609caad413855f6890e5a0f032b748b5e2686e532af77d4a8df026527504e0a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "2567f9e6575d02fcd1a8e3c40a2810732eb0442950222341c61f82ad901afa8a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ffb1f17e981527053e6a85136bfb3160a5165276303a623db667500b4db69585",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "24c342dee4ab77fa08f5feb7b9be2180d267c07f1a25478cb0d6580e368088de",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e5ce224d66fedb636174d233edf544a746762a657f64426f9cd59312c78cff42",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "59d142ea21103b2f33f9382d7bce485d8dbb1e6b0f00ea7e52fd7bc7013aa173",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c16b75db94bce4fce20382170ea682faaec292bc4b76d59d14e218a722d42cd2",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "40e41705e96974ccb106218317d85c655da8a2b53b3d2d22e545cb08a7074e06",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "6700729731ccf9eb62101d58cf50156109e714fe0269742067051ad1eec6deda",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "59c34a0f816ceab032e9f551a0a61284f498729426af8a85e2d7444868a87407",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "192c36ef5ba5bde7eda2d20ab0966656ef31606ace3e6d279f88ca10660a6dfe",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "dc9df2e19d965030be00af8a1f28beb95be26c22d31d3231c38e7d2cf6deb1de",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "7950e7534094a0a0f8d629484c3d539341c805f8126c03ab24998ca2988aad05",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "29eacd001de932e14cb89b41101534704c328f3be6a04e36991f5ce59f86d825",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c3089d0106ff5d4b3555bf00c2fdf7ac1566a330d499a389a47c3d86ca9f314b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "43d870db43d4abf885e6f120e8d85655d5364d06034e85009be0968c825a877f",
+        "bytes": 18044611,
+        "shared": false
+      }
+    ]
+  }
+}

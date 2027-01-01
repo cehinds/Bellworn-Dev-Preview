@@ -2,6 +2,21 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "871c8e586861b114dc5079ad5d0fb49806a61997",
+      "branch": "chore/trial-1491",
+      "version": "0.1.12.20",
+      "lifetimeBuild": 1491,
+      "id": "d41ae26977ffa0e81cde",
+      "staged": "2027-01-01T06:13:18.363Z",
+      "downloads": [],
+      "whereToLook": "Inspect Attack and Defend in your hand. Bring a wand to the hill and watch what the Grey Knight reaches for.",
+      "whatsNew": [
+        "The knight and the healer remember the weapon you carried on the hill, even after you change gear.",
+        "Attack and Defend have a backdrop of worn stone. Look for a brighter blade edge, a new guard arc and sharper ice and flames."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "f45cc328bc3b5abc8fa756701f98a2b6330ed2c1",
       "branch": "chore/trial-1490",
       "version": "0.1.12.19",
@@ -29,22 +44,6 @@
         "The Mage borrows a hat-free robe in Appearance so you can see the whole haircut.",
         "Thornguard now shows its counterattack damage and whether the attacker resisted the poison together.",
         "The Bell Giant lasts longer against a party. With three stamina you can cut the rope twice and drop the bell in a single turn."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "c222e88d256c9c7e79b6288f5bc18df71d9b8788",
-      "branch": "chore/trial-1488",
-      "version": "0.1.12.17",
-      "lifetimeBuild": 1488,
-      "id": "158763f4f32d86d3797e",
-      "staged": "2027-01-01T04:14:44.120Z",
-      "downloads": [],
-      "whereToLook": "Try the Mage’s Appearance tab, then switch to Equipment to see the staff again.",
-      "whatsNew": [
-        "Weapons and quivers stay out of the way while you adjust your hero’s appearance.",
-        "Sell your starting offhand weapon and buy another of the same kind. The replacement now adds its skill to your draw pile.",
-        "Enemies show when they resist Stun or Poison, including when a spell has several effects."
       ]
     }
   ]
