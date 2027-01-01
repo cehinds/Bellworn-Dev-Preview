@@ -1,0 +1,172 @@
+{
+  "loader": "tri1496.loader.js",
+  "framework": "tri1496.framework.js.unityweb",
+  "wasm": "tri1496.wasm.unityweb",
+  "version": "0.1.12.25",
+  "lifetimeBuild": 1496,
+  "data": "tri1496.data.unityweb",
+  "dataBytes": 425055113,
+  "parts": [
+    "tri1496.data.unityweb.000.bin",
+    "tri1496.data.unityweb.001.bin",
+    "tri1496.data.unityweb.002.bin",
+    "tri1496.data.unityweb.003.bin",
+    "tri1496.data.unityweb.004.bin",
+    "tri1496.data.unityweb.005.bin",
+    "tri1496.data.unityweb.006.bin",
+    "tri1496.data.unityweb.007.bin",
+    "tri1496.data.unityweb.008.bin",
+    "tri1496.data.unityweb.009.bin",
+    "tri1496.data.unityweb.010.bin",
+    "tri1496.data.unityweb.011.bin",
+    "tri1496.data.unityweb.012.bin",
+    "tri1496.data.unityweb.013.bin",
+    "tri1496.data.unityweb.014.bin",
+    "tri1496.data.unityweb.015.bin",
+    "tri1496.data.unityweb.016.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    22401929
+  ],
+  "partSha256": [
+    "fb8d93bd9ae4553b0c8ea4a3f6d6560d8dca5611e60a58d89347c9103bf1e8a7",
+    "0dbdec989ab39173e2dc6d847181a9a84c46f97cc5ecfefe1f7d1b340863e5ae",
+    "7115a809240faaf18e348bad7c28e83dbbd3cf096a99511d45559e3e4ebd44c8",
+    "8e44f5566d07e8dde3dabe732c7f47aa030e0f74ef3f0bc0dda2bfedab31e4b8",
+    "430f7b19cc9baeb205ecb0155f1797bdac7983b5d92ec43987aca424289b7b90",
+    "97fc48421ed87573b77f80c25cf1b57788e56c1396b54188e32bb5a181915872",
+    "6aeeed95d1aca4523fb0e6da84a215a9d9cf461453345d7ff7598ba35fc8f644",
+    "e5ce4c27643f10b856230dea81ca5162bafb209fda71d9fa650e9e73ae9f161f",
+    "b3be226de97fe4282c506aeacf839b72a50ec3bae35da0011b3af9b67e24add5",
+    "c6f32a02956d651797e2b4a7b9e0f17d7bbb597d4aca4149edeeaf1d1a609c32",
+    "96e910a03873325664acd63e5cf5b1975b6e09eb3217b6605bb6eb979089df27",
+    "f1aa3bb8bc5cd144de0f5486359ff40a9d814e2151c32dc5bf38bafbaba3f98b",
+    "2f177481d27dbb1ff626d1869f33091cd5b46368c6a6b80f730ee799e71ca9f0",
+    "6855d8a45e19f0d280b953ca90df5019e012a9a2e2ebc937a7464608ed9d7e21",
+    "658e7c53c326c040bf28169c070787f0ff02802e108c0a467413a9f1a892c650",
+    "663d632276e1457f3c29c852de5c11e0b2177cf3836ea16ff46876baaf52d466",
+    "880e879242bf2f2bf7d223b8a0c2ddd0513b9289e61039c489c2077d27cbaadd"
+  ],
+  "id": "18be8bf6617ec61c1ffe",
+  "channel": "dev",
+  "source": "ae8e7c8b8c453d14d17a3fe6b8ea04fc68535f29",
+  "branch": "chore/trial-1496",
+  "staged": "2027-01-01T10:59:13.003Z",
+  "downloads": [],
+  "whereToLook": "Try the largest text size with a Warrior, Pilgrim Longsword and Gilt Primer. Watch the enemy’s health on the hill.",
+  "whatsNew": [
+    "The steps at the top of character creation have more space between them at the largest text size.",
+    "On the hill, story text moves clear of health bars, shields and the Skip button.",
+    "The healer looks for an open place beside your bed. You stand up on that same side, within reach of the door.",
+    "When you collect your belongings at the hospital, the list names the gear in your hands. A spare shield stays in your bag."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "18be8bf6617ec61c1ffe",
+    "rawSha256": "49f8f471028bfbbe045760a144aa751884123901285da628e28cb39c8e685173",
+    "dataBytes": 425055113,
+    "parts": [
+      {
+        "sha256": "fb8d93bd9ae4553b0c8ea4a3f6d6560d8dca5611e60a58d89347c9103bf1e8a7",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "0dbdec989ab39173e2dc6d847181a9a84c46f97cc5ecfefe1f7d1b340863e5ae",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "7115a809240faaf18e348bad7c28e83dbbd3cf096a99511d45559e3e4ebd44c8",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "8e44f5566d07e8dde3dabe732c7f47aa030e0f74ef3f0bc0dda2bfedab31e4b8",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "430f7b19cc9baeb205ecb0155f1797bdac7983b5d92ec43987aca424289b7b90",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "97fc48421ed87573b77f80c25cf1b57788e56c1396b54188e32bb5a181915872",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "6aeeed95d1aca4523fb0e6da84a215a9d9cf461453345d7ff7598ba35fc8f644",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e5ce4c27643f10b856230dea81ca5162bafb209fda71d9fa650e9e73ae9f161f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b3be226de97fe4282c506aeacf839b72a50ec3bae35da0011b3af9b67e24add5",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c6f32a02956d651797e2b4a7b9e0f17d7bbb597d4aca4149edeeaf1d1a609c32",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "96e910a03873325664acd63e5cf5b1975b6e09eb3217b6605bb6eb979089df27",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f1aa3bb8bc5cd144de0f5486359ff40a9d814e2151c32dc5bf38bafbaba3f98b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "2f177481d27dbb1ff626d1869f33091cd5b46368c6a6b80f730ee799e71ca9f0",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "6855d8a45e19f0d280b953ca90df5019e012a9a2e2ebc937a7464608ed9d7e21",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "658e7c53c326c040bf28169c070787f0ff02802e108c0a467413a9f1a892c650",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "663d632276e1457f3c29c852de5c11e0b2177cf3836ea16ff46876baaf52d466",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "880e879242bf2f2bf7d223b8a0c2ddd0513b9289e61039c489c2077d27cbaadd",
+        "bytes": 22401929,
+        "shared": false
+      }
+    ]
+  }
+}

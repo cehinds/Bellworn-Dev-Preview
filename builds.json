@@ -2,6 +2,23 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "ae8e7c8b8c453d14d17a3fe6b8ea04fc68535f29",
+      "branch": "chore/trial-1496",
+      "version": "0.1.12.25",
+      "lifetimeBuild": 1496,
+      "id": "18be8bf6617ec61c1ffe",
+      "staged": "2027-01-01T10:59:13.003Z",
+      "downloads": [],
+      "whereToLook": "Try the largest text size with a Warrior, Pilgrim Longsword and Gilt Primer. Watch the enemy’s health on the hill.",
+      "whatsNew": [
+        "The steps at the top of character creation have more space between them at the largest text size.",
+        "On the hill, story text moves clear of health bars, shields and the Skip button.",
+        "The healer looks for an open place beside your bed. You stand up on that same side, within reach of the door.",
+        "When you collect your belongings at the hospital, the list names the gear in your hands. A spare shield stays in your bag."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "b2e6c0aeacf639d105cb5e55c7182c988cf2de1b",
       "branch": "chore/trial-1495",
       "version": "0.1.12.24",
@@ -33,24 +50,6 @@
         "Dares can ask you to spare a foe, break a spell or win before the candle burns out. A friend who dares you grows closer if you win.",
         "If the Bell Giant has no patrol route, a defeat now wakes you on a clear stretch of road away from him when one is nearby.",
         "Early elite spellcasters now follow the same damage limit as other foes in your first few fights."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "b4ef52a16951d9c0f0dc18f47802118b4ae94104",
-      "branch": "chore/trial-1493",
-      "version": "0.1.12.22",
-      "lifetimeBuild": 1493,
-      "id": "ec92b61891758326fac5",
-      "staged": "2027-01-01T09:26:54.657Z",
-      "downloads": [],
-      "whereToLook": "Choose a Warrior with the Pilgrim Longsword. On the hill, try putting more stamina into Zornhau.",
-      "whatsNew": [
-        "Your outfit stays on through character creation. Your weapon’s skill comes first, and gold marks the card you’re choosing.",
-        "Zornhau gains 2 damage with each use in a fight. Extra stamina and mana make it hit harder.",
-        "Your hill weapon is a rare version of the one you chose. Afterward, take your pack in the hospital to put your armor back on.",
-        "Some enemies bluff about their next move. Watch for a new rule when a boss enters another phase.",
-        "The guild tells you what membership costs. You get a chance to check a contract before accepting it."
       ]
     }
   ]

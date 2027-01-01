@@ -1,17 +1,17 @@
 {
   "channel": "dev",
-  "source": "b2e6c0aeacf639d105cb5e55c7182c988cf2de1b",
-  "branch": "chore/trial-1495",
-  "version": "0.1.12.24",
-  "lifetimeBuild": 1495,
-  "id": "9928082b2e3ede55b48b",
-  "staged": "2027-01-01T10:19:21.976Z",
+  "source": "ae8e7c8b8c453d14d17a3fe6b8ea04fc68535f29",
+  "branch": "chore/trial-1496",
+  "version": "0.1.12.25",
+  "lifetimeBuild": 1496,
+  "id": "18be8bf6617ec61c1ffe",
+  "staged": "2027-01-01T10:59:13.003Z",
   "downloads": [],
-  "whereToLook": "Choose a Warrior with the Pilgrim Longsword. Try the Gilt Primer in your left hand and check both items on Confirm.",
+  "whereToLook": "Try the largest text size with a Warrior, Pilgrim Longsword and Gilt Primer. Watch the enemy’s health on the hill.",
   "whatsNew": [
-    "Your weapon and skill cards keep the same names from character creation into your first fight.",
-    "Confirm shows your left-hand item. The Gilt Primer tells you how many spells it holds and warns you if you have no mana.",
-    "Dares name foes already in the fight. A champion rematch no longer offers a prize you already earned.",
-    "In a team finisher, your friend uses their strongest attack that can reach the marked foe. If none can, you keep your stamina."
+    "The steps at the top of character creation have more space between them at the largest text size.",
+    "On the hill, story text moves clear of health bars, shields and the Skip button.",
+    "The healer looks for an open place beside your bed. You stand up on that same side, within reach of the door.",
+    "When you collect your belongings at the hospital, the list names the gear in your hands. A spare shield stays in your bag."
   ]
 }
