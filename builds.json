@@ -2,6 +2,24 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "92b82da53dd48fd6212d9c58978ac439e3521e59",
+      "branch": "chore/trial-1494",
+      "version": "0.1.12.23",
+      "lifetimeBuild": 1494,
+      "id": "589e52d11c7ed9c59e08",
+      "staged": "2027-01-01T09:56:28.874Z",
+      "downloads": [],
+      "whereToLook": "Break a foe’s guard, then have a friend lead a strike against them. Look for your friend’s face on the new card.",
+      "whatsNew": [
+        "Spend one stamina to land a team finisher. Your friend’s trade shapes the move, and their personality decides how it ends.",
+        "After your first few fights, watch for a dare beneath your health bar. You can earn a reward without risking anything.",
+        "Dares can ask you to spare a foe, break a spell or win before the candle burns out. A friend who dares you grows closer if you win.",
+        "If the Bell Giant has no patrol route, a defeat now wakes you on a clear stretch of road away from him when one is nearby.",
+        "Early elite spellcasters now follow the same damage limit as other foes in your first few fights."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "b4ef52a16951d9c0f0dc18f47802118b4ae94104",
       "branch": "chore/trial-1493",
       "version": "0.1.12.22",
@@ -31,21 +49,6 @@
       "whatsNew": [
         "A gold border marks the card you’re considering. Your next empty slot shows it alongside the weapon card and earlier picks.",
         "Use Select to keep the highlighted card. With the mouse, click once to preview a different card and again to take it."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "871c8e586861b114dc5079ad5d0fb49806a61997",
-      "branch": "chore/trial-1491",
-      "version": "0.1.12.20",
-      "lifetimeBuild": 1491,
-      "id": "d41ae26977ffa0e81cde",
-      "staged": "2027-01-01T06:13:18.363Z",
-      "downloads": [],
-      "whereToLook": "Inspect Attack and Defend in your hand. Bring a wand to the hill and watch what the Grey Knight reaches for.",
-      "whatsNew": [
-        "The knight and the healer remember the weapon you carried on the hill, even after you change gear.",
-        "Attack and Defend have a backdrop of worn stone. Look for a brighter blade edge, a new guard arc and sharper ice and flames."
       ]
     }
   ]

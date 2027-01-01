@@ -1,0 +1,16 @@
+{
+  "often": [0, 0, 20, 30, 45],
+  "perClosed": 5,
+  "perCalm": 3,
+  "feints": 50,
+  "feintsFrom": 3,
+  "afterFights": 6,
+  "seesThrough": 2,
+  "doubts": 1,
+  "tooHeavy": 60,
+  "hidden": "Hard to read",
+  "hiddenWhy": "It hides what comes next. Fight its kind or read about it, and you will see it coming.",
+  "seenHidden": "It tries to hide its move. You know its ways.",
+  "seenFeint": "It makes a show of {shown}. You know better.",
+  "caught": "Feint! "
+}

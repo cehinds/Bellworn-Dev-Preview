@@ -1,18 +1,18 @@
 {
   "channel": "dev",
-  "source": "b4ef52a16951d9c0f0dc18f47802118b4ae94104",
-  "branch": "chore/trial-1493",
-  "version": "0.1.12.22",
-  "lifetimeBuild": 1493,
-  "id": "ec92b61891758326fac5",
-  "staged": "2027-01-01T09:26:54.657Z",
+  "source": "92b82da53dd48fd6212d9c58978ac439e3521e59",
+  "branch": "chore/trial-1494",
+  "version": "0.1.12.23",
+  "lifetimeBuild": 1494,
+  "id": "589e52d11c7ed9c59e08",
+  "staged": "2027-01-01T09:56:28.874Z",
   "downloads": [],
-  "whereToLook": "Choose a Warrior with the Pilgrim Longsword. On the hill, try putting more stamina into Zornhau.",
+  "whereToLook": "Break a foe’s guard, then have a friend lead a strike against them. Look for your friend’s face on the new card.",
   "whatsNew": [
-    "Your outfit stays on through character creation. Your weapon’s skill comes first, and gold marks the card you’re choosing.",
-    "Zornhau gains 2 damage with each use in a fight. Extra stamina and mana make it hit harder.",
-    "Your hill weapon is a rare version of the one you chose. Afterward, take your pack in the hospital to put your armor back on.",
-    "Some enemies bluff about their next move. Watch for a new rule when a boss enters another phase.",
-    "The guild tells you what membership costs. You get a chance to check a contract before accepting it."
+    "Spend one stamina to land a team finisher. Your friend’s trade shapes the move, and their personality decides how it ends.",
+    "After your first few fights, watch for a dare beneath your health bar. You can earn a reward without risking anything.",
+    "Dares can ask you to spare a foe, break a spell or win before the candle burns out. A friend who dares you grows closer if you win.",
+    "If the Bell Giant has no patrol route, a defeat now wakes you on a clear stretch of road away from him when one is nearby.",
+    "Early elite spellcasters now follow the same damage limit as other foes in your first few fights."
   ]
 }

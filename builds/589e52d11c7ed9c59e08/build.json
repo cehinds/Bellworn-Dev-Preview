@@ -1,0 +1,173 @@
+{
+  "loader": "tri1494.loader.js",
+  "framework": "tri1494.framework.js.unityweb",
+  "wasm": "tri1494.wasm.unityweb",
+  "version": "0.1.12.23",
+  "lifetimeBuild": 1494,
+  "data": "tri1494.data.unityweb",
+  "dataBytes": 425047319,
+  "parts": [
+    "tri1494.data.unityweb.000.bin",
+    "tri1494.data.unityweb.001.bin",
+    "tri1494.data.unityweb.002.bin",
+    "tri1494.data.unityweb.003.bin",
+    "tri1494.data.unityweb.004.bin",
+    "tri1494.data.unityweb.005.bin",
+    "tri1494.data.unityweb.006.bin",
+    "tri1494.data.unityweb.007.bin",
+    "tri1494.data.unityweb.008.bin",
+    "tri1494.data.unityweb.009.bin",
+    "tri1494.data.unityweb.010.bin",
+    "tri1494.data.unityweb.011.bin",
+    "tri1494.data.unityweb.012.bin",
+    "tri1494.data.unityweb.013.bin",
+    "tri1494.data.unityweb.014.bin",
+    "tri1494.data.unityweb.015.bin",
+    "tri1494.data.unityweb.016.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    22394135
+  ],
+  "partSha256": [
+    "5c01ca7ea63f4da674a685fd48b51ae2047ac8538ce9f5c0108781dbd25c623b",
+    "d79daf387f3b823613f43279cfb72285e8d8baecb777f65ce6aec8b1dc258983",
+    "a700f08e4ce0140c12710ac7152f545a2c386c0a7313b511707ca1b2f2889d5b",
+    "14d2917497c2c682237b3a19282cf3ebd64cf1ac6f79da6f37947e60447c30b4",
+    "59033d46c4f8e57f23659378353071f497b8e17cd25008a97443c0390ace8690",
+    "2cf876d155b4ac99806d11232b588c510b4c61cdbe7f9f0a7f5f7250cd0f9ee7",
+    "baed9c320153f1d49704d95e68edd88d64542978e03e81d536ca3eb3d4c239e4",
+    "feea588767320a415f6ead35e89e5b0c4c11ac2ff5eaa698d75c5e6a895ad904",
+    "f79417f1d5327803152b0ee2751878fa75780adc6f465f3f871182e64f42c23b",
+    "de91756e1da046366d6f71627e17e322de153d4c488a0a9a4e39ee7fe5233ac1",
+    "b61860b6f23960c2d238afc606a8083b1c126c392bb655080d4585da9974e5c2",
+    "d81b2d49f7e6160fa1cef5177bb6c349aff11e62eba95645358f41795b69e41d",
+    "9f96a922e17fe755767099a579024ec21db245b632c5fdab6d043761cda48fe5",
+    "4cca2bd8c5afae6801b94bb1f9ac94e6ab83ba26c436e3f873247ff81f8dc3d5",
+    "6a8d9f5ae98650cc98f2717eea9e977369730911a65748eefd9d68cd94d35383",
+    "27a056be3db095ce6d2a72784b4626d97b931855d47f7bfe4c1e687d72410785",
+    "55091ae888da37f159a87f814d50c97fb7044639f47a09f59484343c131a2b8f"
+  ],
+  "id": "589e52d11c7ed9c59e08",
+  "channel": "dev",
+  "source": "92b82da53dd48fd6212d9c58978ac439e3521e59",
+  "branch": "chore/trial-1494",
+  "staged": "2027-01-01T09:56:28.874Z",
+  "downloads": [],
+  "whereToLook": "Break a foe’s guard, then have a friend lead a strike against them. Look for your friend’s face on the new card.",
+  "whatsNew": [
+    "Spend one stamina to land a team finisher. Your friend’s trade shapes the move, and their personality decides how it ends.",
+    "After your first few fights, watch for a dare beneath your health bar. You can earn a reward without risking anything.",
+    "Dares can ask you to spare a foe, break a spell or win before the candle burns out. A friend who dares you grows closer if you win.",
+    "If the Bell Giant has no patrol route, a defeat now wakes you on a clear stretch of road away from him when one is nearby.",
+    "Early elite spellcasters now follow the same damage limit as other foes in your first few fights."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "589e52d11c7ed9c59e08",
+    "rawSha256": "5956879c37f27a8fe28964a75558a3a7059fa377b37ef682e92d3a47981fc57d",
+    "dataBytes": 425047319,
+    "parts": [
+      {
+        "sha256": "5c01ca7ea63f4da674a685fd48b51ae2047ac8538ce9f5c0108781dbd25c623b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d79daf387f3b823613f43279cfb72285e8d8baecb777f65ce6aec8b1dc258983",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "a700f08e4ce0140c12710ac7152f545a2c386c0a7313b511707ca1b2f2889d5b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "14d2917497c2c682237b3a19282cf3ebd64cf1ac6f79da6f37947e60447c30b4",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "59033d46c4f8e57f23659378353071f497b8e17cd25008a97443c0390ace8690",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "2cf876d155b4ac99806d11232b588c510b4c61cdbe7f9f0a7f5f7250cd0f9ee7",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "baed9c320153f1d49704d95e68edd88d64542978e03e81d536ca3eb3d4c239e4",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "feea588767320a415f6ead35e89e5b0c4c11ac2ff5eaa698d75c5e6a895ad904",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f79417f1d5327803152b0ee2751878fa75780adc6f465f3f871182e64f42c23b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "de91756e1da046366d6f71627e17e322de153d4c488a0a9a4e39ee7fe5233ac1",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b61860b6f23960c2d238afc606a8083b1c126c392bb655080d4585da9974e5c2",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d81b2d49f7e6160fa1cef5177bb6c349aff11e62eba95645358f41795b69e41d",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "9f96a922e17fe755767099a579024ec21db245b632c5fdab6d043761cda48fe5",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "4cca2bd8c5afae6801b94bb1f9ac94e6ab83ba26c436e3f873247ff81f8dc3d5",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "6a8d9f5ae98650cc98f2717eea9e977369730911a65748eefd9d68cd94d35383",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "27a056be3db095ce6d2a72784b4626d97b931855d47f7bfe4c1e687d72410785",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "55091ae888da37f159a87f814d50c97fb7044639f47a09f59484343c131a2b8f",
+        "bytes": 22394135,
+        "shared": false
+      }
+    ]
+  }
+}

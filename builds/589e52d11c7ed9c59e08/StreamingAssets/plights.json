@@ -1,0 +1,39 @@
+{
+  "rules": {
+    "round": 3, "from": 420, "to": 780, "evening": 1230,
+    "tryLeast": 60, "tryMost": 110, "seekLeast": 30, "seekMost": 70, "helpLeast": 40, "helpMost": 60,
+    "stubborn": 30, "shy": 20,
+    "aloneWell": 30, "againWell": 35, "found": 80, "helpedWell": 85, "forsakenWell": 45,
+    "waits": 180, "works": 60
+  },
+  "wagons": { "ambushed": [5, 9, 14], "settles": 40, "holds": 45, "eachGuard": 12 },
+  "helpers": [
+    { "id": "neighbor", "trade": "Visitor", "weight": 50, "says": "We’ve got it between us. Thanks for stopping." },
+    { "id": "guard", "trade": "Warden", "weight": 25, "says": "It’s in hand. Mind the road." },
+    { "id": "adventurer", "trade": "Pathfinder", "weight": 25, "says": "I was passing anyway. We’re nearly done." }
+  ],
+  "hail": ["Wait! Have you got a moment?", "You there! Please, hold on!", "Sorry, could you stop a second?"],
+  "come": "I’ll come with you",
+  "later": "Not now",
+  "glad": "Thank you. It’s this way.",
+  "goesOn": ["I’ll ask further on, then.", "All right. Somebody will come.", "Never mind. I’ll try the next one."],
+  "stories": [
+    { "id": "glassOrchard", "tries": "Hold still, you stupid apple.", "asks": "“You look quick. I’m trying to catch a glass apple for my sister, and I’ve dropped eleven. Would you try one?”", "over": "“Got one! Look at it. Not a scratch.”", "lost": "“That was the last ripe one. I’ll bring her the cloak. It glitters, at least.”" },
+    { "id": "burnerHut", "tries": "Don’t you flare up on me now.", "asks": "“My mound’s about to flare and I’ve only got two arms. Could you come and rake the other side?”", "over": "“It’s burning low and even now. That’s a winter’s charcoal.”", "lost": "“It flared. Three weeks of wood, gone in a breath. I’ll stack it again.”" },
+    { "id": "tinkersWell", "tries": "Nearly. Nearly had the handle.", "asks": "“My rope broke and all my tools are down a well. Are you any good at climbing?”", "over": "“Every tool’s back. Even the one I never liked.”", "lost": "“They’ve sunk in the mud. I’ll borrow a hammer and start over.”" },
+    { "id": "tollChild", "tries": "He said he’d be back by now.", "asks": "“My brother went to look at the hills and he’s not back. Can you look too? You’re taller.”", "over": "“He came back! He’d found a frog. That’s why it took so long.”", "lost": "“He’s still not back. Mother’s out looking now. I have to stay here so he finds the place.”" },
+    { "id": "oakJudge", "tries": "Why would she carve it here?", "asks": "“I’m paid to fell an oak, and it’s got my mother’s name in it. I can’t think straight. Would you have a look?”", "over": "“It stays up. I’ve told them to take the next one.”", "lost": "“I cut it down. They were waiting. I kept the piece with her name.”" },
+    { "id": "lostHerbalist", "tries": "Left at the wall. Always left.", "asks": "“I’ve walked in a circle since this morning. Would you go ahead of me, so I can’t turn round?”", "over": "“I’m out! I tied my basket string to a tree. Should have thought of it sooner.”", "lost": "“I lost the basket and both my shoes. But I’m out, and I’m not going back in for them.”" },
+    { "id": "windPiper", "tries": "Come on. One note.", "asks": "“My pipe’s split and the flock won’t come to anything else. Have you got steady hands?”", "over": "“They came back, all of them. They look so pleased with themselves.”", "lost": "“Four are still out there in the fog. I’ll hear them at night, I expect.”" },
+    { "id": "peatCutter", "tries": "I’m not looking at you. I’m just digging.", "asks": "“There’s somebody in my peat. Dead a long time, I think. I don’t want to be alone with him.”", "over": "“We’ve laid him up on the dry ground. Somebody will know whose keys those are.”", "lost": "“The bank came down on him again. Maybe he wanted it that way.”" },
+    { "id": "kiteLetter", "tries": "A bit higher. So he can see it.", "asks": "“I’m trying to find which of those mounds is my husband’s. Would you help me read the stones?”", "over": "“It’s the small one, by the thorn tree. Of course it is. He hated the wind.”", "lost": "“The string broke. It went off over the hills. Perhaps that’s how it gets to him.”" },
+    { "id": "tithePig", "tries": "Down! Down, you great lump!", "asks": "“There’s a pig on my barn. Don’t laugh. Can you help me get her down before the tithe man comes?”", "over": "“She walked down by herself in the end. Looked at me as if I’d been the one up there.”", "lost": "“She went through the roof. She’s fine. The roof isn’t.”" },
+    { "id": "seedVault", "tries": "It moved. I’m sure it moved.", "asks": "“There’s seed under a stone door, and my back’s no use any more. Have you got a strong one?”", "over": "“It’s open. Dry as the day he shut it. I’ll sow the first row tomorrow.”", "lost": "“The hinge broke and the water got in. Forty years dry, and I drown it.”" },
+    { "id": "millWheel", "tries": "Come out of there, you lump of wood.", "asks": "“There’s a tree stuck in my mill wheel and sixty people waiting for bread. Can you hold a rope?”", "over": "“Hear that? She’s turning. Come by tomorrow, there’ll be bread.”", "lost": "“Two paddles broke. No bread this week. I’ve told them already, and it wasn’t nice.”" },
+    { "id": "bellRinger", "tries": "Once more. Once more, old arms.", "asks": "“There are people up in the fog and I can’t feel my hands. Would you come and ring the bell?”", "over": "“They’re down. All six. They came straight to the bell.”", "lost": "“Five came down. They’re going up for the other one when it clears.”" },
+    { "id": "deafMiner", "tries": "There. There it is again.", "asks": "“I can feel somebody knocking in the rock, but I’m deaf. I need somebody with ears.”", "over": "“It was knocking! We got two of them out. I’ve never been hugged so hard.”", "lost": "“It stopped. We’re still digging. I won’t tell anybody it was nothing.”" },
+    { "id": "reedFerryman", "tries": "You’d float if you wanted to.", "asks": "“The river moved and left my boat behind. Could you help me push it over there?”", "over": "“She’s afloat. My passengers have stopped shouting, too.”", "lost": "“They went round on foot. I’ll wait. The river always comes back.”" },
+    { "id": "eelBride", "tries": "This way. This one’s real.", "asks": "“There are lights on the water and they lead people under. Will you come and hold the lantern while I call?”", "over": "“Somebody came out tonight. Not him. But somebody.”", "lost": "“Mine blew out. I’ll light it again tomorrow. I always do.”" },
+    { "id": "heronPole", "tries": "That one goes… no. There.", "asks": "“Somebody’s moved the poles that mark the safe path. I can’t put them all back before dark. Can you help?”", "over": "“All back where they belong. You can walk it in the dark now.”", "lost": "“I only got half of them. I’ve hung a rag on the last good one. Don’t go past the rag.”" }
+  ]
+}
