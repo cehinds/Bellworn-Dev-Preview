@@ -1,0 +1,171 @@
+{
+  "loader": "tri1499.loader.js",
+  "framework": "tri1499.framework.js.unityweb",
+  "wasm": "tri1499.wasm.unityweb",
+  "version": "0.1.12.28",
+  "lifetimeBuild": 1499,
+  "data": "tri1499.data.unityweb",
+  "dataBytes": 425448821,
+  "parts": [
+    "tri1499.data.unityweb.000.bin",
+    "tri1499.data.unityweb.001.bin",
+    "tri1499.data.unityweb.002.bin",
+    "tri1499.data.unityweb.003.bin",
+    "tri1499.data.unityweb.004.bin",
+    "tri1499.data.unityweb.005.bin",
+    "tri1499.data.unityweb.006.bin",
+    "tri1499.data.unityweb.007.bin",
+    "tri1499.data.unityweb.008.bin",
+    "tri1499.data.unityweb.009.bin",
+    "tri1499.data.unityweb.010.bin",
+    "tri1499.data.unityweb.011.bin",
+    "tri1499.data.unityweb.012.bin",
+    "tri1499.data.unityweb.013.bin",
+    "tri1499.data.unityweb.014.bin",
+    "tri1499.data.unityweb.015.bin",
+    "tri1499.data.unityweb.016.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    22795637
+  ],
+  "partSha256": [
+    "18753394e7270ad890d7c9df112fd5937afd2ac764da9839556f15cb10403858",
+    "c35b587374b6d19feb0df78dce10b4af1ad7411bd8aae1b3b5d07d89ad43cabc",
+    "d96cd46409b8cf3ef50e444d606897ea798eb77eedc52ac5f751f299a9ecc1f5",
+    "e3bea8634fc3c43f36012f4d9d304d05238e4a72a97d4d5b2710275f135072f4",
+    "87df1744241de4de625763fc33801f0c7b5a8a5790fe3d107cffbe6113503bea",
+    "6018c21aea358a9442b7abb1c233fae66c683ec2f243c879cde7773dfb4b9f29",
+    "73d149984cc70d639a506db51626310e58a4e8ca594e9187d1e3568ac7f29401",
+    "b1a199f3e5b4d5d578e5fa7789eb138a9fdb85822609666fa17357e3692da1e9",
+    "efae0e1aff24a87ad7f554a68f9dcd7c46cbec42c7c92260de3ede05904e3cb7",
+    "35f141bb984447ef02fd340b1185abefb99af89ebef0ed9a36192b8e7e57c1c7",
+    "1e92769e6b487c548822797d8893c2487e7c0af0aef3fa9c7c1bc131af7e7380",
+    "bdf7fa2ea1e33a336f2a4661fdfd93fa8e1f996a45919930125096df26fe43ca",
+    "d4c5868f29bf61b4fe3e744e52cd0e6b3d0bb7c727e4170f7b9e7f4108fd86f3",
+    "650d32826c45c0650842ac42f47c5f87664ce0884aef899be2dc2775ec640d2c",
+    "583a1bb1da4a5b17c090639b05a7f1d4240664f2696a0dca6b0eac8604011ddd",
+    "db019b8ce7536da1a393785f34272be277a5368c36aca413e9569680119352c6",
+    "e8062633a7565376c5c3fb4f73801662f1201c1cde666e851fb1a619e2b65b4b"
+  ],
+  "id": "f2c009d705c03ce0d55b",
+  "channel": "dev",
+  "source": "6e688577f90ba9d41937bdb7c52fa82af95313f4",
+  "branch": "chore/trial-1499",
+  "staged": "2027-01-01T13:07:07.048Z",
+  "downloads": [],
+  "whereToLook": "Follow a road into a walled town on a new journey. In a party fight, check the turn order after a companion takes a hit to a weakness.",
+  "whatsNew": [
+    "On new maps, roads bend toward town gates where the terrain allows. Existing journeys keep their roads.",
+    "A carriage driver can set up just beyond the bend. This restores missing routes and encounters on the road to Highwater.",
+    "A combat preview now remembers which companions already lost time to a weak spot this turn."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "f2c009d705c03ce0d55b",
+    "rawSha256": "2a80c8d879a9493ed0df15b633a27e898592eec30d49b3db6fb5f8fd4c29ddb1",
+    "dataBytes": 425448821,
+    "parts": [
+      {
+        "sha256": "18753394e7270ad890d7c9df112fd5937afd2ac764da9839556f15cb10403858",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c35b587374b6d19feb0df78dce10b4af1ad7411bd8aae1b3b5d07d89ad43cabc",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d96cd46409b8cf3ef50e444d606897ea798eb77eedc52ac5f751f299a9ecc1f5",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e3bea8634fc3c43f36012f4d9d304d05238e4a72a97d4d5b2710275f135072f4",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "87df1744241de4de625763fc33801f0c7b5a8a5790fe3d107cffbe6113503bea",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "6018c21aea358a9442b7abb1c233fae66c683ec2f243c879cde7773dfb4b9f29",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "73d149984cc70d639a506db51626310e58a4e8ca594e9187d1e3568ac7f29401",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b1a199f3e5b4d5d578e5fa7789eb138a9fdb85822609666fa17357e3692da1e9",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "efae0e1aff24a87ad7f554a68f9dcd7c46cbec42c7c92260de3ede05904e3cb7",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "35f141bb984447ef02fd340b1185abefb99af89ebef0ed9a36192b8e7e57c1c7",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1e92769e6b487c548822797d8893c2487e7c0af0aef3fa9c7c1bc131af7e7380",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "bdf7fa2ea1e33a336f2a4661fdfd93fa8e1f996a45919930125096df26fe43ca",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d4c5868f29bf61b4fe3e744e52cd0e6b3d0bb7c727e4170f7b9e7f4108fd86f3",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "650d32826c45c0650842ac42f47c5f87664ce0884aef899be2dc2775ec640d2c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "583a1bb1da4a5b17c090639b05a7f1d4240664f2696a0dca6b0eac8604011ddd",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "db019b8ce7536da1a393785f34272be277a5368c36aca413e9569680119352c6",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e8062633a7565376c5c3fb4f73801662f1201c1cde666e851fb1a619e2b65b4b",
+        "bytes": 22795637,
+        "shared": false
+      }
+    ]
+  }
+}
