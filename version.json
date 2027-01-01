@@ -1,16 +1,16 @@
 {
   "channel": "dev",
-  "source": "c222e88d256c9c7e79b6288f5bc18df71d9b8788",
-  "branch": "chore/trial-1488",
-  "version": "0.1.12.17",
-  "lifetimeBuild": 1488,
-  "id": "158763f4f32d86d3797e",
-  "staged": "2027-01-01T04:14:44.120Z",
+  "source": "19ffaaa3675b8af3cff5b2580eb25dffbf9697d5",
+  "branch": "chore/trial-1489",
+  "version": "0.1.12.18",
+  "lifetimeBuild": 1489,
+  "id": "0ba4829cfa8e0b8e1adc",
+  "staged": "2027-01-01T05:03:22.428Z",
   "downloads": [],
-  "whereToLook": "Try the Mage’s Appearance tab, then switch to Equipment to see the staff again.",
+  "whereToLook": "Try a new hairstyle on the Mage. Switch to Equipment to put the hat and staff back on.",
   "whatsNew": [
-    "Weapons and quivers stay out of the way while you adjust your hero’s appearance.",
-    "Sell your starting offhand weapon and buy another of the same kind. The replacement now adds its skill to your draw pile.",
-    "Enemies show when they resist Stun or Poison, including when a spell has several effects."
+    "The Mage borrows a hat-free robe in Appearance so you can see the whole haircut.",
+    "Thornguard now shows its counterattack damage and whether the attacker resisted the poison together.",
+    "The Bell Giant lasts longer against a party. With three stamina you can cut the rope twice and drop the bell in a single turn."
   ]
 }

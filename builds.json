@@ -2,6 +2,22 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "19ffaaa3675b8af3cff5b2580eb25dffbf9697d5",
+      "branch": "chore/trial-1489",
+      "version": "0.1.12.18",
+      "lifetimeBuild": 1489,
+      "id": "0ba4829cfa8e0b8e1adc",
+      "staged": "2027-01-01T05:03:22.428Z",
+      "downloads": [],
+      "whereToLook": "Try a new hairstyle on the Mage. Switch to Equipment to put the hat and staff back on.",
+      "whatsNew": [
+        "The Mage borrows a hat-free robe in Appearance so you can see the whole haircut.",
+        "Thornguard now shows its counterattack damage and whether the attacker resisted the poison together.",
+        "The Bell Giant lasts longer against a party. With three stamina you can cut the rope twice and drop the bell in a single turn."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "c222e88d256c9c7e79b6288f5bc18df71d9b8788",
       "branch": "chore/trial-1488",
       "version": "0.1.12.17",
@@ -32,25 +48,6 @@
         "Held cards count down the turns left. Fight logs take less space in your save.",
         "Five class trials have new targets. A trial already in progress keeps its original rules.",
         "If your helper dies before you get back, the errand stays open. You can ask someone else for help."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "3c6a41d567c581405ab4f829d4299a32234abeb1",
-      "branch": "chore/trial-1486",
-      "version": "0.1.12.15",
-      "lifetimeBuild": 1486,
-      "id": "ff207a174859abd99ba0",
-      "staged": "2027-01-01T03:07:48.794Z",
-      "downloads": [],
-      "whereToLook": "Check a healing skill’s stamina cost before you play it. After the fight, read a quest scroll and see what the giver pays.",
-      "whatsNew": [
-        "Strong healing and mana skills cost more stamina. Practice reduces the strain and lets you use them again in the same fight.",
-        "Tired guards can help. Your party can go around stakes, and a runner who fled the fight stays gone.",
-        "Quest scrolls put the job and its pay together. When you turn one in, the giver tells you what you earned.",
-        "A foe that resists part of a spell can still suffer the rest. Watch for the status that got through.",
-        "Level-six lairs and Tide are easier to survive. Veterans make the Witness, Drake and Sexton tougher.",
-        "When you resume a fight saved before the healing changes, you keep the old costs until that fight ends."
       ]
     }
   ]
