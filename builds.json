@@ -2,6 +2,21 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "f45cc328bc3b5abc8fa756701f98a2b6330ed2c1",
+      "branch": "chore/trial-1490",
+      "version": "0.1.12.19",
+      "lifetimeBuild": 1490,
+      "id": "7a26acb2f584989f75fd",
+      "staged": "2027-01-01T05:31:56.600Z",
+      "downloads": [],
+      "whereToLook": "Try a new haircut on the Mage, return to Body, then compare your Class and Hill stats on Confirm.",
+      "whatsNew": [
+        "Confirm now shows health, stamina per turn and mana side by side for your chosen gear and the first fight.",
+        "The Mage takes off the hat in the Appearance portrait as well as the full-length view. Your outfit returns in Equipment."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "19ffaaa3675b8af3cff5b2580eb25dffbf9697d5",
       "branch": "chore/trial-1489",
       "version": "0.1.12.18",
@@ -30,24 +45,6 @@
         "Weapons and quivers stay out of the way while you adjust your hero’s appearance.",
         "Sell your starting offhand weapon and buy another of the same kind. The replacement now adds its skill to your draw pile.",
         "Enemies show when they resist Stun or Poison, including when a spell has several effects."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "330361fe5ace655ef8bdb945da743eab05ac0138",
-      "branch": "chore/trial-1487",
-      "version": "0.1.12.16",
-      "lifetimeBuild": 1487,
-      "id": "fd22097d66fa2b512077",
-      "staged": "2027-01-01T03:43:07.093Z",
-      "downloads": [],
-      "whereToLook": "On the Skills screen, use the arrows to browse spells. Your starting deck stays the same until you pick a card.",
-      "whatsNew": [
-        "The Skills arrows now turn the page. Your hero’s boots and weapon stay clear of the cards.",
-        "Open quest scrolls, guild cards and blueprints from your pack. Close one to return to the same row.",
-        "Held cards count down the turns left. Fight logs take less space in your save.",
-        "Five class trials have new targets. A trial already in progress keeps its original rules.",
-        "If your helper dies before you get back, the errand stays open. You can ask someone else for help."
       ]
     }
   ]

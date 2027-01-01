@@ -1,16 +1,15 @@
 {
   "channel": "dev",
-  "source": "19ffaaa3675b8af3cff5b2580eb25dffbf9697d5",
-  "branch": "chore/trial-1489",
-  "version": "0.1.12.18",
-  "lifetimeBuild": 1489,
-  "id": "0ba4829cfa8e0b8e1adc",
-  "staged": "2027-01-01T05:03:22.428Z",
+  "source": "f45cc328bc3b5abc8fa756701f98a2b6330ed2c1",
+  "branch": "chore/trial-1490",
+  "version": "0.1.12.19",
+  "lifetimeBuild": 1490,
+  "id": "7a26acb2f584989f75fd",
+  "staged": "2027-01-01T05:31:56.600Z",
   "downloads": [],
-  "whereToLook": "Try a new hairstyle on the Mage. Switch to Equipment to put the hat and staff back on.",
+  "whereToLook": "Try a new haircut on the Mage, return to Body, then compare your Class and Hill stats on Confirm.",
   "whatsNew": [
-    "The Mage borrows a hat-free robe in Appearance so you can see the whole haircut.",
-    "Thornguard now shows its counterattack damage and whether the attacker resisted the poison together.",
-    "The Bell Giant lasts longer against a party. With three stamina you can cut the rope twice and drop the bell in a single turn."
+    "Confirm now shows health, stamina per turn and mana side by side for your chosen gear and the first fight.",
+    "The Mage takes off the hat in the Appearance portrait as well as the full-length view. Your outfit returns in Equipment."
   ]
 }
