@@ -1,15 +1,15 @@
 {
   "channel": "dev",
-  "source": "871c8e586861b114dc5079ad5d0fb49806a61997",
-  "branch": "chore/trial-1491",
-  "version": "0.1.12.20",
-  "lifetimeBuild": 1491,
-  "id": "d41ae26977ffa0e81cde",
-  "staged": "2027-01-01T06:13:18.363Z",
+  "source": "21b80ebe0d528ce657ecde151ba15133b57af705",
+  "branch": "chore/trial-1492",
+  "version": "0.1.12.21",
+  "lifetimeBuild": 1492,
+  "id": "a8ad037648919466127e",
+  "staged": "2027-01-01T06:50:51.098Z",
   "downloads": [],
-  "whereToLook": "Inspect Attack and Defend in your hand. Bring a wand to the hill and watch what the Grey Knight reaches for.",
+  "whereToLook": "On Skills, choose your cards one at a time. Try moving among the small cards with the arrow keys.",
   "whatsNew": [
-    "The knight and the healer remember the weapon you carried on the hill, even after you change gear.",
-    "Attack and Defend have a backdrop of worn stone. Look for a brighter blade edge, a new guard arc and sharper ice and flames."
+    "A gold border marks the card you’re considering. Your next empty slot shows it alongside the weapon card and earlier picks.",
+    "Use Select to keep the highlighted card. With the mouse, click once to preview a different card and again to take it."
   ]
 }
