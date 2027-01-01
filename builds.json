@@ -2,6 +2,21 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "1f636df044a55256c8827db6859ae4ee7e7fc9cd",
+      "branch": "chore/trial-1505",
+      "version": "0.1.12.34",
+      "lifetimeBuild": 1505,
+      "id": "f6e8f5b1326e2c75a575",
+      "staged": "2027-01-01T16:52:00.832Z",
+      "downloads": [],
+      "whereToLook": "Face a Briar Hermit and open the combat log after your first move. If the Hart answers the call, check the list again.",
+      "whatsNew": [
+        "The combat log names reinforcements when they join the fight. If you stop a call, that creature stays out of the log.",
+        "A Briar Hart, Valkyrie Shade or Ashen Drake no longer leaves before it arrives. Old entries stay as written."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "f5918959ccaf25babd355216c93ce7fa453bb121",
       "branch": "chore/trial-1504",
       "version": "0.1.12.33",
@@ -29,22 +44,6 @@
         "Long combat messages now keep the opening words in view. An ellipsis shows when there’s more to read.",
         "Click a line or choose Open during the fight to see the complete entry.",
         "When you scroll back, the newer marker has its own space. In very tight corners, the words take priority."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "99ae4ad29f2b28c001ef5664364d47463fd1fe3f",
-      "branch": "chore/trial-1502",
-      "version": "0.1.12.31",
-      "lifetimeBuild": 1502,
-      "id": "72f9190ff7b26a080406",
-      "staged": "2027-01-01T15:11:05.364Z",
-      "downloads": [],
-      "whereToLook": "Watch your stamina with Somebody Else’s Pocket or Rung and Paid For. Try a Bloodied trial with a teacher on the road.",
-      "whatsNew": [
-        "Both cards can appear while you still have the 3 stamina to play them. They also appear when your mana runs low.",
-        "New Bloodied trials for classes found on your journey begin at 16% health, down from 18%.",
-        "If you saved during a trial, that attempt keeps its original starting health. The new amount applies on your next attempt."
       ]
     }
   ]

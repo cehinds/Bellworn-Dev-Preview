@@ -1,15 +1,15 @@
 {
   "channel": "dev",
-  "source": "f5918959ccaf25babd355216c93ce7fa453bb121",
-  "branch": "chore/trial-1504",
-  "version": "0.1.12.33",
-  "lifetimeBuild": 1504,
-  "id": "3b77130d10cb8486c1f9",
-  "staged": "2027-01-01T16:12:53.639Z",
+  "source": "1f636df044a55256c8827db6859ae4ee7e7fc9cd",
+  "branch": "chore/trial-1505",
+  "version": "0.1.12.34",
+  "lifetimeBuild": 1505,
+  "id": "f6e8f5b1326e2c75a575",
+  "staged": "2027-01-01T16:52:00.832Z",
   "downloads": [],
-  "whereToLook": "On the hill, play a card and open the combat log. Check the place above the exchange and beside the fight in the list.",
+  "whereToLook": "Face a Briar Hermit and open the combat log after your first move. If the Hart answers the call, check the list again.",
   "whatsNew": [
-    "The opening fight now names the hill above the city. The same place appears when you return there in a Blood Trial dream.",
-    "The hill fight no longer shows a false midnight. Fights on your journey keep their day and time."
+    "The combat log names reinforcements when they join the fight. If you stop a call, that creature stays out of the log.",
+    "A Briar Hart, Valkyrie Shade or Ashen Drake no longer leaves before it arrives. Old entries stay as written."
   ]
 }
