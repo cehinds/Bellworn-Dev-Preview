@@ -1,0 +1,182 @@
+{
+  "loader": "tri1514.loader.js",
+  "framework": "tri1514.framework.js.unityweb",
+  "wasm": "tri1514.wasm.unityweb",
+  "version": "0.1.12.43",
+  "lifetimeBuild": 1514,
+  "data": "tri1514.data.unityweb",
+  "dataBytes": 430503655,
+  "parts": [
+    "tri1514.data.unityweb.000.bin",
+    "tri1514.data.unityweb.001.bin",
+    "tri1514.data.unityweb.002.bin",
+    "tri1514.data.unityweb.003.bin",
+    "tri1514.data.unityweb.004.bin",
+    "tri1514.data.unityweb.005.bin",
+    "tri1514.data.unityweb.006.bin",
+    "tri1514.data.unityweb.007.bin",
+    "tri1514.data.unityweb.008.bin",
+    "tri1514.data.unityweb.009.bin",
+    "tri1514.data.unityweb.010.bin",
+    "tri1514.data.unityweb.011.bin",
+    "tri1514.data.unityweb.012.bin",
+    "tri1514.data.unityweb.013.bin",
+    "tri1514.data.unityweb.014.bin",
+    "tri1514.data.unityweb.015.bin",
+    "tri1514.data.unityweb.016.bin",
+    "tri1514.data.unityweb.017.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    2684647
+  ],
+  "partSha256": [
+    "1f2e0eec0c5a8f2a7b926a10bcf380923256ba5a5fb0cb5de933bd2aac522767",
+    "c3d3aa3d9eab892a91d28d3066e9cc1a88199a48819a9eec9a1ba0a0daeb90db",
+    "4f380880443723330cc5c23803bcbb30fdcbebffe53d1ebcb92085b35e87274a",
+    "5ebd41be35dbcb08547c26553569c526ce49793cb8a2edf8aeb9149f72e89a98",
+    "46e3eb6d470b86c2a03a25daacc6c16112264bea870f4e6cc874de3c6d295664",
+    "48e83e11d6e09050380a607c45b1e63e7cddc228b8d0cf7aec22771da7d9226f",
+    "0924c584a35dca18fea3fe5f65894b41952f66c3048dda4f233c2d127958ed11",
+    "41f755e6ee00b9452ee18132b4b5589d80ccf861335a90bc995feda2e24f5641",
+    "561d929979c4720e9ec7e310b2ada92234cb0615f531fb9cd4e839ebbc5ef643",
+    "1680971401044e9a63f6df0f4264caa8d82b9c718a927bca6779dbc157c519fc",
+    "40f8da6324eedd6cc84c14143db52b8f1dcc8165ce378b5e2fec93ad1f025002",
+    "a21385dd98999355ac272f0aecf753b608289d6dd7c21adb62059f1f52f77905",
+    "f5230375a499349d2dabefb7ef1851b3120cd306925a20f6e15ff5d5d02fe486",
+    "6d7e1a0808a2e23858597cdb700dcd90783c4b8dab1899f1e54b4983284ab595",
+    "3563e59b71e2f21d9525b850e23fa2a06ace896f5b997ed1327654b59da2b6a0",
+    "1f451d4e47a131201bd1591407233e623bfee5a3b22dafae23fbb42c8b18be1c",
+    "26c29b66bd49158138af6f0fa86c03605f2916d7820d9f5d7e5e8ea390ac1679",
+    "65d8704f0e4ec6345395523ace479b8d887c382af111c62137c074a4a0fc325b"
+  ],
+  "id": "0a795c960a206d2d00e2",
+  "channel": "dev",
+  "source": "b085bc94f14958115773f8c2ed476392fdb8f594",
+  "branch": "chore/trial-1514",
+  "staged": "2027-01-01T23:53:15.399Z",
+  "downloads": [],
+  "whereToLook": "In Equipment, choose Cloth and Trim below Armor. Try different colors and swap weapons or armor to see what stays.",
+  "whatsNew": [
+    "The Equipment and Appearance screens share the same clothing colors.",
+    "All four versions of Zornhau cost one SP and strike in melee. Each use still adds two damage.",
+    "Attack reduces incoming Smash damage even when you still have Block from an earlier card.",
+    "Spare Block can stop the last two points of damage from a heavy blade.",
+    "Stolen supplies keep their owners when you put them in storage and take some back.",
+    "Residents who just walked indoors stay inside when you load the game."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "0a795c960a206d2d00e2",
+    "rawSha256": "cccbcb34f225dcd60fcb363b3a10e99ad95bd5a6418a25b0f5684b12c14434e3",
+    "dataBytes": 430503655,
+    "parts": [
+      {
+        "sha256": "1f2e0eec0c5a8f2a7b926a10bcf380923256ba5a5fb0cb5de933bd2aac522767",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c3d3aa3d9eab892a91d28d3066e9cc1a88199a48819a9eec9a1ba0a0daeb90db",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "4f380880443723330cc5c23803bcbb30fdcbebffe53d1ebcb92085b35e87274a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "5ebd41be35dbcb08547c26553569c526ce49793cb8a2edf8aeb9149f72e89a98",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "46e3eb6d470b86c2a03a25daacc6c16112264bea870f4e6cc874de3c6d295664",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "48e83e11d6e09050380a607c45b1e63e7cddc228b8d0cf7aec22771da7d9226f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "0924c584a35dca18fea3fe5f65894b41952f66c3048dda4f233c2d127958ed11",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "41f755e6ee00b9452ee18132b4b5589d80ccf861335a90bc995feda2e24f5641",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "561d929979c4720e9ec7e310b2ada92234cb0615f531fb9cd4e839ebbc5ef643",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1680971401044e9a63f6df0f4264caa8d82b9c718a927bca6779dbc157c519fc",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "40f8da6324eedd6cc84c14143db52b8f1dcc8165ce378b5e2fec93ad1f025002",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "a21385dd98999355ac272f0aecf753b608289d6dd7c21adb62059f1f52f77905",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f5230375a499349d2dabefb7ef1851b3120cd306925a20f6e15ff5d5d02fe486",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "6d7e1a0808a2e23858597cdb700dcd90783c4b8dab1899f1e54b4983284ab595",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "3563e59b71e2f21d9525b850e23fa2a06ace896f5b997ed1327654b59da2b6a0",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1f451d4e47a131201bd1591407233e623bfee5a3b22dafae23fbb42c8b18be1c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "26c29b66bd49158138af6f0fa86c03605f2916d7820d9f5d7e5e8ea390ac1679",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "65d8704f0e4ec6345395523ace479b8d887c382af111c62137c074a4a0fc325b",
+        "bytes": 2684647,
+        "shared": false
+      }
+    ]
+  }
+}

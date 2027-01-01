@@ -1,0 +1,56 @@
+{
+  "rules": { "replaceDays": 12, "stolenDays": 30, "brokenPercent": 45, "carriedPercent": 20, "looseLeast": 2, "looseMost": 7, "most": 400 },
+  "makes": [
+    { "id": "sword", "of": ["Blade:iron|Grip:bone", "Blade:iron|Grip:lead", "Blade:bone|Grip:hide"] },
+    { "id": "shielded", "of": ["Blade:iron|Grip:bone|Plate:oak", "Blade:iron|Grip:lead|Plate:ash", "Grip:lead|Head:slate|Plate:ash"] },
+    { "id": "axe", "of": ["Blade:iron|Grip:lead|Head:granite", "Blade:slate|Grip:hide|Head:slate"] },
+    { "id": "pole", "of": ["Blade:iron|Haft:pine|Haft:pine", "Blade:bone|Haft:oak|Haft:pine", "Blade:iron|Haft:pine|Head:granite"] },
+    { "id": "great", "of": ["Blade:bone|Blade:iron|Grip:lead", "Haft:pine|Head:granite|Head:granite", "Haft:oak|Head:limestone|Head:iron"] },
+    { "id": "hammer", "of": ["Grip:lead|Head:granite", "Grip:hide|Head:limestone", "Haft:pine|Head:granite"] },
+    { "id": "knives", "of": ["Blade:bone|Blade:bone|Grip:hide|Grip:hide", "Blade:iron|Blade:bone|Grip:hide|Grip:lead"] },
+    { "id": "bow", "of": ["Cord:flax|Rod:oak", "Cord:wool|Rod:oak", "Cord:flax|Rod:ash"] },
+    { "id": "staff", "of": ["Haft:oak|Lens:glass", "Haft:pine|Rune:bone", "Haft:pine|Lens:glass"] },
+    { "id": "rod", "of": ["Grip:hide|Rune:bone", "Grip:copper|Lens:glass"] },
+    { "id": "book", "of": ["Rune:bone|Sheet:hide|Sheet:hide", "Rune:bone|Sheet:flax|Sheet:flax"] },
+    { "id": "mail", "of": ["Lining:wool|Ring:iron|Ring:iron", "Lining:hide|Ring:iron|Ring:copper"] },
+    { "id": "plate", "of": ["Lining:flax|Plate:oak|Plate:copper", "Lining:hide|Plate:ash|Plate:oak"] },
+    { "id": "coat", "of": ["Lining:wool|Sheet:hide|Sheet:hide", "Lining:flax|Sheet:hide|Sheet:leather"] },
+    { "id": "robe", "of": ["Lining:flax|Sheet:wool|Sheet:wool", "Lining:wool|Sheet:flax|Sheet:flax"] },
+    { "id": "trinket", "of": ["Ring:copper|Wire:copper", "Cord:flax|Rune:bone", "Cord:leather|Rune:horn", "Ring:iron|Wire:copper"] }
+  ],
+  "people": [
+    { "who": ["Warden"], "armed": true, "weapon": ["shielded"], "armor": ["mail", "coat"], "charm": ["trinket"], "weaponPercent": 100, "armorPercent": 100, "charmPercent": 12 },
+    { "who": ["Pathfinder", "Hunter"], "armed": true, "weapon": ["bow", "axe", "pole"], "armor": ["coat"], "charm": ["trinket"], "weaponPercent": 100, "armorPercent": 75, "charmPercent": 25 },
+    { "who": ["Reaver", "Barbarian", "Fighter", "Paladin"], "armed": true, "weapon": ["great", "sword", "shielded"], "armor": ["mail", "plate", "coat"], "charm": ["trinket"], "weaponPercent": 100, "armorPercent": 90, "charmPercent": 30 },
+    { "who": ["Rogue", "Thief", "Spellsword", "Monk"], "armed": true, "weapon": ["knives", "sword"], "armor": ["coat"], "charm": ["trinket"], "weaponPercent": 100, "armorPercent": 80, "charmPercent": 40 },
+    { "who": ["Arcanist", "Starseer", "Healer", "Cleric", "Wizard"], "weapon": ["staff", "rod", "book"], "armor": ["robe"], "charm": ["trinket"], "weaponPercent": 60, "armorPercent": 60, "charmPercent": 40 },
+    { "who": ["Archivist", "Steward"], "weapon": ["book"], "armor": ["robe"], "charm": ["trinket"], "weaponPercent": 20, "armorPercent": 50, "charmPercent": 45 },
+    { "who": ["Merchant"], "weapon": ["knives"], "armor": ["coat"], "charm": ["trinket"], "weaponPercent": 20, "armorPercent": 45, "charmPercent": 65 },
+    { "who": ["Artisan", "Apprentice"], "weapon": ["hammer"], "armor": ["coat"], "charm": ["trinket"], "weaponPercent": 45, "armorPercent": 25, "charmPercent": 15 },
+    { "who": [], "weapon": ["knives", "hammer"], "armor": ["coat", "robe"], "charm": ["trinket"], "weaponPercent": 20, "armorPercent": 25, "charmPercent": 20 }
+  ],
+  "foes": [
+    { "who": ["bellKeeper", "carrionHeadsman", "veiledJusticiar"], "weapon": ["great"], "armor": ["mail", "coat"], "charm": ["trinket"], "weaponPercent": 100, "armorPercent": 50, "charmPercent": 15 },
+    { "who": ["glassRegent", "courtDuelist", "wanderingSoldier"], "weapon": ["sword", "shielded"], "armor": ["coat", "mail"], "charm": ["trinket"], "weaponPercent": 100, "armorPercent": 50, "charmPercent": 15 },
+    { "who": ["wyrmAspirant", "wyrmLord", "alderMaskHarvester", "tollgateHookman", "lastWatch"], "weapon": ["pole"], "armor": ["mail", "coat"], "charm": ["trinket"], "weaponPercent": 100, "armorPercent": 50, "charmPercent": 15 },
+    { "who": ["chainScavenger", "waxsealBailiff", "rimewheelPenitent", "ferrumVotary", "livingArmor"], "weapon": ["axe"], "armor": ["mail", "coat"], "charm": ["trinket"], "weaponPercent": 100, "armorPercent": 50, "charmPercent": 15 },
+    { "who": ["reedpipePoacher"], "weapon": ["bow"], "armor": ["coat"], "charm": ["trinket"], "weaponPercent": 100, "armorPercent": 50, "charmPercent": 15 },
+    { "who": ["courtSurgeon", "mirrorFanAbbess"], "weapon": ["knives"], "armor": ["robe"], "charm": ["trinket"], "weaponPercent": 100, "armorPercent": 50, "charmPercent": 15 },
+    { "who": ["eclipseCantor", "briarHermit", "hollowAstronomer", "thornMatriarch"], "weapon": ["staff"], "armor": ["robe"], "charm": ["trinket"], "weaponPercent": 100, "armorPercent": 50, "charmPercent": 20 },
+    { "who": ["stitchedKing", "marrowOrganist", "furnaceSaint"], "weapon": ["rod"], "armor": ["robe"], "charm": ["trinket"], "weaponPercent": 100, "armorPercent": 40, "charmPercent": 20 },
+    { "who": ["mirrorScribe"], "weapon": ["book"], "armor": ["robe"], "charm": ["trinket"], "weaponPercent": 100, "armorPercent": 50, "charmPercent": 20 },
+    { "who": ["knight"], "weapon": ["sword", "great", "shielded"], "armor": ["plate", "mail"], "charm": ["trinket"], "weaponPercent": 100, "armorPercent": 70, "charmPercent": 15 },
+    { "who": ["humanoid"], "weapon": ["axe", "knives", "sword"], "armor": ["coat"], "charm": ["trinket"], "weaponPercent": 80, "armorPercent": 40, "charmPercent": 10 }
+  ],
+  "looks": [
+    { "outfit": "mail", "wears": "Torso_Mail Legs_Greaves Gloves_Leather Boots_Rider" },
+    { "outfit": "leather", "wears": "Torso_Raider Legs_Leather Gloves_Bracers Boots_Rider" },
+    { "outfit": "cloth", "wears": "Torso_Robe Boots_Shoes" }
+  ],
+  "words": {
+    "take": "Take the {0}",
+    "taken": "You have the {0}. Nobody called after you.",
+    "theirs": "Belongs to {0}",
+    "somebody": "somebody else"
+  }
+}

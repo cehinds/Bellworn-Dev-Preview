@@ -1,19 +1,19 @@
 {
   "channel": "dev",
-  "source": "d9edf00a2403eaa59656bdf9627276a9c39612cc",
-  "branch": "chore/trial-1513",
-  "version": "0.1.12.42",
-  "lifetimeBuild": 1513,
-  "id": "20ce758d7cfcf0ebe2da",
-  "staged": "2027-01-01T23:35:43.259Z",
+  "source": "b085bc94f14958115773f8c2ed476392fdb8f594",
+  "branch": "chore/trial-1514",
+  "version": "0.1.12.43",
+  "lifetimeBuild": 1514,
+  "id": "0a795c960a206d2d00e2",
+  "staged": "2027-01-01T23:53:15.399Z",
   "downloads": [],
-  "whereToLook": "Buy back stolen supplies from the fence. If a whole stack will not fit, the rest stays there for another trip.",
+  "whereToLook": "In Equipment, choose Cloth and Trim below Armor. Try different colors and swap weapons or armor to see what stays.",
   "whatsNew": [
-    "Spare gear stays sold until the trader restocks.",
-    "Look for street pumps to refill your water. Thirst now tires your company on the road.",
-    "Use the directional pad to pick a card in a raised hand. A quick tap no longer uses or changes a carried item too.",
-    "Break down looted gear for parts, make repair kits and study enchanted pieces.",
-    "A camp can send a scout before a raid and keep the ground it takes.",
-    "Friends can speak up before a deed or choose to sit out a fight."
+    "The Equipment and Appearance screens share the same clothing colors.",
+    "All four versions of Zornhau cost one SP and strike in melee. Each use still adds two damage.",
+    "Attack reduces incoming Smash damage even when you still have Block from an earlier card.",
+    "Spare Block can stop the last two points of damage from a heavy blade.",
+    "Stolen supplies keep their owners when you put them in storage and take some back.",
+    "Residents who just walked indoors stay inside when you load the game."
   ]
 }
