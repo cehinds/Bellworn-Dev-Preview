@@ -2,6 +2,22 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "c222e88d256c9c7e79b6288f5bc18df71d9b8788",
+      "branch": "chore/trial-1488",
+      "version": "0.1.12.17",
+      "lifetimeBuild": 1488,
+      "id": "158763f4f32d86d3797e",
+      "staged": "2027-01-01T04:14:44.120Z",
+      "downloads": [],
+      "whereToLook": "Try the Mage’s Appearance tab, then switch to Equipment to see the staff again.",
+      "whatsNew": [
+        "Weapons and quivers stay out of the way while you adjust your hero’s appearance.",
+        "Sell your starting offhand weapon and buy another of the same kind. The replacement now adds its skill to your draw pile.",
+        "Enemies show when they resist Stun or Poison, including when a spell has several effects."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "330361fe5ace655ef8bdb945da743eab05ac0138",
       "branch": "chore/trial-1487",
       "version": "0.1.12.16",
@@ -35,25 +51,6 @@
         "A foe that resists part of a spell can still suffer the rest. Watch for the status that got through.",
         "Level-six lairs and Tide are easier to survive. Veterans make the Witness, Drake and Sexton tougher.",
         "When you resume a fight saved before the healing changes, you keep the old costs until that fight ends."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "ad30adb8d672850e0041345cdca2d6fa16bbc01c",
-      "branch": "chore/trial-1485",
-      "version": "0.1.12.14",
-      "lifetimeBuild": 1485,
-      "id": "46338d9cddbdd444046b",
-      "staged": "2027-01-01T01:54:32.645Z",
-      "downloads": [],
-      "whereToLook": "Start a Rogue with a Raven Dagger and a Boot Knife. Check Slipstep on the Skills page, then count your ten cards on the hill.",
-      "whatsNew": [
-        "Every hero starts with ten cards. A different left-hand weapon found later can add a card to the draw pile without changing your first hand.",
-        "The Skills page shows the Block and damage of your chosen cards. Spellbooks and accessories have their own labels.",
-        "Auto can attack a foe it can afford to hit, even when the selected target would cost more stamina or mana.",
-        "The Witness, Drake and Sexton have more health if at least two companions have reached the boss’s level.",
-        "Some robbers lure guards away or stake out a narrow track. Watch who stays behind when the shouting starts.",
-        "A shield keeps the wear from bracing even after you switch swords. A matched set takes that wear only once."
       ]
     }
   ]

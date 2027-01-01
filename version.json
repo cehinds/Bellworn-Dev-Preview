@@ -1,18 +1,16 @@
 {
   "channel": "dev",
-  "source": "330361fe5ace655ef8bdb945da743eab05ac0138",
-  "branch": "chore/trial-1487",
-  "version": "0.1.12.16",
-  "lifetimeBuild": 1487,
-  "id": "fd22097d66fa2b512077",
-  "staged": "2027-01-01T03:43:07.093Z",
+  "source": "c222e88d256c9c7e79b6288f5bc18df71d9b8788",
+  "branch": "chore/trial-1488",
+  "version": "0.1.12.17",
+  "lifetimeBuild": 1488,
+  "id": "158763f4f32d86d3797e",
+  "staged": "2027-01-01T04:14:44.120Z",
   "downloads": [],
-  "whereToLook": "On the Skills screen, use the arrows to browse spells. Your starting deck stays the same until you pick a card.",
+  "whereToLook": "Try the Mage’s Appearance tab, then switch to Equipment to see the staff again.",
   "whatsNew": [
-    "The Skills arrows now turn the page. Your hero’s boots and weapon stay clear of the cards.",
-    "Open quest scrolls, guild cards and blueprints from your pack. Close one to return to the same row.",
-    "Held cards count down the turns left. Fight logs take less space in your save.",
-    "Five class trials have new targets. A trial already in progress keeps its original rules.",
-    "If your helper dies before you get back, the errand stays open. You can ask someone else for help."
+    "Weapons and quivers stay out of the way while you adjust your hero’s appearance.",
+    "Sell your starting offhand weapon and buy another of the same kind. The replacement now adds its skill to your draw pile.",
+    "Enemies show when they resist Stun or Poison, including when a spell has several effects."
   ]
 }
