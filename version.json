@@ -1,17 +1,19 @@
 {
   "channel": "dev",
-  "source": "ae8e7c8b8c453d14d17a3fe6b8ea04fc68535f29",
-  "branch": "chore/trial-1496",
-  "version": "0.1.12.25",
-  "lifetimeBuild": 1496,
-  "id": "18be8bf6617ec61c1ffe",
-  "staged": "2027-01-01T10:59:13.003Z",
+  "source": "965fa709211d890811c6c61d94b081f83e21cfaf",
+  "branch": "chore/trial-1497",
+  "version": "0.1.12.26",
+  "lifetimeBuild": 1497,
+  "id": "08b90080bc3fb3cd6e1c",
+  "staged": "2027-01-01T11:50:31.585Z",
   "downloads": [],
-  "whereToLook": "Try the largest text size with a Warrior, Pilgrim Longsword and Gilt Primer. Watch the enemy’s health on the hill.",
+  "whereToLook": "Choose each starting spell, then check your Deck. Try a short rest with your company and walk up to a locked door.",
   "whatsNew": [
-    "The steps at the top of character creation have more space between them at the largest text size.",
-    "On the hill, story text moves clear of health bars, shields and the Skip button.",
-    "The healer looks for an open place beside your bed. You stand up on that same side, within reach of the door.",
-    "When you collect your belongings at the hospital, the list names the gear in your hands. A spare shield stays in your bag."
+    "Your first deck keeps the spells you picked. Storm Bolt and Ward gain more from Mind and class gifts.",
+    "Nearby fighters can join battles in camps, dungeons and streets. They judge the foes who turn up, even at night.",
+    "Foes stay through class trials. Clerics heal more with Say It Together. Lean on Me heals the party on a full block.",
+    "Rest opens at one hour. Meditate restores 1 mana in two hours. Other rest restores 1 in four. Companions can rest indoors.",
+    "Locked doors warn you when they stop you. Hospital staff look for space clear of chests beside your cot.",
+    "On a controller, press the left stick for the Grimoire and X to arrange your deck. New lessons explain dares and team finishers."
   ]
 }

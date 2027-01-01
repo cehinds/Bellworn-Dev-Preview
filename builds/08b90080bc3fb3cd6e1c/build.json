@@ -1,0 +1,174 @@
+{
+  "loader": "tri1497.loader.js",
+  "framework": "tri1497.framework.js.unityweb",
+  "wasm": "tri1497.wasm.unityweb",
+  "version": "0.1.12.26",
+  "lifetimeBuild": 1497,
+  "data": "tri1497.data.unityweb",
+  "dataBytes": 425305299,
+  "parts": [
+    "tri1497.data.unityweb.000.bin",
+    "tri1497.data.unityweb.001.bin",
+    "tri1497.data.unityweb.002.bin",
+    "tri1497.data.unityweb.003.bin",
+    "tri1497.data.unityweb.004.bin",
+    "tri1497.data.unityweb.005.bin",
+    "tri1497.data.unityweb.006.bin",
+    "tri1497.data.unityweb.007.bin",
+    "tri1497.data.unityweb.008.bin",
+    "tri1497.data.unityweb.009.bin",
+    "tri1497.data.unityweb.010.bin",
+    "tri1497.data.unityweb.011.bin",
+    "tri1497.data.unityweb.012.bin",
+    "tri1497.data.unityweb.013.bin",
+    "tri1497.data.unityweb.014.bin",
+    "tri1497.data.unityweb.015.bin",
+    "tri1497.data.unityweb.016.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    22652115
+  ],
+  "partSha256": [
+    "310755c39fefde6222071b4081162a6312fe121d4832105e22b786a531a9af9a",
+    "183c4c37bcdfb4b4e7d60616900deaa763b6ee4b8286038f4b39894767a46737",
+    "422c7f7ca4eff916696b12c122c2d73449e877cf0f7e1f860019ddcded8afdb5",
+    "1d3efdaa7e2214c8222a0ce9178c83a0af32744c021e2ac324143d133b6c3c7a",
+    "45574185fef14a17e3b573e4a862c98f4731d2b68209cfd24f587d6295c8b2fb",
+    "8d18b3e79b7fc485ee59e32664fd598e04460478810800645518f24f1b2238ac",
+    "e67fd0c404dd8cc55266ced30ad1f82ca9f93551a31110f3e9c35dd128e8662a",
+    "9f0b42848a97088e2b97ac64acec46717c6344df3192c1e509c80a4e8a3e5d22",
+    "81db5dbc945e42ba36273a72cab33329d7a0532b360c3b40227d585de4bef31d",
+    "3d1a6d9367f3e7a1f87a3871c6a70946d470c6adc5f0c5f46e655ecf2fc904d9",
+    "8f99525712ebab5f3844886935114c0e923e0f78ad99de013b1a2d5ca8a6a80e",
+    "0d486f53252988b28d9b2d5d7e509b48dd38be769fe2b0073f5f2392be477909",
+    "70fc4efefcc4aef4fe6cf9a0b7cddc868cb98d487dc9294ae2aba0e9931bad3a",
+    "d40da91491b288a15af6b1d84953932f8f3cb1d49ac97687bb7cee55f3d30afc",
+    "6c4188ee9e2c796f620c46f560bf8ddcb76ab6f19fc1ea2359d1dc5505185832",
+    "b59315039c8173aee2c10c85e41c512b7417d14c1d26300acb132d1304b1603f",
+    "f4fc1f9a49aa153b0da9fa41562535cc0d3889ecff9600096777b055067a9b32"
+  ],
+  "id": "08b90080bc3fb3cd6e1c",
+  "channel": "dev",
+  "source": "965fa709211d890811c6c61d94b081f83e21cfaf",
+  "branch": "chore/trial-1497",
+  "staged": "2027-01-01T11:50:31.585Z",
+  "downloads": [],
+  "whereToLook": "Choose each starting spell, then check your Deck. Try a short rest with your company and walk up to a locked door.",
+  "whatsNew": [
+    "Your first deck keeps the spells you picked. Storm Bolt and Ward gain more from Mind and class gifts.",
+    "Nearby fighters can join battles in camps, dungeons and streets. They judge the foes who turn up, even at night.",
+    "Foes stay through class trials. Clerics heal more with Say It Together. Lean on Me heals the party on a full block.",
+    "Rest opens at one hour. Meditate restores 1 mana in two hours. Other rest restores 1 in four. Companions can rest indoors.",
+    "Locked doors warn you when they stop you. Hospital staff look for space clear of chests beside your cot.",
+    "On a controller, press the left stick for the Grimoire and X to arrange your deck. New lessons explain dares and team finishers."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "08b90080bc3fb3cd6e1c",
+    "rawSha256": "77322822bad046fc004de5a776df74249d5aa95bfaf865cdf47c603ec301d71b",
+    "dataBytes": 425305299,
+    "parts": [
+      {
+        "sha256": "310755c39fefde6222071b4081162a6312fe121d4832105e22b786a531a9af9a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "183c4c37bcdfb4b4e7d60616900deaa763b6ee4b8286038f4b39894767a46737",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "422c7f7ca4eff916696b12c122c2d73449e877cf0f7e1f860019ddcded8afdb5",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1d3efdaa7e2214c8222a0ce9178c83a0af32744c021e2ac324143d133b6c3c7a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "45574185fef14a17e3b573e4a862c98f4731d2b68209cfd24f587d6295c8b2fb",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "8d18b3e79b7fc485ee59e32664fd598e04460478810800645518f24f1b2238ac",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e67fd0c404dd8cc55266ced30ad1f82ca9f93551a31110f3e9c35dd128e8662a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "9f0b42848a97088e2b97ac64acec46717c6344df3192c1e509c80a4e8a3e5d22",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "81db5dbc945e42ba36273a72cab33329d7a0532b360c3b40227d585de4bef31d",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "3d1a6d9367f3e7a1f87a3871c6a70946d470c6adc5f0c5f46e655ecf2fc904d9",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "8f99525712ebab5f3844886935114c0e923e0f78ad99de013b1a2d5ca8a6a80e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "0d486f53252988b28d9b2d5d7e509b48dd38be769fe2b0073f5f2392be477909",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "70fc4efefcc4aef4fe6cf9a0b7cddc868cb98d487dc9294ae2aba0e9931bad3a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d40da91491b288a15af6b1d84953932f8f3cb1d49ac97687bb7cee55f3d30afc",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "6c4188ee9e2c796f620c46f560bf8ddcb76ab6f19fc1ea2359d1dc5505185832",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b59315039c8173aee2c10c85e41c512b7417d14c1d26300acb132d1304b1603f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f4fc1f9a49aa153b0da9fa41562535cc0d3889ecff9600096777b055067a9b32",
+        "bytes": 22652115,
+        "shared": false
+      }
+    ]
+  }
+}

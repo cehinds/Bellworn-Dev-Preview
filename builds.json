@@ -2,6 +2,25 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "965fa709211d890811c6c61d94b081f83e21cfaf",
+      "branch": "chore/trial-1497",
+      "version": "0.1.12.26",
+      "lifetimeBuild": 1497,
+      "id": "08b90080bc3fb3cd6e1c",
+      "staged": "2027-01-01T11:50:31.585Z",
+      "downloads": [],
+      "whereToLook": "Choose each starting spell, then check your Deck. Try a short rest with your company and walk up to a locked door.",
+      "whatsNew": [
+        "Your first deck keeps the spells you picked. Storm Bolt and Ward gain more from Mind and class gifts.",
+        "Nearby fighters can join battles in camps, dungeons and streets. They judge the foes who turn up, even at night.",
+        "Foes stay through class trials. Clerics heal more with Say It Together. Lean on Me heals the party on a full block.",
+        "Rest opens at one hour. Meditate restores 1 mana in two hours. Other rest restores 1 in four. Companions can rest indoors.",
+        "Locked doors warn you when they stop you. Hospital staff look for space clear of chests beside your cot.",
+        "On a controller, press the left stick for the Grimoire and X to arrange your deck. New lessons explain dares and team finishers."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "ae8e7c8b8c453d14d17a3fe6b8ea04fc68535f29",
       "branch": "chore/trial-1496",
       "version": "0.1.12.25",
@@ -32,24 +51,6 @@
         "Confirm shows your left-hand item. The Gilt Primer tells you how many spells it holds and warns you if you have no mana.",
         "Dares name foes already in the fight. A champion rematch no longer offers a prize you already earned.",
         "In a team finisher, your friend uses their strongest attack that can reach the marked foe. If none can, you keep your stamina."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "92b82da53dd48fd6212d9c58978ac439e3521e59",
-      "branch": "chore/trial-1494",
-      "version": "0.1.12.23",
-      "lifetimeBuild": 1494,
-      "id": "589e52d11c7ed9c59e08",
-      "staged": "2027-01-01T09:56:28.874Z",
-      "downloads": [],
-      "whereToLook": "Break a foe’s guard, then have a friend lead a strike against them. Look for your friend’s face on the new card.",
-      "whatsNew": [
-        "Spend one stamina to land a team finisher. Your friend’s trade shapes the move, and their personality decides how it ends.",
-        "After your first few fights, watch for a dare beneath your health bar. You can earn a reward without risking anything.",
-        "Dares can ask you to spare a foe, break a spell or win before the candle burns out. A friend who dares you grows closer if you win.",
-        "If the Bell Giant has no patrol route, a defeat now wakes you on a clear stretch of road away from him when one is nearby.",
-        "Early elite spellcasters now follow the same damage limit as other foes in your first few fights."
       ]
     }
   ]
