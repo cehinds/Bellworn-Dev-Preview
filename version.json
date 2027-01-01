@@ -1,19 +1,19 @@
 {
   "channel": "dev",
-  "source": "0998e96e810a0df1b02b16dd583e3967fe413af6",
-  "branch": "chore/trial-1512",
-  "version": "0.1.12.41",
-  "lifetimeBuild": 1512,
-  "id": "12ef45733b235ca9de11",
-  "staged": "2027-01-01T22:33:14.634Z",
+  "source": "d9edf00a2403eaa59656bdf9627276a9c39612cc",
+  "branch": "chore/trial-1513",
+  "version": "0.1.12.42",
+  "lifetimeBuild": 1513,
+  "id": "20ce758d7cfcf0ebe2da",
+  "staged": "2027-01-01T23:35:43.259Z",
   "downloads": [],
-  "whereToLook": "Ask for directions with a full map. Check that your current route stays active if there is no room for a new pin.",
+  "whereToLook": "Buy back stolen supplies from the fence. If a whole stack will not fit, the rest stays there for another trip.",
   "whatsNew": [
-    "Towns grow around their landmarks. Look for local stone and wood, street pumps facing the road and lamps clear of gateways.",
-    "See what each open stall sells on the map or beside the seller. Kitchen menus show a picture of every meal.",
-    "Rent the same room by the week. Those weeks now count toward becoming a regular at the house.",
-    "Take off your armor to see a plain shirt and shorts.",
-    "Widen the stick dead zone in Controls. Scrolling stops when the stick falls back inside it.",
-    "Return to a house you know. Its keeper remembers previous visits on this journey."
+    "Spare gear stays sold until the trader restocks.",
+    "Look for street pumps to refill your water. Thirst now tires your company on the road.",
+    "Use the directional pad to pick a card in a raised hand. A quick tap no longer uses or changes a carried item too.",
+    "Break down looted gear for parts, make repair kits and study enchanted pieces.",
+    "A camp can send a scout before a raid and keep the ground it takes.",
+    "Friends can speak up before a deed or choose to sit out a fight."
   ]
 }

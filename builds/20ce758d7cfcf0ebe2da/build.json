@@ -1,0 +1,182 @@
+{
+  "loader": "tri1513.loader.js",
+  "framework": "tri1513.framework.js.unityweb",
+  "wasm": "tri1513.wasm.unityweb",
+  "version": "0.1.12.42",
+  "lifetimeBuild": 1513,
+  "data": "tri1513.data.unityweb",
+  "dataBytes": 430502487,
+  "parts": [
+    "tri1513.data.unityweb.000.bin",
+    "tri1513.data.unityweb.001.bin",
+    "tri1513.data.unityweb.002.bin",
+    "tri1513.data.unityweb.003.bin",
+    "tri1513.data.unityweb.004.bin",
+    "tri1513.data.unityweb.005.bin",
+    "tri1513.data.unityweb.006.bin",
+    "tri1513.data.unityweb.007.bin",
+    "tri1513.data.unityweb.008.bin",
+    "tri1513.data.unityweb.009.bin",
+    "tri1513.data.unityweb.010.bin",
+    "tri1513.data.unityweb.011.bin",
+    "tri1513.data.unityweb.012.bin",
+    "tri1513.data.unityweb.013.bin",
+    "tri1513.data.unityweb.014.bin",
+    "tri1513.data.unityweb.015.bin",
+    "tri1513.data.unityweb.016.bin",
+    "tri1513.data.unityweb.017.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    2683479
+  ],
+  "partSha256": [
+    "018c7966235218ed8355e76fdc203040d91471dbe021d4df1426c6c3f4b720cd",
+    "7b156902defe0c712f772c44279cdd88688ee96f282a88c77c6008953d34bd56",
+    "909d596bfad4b59a4fb2c05fc1d031618fe3f31af00d6d64a1791bf8d8507c82",
+    "c732229725cce03d18628480a31f0882a0d03de3f21e3e395a3e2a42477a6ae3",
+    "f9b782e5d41a798cabae1a1d46b859ec814feec716b454eb58c9d8f1ff669b91",
+    "f06846e5fd7a6abc87f1fe0b83fad5b9ac2092cd2de894a7e9e715454faa02da",
+    "388a866be7984bc8fd70f35631e21085fb6ebb7970aaabe053ee2ffc8cd50465",
+    "4f679269e70e99c14d72ed14c3f2f867cb14d9769c3c6f00aac28a7f62d94e8d",
+    "27f7feb1e077181929b278c9d8063fd3f2d4df92adc7512da0375e4e1160ffbd",
+    "438f2623c7ad33291987b445618fc2b7a35be505ff5346667c444f6469c6e8f2",
+    "354ec708a2bdbd1987e80b0221b05dd3520d80e38f4c772388a54772e1806bcf",
+    "9661bdc6baf8fe934c8570f89dc4807f93ea65e89cbbe1621fd9f1406a445fae",
+    "5a7d459bc9aa665fab9b101820cb2a6a01b4af4197321e004f2e973cd3a05914",
+    "9b72ff2f238b29e0421e7d319bfb382cc4753c5bb82b4cea37c78523d1e784b8",
+    "7fdbffff40692c181e267cc375cd6773a3d8f9c63be32735828de9bd458f04a0",
+    "557254326c7ed03f799c991199e3432198192e158db6202ce2c412a328f7c2b6",
+    "50d0da01a444096fe5a6383561dd4b19ab1afe82ec3ffe44e8e84dcd9e80dbc6",
+    "9473b0169cecb5e49e5781a4606e285561761af6acbe5f85572ad8f5dbbeaed4"
+  ],
+  "id": "20ce758d7cfcf0ebe2da",
+  "channel": "dev",
+  "source": "d9edf00a2403eaa59656bdf9627276a9c39612cc",
+  "branch": "chore/trial-1513",
+  "staged": "2027-01-01T23:35:43.259Z",
+  "downloads": [],
+  "whereToLook": "Buy back stolen supplies from the fence. If a whole stack will not fit, the rest stays there for another trip.",
+  "whatsNew": [
+    "Spare gear stays sold until the trader restocks.",
+    "Look for street pumps to refill your water. Thirst now tires your company on the road.",
+    "Use the directional pad to pick a card in a raised hand. A quick tap no longer uses or changes a carried item too.",
+    "Break down looted gear for parts, make repair kits and study enchanted pieces.",
+    "A camp can send a scout before a raid and keep the ground it takes.",
+    "Friends can speak up before a deed or choose to sit out a fight."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "20ce758d7cfcf0ebe2da",
+    "rawSha256": "befd0647eabeae3719f297a3719dc7890b4884b97389e741bab6c693ec47e976",
+    "dataBytes": 430502487,
+    "parts": [
+      {
+        "sha256": "018c7966235218ed8355e76fdc203040d91471dbe021d4df1426c6c3f4b720cd",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "7b156902defe0c712f772c44279cdd88688ee96f282a88c77c6008953d34bd56",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "909d596bfad4b59a4fb2c05fc1d031618fe3f31af00d6d64a1791bf8d8507c82",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c732229725cce03d18628480a31f0882a0d03de3f21e3e395a3e2a42477a6ae3",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f9b782e5d41a798cabae1a1d46b859ec814feec716b454eb58c9d8f1ff669b91",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f06846e5fd7a6abc87f1fe0b83fad5b9ac2092cd2de894a7e9e715454faa02da",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "388a866be7984bc8fd70f35631e21085fb6ebb7970aaabe053ee2ffc8cd50465",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "4f679269e70e99c14d72ed14c3f2f867cb14d9769c3c6f00aac28a7f62d94e8d",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "27f7feb1e077181929b278c9d8063fd3f2d4df92adc7512da0375e4e1160ffbd",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "438f2623c7ad33291987b445618fc2b7a35be505ff5346667c444f6469c6e8f2",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "354ec708a2bdbd1987e80b0221b05dd3520d80e38f4c772388a54772e1806bcf",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "9661bdc6baf8fe934c8570f89dc4807f93ea65e89cbbe1621fd9f1406a445fae",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "5a7d459bc9aa665fab9b101820cb2a6a01b4af4197321e004f2e973cd3a05914",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "9b72ff2f238b29e0421e7d319bfb382cc4753c5bb82b4cea37c78523d1e784b8",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "7fdbffff40692c181e267cc375cd6773a3d8f9c63be32735828de9bd458f04a0",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "557254326c7ed03f799c991199e3432198192e158db6202ce2c412a328f7c2b6",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "50d0da01a444096fe5a6383561dd4b19ab1afe82ec3ffe44e8e84dcd9e80dbc6",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "9473b0169cecb5e49e5781a4606e285561761af6acbe5f85572ad8f5dbbeaed4",
+        "bytes": 2683479,
+        "shared": false
+      }
+    ]
+  }
+}

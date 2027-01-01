@@ -1,0 +1,95 @@
+{
+  "surprise": 100,
+  "mixed": 15,
+  "blood": 50, "skill": 40, "chance": 10,
+  "hair": [
+    { "id": "black", "from": 0.76 },
+    { "id": "brown", "from": 0.53 },
+    { "id": "chestnut", "from": 0.37 },
+    { "id": "blond", "from": 0 }
+  ],
+  "red": { "id": "red", "below": 0.3, "upTo": 0.76 },
+  "eyes": [
+    { "id": "dark", "from": 0.9 },
+    { "id": "brown", "from": 0.62 },
+    { "id": "brownlight", "from": 0.52 },
+    { "id": "green", "from": 0.44 },
+    { "id": "bluegreen", "from": 0.39 },
+    { "id": "blue", "from": 0.22 },
+    { "id": "grey", "from": 0.13 },
+    { "id": "paleblue", "from": 0 }
+  ],
+  "rareEyes": 0.91,
+  "bald": 0.81, "baldOld": 0.67, "freckled": 0.63, "freckledRed": 0.35,
+  "family": 2, "friends": 1.5, "friendsAsked": 4,
+  "figures": [
+    { "name": "Natural", "girth": 0.5, "muscle": 0.45, "tall": 0.5 },
+    { "name": "ManStrong", "girth": 0.55, "muscle": 0.85, "tall": 0.55 },
+    { "name": "Tall", "girth": 0.45, "muscle": 0.4, "tall": 0.95 },
+    { "name": "ManHeavy", "girth": 0.9, "muscle": 0.4, "tall": 0.5 },
+    { "name": "Broad", "girth": 0.75, "muscle": 0.65, "tall": 0.4 },
+    { "name": "Wiry", "girth": 0.2, "muscle": 0.6, "tall": 0.35 },
+    { "name": "ManSlight", "girth": 0.15, "muscle": 0.2, "tall": 0.5 },
+    { "name": "Woman", "girth": 0.5, "muscle": 0.45, "tall": 0.5 },
+    { "name": "WomanSlight", "girth": 0.15, "muscle": 0.2, "tall": 0.5 },
+    { "name": "TallWoman", "girth": 0.45, "muscle": 0.4, "tall": 0.95 },
+    { "name": "WomanHeavy", "girth": 0.9, "muscle": 0.4, "tall": 0.5 },
+    { "name": "BroadWoman", "girth": 0.75, "muscle": 0.65, "tall": 0.4 },
+    { "name": "WiryWoman", "girth": 0.2, "muscle": 0.6, "tall": 0.35 },
+    { "name": "Planted", "girth": 0.65, "muscle": 0.8, "tall": 0.2 },
+    { "name": "OldHeavy", "girth": 0.8, "muscle": 0.4, "tall": 0.5 },
+    { "name": "Stooped", "girth": 0.4, "muscle": 0.2, "tall": 0.2, "bent": true },
+    { "name": "OldHeavyWoman", "girth": 0.8, "muscle": 0.4, "tall": 0.5 },
+    { "name": "StoopedWoman", "girth": 0.4, "muscle": 0.2, "tall": 0.2, "bent": true }
+  ],
+  "trades": [
+    { "role": "Warden", "toil": 30 },
+    { "role": "Pathfinder", "toil": 35 },
+    { "role": "Artisan", "toil": 25 },
+    { "role": "Steward", "toil": 0 },
+    { "role": "Merchant", "toil": -5 },
+    { "role": "Archivist", "toil": -20 },
+    { "role": "Arcanist", "toil": -10 }
+  ],
+  "month": { "days": 30, "weighs": 4, "most": 240, "training": 25, "hungerTakes": 12 },
+  "training": { "minutes": 60, "together": 4000, "hero": 120, "alone": 1500, "aloneDays": 7, "aloneFrom": 10, "togetherFrom": -15, "hungry": 25, "tired": 25 },
+  "childhood": { "from": 5, "to": 17, "yearsPerStep": 5, "most": 2 },
+  "pastimes": [
+    { "id": "roofs", "told": "Grew up climbing every roof in the street.", "nature": [0, 0, 0, 1], "gift": "Dexterity", "girth": -2, "muscle": 1, "likes": [0, 0, 0, 2] },
+    { "id": "fights", "told": "Was in a fight most weeks as a child.", "nature": [1, 0, 0, 1], "gift": "Strength", "girth": 0, "muscle": 2, "likes": [2, 0, 0, 1] },
+    { "id": "loads", "told": "Carried sacks and water from an early age.", "nature": [0, 0, -1, 0], "gift": "Strength", "girth": 0, "muscle": 3, "likes": [0, -1, 0, 0] },
+    { "id": "fields", "told": "Spent the summers of childhood in the fields.", "nature": [0, 0, -1, 0], "gift": "Constitution", "girth": -1, "muscle": 2, "likes": [0, 0, -1, 0] },
+    { "id": "books", "told": "Read everything in the house before turning twelve.", "nature": [-1, 1, 0, 0], "gift": "Intelligence", "girth": 1, "muscle": -1, "likes": [-1, 2, 0, 0] },
+    { "id": "little", "told": "Looked after the little ones at home.", "nature": [-1, 0, 0, 0], "gift": "Wisdom", "girth": 0, "muscle": 0, "likes": [-2, 0, 0, 0] },
+    { "id": "kitchen", "told": "Was always found in the kitchen as a child.", "nature": [0, 1, 0, 0], "gift": "Charisma", "girth": 3, "muscle": 0, "likes": [0, 1, 0, -1] },
+    { "id": "sick", "told": "Was often ill as a child and watched the street from a window.", "nature": [0, 0, 1, -1], "gift": "Intelligence", "girth": -2, "muscle": -2, "likes": [0, 0, 1, -1] },
+    { "id": "plays", "told": "Put on plays for the whole street as a child.", "nature": [0, 1, 0, 0], "gift": "Charisma", "girth": 0, "muscle": 0, "likes": [0, 2, 0, 1] },
+    { "id": "woods", "told": "Knew the woods better than the school bench.", "nature": [0, 0, -1, 1], "gift": "Wisdom", "girth": -2, "muscle": 1, "likes": [0, -1, 0, 1] }
+  ],
+  "parents": {
+    "both": "Child of {a} and {b}.",
+    "oneLeft": "Child of {a} and {b}. Only {left} is still alive.",
+    "gone": "Child of {a} and {b}, both dead."
+  },
+  "words": {
+    "ask": "Train with me",
+    "note": "An hour together.",
+    "how": [ "“Gladly. What shall we do?”", "“I could use it. Where do we start?”" ],
+    "after": [ "“I’ll feel that tomorrow.”", "“Good. Same again some day?”", "“That went better than I thought.”" ],
+    "stronger": "“Look at that. I couldn’t do it last time.”",
+    "refusals": [
+      { "why": "Hurt", "say": [ "“Not with this wound.”", "“The healer said no, and I’m listening for once.”" ] },
+      { "why": "Hungry", "say": [ "“On an empty stomach? No.”", "“Let me eat first. Ask me after.”" ] },
+      { "why": "Tired", "say": [ "“I can hardly keep my eyes open.”", "“I need my bed, not that.”" ] },
+      { "why": "Low", "say": [ "“I don’t have the heart for it today.”", "“Not now. Too much on my mind.”" ] },
+      { "why": "Done", "say": [ "“Once a day is enough. Tomorrow?”", "“My legs are still shaking. Tomorrow.”" ] },
+      { "why": "Unwilling", "say": [ "“Me? What for?”", "“That’s for people who like to sweat. Not me.”" ] }
+    ],
+    "drills": [
+      { "talent": "Strength", "label": "Lift and carry" },
+      { "talent": "Dexterity", "label": "Practice footwork" },
+      { "talent": "Constitution", "label": "Run the long way round" },
+      { "talent": "Intelligence", "label": "Work through a book" }
+    ]
+  }
+}
