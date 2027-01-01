@@ -1,19 +1,19 @@
 {
   "channel": "dev",
-  "source": "965fa709211d890811c6c61d94b081f83e21cfaf",
-  "branch": "chore/trial-1497",
-  "version": "0.1.12.26",
-  "lifetimeBuild": 1497,
-  "id": "08b90080bc3fb3cd6e1c",
-  "staged": "2027-01-01T11:50:31.585Z",
+  "source": "ac0462d79a6eafbb71cdbcd3ba13f00500cb7a16",
+  "branch": "chore/trial-1498",
+  "version": "0.1.12.27",
+  "lifetimeBuild": 1498,
+  "id": "5910146b8633bb365831",
+  "staged": "2027-01-01T12:31:39.834Z",
   "downloads": [],
-  "whereToLook": "Choose each starting spell, then check your Deck. Try a short rest with your company and walk up to a locked door.",
+  "whereToLook": "Try the new weakness lesson. Open a pack, check who owns it, then follow a companion through a doorway.",
   "whatsNew": [
-    "Your first deck keeps the spells you picked. Storm Bolt and Ward gain more from Mind and class gifts.",
-    "Nearby fighters can join battles in camps, dungeons and streets. They judge the foes who turn up, even at night.",
-    "Foes stay through class trials. Clerics heal more with Say It Together. Lean on Me heals the party on a full block.",
-    "Rest opens at one hour. Meditate restores 1 mana in two hours. Other rest restores 1 in four. Companions can rest indoors.",
-    "Locked doors warn you when they stop you. Hospital staff look for space clear of chests beside your cot.",
-    "On a controller, press the left stick for the Grimoire and X to arrange your deck. New lessons explain dares and team finishers."
+    "Open more containers, take loose items and sit on more seats. Taking something that belongs to someone else counts as theft.",
+    "A pack keeps what you left in it. If you carry an object away, you can no longer put things in the empty spot.",
+    "Hitting a weakness can delay a foe or interrupt a Smash. Basic actions follow the same timing rules as cards.",
+    "Watch what a foe is preparing. A full guard can protect your last card from the Hollow Sexton, and a hard blow can win it back.",
+    "Your first skill trained from scratch grows three times faster in a fight until level one. Later skills grow at their usual pace.",
+    "Leaders leave space by doors for you to follow. In new journeys, relocating patrols stay clear of lairs."
   ]
 }

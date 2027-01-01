@@ -1,0 +1,174 @@
+{
+  "loader": "tri1498.loader.js",
+  "framework": "tri1498.framework.js.unityweb",
+  "wasm": "tri1498.wasm.unityweb",
+  "version": "0.1.12.27",
+  "lifetimeBuild": 1498,
+  "data": "tri1498.data.unityweb",
+  "dataBytes": 425457818,
+  "parts": [
+    "tri1498.data.unityweb.000.bin",
+    "tri1498.data.unityweb.001.bin",
+    "tri1498.data.unityweb.002.bin",
+    "tri1498.data.unityweb.003.bin",
+    "tri1498.data.unityweb.004.bin",
+    "tri1498.data.unityweb.005.bin",
+    "tri1498.data.unityweb.006.bin",
+    "tri1498.data.unityweb.007.bin",
+    "tri1498.data.unityweb.008.bin",
+    "tri1498.data.unityweb.009.bin",
+    "tri1498.data.unityweb.010.bin",
+    "tri1498.data.unityweb.011.bin",
+    "tri1498.data.unityweb.012.bin",
+    "tri1498.data.unityweb.013.bin",
+    "tri1498.data.unityweb.014.bin",
+    "tri1498.data.unityweb.015.bin",
+    "tri1498.data.unityweb.016.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    22804634
+  ],
+  "partSha256": [
+    "72e3c509fdbba9ec25216327ba5d66cb60f3c44cb63f0ce44d182c7232e4c3d5",
+    "5d0dc5a6758e8a2941cfd576c5ccc2be9438198d8feb1c42e93728ab46095bdb",
+    "d63f5b433086e14d64912c12dc78571f8400b8bd21c39d7953423e5a8cae0255",
+    "226133d8a6e1ba5594e7c5d0bd3291390097d0e9260042eed9e7b3a6d85472a4",
+    "dae904898a8c7853a1d3e9517891e7b6668f826c2154a80426dc202fdd26f977",
+    "914398149a0192d97446aa4b07b4ddb1b8b5ebdf7b58cb5c96cfc69895461af5",
+    "937af50bc8bdd387489eed467f0db2ddcf1b1a5c6727069bb0ca97f6c4d5e7bc",
+    "d6067eef69da13cb1a3f7e343d6db47fc36ae56522b9806d8c04f25268a5adc0",
+    "29f75e76ea88581139eb0bc86043181804f8c66c25c0f9a750991636109d06b9",
+    "e601dcf4e5ed8de73b905570fad1f0d81ba01204d36e4f866b2cd939008857d3",
+    "4e146780a5b52cb933ee829877330c4ba5e017d246208dfbf9e6e614ca870f78",
+    "2bfd7b771971de56159b2bf9b339f0e93553ef809bb6058ad8c45aa138af35b2",
+    "464a5c93cbc6c7796925932da7fe8f4717e5791815f75d8c391813185ff0feee",
+    "4f54bb33efe33047a2bdd531f2b88ffbecbd46e45e8620362f3cb7016e48c1c2",
+    "e6d0e39fad3c2fff95092a336c9296533352a107d847a0fec92cc21bfa3412e8",
+    "2ce6cd1986d27c7b8dedb2a4b6235c23af9a289d415df14dd750fd386410149b",
+    "816b1476a115b48853bb0b642af0453ab235bcb6b006ed516aec6531935dae20"
+  ],
+  "id": "5910146b8633bb365831",
+  "channel": "dev",
+  "source": "ac0462d79a6eafbb71cdbcd3ba13f00500cb7a16",
+  "branch": "chore/trial-1498",
+  "staged": "2027-01-01T12:31:39.834Z",
+  "downloads": [],
+  "whereToLook": "Try the new weakness lesson. Open a pack, check who owns it, then follow a companion through a doorway.",
+  "whatsNew": [
+    "Open more containers, take loose items and sit on more seats. Taking something that belongs to someone else counts as theft.",
+    "A pack keeps what you left in it. If you carry an object away, you can no longer put things in the empty spot.",
+    "Hitting a weakness can delay a foe or interrupt a Smash. Basic actions follow the same timing rules as cards.",
+    "Watch what a foe is preparing. A full guard can protect your last card from the Hollow Sexton, and a hard blow can win it back.",
+    "Your first skill trained from scratch grows three times faster in a fight until level one. Later skills grow at their usual pace.",
+    "Leaders leave space by doors for you to follow. In new journeys, relocating patrols stay clear of lairs."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "5910146b8633bb365831",
+    "rawSha256": "bcec7f95b74ae13a70415c5801f5aefba9b9a1a274b889750ffb945e400f23fe",
+    "dataBytes": 425457818,
+    "parts": [
+      {
+        "sha256": "72e3c509fdbba9ec25216327ba5d66cb60f3c44cb63f0ce44d182c7232e4c3d5",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "5d0dc5a6758e8a2941cfd576c5ccc2be9438198d8feb1c42e93728ab46095bdb",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d63f5b433086e14d64912c12dc78571f8400b8bd21c39d7953423e5a8cae0255",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "226133d8a6e1ba5594e7c5d0bd3291390097d0e9260042eed9e7b3a6d85472a4",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "dae904898a8c7853a1d3e9517891e7b6668f826c2154a80426dc202fdd26f977",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "914398149a0192d97446aa4b07b4ddb1b8b5ebdf7b58cb5c96cfc69895461af5",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "937af50bc8bdd387489eed467f0db2ddcf1b1a5c6727069bb0ca97f6c4d5e7bc",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d6067eef69da13cb1a3f7e343d6db47fc36ae56522b9806d8c04f25268a5adc0",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "29f75e76ea88581139eb0bc86043181804f8c66c25c0f9a750991636109d06b9",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e601dcf4e5ed8de73b905570fad1f0d81ba01204d36e4f866b2cd939008857d3",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "4e146780a5b52cb933ee829877330c4ba5e017d246208dfbf9e6e614ca870f78",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "2bfd7b771971de56159b2bf9b339f0e93553ef809bb6058ad8c45aa138af35b2",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "464a5c93cbc6c7796925932da7fe8f4717e5791815f75d8c391813185ff0feee",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "4f54bb33efe33047a2bdd531f2b88ffbecbd46e45e8620362f3cb7016e48c1c2",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "e6d0e39fad3c2fff95092a336c9296533352a107d847a0fec92cc21bfa3412e8",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "2ce6cd1986d27c7b8dedb2a4b6235c23af9a289d415df14dd750fd386410149b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "816b1476a115b48853bb0b642af0453ab235bcb6b006ed516aec6531935dae20",
+        "bytes": 22804634,
+        "shared": false
+      }
+    ]
+  }
+}

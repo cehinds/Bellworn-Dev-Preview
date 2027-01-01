@@ -2,6 +2,25 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "ac0462d79a6eafbb71cdbcd3ba13f00500cb7a16",
+      "branch": "chore/trial-1498",
+      "version": "0.1.12.27",
+      "lifetimeBuild": 1498,
+      "id": "5910146b8633bb365831",
+      "staged": "2027-01-01T12:31:39.834Z",
+      "downloads": [],
+      "whereToLook": "Try the new weakness lesson. Open a pack, check who owns it, then follow a companion through a doorway.",
+      "whatsNew": [
+        "Open more containers, take loose items and sit on more seats. Taking something that belongs to someone else counts as theft.",
+        "A pack keeps what you left in it. If you carry an object away, you can no longer put things in the empty spot.",
+        "Hitting a weakness can delay a foe or interrupt a Smash. Basic actions follow the same timing rules as cards.",
+        "Watch what a foe is preparing. A full guard can protect your last card from the Hollow Sexton, and a hard blow can win it back.",
+        "Your first skill trained from scratch grows three times faster in a fight until level one. Later skills grow at their usual pace.",
+        "Leaders leave space by doors for you to follow. In new journeys, relocating patrols stay clear of lairs."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "965fa709211d890811c6c61d94b081f83e21cfaf",
       "branch": "chore/trial-1497",
       "version": "0.1.12.26",
@@ -34,23 +53,6 @@
         "On the hill, story text moves clear of health bars, shields and the Skip button.",
         "The healer looks for an open place beside your bed. You stand up on that same side, within reach of the door.",
         "When you collect your belongings at the hospital, the list names the gear in your hands. A spare shield stays in your bag."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "b2e6c0aeacf639d105cb5e55c7182c988cf2de1b",
-      "branch": "chore/trial-1495",
-      "version": "0.1.12.24",
-      "lifetimeBuild": 1495,
-      "id": "9928082b2e3ede55b48b",
-      "staged": "2027-01-01T10:19:21.976Z",
-      "downloads": [],
-      "whereToLook": "Choose a Warrior with the Pilgrim Longsword. Try the Gilt Primer in your left hand and check both items on Confirm.",
-      "whatsNew": [
-        "Your weapon and skill cards keep the same names from character creation into your first fight.",
-        "Confirm shows your left-hand item. The Gilt Primer tells you how many spells it holds and warns you if you have no mana.",
-        "Dares name foes already in the fight. A champion rematch no longer offers a prize you already earned.",
-        "In a team finisher, your friend uses their strongest attack that can reach the marked foe. If none can, you keep your stamina."
       ]
     }
   ]
