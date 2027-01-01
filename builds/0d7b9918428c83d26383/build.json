@@ -1,0 +1,171 @@
+{
+  "loader": "tri1503.loader.js",
+  "framework": "tri1503.framework.js.unityweb",
+  "wasm": "tri1503.wasm.unityweb",
+  "version": "0.1.12.32",
+  "lifetimeBuild": 1503,
+  "data": "tri1503.data.unityweb",
+  "dataBytes": 425444686,
+  "parts": [
+    "tri1503.data.unityweb.000.bin",
+    "tri1503.data.unityweb.001.bin",
+    "tri1503.data.unityweb.002.bin",
+    "tri1503.data.unityweb.003.bin",
+    "tri1503.data.unityweb.004.bin",
+    "tri1503.data.unityweb.005.bin",
+    "tri1503.data.unityweb.006.bin",
+    "tri1503.data.unityweb.007.bin",
+    "tri1503.data.unityweb.008.bin",
+    "tri1503.data.unityweb.009.bin",
+    "tri1503.data.unityweb.010.bin",
+    "tri1503.data.unityweb.011.bin",
+    "tri1503.data.unityweb.012.bin",
+    "tri1503.data.unityweb.013.bin",
+    "tri1503.data.unityweb.014.bin",
+    "tri1503.data.unityweb.015.bin",
+    "tri1503.data.unityweb.016.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    22791502
+  ],
+  "partSha256": [
+    "2b14298bae358afe4614bfe54e828eee212c62c2ba251289942274209c13e17e",
+    "1fe36760bd8f1e72c9e272ab86b6e29b77ef18b03217cdc848848c1f57e5ee98",
+    "16cfb91ac62c264fc1a4e2a7593b470720742e9db3f6f37a2903e2559e6fb621",
+    "ae88f6a86ded3ee5aef8c1538f863c38f420a89e5bf1ec4de142facd4e7c59cf",
+    "b303998c14b4f49d9989780027d4b1212fda1518f20931fd7552b869885fa2bf",
+    "42972141094d7ff4d1a8b4df6607eae972833e48237529bb62e859ce1f1cc902",
+    "fc81a6af25be28d2dabe8ca332af1f28658a59d42cb9ceec05ea1d7232811ac1",
+    "c380a710c2b770675da5ee4a88c28a6c6ad3c95f21d881f89e9110b378a6a1f5",
+    "10febf73e7a5f136bdfc178bdac0931b809eec1dcd7afcabc0b406b413e3c2de",
+    "59d29d13d029948d9863ad3da69b939f98c3323df8af9c5ba90fca5ebcf8744b",
+    "5ab1d95847f42012d6e232dafdf5a0ac5489514bc4221a7852512ffe3d0813f7",
+    "8800c9edcd70c4777597e2096906fe7182513c5c3d12fadc5f61125f9342375a",
+    "85dba66ddecebeb93803a590cc0ae225b94fc1ba0507f0827e93b900e62e1ce4",
+    "52b7cae694690842cc15ba227d54b2da53b6fdd21996fd38668275db7b45f498",
+    "46cd5edad1c091e746f53911cd472289e0523b1ede16bcd2a5f474edfbc235a0",
+    "f899adbe8ee2ed367dfad5d37cef59466da9fab381cca83191c951cdc045109c",
+    "2d60d940503874c70451f1c08b2fcceed263e370f7bf272780dd03752aa9b976"
+  ],
+  "id": "0d7b9918428c83d26383",
+  "channel": "dev",
+  "source": "3f84b89bac8266abfa1fff659e155808fa5bb970",
+  "branch": "chore/trial-1503",
+  "staged": "2027-01-01T15:42:21.590Z",
+  "downloads": [],
+  "whereToLook": "Use a Small combat log and raise the text size. Try Exposing Slash on the Grey Knight, then open the log to read the whole exchange.",
+  "whatsNew": [
+    "Long combat messages now keep the opening words in view. An ellipsis shows when there’s more to read.",
+    "Click a line or choose Open during the fight to see the complete entry.",
+    "When you scroll back, the newer marker has its own space. In very tight corners, the words take priority."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "0d7b9918428c83d26383",
+    "rawSha256": "f6f1bddd7acc2cf0f0c5eb5ba817a6454037ee69d5ec10188005357133792a56",
+    "dataBytes": 425444686,
+    "parts": [
+      {
+        "sha256": "2b14298bae358afe4614bfe54e828eee212c62c2ba251289942274209c13e17e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1fe36760bd8f1e72c9e272ab86b6e29b77ef18b03217cdc848848c1f57e5ee98",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "16cfb91ac62c264fc1a4e2a7593b470720742e9db3f6f37a2903e2559e6fb621",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ae88f6a86ded3ee5aef8c1538f863c38f420a89e5bf1ec4de142facd4e7c59cf",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b303998c14b4f49d9989780027d4b1212fda1518f20931fd7552b869885fa2bf",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "42972141094d7ff4d1a8b4df6607eae972833e48237529bb62e859ce1f1cc902",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "fc81a6af25be28d2dabe8ca332af1f28658a59d42cb9ceec05ea1d7232811ac1",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c380a710c2b770675da5ee4a88c28a6c6ad3c95f21d881f89e9110b378a6a1f5",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "10febf73e7a5f136bdfc178bdac0931b809eec1dcd7afcabc0b406b413e3c2de",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "59d29d13d029948d9863ad3da69b939f98c3323df8af9c5ba90fca5ebcf8744b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "5ab1d95847f42012d6e232dafdf5a0ac5489514bc4221a7852512ffe3d0813f7",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "8800c9edcd70c4777597e2096906fe7182513c5c3d12fadc5f61125f9342375a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "85dba66ddecebeb93803a590cc0ae225b94fc1ba0507f0827e93b900e62e1ce4",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "52b7cae694690842cc15ba227d54b2da53b6fdd21996fd38668275db7b45f498",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "46cd5edad1c091e746f53911cd472289e0523b1ede16bcd2a5f474edfbc235a0",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f899adbe8ee2ed367dfad5d37cef59466da9fab381cca83191c951cdc045109c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "2d60d940503874c70451f1c08b2fcceed263e370f7bf272780dd03752aa9b976",
+        "bytes": 22791502,
+        "shared": false
+      }
+    ]
+  }
+}

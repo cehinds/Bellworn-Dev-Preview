@@ -2,6 +2,22 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "3f84b89bac8266abfa1fff659e155808fa5bb970",
+      "branch": "chore/trial-1503",
+      "version": "0.1.12.32",
+      "lifetimeBuild": 1503,
+      "id": "0d7b9918428c83d26383",
+      "staged": "2027-01-01T15:42:21.590Z",
+      "downloads": [],
+      "whereToLook": "Use a Small combat log and raise the text size. Try Exposing Slash on the Grey Knight, then open the log to read the whole exchange.",
+      "whatsNew": [
+        "Long combat messages now keep the opening words in view. An ellipsis shows when there’s more to read.",
+        "Click a line or choose Open during the fight to see the complete entry.",
+        "When you scroll back, the newer marker has its own space. In very tight corners, the words take priority."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "99ae4ad29f2b28c001ef5664364d47463fd1fe3f",
       "branch": "chore/trial-1502",
       "version": "0.1.12.31",
@@ -32,24 +48,6 @@
         "When a foe calls for a beast, you get a turn before it can arrive. The Barbarian’s trial now starts you at 15% health.",
         "Crowded lands have more room for ways down to Downholm and Evenfall. Holy places can fit into tighter corners of town.",
         "The wandering giant can take the long way around a town to avoid cutting through its neighbor."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "a4de410c456ebe036b85cded5594f338ebf5649a",
-      "branch": "chore/trial-1500",
-      "version": "0.1.12.29",
-      "lifetimeBuild": 1500,
-      "id": "1e610150225e407a26c9",
-      "staged": "2027-01-01T13:55:29.726Z",
-      "downloads": [],
-      "whereToLook": "Take the steward’s letter to Highwater. Watch for smoke or crows along the way, then ask a carriage driver about the fare.",
-      "whatsNew": [
-        "On new journeys, towns vary in size and the stream at the robbers’ camp runs from a pool to the nearest river.",
-        "Roads leave a straight stretch for carriages near the gate. Short and winding routes to Highwater can reveal a second optional sight.",
-        "New journeys give hidden finds a second chance to appear on empty ground. Older journeys keep their familiar places.",
-        "Carriage drivers and road pedlars leave the scribe lesson for someone who teaches skills.",
-        "During a busy fight, the words for each hit, block and counter make room for one another."
       ]
     }
   ]
