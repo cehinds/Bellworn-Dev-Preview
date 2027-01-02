@@ -1,0 +1,57 @@
+{
+  "rules": {
+    "might": 6, "level": 4, "armed": 12, "friend": 6, "dread": 12, "guard": 30, "eye": 5, "watch": 18, "bound": 45, "kin": 2, "spread": 12, "mostEyes": 4,
+    "proud": 12, "poorEases": 10, "trustEases": 5, "swayShare": 4, "guardHonest": 6, "cheatsBelow": -12, "cheatsPercent": 55,
+    "strikesFrom": 34, "tellsHonesty": 8, "takesPercent": 70, "keptDays": 40, "walkMinutes": 50, "blindMinutes": 600, "moreDays": 4,
+    "robsFromDay": 6, "robsFromLevel": 3, "robsPercent": 14, "robsFrom": 19, "robsUntil": 4, "robsPurse": 30, "robsShare": 35, "robsMost": 90,
+    "robsHonesty": -8, "robsCourage": 4, "robsNerve": 24, "robsWithin": 16, "boldThief": 8,
+    "wishes": [
+      { "id": "gold", "threat": 16 },
+      { "id": "silence", "threat": 8, "honor": 4, "least": 15, "share": 30 },
+      { "id": "talk", "threat": 2, "honor": -8, "least": 6, "share": 12 },
+      { "id": "teller", "threat": 24, "honor": 0, "least": 25, "share": 30 },
+      { "id": "blind", "threat": 34, "honor": 6, "least": 60, "share": 50 },
+      { "id": "away", "threat": 6, "honor": -4, "least": 8, "share": 20 }
+    ]
+  },
+  "words": {
+    "threaten": "Threaten",
+    "bribe": "Offer a bribe",
+    "threatens": "You step closer than is polite. {name} stops talking.",
+    "bribes": "You let {name} hear the coins before {he} sees them.",
+    "back": "Let it be",
+    "wrong": "You threatened me.",
+    "insulted": "You thought I could be bought.",
+    "robbed": "You took my purse with a threat.",
+    "wishes": [
+      { "id": "gold", "threat": "“Your purse. Now.”", "bribe": "", "done": ["{name} holds out the purse with a hand that won’t keep still.", "“Take it. Take it and go.”"] },
+      { "id": "silence", "threat": "“You saw nothing.”", "bribe": "“You saw nothing.”", "done": ["“I must have been mistaken,” says {name}. “I’ll say so, if they ask.”", "“It was dark. It could have been anybody.”"] },
+      { "id": "talk", "threat": "“Out with it. What aren’t you telling me?”", "bribe": "“What aren’t you telling me?”", "done": [""] },
+      { "id": "teller", "threat": "“Who gave you my name?”", "bribe": "“Who gave you my name?”", "done": ["{name} looks up and down the street. “{teller}. You never heard it from me.”"] },
+      { "id": "blind", "threat": "“You never saw me here.”", "bribe": "“You never saw me here.”", "done": ["“I’ll be looking at that wall over there,” says {name}. “Until morning.”", "“There’s a lot of street,” says {name}. “I can’t watch all of it tonight.”"] },
+      { "id": "away", "threat": "“Go for a walk. A long one.”", "bribe": "“Go and have a drink. On me.”", "done": ["“I was about to go anyway,” says {name}, already moving.", "{name} picks up {his} things and doesn’t look back."] }
+    ],
+    "bluff": ["{name} looks you over from boots to brow. “No. I don’t think you will.”", "“Go on, then,” says {name}, and waits.", "{name} laughs, once. “Was there anything else?”"],
+    "criesOut": ["“Did you all hear that?” {name} says it loudly enough for the whole street.", "{name} steps back. “Guards! This one is threatening me!”"],
+    "strikesBack": ["“Wrong door,” says {name}, and swings."],
+    "refuses": ["{name} pushes your hand back. “Put that away.”", "“Is that what you think of me?”", "“Keep it. I sleep well at night.”"],
+    "reports": ["“That makes two things you’ll answer for,” says {name}."],
+    "short": "You don’t have that much.",
+    "more": "Took gold once to keep quiet, and would like more of it.",
+    "letsGo": "{guard} closes a hand round something small and lets {name} go.",
+    "slip": "Slip something to the watch",
+    "slipYes": ["“Mind how you go,” says {name}, and the hand on your arm is gone.", "The coins are gone before you see {him} move. So is the hand on your arm."],
+    "holdUp": ["“Your purse. Don’t shout.”", "“Nice night. Hand over the gold and it stays one.”"],
+    "holdUpPay": "Hand over some gold",
+    "holdUpPaid": "{name} weighs it in one hand and backs away.",
+    "holdUpStare": "“Look again at who you’re robbing.”",
+    "holdUpBacks": ["{name} looks again. “No harm meant,” {he} says, and goes.", "“A joke,” says {name}. “It was a joke.” Nobody laughs, and {he} is gone."],
+    "holdUpStays": ["“I’ve looked,” says {name}. “The gold.”"],
+    "holdUpCall": "Shout for the watch",
+    "holdUpRuns": "{name} swears and runs for it.",
+    "holdUpDraw": "Draw your weapon",
+    "watchBrings": "{name} of the watch drops your gold back into your hand.",
+    "takeBack": "“I’ll have that back.”",
+    "tookBack": "{name} drops your gold into your hand and looks at {his} boots."
+  }
+}

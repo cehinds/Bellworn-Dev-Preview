@@ -2,6 +2,25 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "6b4060432f20360fd2bc71abe0f25adbf991b065",
+      "branch": "chore/trial-1517",
+      "version": "0.1.12.46",
+      "lifetimeBuild": 1517,
+      "id": "9d407b662714d098f1f3",
+      "staged": "2027-01-02T03:40:10.541Z",
+      "downloads": [],
+      "whereToLook": "Ask the steward for work on your first visit. In a fight, tilt the camera up and see what gets past your Block.",
+      "whatsNew": [
+        "Hear about work on your first visit to the steward. Ask for a bed before joining, or register and take a job.",
+        "See how much damage slips past Block. The log shows how a greatsword grazed you and how much your Ward stopped.",
+        "Companions defend in their own stance. A Smash that reaches their health leaves them Vulnerable.",
+        "Human warriors can follow an attack with a counter. Rogues can parry with Chill or throw a dagger from afar.",
+        "Raise the camera over the hill for a clear view of the battlefield. The movement controls now sit above your cards.",
+        "Find saves by journey and picture. Ask travelers who they have seen, or follow a company and join its fight."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "13255822a9e06d2af06871e1798f25a10207164a",
       "branch": "chore/trial-1516",
       "version": "0.1.12.45",
@@ -36,25 +55,6 @@
         "Start with Appearance. Choose both colors in Equipment. In Skills, tap Y to inspect a card or hold Y to roll after confirming once.",
         "Held spells say Dismiss. Inspect explains the spell. The golden shield is steadier and all your gauge icons share one size.",
         "Knocking sounds at the door and shows the reply. Ask the steward about earning money or ask to register."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "b085bc94f14958115773f8c2ed476392fdb8f594",
-      "branch": "chore/trial-1514",
-      "version": "0.1.12.43",
-      "lifetimeBuild": 1514,
-      "id": "0a795c960a206d2d00e2",
-      "staged": "2027-01-01T23:53:15.399Z",
-      "downloads": [],
-      "whereToLook": "In Equipment, choose Cloth and Trim below Armor. Try different colors and swap weapons or armor to see what stays.",
-      "whatsNew": [
-        "The Equipment and Appearance screens share the same clothing colors.",
-        "All four versions of Zornhau cost one SP and strike in melee. Each use still adds two damage.",
-        "Attack reduces incoming Smash damage even when you still have Block from an earlier card.",
-        "Spare Block can stop the last two points of damage from a heavy blade.",
-        "Stolen supplies keep their owners when you put them in storage and take some back.",
-        "Residents who just walked indoors stay inside when you load the game."
       ]
     }
   ]

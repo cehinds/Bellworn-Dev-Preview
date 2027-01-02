@@ -1,0 +1,41 @@
+{
+  "rules": {
+    "waitsMinutes": 45, "townMinutes": 300, "roadMinutes": 840, "unseenMetres": 70,
+    "heroMetres": 6, "outMetres": 9, "haulMetres": 16, "waterTiles": 6, "haulFor": 75, "endsFor": 5,
+    "cartMetres": 14, "shaftMetres": 1.75, "loadsFor": 3, "cartStays": 60, "cartHolds": 3,
+    "markDays": 10, "most": 40, "buryMinutes": 60, "burnMinutes": 25, "helpMinutes": 30,
+    "burnSpecies": ["undead", "stitched", "fiend"], "burnRoles": ["Paladin", "Priest", "Cleric", "Acolyte"],
+    "seaRoles": ["Fisher", "Sailor", "Ferryman", "Dockhand"], "seaPercent": 20,
+    "soldBelow": -14, "soldNerves": 12, "soldGold": 24, "walksAfter": 3,
+    "town": [ { "rest": "graveyard", "weight": 74 }, { "rest": "pyre", "weight": 12 }, { "rest": "sold", "weight": 14 } ],
+    "road": [ { "rest": "grave", "weight": 42 }, { "rest": "beasts", "weight": 34 }, { "rest": "pyre", "weight": 12 }, { "rest": "sold", "weight": 12 } ]
+  },
+  "words": {
+    "look": "Look", "bury": "Bury them", "buryAll": "Bury them with all they have", "burn": "Burn them", "burnAll": "Burn them with all they have",
+    "buried": "You dig until the ground is deep enough. Then you fill it in again.", "burned": "The fire takes its time. You stand by it until there is nothing left to watch.",
+    "begin": {
+      "graveyard": ["Take the legs. We carry them out past the gate.", "They go to the graveyard like everybody else."],
+      "grave": ["Nobody should be left lying like that.", "A hole by the road is better than none."],
+      "pyre": ["Ash to ash. May nothing wear you again.", "Fire is kinder than what comes at night."],
+      "sea": ["The water takes everybody in the end.", "Down to the water with you."],
+      "sold": ["Quiet now. Quiet.", "Nobody saw. Nobody ever does."]
+    },
+    "end": {
+      "graveyard": ["Sleep well. It’s a dry spot."], "grave": ["That’s deep enough."], "pyre": ["Rest. And stay at rest."], "sea": ["Gone with the current."], "sold": ["There. Leave the coins under the stone."]
+    },
+    "says": {
+      "graveyard": "{name} sets the load down for a moment. “To the graveyard. Somebody has to.”",
+      "grave": "{name} wipes the dirt from both hands. “Into the ground, before the crows come.”",
+      "pyre": "{name} doesn’t look up. “They will burn, and I will pray. Then they stay where they are.”",
+      "sea": "{name} nods toward the water. “No digging, no stone. It’s how my people do it.”",
+      "sold": "{name} jumps. “To the graveyard. Where else?” The graveyard lies the other way."
+    },
+    "help": "Lend a hand", "helped": "Together it goes quickly. {name} thanks you and means it.", "helpedWhy": "You helped me lay somebody to rest.",
+    "leave": "“Leave them to me.”", "left": "{name} shrugs and lets go.", "pass": "Let them get on with it",
+    "pays": "“Who pays for the dead?”", "payer": "“Somebody up in the hills who never shows a face. Coins under a stone, no questions.” {name} holds out some of them. “You neither. Yes?”",
+    "share": "Take the coins", "shared": "{name} is gone with the load before you have counted them.", "stop": "“Put them down. Now.”", "stopped": "{name} lets go and runs.",
+    "report": "Call the guard", "reports": "“Guard! Here!”", "guardTakes": "The guard leads {name} away. The dead stay.",
+    "found": "{name} was found dead in {town}.", "walks": "Somebody in {town} swears that {name} walked past the window last night, dead and all.",
+    "walksUnknown": "Somebody in {town} swears that a dead face looked in at the window last night."
+  }
+}

@@ -1,19 +1,19 @@
 {
   "channel": "dev",
-  "source": "13255822a9e06d2af06871e1798f25a10207164a",
-  "branch": "chore/trial-1516",
-  "version": "0.1.12.45",
-  "lifetimeBuild": 1516,
-  "id": "d8d6523d5bd791b60d1e",
-  "staged": "2027-01-02T02:26:37.635Z",
+  "source": "6b4060432f20360fd2bc71abe0f25adbf991b065",
+  "branch": "chore/trial-1517",
+  "version": "0.1.12.46",
+  "lifetimeBuild": 1517,
+  "id": "9d407b662714d098f1f3",
+  "staged": "2027-01-02T03:40:10.541Z",
   "downloads": [],
-  "whereToLook": "Ask the steward for work, then check the cost of a bed. In a fight, raise the camera and try stepping past a warrior.",
+  "whereToLook": "Ask the steward for work on your first visit. In a fight, tilt the camera up and see what gets past your Block.",
   "whatsNew": [
-    "Get work recommendations or a bed at any hall. Register there for local quests and a free night each week.",
-    "Rank, season and guild fortunes change your perks and annual dues. Look for special rates on rooms and training.",
-    "You can ask a waiting party to join them again. Register first, then travel together on their current job.",
-    "Headwear, coats and bags each have a separate slot. Change one without replacing the rest of your outfit.",
-    "Move one square per SP. Get close for melee, flank with allies and spend two SP to disengage. Guards can obstruct shots.",
-    "Enemy attacks flag damage caps and show how much gets past Block. The combat log separates Block, Ward and health lost."
+    "Hear about work on your first visit to the steward. Ask for a bed before joining, or register and take a job.",
+    "See how much damage slips past Block. The log shows how a greatsword grazed you and how much your Ward stopped.",
+    "Companions defend in their own stance. A Smash that reaches their health leaves them Vulnerable.",
+    "Human warriors can follow an attack with a counter. Rogues can parry with Chill or throw a dagger from afar.",
+    "Raise the camera over the hill for a clear view of the battlefield. The movement controls now sit above your cards.",
+    "Find saves by journey and picture. Ask travelers who they have seen, or follow a company and join its fight."
   ]
 }

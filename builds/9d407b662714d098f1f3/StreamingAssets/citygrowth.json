@@ -1,0 +1,1029 @@
+{
+ "household": 4.5,
+ "haul": [
+  {
+   "tiles": 0,
+   "weight": 10
+  },
+  {
+   "tiles": 48,
+   "weight": 7
+  },
+  {
+   "tiles": 96,
+   "weight": 4
+  },
+  {
+   "tiles": 160,
+   "weight": 2
+  }
+ ],
+ "portHaul": 5,
+ "character": 1.6,
+ "grandStone": 4,
+ "humbleStone": 0.5,
+ "thatch": [
+  1,
+  0.35,
+  0.04
+ ],
+ "lands": [
+  {
+   "biome": "Wilds",
+   "walls": [
+    {
+     "of": "oak",
+     "weight": 7
+    },
+    {
+     "of": "limestone",
+     "weight": 2
+    },
+    {
+     "of": "brick",
+     "weight": 1
+    }
+   ],
+   "roofs": [
+    {
+     "of": "flax",
+     "weight": 5
+    },
+    {
+     "of": "clay",
+     "weight": 4
+    },
+    {
+     "of": "slate",
+     "weight": 1
+    }
+   ]
+  },
+  {
+   "biome": "OldForest",
+   "walls": [
+    {
+     "of": "oak",
+     "weight": 9
+    },
+    {
+     "of": "ash",
+     "weight": 3
+    },
+    {
+     "of": "limestone",
+     "weight": 1
+    }
+   ],
+   "roofs": [
+    {
+     "of": "flax",
+     "weight": 4
+    },
+    {
+     "of": "clay",
+     "weight": 3
+    },
+    {
+     "of": "slate",
+     "weight": 1
+    }
+   ]
+  },
+  {
+   "biome": "Pinewood",
+   "walls": [
+    {
+     "of": "pine",
+     "weight": 9
+    },
+    {
+     "of": "granite",
+     "weight": 2
+    }
+   ],
+   "roofs": [
+    {
+     "of": "flax",
+     "weight": 2
+    },
+    {
+     "of": "clay",
+     "weight": 2
+    },
+    {
+     "of": "slate",
+     "weight": 3
+    }
+   ]
+  },
+  {
+   "biome": "Heath",
+   "walls": [
+    {
+     "of": "slate",
+     "weight": 4
+    },
+    {
+     "of": "granite",
+     "weight": 3
+    },
+    {
+     "of": "oak",
+     "weight": 2
+    }
+   ],
+   "roofs": [
+    {
+     "of": "slate",
+     "weight": 5
+    },
+    {
+     "of": "flax",
+     "weight": 4
+    },
+    {
+     "of": "clay",
+     "weight": 1
+    }
+   ]
+  },
+  {
+   "biome": "Farmland",
+   "walls": [
+    {
+     "of": "oak",
+     "weight": 5
+    },
+    {
+     "of": "limestone",
+     "weight": 4
+    },
+    {
+     "of": "brick",
+     "weight": 3
+    }
+   ],
+   "roofs": [
+    {
+     "of": "clay",
+     "weight": 5
+    },
+    {
+     "of": "flax",
+     "weight": 4
+    },
+    {
+     "of": "slate",
+     "weight": 1
+    }
+   ]
+  },
+  {
+   "biome": "Highland",
+   "walls": [
+    {
+     "of": "granite",
+     "weight": 7
+    },
+    {
+     "of": "slate",
+     "weight": 3
+    },
+    {
+     "of": "pine",
+     "weight": 2
+    }
+   ],
+   "roofs": [
+    {
+     "of": "slate",
+     "weight": 8
+    },
+    {
+     "of": "flax",
+     "weight": 1
+    },
+    {
+     "of": "clay",
+     "weight": 1
+    }
+   ]
+  },
+  {
+   "biome": "Fen",
+   "walls": [
+    {
+     "of": "oak",
+     "weight": 3
+    },
+    {
+     "of": "brick",
+     "weight": 5
+    },
+    {
+     "of": "ash",
+     "weight": 2
+    }
+   ],
+   "roofs": [
+    {
+     "of": "flax",
+     "weight": 7
+    },
+    {
+     "of": "clay",
+     "weight": 4
+    }
+   ]
+  },
+  {
+   "biome": "Shore",
+   "walls": [
+    {
+     "of": "limestone",
+     "weight": 4
+    },
+    {
+     "of": "oak",
+     "weight": 3
+    },
+    {
+     "of": "brick",
+     "weight": 2
+    }
+   ],
+   "roofs": [
+    {
+     "of": "clay",
+     "weight": 5
+    },
+    {
+     "of": "slate",
+     "weight": 3
+    },
+    {
+     "of": "flax",
+     "weight": 2
+    }
+   ]
+  },
+  {
+   "biome": "Snow",
+   "walls": [
+    {
+     "of": "pine",
+     "weight": 5
+    },
+    {
+     "of": "granite",
+     "weight": 5
+    }
+   ],
+   "roofs": [
+    {
+     "of": "slate",
+     "weight": 5
+    },
+    {
+     "of": "flax",
+     "weight": 3
+    },
+    {
+     "of": "clay",
+     "weight": 1
+    }
+   ]
+  },
+  {
+   "biome": "Barrens",
+   "walls": [
+    {
+     "of": "limestone",
+     "weight": 7
+    },
+    {
+     "of": "brick",
+     "weight": 4
+    },
+    {
+     "of": "oak",
+     "weight": 0.5
+    }
+   ],
+   "roofs": [
+    {
+     "of": "clay",
+     "weight": 8
+    },
+    {
+     "of": "slate",
+     "weight": 2
+    }
+   ]
+  },
+  {
+   "biome": "Steppe",
+   "walls": [
+    {
+     "of": "brick",
+     "weight": 6
+    },
+    {
+     "of": "limestone",
+     "weight": 2
+    },
+    {
+     "of": "oak",
+     "weight": 1
+    }
+   ],
+   "roofs": [
+    {
+     "of": "clay",
+     "weight": 6
+    },
+    {
+     "of": "flax",
+     "weight": 3
+    }
+   ]
+  }
+ ],
+ "habits": [
+  {
+   "culture": "vael",
+   "stone": 1.5,
+   "wood": 0.8,
+   "brick": 0.7
+  },
+  {
+   "culture": "ironmarch",
+   "stone": 1.8,
+   "wood": 1,
+   "brick": 0.6
+  },
+  {
+   "culture": "saltreach",
+   "stone": 1,
+   "wood": 1,
+   "brick": 1.6
+  },
+  {
+   "culture": "hallowmere",
+   "stone": 1.4,
+   "wood": 0.8,
+   "brick": 1
+  },
+  {
+   "culture": "thornwold",
+   "stone": 0.6,
+   "wood": 1.8,
+   "brick": 0.7
+  },
+  {
+   "culture": "emberlane",
+   "stone": 0.9,
+   "wood": 0.7,
+   "brick": 1.9
+  }
+ ],
+ "kinds": [
+  {
+   "kind": "village",
+   "people": [
+    60,
+    85
+   ],
+   "mainWide": 3,
+   "laneWide": 2,
+   "townWork": 0.5,
+   "craftsPerHome": 0.34,
+   "shared": 0,
+   "landmarks": [
+    {
+     "purpose": "inn",
+     "taste": "square",
+     "wide": 7,
+     "deep": 6,
+     "count": 1,
+     "courtWide": 0,
+     "courtDeep": 0,
+     "apart": 0
+    },
+    {
+     "purpose": "shrine",
+     "taste": "high",
+     "wide": 5,
+     "deep": 4,
+     "count": 1,
+     "courtWide": 6,
+     "courtDeep": 3,
+     "apart": 0
+    },
+    {
+     "purpose": "mill",
+     "taste": "water",
+     "wide": 6,
+     "deep": 5,
+     "count": 1,
+     "courtWide": 0,
+     "courtDeep": 0,
+     "apart": 0
+    },
+    {
+     "purpose": "dock",
+     "taste": "water",
+     "wide": 5,
+     "deep": 4,
+     "count": 1,
+     "courtWide": 0,
+     "courtDeep": 0,
+     "apart": 0
+    }
+   ]
+  },
+  {
+   "kind": "town",
+   "people": [
+    170,
+    240
+   ],
+   "mainWide": 4,
+   "laneWide": 3,
+   "townWork": 0.65,
+   "craftsPerHome": 0.25,
+   "shared": 0.06,
+   "landmarks": [
+    {
+     "purpose": "temple",
+     "taste": "high",
+     "wide": 9,
+     "deep": 8,
+     "count": 1,
+     "courtWide": 12,
+     "courtDeep": 8,
+     "apart": 0
+    },
+    {
+     "purpose": "market",
+     "taste": "square",
+     "wide": 9,
+     "deep": 7,
+     "count": 1,
+     "courtWide": 10,
+     "courtDeep": 4,
+     "apart": 0
+    },
+    {
+     "purpose": "guildhall",
+     "taste": "square",
+     "wide": 9,
+     "deep": 7,
+     "count": 1,
+     "courtWide": 0,
+     "courtDeep": 0,
+     "apart": 0
+    },
+    {
+     "purpose": "inn",
+     "taste": "square",
+     "wide": 8,
+     "deep": 7,
+     "count": 1,
+     "courtWide": 0,
+     "courtDeep": 0,
+     "apart": 0
+    },
+    {
+     "purpose": "barracks",
+     "taste": "gate",
+     "wide": 8,
+     "deep": 6,
+     "count": 1,
+     "courtWide": 8,
+     "courtDeep": 4,
+     "apart": 0
+    },
+    {
+     "purpose": "mill",
+     "taste": "water",
+     "wide": 6,
+     "deep": 5,
+     "count": 1,
+     "courtWide": 0,
+     "courtDeep": 0,
+     "apart": 0
+    },
+    {
+     "purpose": "dock",
+     "taste": "water",
+     "wide": 6,
+     "deep": 5,
+     "count": 1,
+     "courtWide": 0,
+     "courtDeep": 0,
+     "apart": 0
+    }
+   ]
+  },
+  {
+   "kind": "city",
+   "people": [
+    430,
+    570
+   ],
+   "mainWide": 4,
+   "laneWide": 3,
+   "townWork": 0.8,
+   "craftsPerHome": 0.3,
+   "shared": 0.16,
+   "landmarks": [
+    {
+     "purpose": "hall",
+     "taste": "high",
+     "wide": 12,
+     "deep": 9,
+     "count": 1,
+     "courtWide": 12,
+     "courtDeep": 8,
+     "apart": 0
+    },
+    {
+     "purpose": "temple",
+     "taste": "high",
+     "wide": 11,
+     "deep": 9,
+     "count": 1,
+     "courtWide": 14,
+     "courtDeep": 10,
+     "apart": 22
+    },
+    {
+     "purpose": "market",
+     "taste": "square",
+     "wide": 10,
+     "deep": 7,
+     "count": 2,
+     "courtWide": 12,
+     "courtDeep": 6,
+     "apart": 16,
+     "serves": 260
+    },
+    {
+     "purpose": "guildhall",
+     "taste": "square",
+     "wide": 10,
+     "deep": 7,
+     "count": 2,
+     "courtWide": 8,
+     "courtDeep": 3,
+     "apart": 18,
+     "serves": 300
+    },
+    {
+     "purpose": "bank",
+     "taste": "square",
+     "wide": 7,
+     "deep": 6,
+     "count": 1,
+     "courtWide": 0,
+     "courtDeep": 0,
+     "apart": 0
+    },
+    {
+     "purpose": "library",
+     "taste": "high",
+     "wide": 8,
+     "deep": 7,
+     "count": 1,
+     "courtWide": 0,
+     "courtDeep": 0,
+     "apart": 0
+    },
+    {
+     "purpose": "theatre",
+     "taste": "middle",
+     "wide": 9,
+     "deep": 8,
+     "count": 1,
+     "courtWide": 10,
+     "courtDeep": 5,
+     "apart": 0
+    },
+    {
+     "purpose": "bathhouse",
+     "taste": "water",
+     "wide": 8,
+     "deep": 6,
+     "count": 1,
+     "courtWide": 0,
+     "courtDeep": 0,
+     "apart": 0
+    },
+    {
+     "purpose": "barracks",
+     "taste": "gate",
+     "wide": 9,
+     "deep": 7,
+     "count": 2,
+     "courtWide": 8,
+     "courtDeep": 4,
+     "apart": 40,
+     "serves": 240
+    },
+    {
+     "purpose": "inn",
+     "taste": "gate",
+     "wide": 8,
+     "deep": 7,
+     "count": 2,
+     "courtWide": 0,
+     "courtDeep": 0,
+     "apart": 40,
+     "serves": 260
+    },
+    {
+     "purpose": "inn",
+     "taste": "square",
+     "wide": 8,
+     "deep": 7,
+     "count": 1,
+     "courtWide": 0,
+     "courtDeep": 0,
+     "apart": 0
+    },
+    {
+     "purpose": "mill",
+     "taste": "water",
+     "wide": 6,
+     "deep": 5,
+     "count": 2,
+     "courtWide": 0,
+     "courtDeep": 0,
+     "apart": 16,
+     "serves": 240
+    },
+    {
+     "purpose": "dock",
+     "taste": "water",
+     "wide": 6,
+     "deep": 5,
+     "count": 3,
+     "courtWide": 0,
+     "courtDeep": 0,
+     "apart": 10,
+     "serves": 200
+    },
+    {
+     "purpose": "granary",
+     "taste": "middle",
+     "wide": 8,
+     "deep": 6,
+     "count": 1,
+     "courtWide": 0,
+     "courtDeep": 0,
+     "apart": 0
+    }
+   ]
+  }
+ ],
+ "needs": [
+  {
+   "purpose": "smithy",
+   "serves": 260,
+   "hands": 4,
+   "taste": "gate",
+   "apart": 16,
+   "least": [
+    1,
+    1,
+    2
+   ]
+  },
+  {
+   "purpose": "bakery",
+   "serves": 140,
+   "hands": 4,
+   "taste": "middle",
+   "apart": 12,
+   "least": [
+    0,
+    1,
+    2
+   ],
+   "within": 30
+  },
+  {
+   "purpose": "farm",
+   "serves": 22,
+   "hands": 5,
+   "taste": "outer",
+   "apart": 6,
+   "least": [
+    1,
+    1,
+    0
+   ],
+   "most": [
+    3,
+    3,
+    2
+   ],
+   "counted": true
+  },
+  {
+   "purpose": "hunter",
+   "serves": 120,
+   "hands": 3,
+   "taste": "outer",
+   "apart": 20,
+   "least": [
+    1,
+    1,
+    1
+   ],
+   "most": [
+    1,
+    2,
+    3
+   ],
+   "counted": true
+  },
+  {
+   "purpose": "store",
+   "serves": 260,
+   "hands": 3,
+   "taste": "square",
+   "apart": 12,
+   "least": [
+    1,
+    1,
+    1
+   ],
+   "within": 40
+  },
+  {
+   "purpose": "alehouse",
+   "serves": 170,
+   "hands": 3,
+   "taste": "middle",
+   "apart": 10,
+   "least": [
+    0,
+    1,
+    1
+   ],
+   "within": 40
+  },
+  {
+   "purpose": "butcher",
+   "serves": 220,
+   "hands": 3,
+   "taste": "middle",
+   "apart": 12,
+   "least": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "purpose": "apothecary",
+   "serves": 400,
+   "hands": 2,
+   "taste": "middle",
+   "apart": 16,
+   "least": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "purpose": "stable",
+   "serves": 330,
+   "hands": 4,
+   "taste": "gate",
+   "apart": 16,
+   "least": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "purpose": "shrine",
+   "serves": 320,
+   "hands": 1,
+   "taste": "middle",
+   "apart": 24,
+   "least": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "purpose": "school",
+   "serves": 520,
+   "hands": 3,
+   "taste": "middle",
+   "apart": 24,
+   "least": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "purpose": "inn",
+   "serves": 420,
+   "hands": 5,
+   "taste": "gate",
+   "apart": 24,
+   "least": [
+    1,
+    1,
+    3
+   ]
+  },
+  {
+   "purpose": "warehouse",
+   "serves": 420,
+   "hands": 5,
+   "taste": "water",
+   "apart": 10,
+   "least": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "purpose": "tannery",
+   "serves": 560,
+   "hands": 6,
+   "taste": "downwind",
+   "apart": 20,
+   "least": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "purpose": "foundry",
+   "serves": 800,
+   "hands": 8,
+   "taste": "downwind",
+   "apart": 20,
+   "least": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "purpose": "granary",
+   "serves": 620,
+   "hands": 3,
+   "taste": "middle",
+   "apart": 24,
+   "least": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "crafts": [
+  {
+   "kind": "village",
+   "of": [
+    {
+     "purpose": "farm",
+     "hands": 5,
+     "weight": 8,
+     "from": "",
+     "taste": "outer"
+    },
+    {
+     "purpose": "barn",
+     "hands": 2,
+     "weight": 6,
+     "from": "",
+     "taste": "outer"
+    }
+   ]
+  },
+  {
+   "kind": "town",
+   "of": [
+    {
+     "purpose": "tailor",
+     "hands": 3,
+     "weight": 20,
+     "from": ""
+    },
+    {
+     "purpose": "weaver",
+     "hands": 4,
+     "weight": 9,
+     "from": ""
+    },
+    {
+     "purpose": "carpenter",
+     "hands": 4,
+     "weight": 10,
+     "from": "wood"
+    },
+    {
+     "purpose": "cooper",
+     "hands": 3,
+     "weight": 6,
+     "from": "wood"
+    },
+    {
+     "purpose": "potter",
+     "hands": 3,
+     "weight": 6,
+     "from": "brick"
+    },
+    {
+     "purpose": "chandler",
+     "hands": 3,
+     "weight": 5,
+     "from": ""
+    },
+    {
+     "purpose": "farm",
+     "hands": 5,
+     "weight": 12,
+     "from": "",
+     "taste": "outer"
+    },
+    {
+     "purpose": "tannery",
+     "weight": 9,
+     "from": "",
+     "taste": "downwind",
+     "hands": 6
+    }
+   ]
+  },
+  {
+   "kind": "city",
+   "of": [
+    {
+     "purpose": "tailor",
+     "hands": 3,
+     "weight": 20,
+     "from": ""
+    },
+    {
+     "purpose": "weaver",
+     "hands": 4,
+     "weight": 9,
+     "from": ""
+    },
+    {
+     "purpose": "carpenter",
+     "hands": 4,
+     "weight": 10,
+     "from": "wood"
+    },
+    {
+     "purpose": "cooper",
+     "hands": 3,
+     "weight": 6,
+     "from": "wood"
+    },
+    {
+     "purpose": "potter",
+     "hands": 3,
+     "weight": 6,
+     "from": "brick"
+    },
+    {
+     "purpose": "chandler",
+     "hands": 3,
+     "weight": 5,
+     "from": ""
+    },
+    {
+     "purpose": "bakery",
+     "hands": 4,
+     "weight": 3,
+     "from": ""
+    },
+    {
+     "purpose": "alehouse",
+     "hands": 3,
+     "weight": 3,
+     "from": ""
+    }
+   ]
+  }
+ ]
+}
