@@ -2,6 +2,24 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "254b93bb5a8c9bf55500563531499a44324cfe3e",
+      "branch": "chore/trial-1518",
+      "version": "0.1.12.47",
+      "lifetimeBuild": 1518,
+      "id": "828bea71eb75838434a3",
+      "staged": "2027-01-02T04:47:01.374Z",
+      "downloads": [],
+      "whereToLook": "Inspect a piercing attack, then check the log after it lands. See what got past Block and what your Ward stopped.",
+      "whatsNew": [
+        "Your shield shows the Block you spent. The hit shows what Block stopped, what Ward caught and any graze.",
+        "The steward marks a free night when your guild covers the room. You can still ask for a bed as a visitor.",
+        "Builders keep working on homes while the square is paved. New houses keep their roofs when the street is finished.",
+        "Explore upstairs rooms, temples and family shrines. Rival towns can race to finish the same wonder.",
+        "A town can grant you land. Meet envoys, hire companies and face sieges that can last for weeks."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "6b4060432f20360fd2bc71abe0f25adbf991b065",
       "branch": "chore/trial-1517",
       "version": "0.1.12.46",
@@ -36,25 +54,6 @@
         "Headwear, coats and bags each have a separate slot. Change one without replacing the rest of your outfit.",
         "Move one square per SP. Get close for melee, flank with allies and spend two SP to disengage. Guards can obstruct shots.",
         "Enemy attacks flag damage caps and show how much gets past Block. The combat log separates Block, Ward and health lost."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "51ea9ed3ce197d68df861b73723487147ee83c20",
-      "branch": "chore/trial-1515",
-      "version": "0.1.12.44",
-      "lifetimeBuild": 1515,
-      "id": "c19611661b5c1df774cd",
-      "staged": "2027-01-02T01:01:57.826Z",
-      "downloads": [],
-      "whereToLook": "Face a Smash. Play Defend twice, then hover Attack. Watch the enemy number change while the Block you earned stays in place.",
-      "whatsNew": [
-        "Block sits by your stance. Advantage turns enemy damage green. The combat log explains each hit and the health you lost.",
-        "Attack weakens Smash. Defend improves Block against Attack. Smash hits Defend harder and adds one Vulnerable if it reaches health.",
-        "Consecutive Attacks gain one damage per step. Each Defend adds its printed Block immediately, plus one more per step in a row.",
-        "Start with Appearance. Choose both colors in Equipment. In Skills, tap Y to inspect a card or hold Y to roll after confirming once.",
-        "Held spells say Dismiss. Inspect explains the spell. The golden shield is steadier and all your gauge icons share one size.",
-        "Knocking sounds at the door and shows the reply. Ask the steward about earning money or ask to register."
       ]
     }
   ]
