@@ -1,18 +1,19 @@
 {
   "channel": "dev",
-  "source": "c1e4ec8b4f975cfb8ebe1aeb82db65445e6a1d0c",
-  "branch": "chore/trial-1522",
-  "version": "0.1.12.51",
-  "lifetimeBuild": 1522,
-  "id": "6f21edb9680ac25c22ce",
-  "staged": "2027-01-02T09:53:03.212Z",
+  "source": "79c11bf5902913c026a51dd5bdbd6e732a171790",
+  "branch": "chore/trial-1523",
+  "version": "0.1.12.52",
+  "lifetimeBuild": 1523,
+  "id": "95fbaeafbaca152bc928",
+  "staged": "2027-01-02T10:12:54.168Z",
   "downloads": [],
-  "whereToLook": "Practice a skill by hand, invite a parted companion back into your group, or gather your company early at the map table.",
+  "whereToLook": "Dye a third accent on your gear, share a long chat with townsfolk, or test what your hands can tip, throw or smash.",
   "whatsNew": [
-    "Train skills by hand: time strikes for weapons, play notes for spells, order cards to meditate, or match pairs for mental study.",
-    "Sharp practice earns top progress and quick meditation restores concentration. Use Train until tired to let drills run on their own.",
-    "Party members who step away or take a break now stay in town. Talk to them to ask what they are up to, join them, or call them back.",
-    "Use the guild map table ahead of schedule, even the evening before, to start a company meeting early. Leaving keeps the original time.",
-    "Fighters now step visibly across squares at a steadier pace, including when shoved by a heavy blow or making room after standing back up."
+    "Customize a third cloth color on starter mantles and alternate coats or vestments at creation and camp, with Original swatches intact.",
+    "Townsfolk now walk up to chat about weather, dreams, pasts and news, remembering what you say and inviting dances, debates or keepsakes.",
+    "Training runs on one shared concentration bar with building streaks, lute phrases, shadow sparring, growing pairs and a fresh layout.",
+    "World objects now carry real material, weight and cover. Smash, burn, tip, throw or roll them anywhere while owners react to the mess.",
+    "Cards now list exact tile reach across the wider grid. Blink Step offers reaction cards in hand, and Dodge appears clearly as a spell.",
+    "Browse merchants on a folding shelf, rest at camp or bed with clear icons and party bars, and explore Bellhaven's livelier town squares."
   ]
 }

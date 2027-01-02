@@ -1,0 +1,182 @@
+{
+  "loader": "tri1523.loader.js",
+  "framework": "tri1523.framework.js.unityweb",
+  "wasm": "tri1523.wasm.unityweb",
+  "version": "0.1.12.52",
+  "lifetimeBuild": 1523,
+  "data": "tri1523.data.unityweb",
+  "dataBytes": 431272388,
+  "parts": [
+    "tri1523.data.unityweb.000.bin",
+    "tri1523.data.unityweb.001.bin",
+    "tri1523.data.unityweb.002.bin",
+    "tri1523.data.unityweb.003.bin",
+    "tri1523.data.unityweb.004.bin",
+    "tri1523.data.unityweb.005.bin",
+    "tri1523.data.unityweb.006.bin",
+    "tri1523.data.unityweb.007.bin",
+    "tri1523.data.unityweb.008.bin",
+    "tri1523.data.unityweb.009.bin",
+    "tri1523.data.unityweb.010.bin",
+    "tri1523.data.unityweb.011.bin",
+    "tri1523.data.unityweb.012.bin",
+    "tri1523.data.unityweb.013.bin",
+    "tri1523.data.unityweb.014.bin",
+    "tri1523.data.unityweb.015.bin",
+    "tri1523.data.unityweb.016.bin",
+    "tri1523.data.unityweb.017.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    3453380
+  ],
+  "partSha256": [
+    "07042110c0e39b1421f83442859e15388a416240486590b21085b9ab1b6e3c3c",
+    "f18531506f1ff7d51275114d60d75b3c96c5cacf9e3bc9c7469e39decc2c2ca0",
+    "169763f9b4b8be42aca5451f733caa6ee5b19a9ccbba26d6c68f825baee9c1b9",
+    "fb4dde64d2505387249725ff7f7d142f29c667f13b96b4a428d1a4a29f30fa7a",
+    "7ab8c5d494f09563b1d2484bfc75f83c7c9eac4b4e8a38b800ade7663d178467",
+    "67c62330c905f57aa25e000afdf3b4793c08033ed85cd6ac9974cdd244c08364",
+    "1d2b571ec1e687fc7330d76a7c36a385c90909969e507de39478447733d67c58",
+    "635634d8613fb44f3cd82f0674a035d669619c04fe23611a092bd178269999ba",
+    "2b5d8dd3cf3b268bdd3164cfb32bee8cfd92633df06e820b61e6820cbf432064",
+    "4cc7d91577f985870b66c49b890a08c71a7cf0d698d8c31bdd6de886a69ce378",
+    "49802afd2fdbf123e5d5858c87506e87d2479a13763b21661c151b25e4e3e010",
+    "0e4e48d8b3905ab44da56b54a6bb4d18db3909171df4be9147e838b0d1d23ddd",
+    "29a1842c5edd5b8b91c4864c9adf85637d4d8412b2989914390b15701901095f",
+    "39abbc86c69d8930fc7ebfa7b305461dfb2b17b0b9b09aeaf22b14c068b8a651",
+    "f38294e0b92ddb3e9627b8a22d766a43abb085fed95bc6e514f81848490a3d34",
+    "412346aa329b4adacb8651960a1e69c1768bcf88294420743e582bff2e393388",
+    "7f9bc6d3435395f05e9a1423390911bd7a5c5a6d6179c4b41b5f90f4aa902472",
+    "39818e614ea93d9c35d16af0a3e693ca9c832d0a5f558c79d791bc8d903785fe"
+  ],
+  "id": "95fbaeafbaca152bc928",
+  "channel": "dev",
+  "source": "79c11bf5902913c026a51dd5bdbd6e732a171790",
+  "branch": "chore/trial-1523",
+  "staged": "2027-01-02T10:12:54.168Z",
+  "downloads": [],
+  "whereToLook": "Dye a third accent on your gear, share a long chat with townsfolk, or test what your hands can tip, throw or smash.",
+  "whatsNew": [
+    "Customize a third cloth color on starter mantles and alternate coats or vestments at creation and camp, with Original swatches intact.",
+    "Townsfolk now walk up to chat about weather, dreams, pasts and news, remembering what you say and inviting dances, debates or keepsakes.",
+    "Training runs on one shared concentration bar with building streaks, lute phrases, shadow sparring, growing pairs and a fresh layout.",
+    "World objects now carry real material, weight and cover. Smash, burn, tip, throw or roll them anywhere while owners react to the mess.",
+    "Cards now list exact tile reach across the wider grid. Blink Step offers reaction cards in hand, and Dodge appears clearly as a spell.",
+    "Browse merchants on a folding shelf, rest at camp or bed with clear icons and party bars, and explore Bellhaven's livelier town squares."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "95fbaeafbaca152bc928",
+    "rawSha256": "d7936b363cb29f5a7885ec071b96d7d009694a83cca61e0cb065409fcd015577",
+    "dataBytes": 431272388,
+    "parts": [
+      {
+        "sha256": "07042110c0e39b1421f83442859e15388a416240486590b21085b9ab1b6e3c3c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f18531506f1ff7d51275114d60d75b3c96c5cacf9e3bc9c7469e39decc2c2ca0",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "169763f9b4b8be42aca5451f733caa6ee5b19a9ccbba26d6c68f825baee9c1b9",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "fb4dde64d2505387249725ff7f7d142f29c667f13b96b4a428d1a4a29f30fa7a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "7ab8c5d494f09563b1d2484bfc75f83c7c9eac4b4e8a38b800ade7663d178467",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "67c62330c905f57aa25e000afdf3b4793c08033ed85cd6ac9974cdd244c08364",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "1d2b571ec1e687fc7330d76a7c36a385c90909969e507de39478447733d67c58",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "635634d8613fb44f3cd82f0674a035d669619c04fe23611a092bd178269999ba",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "2b5d8dd3cf3b268bdd3164cfb32bee8cfd92633df06e820b61e6820cbf432064",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "4cc7d91577f985870b66c49b890a08c71a7cf0d698d8c31bdd6de886a69ce378",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "49802afd2fdbf123e5d5858c87506e87d2479a13763b21661c151b25e4e3e010",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "0e4e48d8b3905ab44da56b54a6bb4d18db3909171df4be9147e838b0d1d23ddd",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "29a1842c5edd5b8b91c4864c9adf85637d4d8412b2989914390b15701901095f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "39abbc86c69d8930fc7ebfa7b305461dfb2b17b0b9b09aeaf22b14c068b8a651",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f38294e0b92ddb3e9627b8a22d766a43abb085fed95bc6e514f81848490a3d34",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "412346aa329b4adacb8651960a1e69c1768bcf88294420743e582bff2e393388",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "7f9bc6d3435395f05e9a1423390911bd7a5c5a6d6179c4b41b5f90f4aa902472",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "39818e614ea93d9c35d16af0a3e693ca9c832d0a5f558c79d791bc8d903785fe",
+        "bytes": 3453380,
+        "shared": false
+      }
+    ]
+  }
+}

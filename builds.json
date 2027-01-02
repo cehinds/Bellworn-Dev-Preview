@@ -2,6 +2,25 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "79c11bf5902913c026a51dd5bdbd6e732a171790",
+      "branch": "chore/trial-1523",
+      "version": "0.1.12.52",
+      "lifetimeBuild": 1523,
+      "id": "95fbaeafbaca152bc928",
+      "staged": "2027-01-02T10:12:54.168Z",
+      "downloads": [],
+      "whereToLook": "Dye a third accent on your gear, share a long chat with townsfolk, or test what your hands can tip, throw or smash.",
+      "whatsNew": [
+        "Customize a third cloth color on starter mantles and alternate coats or vestments at creation and camp, with Original swatches intact.",
+        "Townsfolk now walk up to chat about weather, dreams, pasts and news, remembering what you say and inviting dances, debates or keepsakes.",
+        "Training runs on one shared concentration bar with building streaks, lute phrases, shadow sparring, growing pairs and a fresh layout.",
+        "World objects now carry real material, weight and cover. Smash, burn, tip, throw or roll them anywhere while owners react to the mess.",
+        "Cards now list exact tile reach across the wider grid. Blink Step offers reaction cards in hand, and Dodge appears clearly as a spell.",
+        "Browse merchants on a folding shelf, rest at camp or bed with clear icons and party bars, and explore Bellhaven's livelier town squares."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "c1e4ec8b4f975cfb8ebe1aeb82db65445e6a1d0c",
       "branch": "chore/trial-1522",
       "version": "0.1.12.51",
@@ -35,25 +54,6 @@
         "Enemy numbers show the hit before Block. Pierce and extra Block spent against a graze are listed separately.",
         "Use both triggers and Y to draw or sheathe your weapon. Loot shows the difference between tapping A and holding it.",
         "Base card values have changed. Loading a save from mid-fight may restart that fight with your inventory intact."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "6db37bc2b24e713ffdb9be71b7f50d8a2031161d",
-      "branch": "chore/trial-1520",
-      "version": "0.1.12.49",
-      "lifetimeBuild": 1520,
-      "id": "7f7f7fce49bad3eec1e7",
-      "staged": "2027-01-02T07:25:34.746Z",
-      "downloads": [],
-      "whereToLook": "Turn the battlefield all the way around. Aim from your character and follow each wolf as it closes in to grab someone.",
-      "whatsNew": [
-        "Squares are three times wider. Pick targets along the row you see. Step around an adjacent foe safely or risk a strike as you leave.",
-        "Blink now asks in the opening duel. Watch the Mage vanish, the Rogue slip into shadow and the Warrior drive forward.",
-        "Raise your face-down deck to deal your hand. Inspect a card for the meaning of Blink, Dodge, Counter and Concentration.",
-        "Hold A to take all the loot. You can open an empty body again. Choose an injured companion to offer help.",
-        "See who you’re about to speak to at a table. The smaller warmth and thirst signs leave room for the Tired label.",
-        "Check your guild register for member rates and passes while you’re still on trial."
       ]
     }
   ]
