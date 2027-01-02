@@ -2,6 +2,25 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "13255822a9e06d2af06871e1798f25a10207164a",
+      "branch": "chore/trial-1516",
+      "version": "0.1.12.45",
+      "lifetimeBuild": 1516,
+      "id": "d8d6523d5bd791b60d1e",
+      "staged": "2027-01-02T02:26:37.635Z",
+      "downloads": [],
+      "whereToLook": "Ask the steward for work, then check the cost of a bed. In a fight, raise the camera and try stepping past a warrior.",
+      "whatsNew": [
+        "Get work recommendations or a bed at any hall. Register there for local quests and a free night each week.",
+        "Rank, season and guild fortunes change your perks and annual dues. Look for special rates on rooms and training.",
+        "You can ask a waiting party to join them again. Register first, then travel together on their current job.",
+        "Headwear, coats and bags each have a separate slot. Change one without replacing the rest of your outfit.",
+        "Move one square per SP. Get close for melee, flank with allies and spend two SP to disengage. Guards can obstruct shots.",
+        "Enemy attacks flag damage caps and show how much gets past Block. The combat log separates Block, Ward and health lost."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "51ea9ed3ce197d68df861b73723487147ee83c20",
       "branch": "chore/trial-1515",
       "version": "0.1.12.44",
@@ -36,25 +55,6 @@
         "Spare Block can stop the last two points of damage from a heavy blade.",
         "Stolen supplies keep their owners when you put them in storage and take some back.",
         "Residents who just walked indoors stay inside when you load the game."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "d9edf00a2403eaa59656bdf9627276a9c39612cc",
-      "branch": "chore/trial-1513",
-      "version": "0.1.12.42",
-      "lifetimeBuild": 1513,
-      "id": "20ce758d7cfcf0ebe2da",
-      "staged": "2027-01-01T23:35:43.259Z",
-      "downloads": [],
-      "whereToLook": "Buy back stolen supplies from the fence. If a whole stack will not fit, the rest stays there for another trip.",
-      "whatsNew": [
-        "Spare gear stays sold until the trader restocks.",
-        "Look for street pumps to refill your water. Thirst now tires your company on the road.",
-        "Use the directional pad to pick a card in a raised hand. A quick tap no longer uses or changes a carried item too.",
-        "Break down looted gear for parts, make repair kits and study enchanted pieces.",
-        "A camp can send a scout before a raid and keep the ground it takes.",
-        "Friends can speak up before a deed or choose to sit out a fight."
       ]
     }
   ]

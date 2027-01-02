@@ -1,0 +1,76 @@
+{
+  "ask": {
+    "next": "What should I be doing?",
+    "place": "What is this place?",
+    "find": "Where do I find things?",
+    "more": "I need something else",
+    "rest": "A bed or a wash",
+    "guild": "Guild matters",
+    "here": "Where am I?",
+    "work": "How does the work go?",
+    "teach": "Who can teach me something?",
+    "people": "Can I ask about people?",
+    "tellMe": "Can you teach me something?",
+    "map": "Can you show me on a map?",
+    "board": "Show me the notice board",
+    "whatElse": "Anything else you want to know?"
+  },
+  "place": {
+    "hall": "“This is {hall}. People bring us the trouble they can’t handle alone. We pin it to the board, somebody like you goes and sees to it, and we pay you when it’s done.”",
+    "here": "“You’re in {hall}, in {town}. Ask me where to find something, or have a look at the map.”",
+    "newcomer": "“The public jobs are there for anyone. Sign our book and you can take ordinary contracts right away. Finish your first job and have someone vouch for you to earn your card.”",
+    "member": "“Take a notice from the board, do what it says, come back to me and get paid. Do good work and you go up a rank. The better notices ask for one.”"
+  },
+  "find": {
+    "asks": "“What are you looking for?”",
+    "at": "{name}, {way}",
+    "unsaid": "{name}",
+    "answer": "“You want {places}.”",
+    "none": "“There’s nothing like that in {town}, I’m afraid.”",
+    "topics": [
+      { "id": "bed", "ask": "A bed or a meal", "kinds": [ "inn" ], "also": "“We let rooms upstairs, too. Just ask me.”", "alsoOnly": "atlas.guild" },
+      { "id": "gear", "ask": "Weapons and supplies", "kinds": [ "smithy", "shop" ] },
+      { "id": "healer", "ask": "Somebody to patch me up", "kinds": [ "healer" ], "also": "“Our own infirmary is just off the hall. Go right in.”", "alsoOnly": "atlas.guild" },
+      { "id": "office", "ask": "The bank or the town hall", "kinds": [ "bank", "townhall" ] }
+    ]
+  },
+  "teach": {
+    "asks": "“That depends. What do you want to learn?”",
+    "opens": "“Sure. What do you want to know?”",
+    "topics": [
+      { "id": "fighting", "ask": "Fighting", "habit": "training", "room": "yard",
+        "there": "“{name} is out in the training yard right now. Go and ask. Or I can tell you the basics myself.”",
+        "away": "“You’d ask whoever is in the training yard, but it’s empty at this hour. I can tell you the basics.”",
+        "lessons": [ "lesson.training", "lesson.friends", "lesson.deck", "lesson.newSkills" ] },
+      { "id": "healing", "ask": "Wounds and rest", "habit": "healing", "room": "infirmary",
+        "there": "“{name} is looking after people in the infirmary. Nobody here knows more about it. Or I can tell you the basics myself.”",
+        "away": "“The healers in the infirmary know best, but nobody’s on duty just now. I can tell you the basics.”",
+        "lessons": [ "lesson.resting", "lesson.weary", "lesson.defeat" ] },
+      { "id": "camp", "ask": "Food and camp", "habit": "helping", "room": "kitchen",
+        "there": "“{name} is helping out in the kitchen. They’ve spent enough nights outside to know. Or I can tell you the basics myself.”",
+        "away": "“Ask in the kitchen when somebody’s cooking. Until then I can tell you the basics.”",
+        "lessons": [ "lesson.campJobs", "lesson.fishing", "lesson.garden" ] },
+      { "id": "papers", "ask": "Work, maps and journals", "habit": "", "room": "",
+        "there": "",
+        "away": "“That’s my side of things. Ask away.”",
+        "lessons": [ "lesson.quests", "lesson.jobs", "lesson.map", "lesson.journal" ] }
+    ]
+  },
+  "next": {
+    "inHand": "“You already have something to do: {title}. {step}”",
+    "paid": "“Your work is done. Let me pay you first, then we’ll talk about the next thing.”",
+    "trial": "“Look at the public jobs on the board. Sign here if you want guild work too.”",
+    "picks": "“If I were you, I’d look at these. I’ll mark them on the board.”",
+    "nothing": "“It’s a quiet day. Have a look at the board tomorrow.”",
+    "section": "The steward suggests",
+    "sectionAbout": "What the steward would do in your place.",
+    "moved": "The steward has moved these to the top",
+    "why": [
+      { "kind": "special", "say": "This one won’t wait long." },
+      { "kind": "quest", "say": "You can handle this." },
+      { "kind": "party", "say": "Your company can handle this." },
+      { "kind": "errand", "say": "A small thing, and people here will remember it." },
+      { "kind": "job", "say": "Steady money." }
+    ]
+  }
+}

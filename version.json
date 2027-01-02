@@ -1,19 +1,19 @@
 {
   "channel": "dev",
-  "source": "51ea9ed3ce197d68df861b73723487147ee83c20",
-  "branch": "chore/trial-1515",
-  "version": "0.1.12.44",
-  "lifetimeBuild": 1515,
-  "id": "c19611661b5c1df774cd",
-  "staged": "2027-01-02T01:01:57.826Z",
+  "source": "13255822a9e06d2af06871e1798f25a10207164a",
+  "branch": "chore/trial-1516",
+  "version": "0.1.12.45",
+  "lifetimeBuild": 1516,
+  "id": "d8d6523d5bd791b60d1e",
+  "staged": "2027-01-02T02:26:37.635Z",
   "downloads": [],
-  "whereToLook": "Face a Smash. Play Defend twice, then hover Attack. Watch the enemy number change while the Block you earned stays in place.",
+  "whereToLook": "Ask the steward for work, then check the cost of a bed. In a fight, raise the camera and try stepping past a warrior.",
   "whatsNew": [
-    "Block sits by your stance. Advantage turns enemy damage green. The combat log explains each hit and the health you lost.",
-    "Attack weakens Smash. Defend improves Block against Attack. Smash hits Defend harder and adds one Vulnerable if it reaches health.",
-    "Consecutive Attacks gain one damage per step. Each Defend adds its printed Block immediately, plus one more per step in a row.",
-    "Start with Appearance. Choose both colors in Equipment. In Skills, tap Y to inspect a card or hold Y to roll after confirming once.",
-    "Held spells say Dismiss. Inspect explains the spell. The golden shield is steadier and all your gauge icons share one size.",
-    "Knocking sounds at the door and shows the reply. Ask the steward about earning money or ask to register."
+    "Get work recommendations or a bed at any hall. Register there for local quests and a free night each week.",
+    "Rank, season and guild fortunes change your perks and annual dues. Look for special rates on rooms and training.",
+    "You can ask a waiting party to join them again. Register first, then travel together on their current job.",
+    "Headwear, coats and bags each have a separate slot. Change one without replacing the rest of your outfit.",
+    "Move one square per SP. Get close for melee, flank with allies and spend two SP to disengage. Guards can obstruct shots.",
+    "Enemy attacks flag damage caps and show how much gets past Block. The combat log separates Block, Ward and health lost."
   ]
 }

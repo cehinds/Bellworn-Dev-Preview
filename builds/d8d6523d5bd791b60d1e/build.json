@@ -1,0 +1,182 @@
+{
+  "loader": "tri1516.loader.js",
+  "framework": "tri1516.framework.js.unityweb",
+  "wasm": "tri1516.wasm.unityweb",
+  "version": "0.1.12.45",
+  "lifetimeBuild": 1516,
+  "data": "tri1516.data.unityweb",
+  "dataBytes": 430494730,
+  "parts": [
+    "tri1516.data.unityweb.000.bin",
+    "tri1516.data.unityweb.001.bin",
+    "tri1516.data.unityweb.002.bin",
+    "tri1516.data.unityweb.003.bin",
+    "tri1516.data.unityweb.004.bin",
+    "tri1516.data.unityweb.005.bin",
+    "tri1516.data.unityweb.006.bin",
+    "tri1516.data.unityweb.007.bin",
+    "tri1516.data.unityweb.008.bin",
+    "tri1516.data.unityweb.009.bin",
+    "tri1516.data.unityweb.010.bin",
+    "tri1516.data.unityweb.011.bin",
+    "tri1516.data.unityweb.012.bin",
+    "tri1516.data.unityweb.013.bin",
+    "tri1516.data.unityweb.014.bin",
+    "tri1516.data.unityweb.015.bin",
+    "tri1516.data.unityweb.016.bin",
+    "tri1516.data.unityweb.017.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    2675722
+  ],
+  "partSha256": [
+    "6f560787805532dedd7d230a457aecdfe80c197456317ec6aff3ba33d29b5387",
+    "b06989ea38111cff49651bedecf915e7a27f2b26c359ad0d5925045aad20c02b",
+    "b2bf861d3a360b10ba65849adb6ab883293a3183fbb55fb58a6ffd040e5a85c4",
+    "94d5950ce799752fd854e1c8603a82d8b37aa120093bb46c751dc5b805ecca85",
+    "9daec4a633f37f0ebf67d36adb75d2b45569cb50c8b86d7a74b0a61a9a510e93",
+    "ce577daa1a4e016d8060bb726516457a112df1868fab0d1c5a6164e7a693d588",
+    "b7816688515aafb74bfae3c8c5f33ef7ca760d054717af8c238665f49738f990",
+    "fef980866e69ea074545371108745549d6850af5ac57f3c9492c89e8a25145a7",
+    "c69f56aeacd95bfae1a67ce1bcfd6fcafbe7fedfeb1d266800a9ecd8aa1c2c13",
+    "ce319b48f066acef835e8e634dbd58e02a153ca9096dff0eb86f06e254b6183a",
+    "b970a155d94a49d02663b51564b6c89beb89150c1d4d6c20f4d5d21beeccd9d7",
+    "722f10237255378291ec4766dd16543fb0ac2c3dfb5ef10ac572ec2fbf35ae35",
+    "ae77c49e7c6e3b71f09255ff82c389bcd24e4cdfbf312844314206619b22941b",
+    "7d275f37a833e8a5297e48e3066b52d3f410659422ad712307a83579f4d204a1",
+    "5fe044b8ea4d3f96f91420208dffd7705448993100b7207700f6c9808f20962c",
+    "94da012a1c935ca5e897a0dc96b0e78f77e3bd6f5446db1b925d8e6240b1351a",
+    "775969cf8782efb850c70feec0e6341790e6f7f35433b73722fe7ff4e9452665",
+    "3fcf5d1fd4543f20c6d59770544b5171d1d53db7a389822b3f54907baf285c68"
+  ],
+  "id": "d8d6523d5bd791b60d1e",
+  "channel": "dev",
+  "source": "13255822a9e06d2af06871e1798f25a10207164a",
+  "branch": "chore/trial-1516",
+  "staged": "2027-01-02T02:26:37.635Z",
+  "downloads": [],
+  "whereToLook": "Ask the steward for work, then check the cost of a bed. In a fight, raise the camera and try stepping past a warrior.",
+  "whatsNew": [
+    "Get work recommendations or a bed at any hall. Register there for local quests and a free night each week.",
+    "Rank, season and guild fortunes change your perks and annual dues. Look for special rates on rooms and training.",
+    "You can ask a waiting party to join them again. Register first, then travel together on their current job.",
+    "Headwear, coats and bags each have a separate slot. Change one without replacing the rest of your outfit.",
+    "Move one square per SP. Get close for melee, flank with allies and spend two SP to disengage. Guards can obstruct shots.",
+    "Enemy attacks flag damage caps and show how much gets past Block. The combat log separates Block, Ward and health lost."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "d8d6523d5bd791b60d1e",
+    "rawSha256": "a34e929e68d23be814b6b08282024e572b13b52f6a3934816fa7ed8217d78c5c",
+    "dataBytes": 430494730,
+    "parts": [
+      {
+        "sha256": "6f560787805532dedd7d230a457aecdfe80c197456317ec6aff3ba33d29b5387",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b06989ea38111cff49651bedecf915e7a27f2b26c359ad0d5925045aad20c02b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b2bf861d3a360b10ba65849adb6ab883293a3183fbb55fb58a6ffd040e5a85c4",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "94d5950ce799752fd854e1c8603a82d8b37aa120093bb46c751dc5b805ecca85",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "9daec4a633f37f0ebf67d36adb75d2b45569cb50c8b86d7a74b0a61a9a510e93",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ce577daa1a4e016d8060bb726516457a112df1868fab0d1c5a6164e7a693d588",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b7816688515aafb74bfae3c8c5f33ef7ca760d054717af8c238665f49738f990",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "fef980866e69ea074545371108745549d6850af5ac57f3c9492c89e8a25145a7",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "c69f56aeacd95bfae1a67ce1bcfd6fcafbe7fedfeb1d266800a9ecd8aa1c2c13",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ce319b48f066acef835e8e634dbd58e02a153ca9096dff0eb86f06e254b6183a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b970a155d94a49d02663b51564b6c89beb89150c1d4d6c20f4d5d21beeccd9d7",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "722f10237255378291ec4766dd16543fb0ac2c3dfb5ef10ac572ec2fbf35ae35",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ae77c49e7c6e3b71f09255ff82c389bcd24e4cdfbf312844314206619b22941b",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "7d275f37a833e8a5297e48e3066b52d3f410659422ad712307a83579f4d204a1",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "5fe044b8ea4d3f96f91420208dffd7705448993100b7207700f6c9808f20962c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "94da012a1c935ca5e897a0dc96b0e78f77e3bd6f5446db1b925d8e6240b1351a",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "775969cf8782efb850c70feec0e6341790e6f7f35433b73722fe7ff4e9452665",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "3fcf5d1fd4543f20c6d59770544b5171d1d53db7a389822b3f54907baf285c68",
+        "bytes": 2675722,
+        "shared": false
+      }
+    ]
+  }
+}
