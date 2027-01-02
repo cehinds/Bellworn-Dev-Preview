@@ -1,19 +1,19 @@
 {
   "channel": "dev",
-  "source": "b085bc94f14958115773f8c2ed476392fdb8f594",
-  "branch": "chore/trial-1514",
-  "version": "0.1.12.43",
-  "lifetimeBuild": 1514,
-  "id": "0a795c960a206d2d00e2",
-  "staged": "2027-01-01T23:53:15.399Z",
+  "source": "51ea9ed3ce197d68df861b73723487147ee83c20",
+  "branch": "chore/trial-1515",
+  "version": "0.1.12.44",
+  "lifetimeBuild": 1515,
+  "id": "c19611661b5c1df774cd",
+  "staged": "2027-01-02T01:01:57.826Z",
   "downloads": [],
-  "whereToLook": "In Equipment, choose Cloth and Trim below Armor. Try different colors and swap weapons or armor to see what stays.",
+  "whereToLook": "Face a Smash. Play Defend twice, then hover Attack. Watch the enemy number change while the Block you earned stays in place.",
   "whatsNew": [
-    "The Equipment and Appearance screens share the same clothing colors.",
-    "All four versions of Zornhau cost one SP and strike in melee. Each use still adds two damage.",
-    "Attack reduces incoming Smash damage even when you still have Block from an earlier card.",
-    "Spare Block can stop the last two points of damage from a heavy blade.",
-    "Stolen supplies keep their owners when you put them in storage and take some back.",
-    "Residents who just walked indoors stay inside when you load the game."
+    "Block sits by your stance. Advantage turns enemy damage green. The combat log explains each hit and the health you lost.",
+    "Attack weakens Smash. Defend improves Block against Attack. Smash hits Defend harder and adds one Vulnerable if it reaches health.",
+    "Consecutive Attacks gain one damage per step. Each Defend adds its printed Block immediately, plus one more per step in a row.",
+    "Start with Appearance. Choose both colors in Equipment. In Skills, tap Y to inspect a card or hold Y to roll after confirming once.",
+    "Held spells say Dismiss. Inspect explains the spell. The golden shield is steadier and all your gauge icons share one size.",
+    "Knocking sounds at the door and shows the reply. Ask the steward about earning money or ask to register."
   ]
 }

@@ -1,0 +1,29 @@
+{
+  "rules": {
+    "nearMetres": 35, "awayMetres": 12, "startleMetres": 9, "sneakMetres": 3,
+    "looksEvery": 5, "percent": 12, "restsFor": 180, "goesThrough": 3.5, "longestWalk": 30,
+    "glanceEvery": 4, "glanceFor": 1.2,
+    "poor": 22, "poorStrangers": 35, "worthPer": 12, "worthMost": 25, "daringPart": 50, "mournedShame": 22, "guardFear": 25, "whim": 20, "from": 30,
+    "greedyFrom": 8,
+    "yieldsBelow": 12, "perLevel": 6, "perMight": 4,
+    "keepDays": 4, "severity": 2, "lostTrust": 2
+  },
+  "words": {
+    "starts": ["No use to them now.", "Nobody will miss it.", "Quick now, before somebody comes."],
+    "shies": ["I only wanted to see if they’re breathing.", "I was just passing.", "Poor soul. I’ll be on my way."],
+    "spotted": ["Somebody’s coming!", "It was lying there!", "You don’t need all of it!"],
+    "gone": ["That’ll do. Off with me."],
+    "poorSays": "{name} holds the bundle tight. “They’re waiting at home, and the pot is empty.”",
+    "greedySays": "{name} grins. “First come, first served. That’s how it goes out here.”",
+    "boldSays": "{name} looks you in the eye. “I saw it lying there. So did everybody else.”",
+    "mournedSays": "{name} won’t look at you. “They’re dead. What good is it to them?”",
+    "handOver": "“Hand it over.”", "handsOver": "{name} lays it all down before your feet: {things}.", "refuses": "“Come and get it.” {name} doesn’t let go.",
+    "scare": "“You’ll lie next to them.”", "scared": "{name} goes white and drops everything: {things}.", "tearsLoose": "{name} ducks under your arm and runs.",
+    "share": "“Keep the coins. The rest is mine.”", "shares": "{name} nods, quicker than you thought, and gives you {things}.",
+    "letKeep": "“Keep it. You need it more.”", "keeps": "{name} can’t find a word. Then a nod, and another.", "letGo": "Let them go", "goes": "{name} is off before you change your mind.",
+    "report": "Call the guard", "reports": "“Guard! Here!”", "guardTakes": "The guard takes it from {name} and puts it back with the dead.",
+    "fight": "Take it by force", "dropped": "What {name} took", "away": "{name} got away with {things}.",
+    "owes": "You let me keep what I took from the dead. It fed us.", "wrongs": "You took it from me with your fists up.", "told": "You called the guard on me.",
+    "coins": "{count} gold", "and": " and ", "oddments": "a few odds and ends"
+  }
+}

@@ -2,6 +2,25 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "51ea9ed3ce197d68df861b73723487147ee83c20",
+      "branch": "chore/trial-1515",
+      "version": "0.1.12.44",
+      "lifetimeBuild": 1515,
+      "id": "c19611661b5c1df774cd",
+      "staged": "2027-01-02T01:01:57.826Z",
+      "downloads": [],
+      "whereToLook": "Face a Smash. Play Defend twice, then hover Attack. Watch the enemy number change while the Block you earned stays in place.",
+      "whatsNew": [
+        "Block sits by your stance. Advantage turns enemy damage green. The combat log explains each hit and the health you lost.",
+        "Attack weakens Smash. Defend improves Block against Attack. Smash hits Defend harder and adds one Vulnerable if it reaches health.",
+        "Consecutive Attacks gain one damage per step. Each Defend adds its printed Block immediately, plus one more per step in a row.",
+        "Start with Appearance. Choose both colors in Equipment. In Skills, tap Y to inspect a card or hold Y to roll after confirming once.",
+        "Held spells say Dismiss. Inspect explains the spell. The golden shield is steadier and all your gauge icons share one size.",
+        "Knocking sounds at the door and shows the reply. Ask the steward about earning money or ask to register."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "b085bc94f14958115773f8c2ed476392fdb8f594",
       "branch": "chore/trial-1514",
       "version": "0.1.12.43",
@@ -36,25 +55,6 @@
         "Break down looted gear for parts, make repair kits and study enchanted pieces.",
         "A camp can send a scout before a raid and keep the ground it takes.",
         "Friends can speak up before a deed or choose to sit out a fight."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "0998e96e810a0df1b02b16dd583e3967fe413af6",
-      "branch": "chore/trial-1512",
-      "version": "0.1.12.41",
-      "lifetimeBuild": 1512,
-      "id": "12ef45733b235ca9de11",
-      "staged": "2027-01-01T22:33:14.634Z",
-      "downloads": [],
-      "whereToLook": "Ask for directions with a full map. Check that your current route stays active if there is no room for a new pin.",
-      "whatsNew": [
-        "Towns grow around their landmarks. Look for local stone and wood, street pumps facing the road and lamps clear of gateways.",
-        "See what each open stall sells on the map or beside the seller. Kitchen menus show a picture of every meal.",
-        "Rent the same room by the week. Those weeks now count toward becoming a regular at the house.",
-        "Take off your armor to see a plain shirt and shorts.",
-        "Widen the stick dead zone in Controls. Scrolling stops when the stick falls back inside it.",
-        "Return to a house you know. Its keeper remembers previous visits on this journey."
       ]
     }
   ]

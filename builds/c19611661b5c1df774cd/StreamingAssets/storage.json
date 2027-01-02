@@ -1,0 +1,22 @@
+{
+  "rules": { "warnDays": 2, "mostStolen": 3, "lostDays": 21, "buyBackPercent": 40, "monthPercent": 80 },
+  "units": [
+    {"id": "locker", "keeper": "inn", "name": "A locker by the stairs", "says": "It has a lock. I wouldn’t swear by it.", "kinds": 8, "week": 5, "own": 110, "risk": 9},
+    {"id": "loft", "keeper": "inn", "name": "Half the loft", "says": "Plenty of room up there. Plenty of people on the stairs, too.", "kinds": 20, "week": 10, "own": 230, "risk": 12},
+    {"id": "shelf", "keeper": "merchant", "name": "A shelf in the back", "says": "I sleep next door, and I sleep lightly.", "kinds": 10, "week": 14, "own": 330, "risk": 3},
+    {"id": "storeroom", "keeper": "merchant", "name": "The storeroom", "says": "Stone walls, one door, two locks.", "kinds": 28, "week": 26, "own": 620, "risk": 2},
+    {"id": "strongbox", "keeper": "hall", "name": "A strongbox", "says": "It stands in the vault, behind the watch.", "kinds": 12, "week": 32, "own": 780, "risk": 0},
+    {"id": "vault", "keeper": "hall", "name": "A vault of your own", "says": "Nobody has ever opened one of these without the key.", "kinds": 40, "week": 60, "own": 1500, "risk": 0}
+  ],
+  "words": {
+    "option": "Rent some storage", "optionMine": "My storage",
+    "ask": "“How much do you have to put away?”",
+    "fromNote": "from {g} gold a week", "ownNote": "yours", "paidNote": "paid for {d} more days", "dayNote": "paid until tomorrow", "overNote": "rent is open",
+    "open": "Open it", "week": "For a week", "month": "For a month", "own": "Buy it for good", "goldNote": "{g} gold", "back": "Back",
+    "paid": "“It’s yours for now.” You get a key.", "longer": "“Paid. See you then.”", "bought": "“Then I’ll take your name off my list.” The key is yours to keep.",
+    "over": "“Your time is up. Your things are still in there. Pay, and you get the key back.”", "dear": "“Come back when you have the gold.”",
+    "title": "Your storage", "empty": "Nothing in it yet.", "put": " put away.", "junk": "Put the junk away", "junkGone": "The junk is put away.", "full": "It is full.",
+    "soon": "{p}: the rent for your storage runs out soon", "ended": "{p}: the rent for your storage is over. Your things are kept",
+    "broken": "{p}: somebody broke into your storage. {t} gone", "buyBack": "Buy back: {t}", "more": "{t} and more"
+  }
+}

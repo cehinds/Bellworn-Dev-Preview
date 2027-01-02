@@ -1,0 +1,38 @@
+{
+  "rules": {
+    "lieDays": 4,
+    "most": 40,
+    "nearMetres": 8,
+    "apartMetres": 1.1,
+    "clearMetres": 1.3,
+    "pockets": ["humanoid", "knight", "caster", "undead", "stitched", "wicker", "fiend", "construct"],
+    "marks": {
+      "kinds": [
+        { "type": "slashing", "blood": 110, "wear": 25 },
+        { "type": "piercing", "blood": 95, "wear": 15 },
+        { "type": "blunt", "blood": 35, "wear": 60 },
+        { "type": "fire", "burned": 110, "wear": 40 },
+        { "type": "storm", "burned": 45, "wear": 20 },
+        { "type": "frost", "wear": 20 },
+        { "type": "arcane", "wear": 15 }
+      ],
+      "weapon": 45, "armor": 100, "charm": 20, "spread": 60, "ruined": 8,
+      "bloodless": ["undead", "stitched", "construct", "wicker", "plant", "insect", "arachnid"],
+      "others": ["slashing", "slashing", "piercing", "blunt"]
+    }
+  },
+  "words": {
+    "loot": "Loot",
+    "all": "All nearby",
+    "near": "The dead around you",
+    "pack": "Torn pack",
+    "empty": "Nothing left.",
+    "leave": "Leave the dead what is theirs.",
+    "gold": "Gold",
+    "goldSays": "Coins of the road, none of them new.",
+    "ore": "A smith can use it.",
+    "cut": "Fresh. It wants a fire soon.",
+    "manual": "Somebody wrote down how their foes fight.",
+    "robber": "Road robber"
+  }
+}
