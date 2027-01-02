@@ -1,19 +1,19 @@
 {
   "channel": "dev",
-  "source": "6db37bc2b24e713ffdb9be71b7f50d8a2031161d",
-  "branch": "chore/trial-1520",
-  "version": "0.1.12.49",
-  "lifetimeBuild": 1520,
-  "id": "7f7f7fce49bad3eec1e7",
-  "staged": "2027-01-02T07:25:34.746Z",
+  "source": "0198a6456e8b43ce163498bcb929ae46cdae2ce0",
+  "branch": "chore/trial-1521",
+  "version": "0.1.12.50",
+  "lifetimeBuild": 1521,
+  "id": "5f5c7d8527cf6961100d",
+  "staged": "2027-01-02T08:31:47.877Z",
   "downloads": [],
-  "whereToLook": "Turn the battlefield all the way around. Aim from your character and follow each wolf as it closes in to grab someone.",
+  "whereToLook": "Take a bounty from the guild board, or find out who put a price on your head.",
   "whatsNew": [
-    "Squares are three times wider. Pick targets along the row you see. Step around an adjacent foe safely or risk a strike as you leave.",
-    "Blink now asks in the opening duel. Watch the Mage vanish, the Rogue slip into shadow and the Warrior drive forward.",
-    "Raise your face-down deck to deal your hand. Inspect a card for the meaning of Blink, Dodge, Counter and Concentration.",
-    "Hold A to take all the loot. You can open an empty body again. Choose an injured companion to offer help.",
-    "See who you’re about to speak to at a table. The smaller warmth and thirst signs leave room for the Tired label.",
-    "Check your guild register for member rates and passes while you’re still on trial."
+    "Check the guild board for monster hunts and criminal bounties. Each poster states whether to bring the target back alive, dead or either.",
+    "Bind or kill the fugitive at the last blow. Return with the right proof for payment. Each eligible name pays once per bounty.",
+    "Crimes, grudges and hostile factions can put a price on you, a companion, your party or members of a guild or nation.",
+    "Enemy numbers show the hit before Block. Pierce and extra Block spent against a graze are listed separately.",
+    "Use both triggers and Y to draw or sheathe your weapon. Loot shows the difference between tapping A and holding it.",
+    "Base card values have changed. Loading a save from mid-fight may restart that fight with your inventory intact."
   ]
 }

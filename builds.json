@@ -2,6 +2,25 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "0198a6456e8b43ce163498bcb929ae46cdae2ce0",
+      "branch": "chore/trial-1521",
+      "version": "0.1.12.50",
+      "lifetimeBuild": 1521,
+      "id": "5f5c7d8527cf6961100d",
+      "staged": "2027-01-02T08:31:47.877Z",
+      "downloads": [],
+      "whereToLook": "Take a bounty from the guild board, or find out who put a price on your head.",
+      "whatsNew": [
+        "Check the guild board for monster hunts and criminal bounties. Each poster states whether to bring the target back alive, dead or either.",
+        "Bind or kill the fugitive at the last blow. Return with the right proof for payment. Each eligible name pays once per bounty.",
+        "Crimes, grudges and hostile factions can put a price on you, a companion, your party or members of a guild or nation.",
+        "Enemy numbers show the hit before Block. Pierce and extra Block spent against a graze are listed separately.",
+        "Use both triggers and Y to draw or sheathe your weapon. Loot shows the difference between tapping A and holding it.",
+        "Base card values have changed. Loading a save from mid-fight may restart that fight with your inventory intact."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "6db37bc2b24e713ffdb9be71b7f50d8a2031161d",
       "branch": "chore/trial-1520",
       "version": "0.1.12.49",
@@ -35,24 +54,6 @@
         "Blink Step spends Concentration to move. When a hit starts, choose Dodge, Block then Dodge or Block. See where you’ll land.",
         "Reactions start on Ask. In Game settings, set each one to Ask, Automatic or Off.",
         "Foes draw cards and pay for what they play. When a caster runs out of mana, watch for a different move."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "254b93bb5a8c9bf55500563531499a44324cfe3e",
-      "branch": "chore/trial-1518",
-      "version": "0.1.12.47",
-      "lifetimeBuild": 1518,
-      "id": "828bea71eb75838434a3",
-      "staged": "2027-01-02T04:47:01.374Z",
-      "downloads": [],
-      "whereToLook": "Inspect a piercing attack, then check the log after it lands. See what got past Block and what your Ward stopped.",
-      "whatsNew": [
-        "Your shield shows the Block you spent. The hit shows what Block stopped, what Ward caught and any graze.",
-        "The steward marks a free night when your guild covers the room. You can still ask for a bed as a visitor.",
-        "Builders keep working on homes while the square is paved. New houses keep their roofs when the street is finished.",
-        "Explore upstairs rooms, temples and family shrines. Rival towns can race to finish the same wonder.",
-        "A town can grant you land. Meet envoys, hire companies and face sieges that can last for weeks."
       ]
     }
   ]
