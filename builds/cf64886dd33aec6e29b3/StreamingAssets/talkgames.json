@@ -1,0 +1,191 @@
+{
+  "dance": {
+    "beatSeconds": 0.6, "near": 0.24, "good": 0.13, "tooSoon": 0.384,
+    "readBeats": 5, "askBeats": 12, "barBeats": 3, "figureBeats": 12, "leadBeats": 3, "layBeats": 1.5,
+    "starts": 2, "swept": 8, "fond": 4,
+    "offShare": 0.6, "strayShare": 0.5,
+    "lowTo": 2, "middleTo": 6,
+    "tunes": [
+      { "notes": [0, 3, 7, 8, 7, 5, 3, 5, 7, 5, 3, 2], "roots": [0, -4, -7, -5] },
+      { "notes": [2, 5, 8, 7, 5, 3, 2, 3, 5, 3, 2, 0], "roots": [-7, -4, -5, -5] },
+      { "notes": [7, 8, 10, 12, 10, 8, 7, 5, 3, 5, 7, 8], "roots": [3, -4, -2, -7] },
+      { "notes": [12, 10, 8, 7, 8, 7, 5, 3, 2, 3, 2, 0], "roots": [0, -4, -5, 0] }
+    ],
+    "steps": [ { "beats": [0, 3, 6, 9] }, { "beats": [0, 2, 3, 6, 9] }, { "beats": [0, 1, 2, 3, 6, 7, 8, 9] } ]
+  },
+  "argue": { "candles": 8, "leastCandles": 6, "mostCandles": 10, "swayShare": 20, "doubts": 3, "hand": 4, "mostHand": 6, "facts": 2, "factKnots": 4, "priceKnots": 2, "otherKnots": 1 },
+  "keep": { "things": 4, "others": 2, "candles": 4, "sweptFrom": 3, "look": 1.5, "lookPair": 2.4 },
+  "screen": {
+    "close": "Draw closer", "room": "Give them room", "spin": "Spin them", "watch": "Fill the ring to win them over.",
+    "say": "Say it", "listen": "Hear them out", "told": "What {n} told you", "remember": "Remember it", "goOn": "Go on", "stop": "Press again to stop",
+    "tooSoon": "Too soon", "inStep": "In step", "early": "Early", "late": "Late", "wrong": "Wrong foot", "missed": "Missed",
+    "swept": "Swept off their feet", "fond": "A good evening", "cool": "It fades", "left": "They let go",
+    "yes": "They agree", "price": "They agree, at a price", "no": "They won’t", "kept": "You remembered",
+    "askedToday": "You’ve talked about it enough for today.", "pay": "Pay {g} gold", "payNot": "That’s too much"
+  },
+  "manners": [
+    {
+      "manner": ["gentle"],
+      "close": ["{n} holds your hand a little tighter.", "{n} looks at you and doesn’t look away."],
+      "room": ["{n} looks down at the floor.", "{n} leans back a little."],
+      "spin": ["{n} hums along with the tune.", "{n} smiles and sways to the music."],
+      "glad": ["This is nice.", "Thank you. That’s better.", "Oh! I liked that."],
+      "sorry": ["Could we go a bit slower?", "Is something wrong?", "I got dizzy there."],
+      "swept": "I’m very happy right now.", "fond": "That was a lovely dance. Thank you.", "cool": "I’d like to sit down now.", "left": "I’m sorry. I want to stop.",
+      "stung": ["That wasn’t kind.", "Please don’t say that."], "moved": ["Yes, that’s true.", "I hadn’t thought of that."], "shrugs": ["That’s not what worries me.", "I don’t know."],
+      "hears": ["Thank you for listening.", "I just want to do this right."],
+      "notMine": ["That wasn’t me.", "I think somebody else told you that."], "forgot": ["No, not that one.", "We just had that one."],
+      "keepSwept": "You remembered all of it. That means a lot to me.", "keepFond": "You remembered most of it. That’s sweet.", "keepCool": "It’s all right. I’m tired, I’ll go to bed."
+    },
+    {
+      "manner": ["bright"],
+      "close": ["{n} puts a hand on your shoulder.", "{n} stops talking and looks at you."],
+      "room": ["{n} waves to somebody across the room.", "{n} takes a step back and catches their breath."],
+      "spin": ["{n} laughs and stamps to the beat.", "{n} lifts your arm up high."],
+      "glad": ["Hello there!", "Phew. I needed a moment.", "Yes! Again!"],
+      "sorry": ["Too close!", "Where are you going?", "Wait, not now!"],
+      "swept": "I don’t want to dance with anyone else!", "fond": "That was fun! Ask me again!", "cool": "I’m going to get a drink.", "left": "No, stop. I don’t like this.",
+      "stung": ["Hey! That was mean.", "Don’t talk to me like that."], "moved": ["Oh, you’re right!", "That’s a good point."], "shrugs": ["That’s not it at all.", "What does that have to do with it?"],
+      "hears": ["I talk a lot, I know.", "It’s good to talk about it."],
+      "notMine": ["That wasn’t me!", "Who told you that?"], "forgot": ["No, we had that one!", "You’re guessing!"],
+      "keepSwept": "You know everything about me!", "keepFond": "You got nearly all of it!", "keepCool": "You weren’t listening at all, were you?"
+    },
+    {
+      "manner": ["dry"],
+      "close": ["{n} moves half a step toward you.", "{n} keeps looking at your face."],
+      "room": ["{n} looks at the door.", "{n} holds you at arm’s length."],
+      "spin": ["{n} taps the beat on your shoulder.", "{n} nods along with the fiddle."],
+      "glad": ["That’s fine.", "Good.", "Not bad."],
+      "sorry": ["That’s close enough.", "You can stay here.", "Warn me first."],
+      "swept": "I liked that. More than I thought.", "fond": "That was good. We can do that again.", "cool": "I’ve had enough for tonight.", "left": "Let go of me.",
+      "stung": ["Don’t try that with me.", "I don’t like that."], "moved": ["That’s true.", "All right. Go on."], "shrugs": ["No.", "That doesn’t change anything."],
+      "hears": ["That’s all I wanted to say.", "I’ve thought about it for a while."],
+      "notMine": ["That’s not mine.", "I never said that."], "forgot": ["You had that one.", "Wrong."],
+      "keepSwept": "You got all of it. Nobody has ever done that.", "keepFond": "Most of it was right.", "keepCool": "You don’t remember much. Good night."
+    },
+    {
+      "manner": ["blunt"],
+      "close": ["{n} pulls you in by the sleeve.", "{n} looks straight at you."],
+      "room": ["{n} pushes your hand away.", "{n} frowns and looks past you."],
+      "spin": ["{n} claps along, loudly.", "{n} steps faster than the music."],
+      "glad": ["Good. Stay there.", "Better.", "Ha! Faster!"],
+      "sorry": ["Not so close.", "What are you doing back there?", "I said no such thing."],
+      "swept": "I like you. I wanted to tell you that.", "fond": "You dance well. Come back tomorrow.", "cool": "That’s enough dancing.", "left": "Get off.",
+      "stung": ["Say that again and you can go.", "That’s rude."], "moved": ["Right.", "That makes sense."], "shrugs": ["So what?", "I don’t care about that."],
+      "hears": ["Good. Somebody’s listening.", "I’ve said what I think."],
+      "notMine": ["That wasn’t me.", "You’re mixing me up with somebody."], "forgot": ["Pay attention.", "I told you that already."],
+      "keepSwept": "You listened to me. I didn’t expect that.", "keepFond": "You got most of it. Good.", "keepCool": "You didn’t listen. I’m going home."
+    },
+    {
+      "manner": ["shy"],
+      "close": ["{n}’s hand closes on yours.", "{n} looks up at you, just for a moment."],
+      "room": ["{n} goes stiff.", "{n} looks around to see who’s watching."],
+      "spin": ["{n} hums very quietly.", "{n} nearly laughs."],
+      "glad": ["Oh. All right.", "Thank you.", "Could we do that again?"],
+      "sorry": ["Sorry. That’s a lot.", "Did I do something?", "Please, everybody’s looking."],
+      "swept": "I don’t know what to say. I’m so happy.", "fond": "I’m glad you asked me.", "cool": "I should go home, I think.", "left": "I can’t. I’m sorry.",
+      "stung": ["Please don’t.", "That hurts."], "moved": ["Maybe you’re right.", "Yes. I suppose."], "shrugs": ["I still don’t know.", "It’s not that. Sorry."],
+      "hears": ["Sorry. I talk too much.", "Thank you for waiting."],
+      "notMine": ["I don’t think that was me.", "No, sorry. Not me."], "forgot": ["Um, no. We had that one.", "Not that one."],
+      "keepSwept": "You remembered. I didn’t think anybody would.", "keepFond": "You remembered a lot. Thank you.", "keepCool": "It’s not important. Good night."
+    },
+    {
+      "manner": ["sly"],
+      "close": ["{n} whispers something you can’t quite hear.", "{n} comes closer with every step."],
+      "room": ["{n} looks at somebody else.", "{n} lets go with one hand."],
+      "spin": ["{n} grins and skips a step.", "{n} tries to lead."],
+      "glad": ["I hoped you’d do that.", "Good. I like a bit of air.", "You’re good at this."],
+      "sorry": ["Not yet.", "Are you leaving already?", "You nearly stepped on me."],
+      "swept": "I want to see you tomorrow. And the day after.", "fond": "I had a good time. Really.", "cool": "I see a friend over there. Good night.", "left": "No. That’s enough.",
+      "stung": ["I didn’t like that.", "Be careful what you say."], "moved": ["Hm. Yes.", "I like that."], "shrugs": ["That won’t work.", "And what else?"],
+      "hears": ["You’re the first one who asked.", "Now you know."],
+      "notMine": ["That was somebody else.", "Who were you talking to?"], "forgot": ["Try another one.", "You saw that one already."],
+      "keepSwept": "You really did listen. I like that.", "keepFond": "You got most of it. That’s not bad.", "keepCool": "You forgot nearly all of it."
+    }
+  ],
+  "words": [
+    { "sign": "Heart", "knots": 2, "says": ["It would help a lot of people.", "Somebody needs this."] },
+    { "sign": "Heart", "knots": 3, "says": ["I wouldn’t ask if it wasn’t important to me.", "Please. It matters to me."] },
+    { "sign": "Sense", "knots": 2, "says": ["Think it through with me.", "Look at it calmly."] },
+    { "sign": "Sense", "knots": 3, "says": ["What happens if you say no?", "It only gets harder if we wait."] },
+    { "sign": "Gain", "knots": 2, "says": ["You’ll get something out of it too.", "It’s good for you as well."] },
+    { "sign": "Gain", "knots": 3, "says": ["I’ll owe you one.", "I’ll make it worth your time."] },
+    { "sign": "Honor", "knots": 2, "says": ["It’s only fair.", "I keep my word."] },
+    { "sign": "Honor", "knots": 3, "says": ["You know it’s the right thing.", "I know you’re honest."] },
+    { "sign": "Nerve", "knots": 2, "says": ["I’ll be there with you.", "Don’t be afraid."] },
+    { "sign": "Nerve", "knots": 3, "says": ["You’ve done harder things.", "You can do this."] }
+  ],
+  "facts": [
+    { "kind": "rescued", "sign": "Honor", "says": "I got {s} out of a fight on the road.", "own": "I got you out of that fight on the road." },
+    { "kind": "escortSaved", "sign": "Heart", "says": "I brought {s} home safe.", "own": "I brought you home safe." },
+    { "kind": "boss", "sign": "Nerve", "says": "I beat {s}.", "own": "" },
+    { "kind": "favorKept", "sign": "Honor", "says": "{s} asked me for a favor, and I did it.", "own": "You asked me for a favor, and I did it." },
+    { "kind": "escortGoods", "sign": "Gain", "says": "I brought {s}’s goods through.", "own": "I brought your goods through." },
+    { "kind": "spared", "sign": "Sense", "says": "I let {s} go. Nobody had to die.", "own": "" }
+  ],
+  "sore": [
+    { "sign": "Heart", "tells": "Everybody comes to me with a sad story. I’m tired of it.", "page": "Doesn’t like being asked to feel sorry for somebody." },
+    { "sign": "Sense", "tells": "People always explain things to me. I’m not stupid.", "page": "Doesn’t like having things explained." },
+    { "sign": "Gain", "tells": "People think they can buy me. I hate that.", "page": "Doesn’t like being offered something for it." },
+    { "sign": "Honor", "tells": "Don’t tell me what’s right. I know that myself.", "page": "Doesn’t like being told what is right." },
+    { "sign": "Nerve", "tells": "I’m not a coward. I don’t like it when people say that.", "page": "Doesn’t like being told to be brave." }
+  ],
+  "topics": [
+    {
+      "id": "join", "ask": "Talk them into coming along", "note": "They aren’t sure about you yet.",
+      "opens": "Why should I come with you?", "yes": "All right, I’ll come. I need an hour to pack.", "price": "I’ll come if you pay me first. {g} gold.", "no": "No. Ask somebody else.", "gold": 40,
+      "doubts": [
+        { "sign": "Heart", "knots": 3, "says": "People here would miss me.", "gone": "I can write to them." },
+        { "sign": "Sense", "knots": 4, "says": "I’ve never seen you fight.", "gone": "All right. You know what you’re doing." },
+        { "sign": "Gain", "knots": 3, "says": "I get paid for my work here.", "gone": "That’s better than what I get here." },
+        { "sign": "Honor", "knots": 4, "says": "How do I know you won’t leave me out there?", "gone": "All right. I believe you." },
+        { "sign": "Nerve", "knots": 3, "says": "Not everybody comes back from out there.", "gone": "I’m still scared. But I’ll come." }
+      ]
+    },
+    {
+      "id": "loan", "ask": "Talk to them about the money", "note": "",
+      "opens": "I know I owe you money.", "yes": "You’re right. Here it is.", "price": "Here. Take it, and leave me alone for a while.", "no": "I don’t have it. Come back another day.", "trust": 1,
+      "doubts": [
+        { "sign": "Heart", "knots": 3, "says": "If I pay you now, I can’t buy food this week.", "gone": "We’ll manage. I still have some flour." },
+        { "sign": "Sense", "knots": 3, "says": "Why can’t it wait?", "gone": "You’re right. It won’t get easier." },
+        { "sign": "Gain", "knots": 4, "says": "I need that money for my work.", "gone": "All right. Then I’ll pay you first." },
+        { "sign": "Honor", "knots": 3, "says": "I never said which day.", "gone": "No. I did promise." },
+        { "sign": "Nerve", "knots": 3, "says": "I’m afraid I’ll have nothing left.", "gone": "I’ll find some more work." }
+      ]
+    },
+    {
+      "id": "leader", "ask": "Talk them round", "note": "",
+      "opens": "I don’t want to do that.", "yes": "All right. We’ll do it your way.", "price": "Fine. But next time we do what I say.", "no": "No. I still don’t like it.", "heed": 1,
+      "doubts": [
+        { "sign": "Heart", "knots": 3, "says": "I don’t want anybody in our company hurt.", "gone": "All right. We’ll look after each other." },
+        { "sign": "Sense", "knots": 4, "says": "I don’t think you have a plan.", "gone": "That could work." },
+        { "sign": "Gain", "knots": 3, "says": "What do we get for it?", "gone": "All right. That’s worth it." },
+        { "sign": "Honor", "knots": 3, "says": "It’s not our business.", "gone": "You’re right. We can’t just leave." },
+        { "sign": "Nerve", "knots": 4, "says": "It’s too dangerous.", "gone": "All right. I’m ready." }
+      ]
+    },
+    {
+      "id": "hall", "ask": "", "note": "",
+      "opens": "All right. Tell me why.", "yes": "You’ve convinced me. I’ll write it down today.", "price": "I’ll do it. But I’ll tell everybody it was your idea.", "no": "No. I’m not going to do that.", "trust": 1,
+      "doubts": [
+        { "sign": "Heart", "knots": 3, "says": "It will be hard for the old people here.", "gone": "I’ll make sure somebody helps them." },
+        { "sign": "Sense", "knots": 4, "says": "Have you thought about what comes after?", "gone": "Yes, I see. That could work." },
+        { "sign": "Gain", "knots": 4, "says": "It will cost the town money.", "gone": "That’s less than I thought." },
+        { "sign": "Honor", "knots": 3, "says": "I promised people I’d be careful.", "gone": "You’re right. I can be careful and still do it." },
+        { "sign": "Nerve", "knots": 3, "says": "If it goes wrong, they’ll blame me.", "gone": "All right. Then they’ll blame me." }
+      ]
+    }
+  ],
+  "keepsakes": [
+    { "fact": "tale", "pictures": ["RelicBook", "RelicScroll"] },
+    { "fact": "home", "pictures": ["RelicKey"] },
+    { "fact": "like", "pictures": ["RelicReeds", "RelicLantern"] },
+    { "fact": "soured", "pictures": ["RelicVial"] },
+    { "fact": "close", "pictures": ["RelicRing", "RelicBrooch"] },
+    { "fact": "cross", "pictures": ["RelicFang"] },
+    { "fact": "past", "pictures": ["RelicHourglass", "RelicMedal", "RelicScroll"] },
+    { "fact": "dream", "pictures": ["RelicFeather"] },
+    { "fact": "fear", "pictures": ["RelicEye"] },
+    { "fact": "hides", "pictures": ["RelicChain"] }
+  ]
+}

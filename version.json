@@ -1,19 +1,19 @@
 {
   "channel": "dev",
-  "source": "79c11bf5902913c026a51dd5bdbd6e732a171790",
-  "branch": "chore/trial-1523",
-  "version": "0.1.12.52",
-  "lifetimeBuild": 1523,
-  "id": "95fbaeafbaca152bc928",
-  "staged": "2027-01-02T10:12:54.168Z",
+  "source": "9ef42349c28244ff78736391a39ce3d68095ae22",
+  "branch": "chore/trial-1524",
+  "version": "0.1.12.53",
+  "lifetimeBuild": 1524,
+  "id": "cf64886dd33aec6e29b3",
+  "staged": "2027-01-02T11:19:11.101Z",
   "downloads": [],
-  "whereToLook": "Dye a third accent on your gear, share a long chat with townsfolk, or test what your hands can tip, throw or smash.",
+  "whereToLook": "Check Power, Agility, Grit and Mind on your hero, take cover in battle, or meet a spared foe back on the road.",
   "whatsNew": [
-    "Customize a third cloth color on starter mantles and alternate coats or vestments at creation and camp, with Original swatches intact.",
-    "Townsfolk now walk up to chat about weather, dreams, pasts and news, remembering what you say and inviting dances, debates or keepsakes.",
-    "Training runs on one shared concentration bar with building streaks, lute phrases, shadow sparring, growing pairs and a fresh layout.",
-    "World objects now carry real material, weight and cover. Smash, burn, tip, throw or roll them anywhere while owners react to the mess.",
-    "Cards now list exact tile reach across the wider grid. Blink Step offers reaction cards in hand, and Dodge appears clearly as a spell.",
-    "Browse merchants on a folding shelf, rest at camp or bed with clear icons and party bars, and explore Bellhaven's livelier town squares."
+    "Hero stats now go by Power, Agility, Grit and Mind across creation, character pages, equipment tooltips and combat notes.",
+    "Use terrain cover tiles, guard points and formation calls in battle so your party holds ground and shields open flanks.",
+    "Foes you spare can find you again later to ask for help, travel along, introduce an old friend or point out a hidden stash.",
+    "Card faces and upgrade previews now read more cleanly with shorter keyword text backed by one shared glossary of meanings.",
+    "Bellhaven reflects its growth right on the street as new houses, a bathhouse, a playhouse and a bank rise around town.",
+    "Dancing in talks now gives clear ring feedback on every step, and outfit dye rows keep key hints legible across starter gear."
   ]
 }
