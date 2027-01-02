@@ -1,0 +1,33 @@
+{
+  "rules": {
+    "close": 3, "bloody": 3, "elsewhere": 1.5, "abroad": 2.5, "looksFor": 4, "perSkill": 0.6, "fades": 0.5, "looksEvery": 0.5, "grown": 16,
+    "known": 20, "others": 70, "goAs": ["Artisan", "Merchant", "Farmer", "Archivist", "Visitor"]
+  },
+  "words": {
+    "take": "Put on {his} clothes",
+    "own": "Change into your own clothes",
+    "again": "Put on {owner}’s clothes",
+    "taken": "You change quickly, and don’t look at {name} while you do. From a few steps away you’re {guise}.",
+    "changed": "Your own clothes again. They feel like yours.",
+    "dressed": "You pull {owner}’s clothes straight. From a few steps away you’re {guise}.",
+    "seen": ["“Those are {owner}’s clothes,” says {name}, and says it again, louder.", "{name} looks at your face, then at your sleeves, then at your face. “You’re not one of us.”"],
+    "point": "Point {him} out to the watch",
+    "spotted": "{name}, and in somebody else’s clothes."
+  },
+  "guises": [
+    { "id": "watch", "roles": ["Warden"], "name": "one of the watch", "local": true, "says": "Say it’s the watch", "opens": 45, "sway": 3, "seems": "armed",
+      "outfit": { "id": "guise.watch", "men": "Torso_TrueWatch", "women": "Torso_TrueSoldierWoman", "leather": "#6b4329", "trim": "#a88448", "metal": "#8a8780", "boots": "#3e2a1e", "dyes": [{ "name": "Watch", "cloth": "#46506e", "accent": "#7f5a36" }] } },
+    { "id": "healer", "roles": ["Healer"], "name": "a healer", "says": "Say you’ve come to see to the sick", "opens": 35, "sway": 0, "seems": "learned",
+      "outfit": { "id": "guise.healer", "men": "Torso_TrueMender", "women": "Torso_TrueMenderWoman", "leather": "#6b4329", "trim": "#a88448", "metal": "#8a8780", "boots": "#3e2a1e", "dyes": [{ "name": "Linen", "cloth": "#8d9a86", "accent": "#b8a070" }] } },
+    { "id": "scholar", "roles": ["Archivist", "Arcanist", "Scholar"], "name": "a scholar", "says": "Say you’re counting households for the archive", "opens": 15, "sway": 0, "seems": "learned",
+      "outfit": { "id": "guise.scholar", "men": "Torso_TrueLongrobe", "women": "Torso_TrueLongrobeWoman", "leather": "#6b4329", "trim": "#a88448", "metal": "#8a8780", "boots": "#3e2a1e", "dyes": [{ "name": "Ink", "cloth": "#36405f", "accent": "#b09a5e" }] } },
+    { "id": "steward", "roles": ["Steward"], "name": "somebody from the town hall", "local": true, "says": "Say the town hall sent you", "opens": 30, "sway": 2, "seems": "fine",
+      "outfit": { "id": "guise.steward", "men": "Torso_Coat Legs_Trousers Boots_Shoes", "women": "Torso_TrueDress", "leather": "#6b4329", "trim": "#c79a52", "metal": "#8a8780", "boots": "#3e2a1e", "dyes": [{ "name": "Oxblood", "cloth": "#6b2730", "accent": "#33343f" }] } },
+    { "id": "merchant", "roles": ["Merchant"], "name": "a merchant", "says": "Say you have something to sell", "opens": 10, "sway": 0, "seems": "fine",
+      "outfit": { "id": "guise.merchant", "men": "Torso_TrueJacket", "women": "Torso_TrueBodice", "leather": "#6b4329", "trim": "#a88448", "metal": "#8a8780", "boots": "#3e2a1e", "dyes": [{ "name": "Wine", "cloth": "#6a3040", "accent": "#b58a45" }] } },
+    { "id": "road", "roles": ["Pathfinder", "Visitor", "Adventurer", "Fighter"], "name": "a traveler", "says": "Say you’ve lost your way", "opens": 5, "sway": 0, "seems": "road",
+      "outfit": { "id": "guise.road", "men": "Torso_TrueRanger", "women": "Torso_TrueRangerWoman", "leather": "#6b4329", "trim": "#a88448", "metal": "#8a8780", "boots": "#3e2a1e", "dyes": [{ "name": "Pine", "cloth": "#3d5443", "accent": "#7f5a36" }] } },
+    { "id": "work", "roles": [], "name": "somebody on the way to work", "says": "Say you’re here about the roof", "opens": 15, "sway": 0, "seems": "work",
+      "outfit": { "id": "guise.work", "men": "Torso_TrueWorker", "women": "Torso_TrueFrock", "leather": "#6b4329", "trim": "#a88448", "metal": "#8a8780", "boots": "#3e2a1e", "dyes": [{ "name": "Dust", "cloth": "#7a6a52", "accent": "#5d6e5a" }] } }
+  ]
+}

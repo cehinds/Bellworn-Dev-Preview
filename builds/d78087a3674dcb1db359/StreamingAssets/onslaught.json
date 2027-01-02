@@ -1,0 +1,192 @@
+{
+  "about": "What stands before a town's walls: robbers, the blight, an army after a fragment, an army at war, or the garrison of whoever took the town. Read by Onslaught.cs. {town}: the town; {foe}: the nation or 'nobody'; {gold}: coins.",
+  "daysStanding": 4,
+  "talkBase": 25, "talkPerPoint": 6, "talkMost": 75,
+  "rewardLeast": 40, "rewardMost": 140,
+  "lossWealth": 35, "lossStability": 20, "lossPeople": 6, "takenPercent": 60,
+  "settledLoyalty": 50, "freedLoyalty": 65,
+  "warDays": 24, "warPercent": 30,
+  "engines": {
+   "throwEvery": 2,
+   "throwsMost": 3,
+   "shakenHelp": 25,
+   "lendGold": 30,
+   "turnPercent": 20,
+   "turnCost": 3,
+   "near": 10,
+   "cutAct": "Cut the ropes",
+   "burnAct": "Hold a brand to it",
+   "loosenAct": "Loosen the pin and step back",
+   "lendAct": "Lend them a hand for pay",
+   "leave": "Leave it",
+   "wreck": "Black beams, still warm. Nobody has had the heart to clear them away.",
+   "seen": "Somebody shouts, and then they’re all running.",
+   "burnSeen": "They see the flames before they see you. Then they see you.",
+   "loosened": "The arm swings up, and the whole load comes straight down on their tents. Nobody knows who to blame, so they blame each other.",
+   "loosenedSeen": "The arm swings up, and the whole load comes straight down on their tents. Then somebody points at you.",
+   "lent": "You saw and haul until your hands are raw. They pay on the spot, and ask no name.",
+   "lentEnough": "“Enough for one day,” says the carpenter. “Tomorrow, if you like.”",
+   "factCut": "You cut the ropes of the {engine} before {town}.",
+   "factBurnt": "You burned the {engine} before {town}.",
+   "factLoosened": "You made the {engine} before {town} come down on its own camp.",
+   "factLent": "You helped build the {engine} before {town}, for money.",
+   "factThrown": "A pot of fire came over the wall at {town}.",
+   "factGone": "Whoever lay before {town} had nothing left to get in with, and went home.",
+   "gone": "They looked at the wall of {town}, and at what was left of their timber, and went home.",
+   "shaken": "Half of them are still digging out their blankets.",
+   "kinds": [
+    {
+     "id": "ladders",
+     "name": "ladders",
+     "piece": "War_Ladders",
+     "frame": "",
+     "sieges": [
+      "raid"
+     ],
+     "days": 1,
+     "throws": false,
+     "begun": "Trunks, and rungs cut to length. Somebody has measured the wall by eye, and is arguing about it.",
+     "half": "Trunks, and rungs cut to length. Somebody has measured the wall by eye, and is arguing about it.",
+     "ready": "Long ladders with iron hooks. The hooks are new, and very sharp.",
+     "cut": "The rungs come away one after the other. They’ll have to begin again.",
+     "burnt": "Dry rungs burn like kindling. In a moment there’s nothing left to climb.",
+     "standing": [
+      "The robbers outside {town} have ladders now."
+     ],
+     "turn": "Bring down the ladders",
+     "turnHint": "The whole stack comes down on all of them. They lose their next move."
+    },
+    {
+     "id": "ram",
+     "name": "ram",
+     "piece": "War_Ram",
+     "frame": "War_Ram_Frame",
+     "sieges": [
+      "found",
+      "war",
+      "horde"
+     ],
+     "days": 2,
+     "throws": false,
+     "begun": "An oak, felled this morning. Somebody is squaring a beam and whistling.",
+     "half": "A shed on wheels, without a roof yet. The trunk lies beside it and waits for its iron head.",
+     "ready": "A trunk as thick as a barrel, hung on ropes under wet boards. The iron at its front has a face.",
+     "cut": "The last rope goes with a crack, and the trunk drops through its own floor.",
+     "burnt": "The boards were wet on top. Underneath they weren’t.",
+     "standing": [
+      "A ram stands outside {town}. People measure the gate with their eyes."
+     ],
+     "turn": "Let the ram roll",
+     "turnHint": "It rolls down on all of them. They lose their next move."
+    },
+    {
+     "id": "thrower",
+     "name": "stone thrower",
+     "piece": "War_Thrower",
+     "frame": "War_Thrower_Frame",
+     "sieges": [
+      "war",
+      "horde"
+     ],
+     "days": 3,
+     "throws": true,
+     "begun": "More rope than you’ve ever seen in one place, and a carpenter who counts it twice.",
+     "half": "Two tall trestles with nothing between them yet. The long beam lies in the grass.",
+     "ready": "The long arm is drawn down and pegged. Beside it stand clay pots that smell of pitch.",
+     "cut": "The arm sags, and the box of stones sits down in the grass with a groan.",
+     "burnt": "The pitch catches first. After that nobody goes near it.",
+     "standing": [
+      "Something tall stands in the camp outside {town}. It can throw farther than the wall is high."
+     ],
+     "turn": "Loose the thrower on them",
+     "turnHint": "The load comes straight down on all of them. They lose their next move."
+    }
+   ]
+  },
+  "kinds": [
+    {
+      "id": "raid", "battle": "campRaiders", "trade": "Artisan", "title": "Raider",
+      "quest": "Raiders outside {town}", "summary": "They’ve sat down beside the road and are counting the chimneys.", "goal": "See to the camp outside {town}",
+      "arrives": "There’s a camp outside {town}. It wasn’t there yesterday.",
+      "meets": [ "“We’re not here for you. We’re here for the grain. Unless you’re the grain.”", "“Four days, we told them. Then we come in and help ourselves. It’s very fair, four days.”" ],
+      "fight": "Tell them to leave now", "warns": "They put their bowls down, one after the other.",
+      "pay": "Pay them to go", "paid": "“Oh.” They look at the coins, and then at each other. “Well, that’s that, then.”", "short": "You haven’t got {gold}.",
+      "talk": "Ask who’ll be left to rob next year", "talkYes": "Nobody says anything for a while. Then somebody starts rolling up the blankets.", "talkNo": "“Next year.” They laugh till one of them coughs.",
+      "won": "The camp is empty. In {town} somebody has started ringing a bell for no reason.",
+      "falls": "They came over the wall at {town} in the night. The grain is gone, and so are the good boots.",
+      "thanks": "{town} sends {gold} gold, in a sock."
+    },
+    {
+      "id": "blight", "battle": "greyRow", "trade": "", "title": "The grey ones",
+      "quest": "Grey ones outside {town}", "summary": "They stand in the field with their faces to the wall and don’t do anything.", "goal": "See to what stands outside {town}",
+      "arrives": "The birds have stopped outside {town}. People stand in the field there, and nobody knows them.",
+      "meets": [ "They don’t turn round. The nearest is wearing one shoe.", "One of them is saying something, over and over. It might be a name." ],
+      "fight": "Go in among them", "warns": "All the heads turn at once.",
+      "pay": "", "paid": "", "short": "",
+      "talk": "Ask one of them its name", "talkYes": "It thinks about it. Then it walks off, quite quickly, like somebody who has left a pot on the fire. The others follow.", "talkNo": "It opens its mouth. Ash comes out, and that’s all.",
+      "won": "The field outside {town} is only a field again. Somebody has picked up the shoe.",
+      "falls": "The grey ones went into {town} at noon, quite slowly. Some of those who live there came out with them.",
+      "thanks": "{town} sends {gold} gold. There’s a drawing with it, by a child, of you."
+    },
+    {
+      "id": "found", "battle": "warHost", "trade": "Warden", "title": "Captain",
+      "quest": "An army outside {town}", "summary": "They’ve come for something in the ground near {town}. They won’t say what it is.", "goal": "Speak with the camp outside {town}",
+      "arrives": "Soldiers from {foe} have pitched tents outside {town}, and they’re digging.",
+      "meets": [ "“There’s a stone here that hums. Our scholars heard it from home. Do you know how far away home is?”", "“Nobody has to be hurt. We dig, we find it, we go. If somebody hides it from us, that’s another matter.”" ],
+      "fight": "Order them off this land", "warns": "The captain folds the map up first, very neatly.",
+      "pay": "", "paid": "", "short": "",
+      "talk": "Say that it was carried off long ago", "talkYes": "“Long ago.” The captain sits down on a crate. “Three weeks we walked.” In the evening they’re gone.", "talkNo": "“Then why is my cup shaking?” says the captain, and shows you the cup.",
+      "won": "The tents are gone from {town}. They left eleven holes and a very good spade.",
+      "falls": "Soldiers from {foe} have gone through every cellar in {town}. They took what they were looking for, or something like it.",
+      "thanks": "{town} sends {gold} gold, and the spade."
+    },
+    {
+      "id": "war", "battle": "warHost", "trade": "Warden", "title": "Captain",
+      "quest": "{town} under siege", "summary": "Soldiers from {foe} mean to have the town. It’ll hold a few days.", "goal": "See to the camp outside {town}",
+      "arrives": "Soldiers from {foe} are camped outside {town}. The gate is shut, and people are carrying water up to the wall.",
+      "meets": [ "“It’s nothing against the town. It’s a nice town. That’s rather why.”", "“They can open the gate and keep their roofs. I’ve told them. I’ve told them very politely, twice.”" ],
+      "fight": "Stand with the town", "warns": "Somewhere behind the tents a drum starts.",
+      "pay": "", "paid": "", "short": "",
+      "talk": "Say what this will cost them", "talkYes": "The captain listens to the end, and then asks you to say the part about the winter again. They leave before it gets light.", "talkNo": "“I know what it costs,” says the captain. “I write the letters.”",
+      "won": "The soldiers from {foe} are gone. {town} opens the gate, a little at first.",
+      "falls": "{town} has opened its gate to {foe}. There’s a new flag on the wall, and it’s too big.",
+      "thanks": "{town} sends {gold} gold. The paper round it says thank you on both sides."
+    },
+    {
+      "id": "held", "battle": "warHost", "trade": "Warden", "title": "Captain",
+      "quest": "{town} under another flag", "summary": "{foe} took the town. People go about their work and don’t look up at the wall.", "goal": "See to the garrison outside {town}",
+      "arrives": "The flag over {town} is a new one. Soldiers from {foe} are asking people where they’re going.",
+      "meets": [ "“You’ll want to go in. That’s fine. We only ask. You’d be surprised how much people mind being asked.”", "“They’ll get used to us. My own village got used to us.”" ],
+      "fight": "Throw them out", "warns": "“Ah,” says the captain. “I did wonder.”",
+      "pay": "", "paid": "", "short": "",
+      "talk": "Ask when they last slept well here", "talkYes": "The captain looks up at the big flag for a long time. The next morning it’s been folded and left on the gatepost.", "talkNo": "“I sleep very well,” says the captain, who doesn’t look it.",
+      "won": "The big flag is down. In {town} they’re cutting it up for shirts.",
+      "falls": "",
+      "thanks": "{town} sends {gold} gold, and a shirt."
+    },
+  {
+   "id": "horde",
+   "battle": "hordeBand",
+   "trade": "Warden",
+   "title": "Chief",
+   "quest": "Riders outside {town}",
+   "summary": "More tents than houses. They’ve named a price, and they’re building while they wait.",
+   "goal": "See to the camp outside {town}",
+   "arrives": "There are riders outside {town}, hundreds of them, with wagons and round tents.",
+   "meets": [
+    "“Sit. Drink. Then you can tell your friends what it costs.”"
+   ],
+   "fight": "Ride at them",
+   "warns": "They’re in the saddle before you’ve finished the sentence.",
+   "pay": "Pay what they ask",
+   "paid": "They take it, and tie it behind a saddle with the rest. “Your town was polite,” says the chief. “We’ll see about the next.”",
+   "short": "You haven’t got {gold}.",
+   "talk": "",
+   "talkYes": "",
+   "talkNo": "",
+   "won": "The riders have broken camp outside {town}. They left so fast that the milk is still warm.",
+   "falls": "They came into {town} on their horses, right through the houses. It didn’t take an hour.",
+   "thanks": "{town} sends {gold} gold, and somebody’s best bridle."
+  }
+  ]
+}

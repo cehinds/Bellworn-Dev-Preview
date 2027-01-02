@@ -1,0 +1,181 @@
+{
+  "loader": "tri1519.loader.js",
+  "framework": "tri1519.framework.js.unityweb",
+  "wasm": "tri1519.wasm.unityweb",
+  "version": "0.1.12.48",
+  "lifetimeBuild": 1519,
+  "data": "tri1519.data.unityweb",
+  "dataBytes": 431170931,
+  "parts": [
+    "tri1519.data.unityweb.000.bin",
+    "tri1519.data.unityweb.001.bin",
+    "tri1519.data.unityweb.002.bin",
+    "tri1519.data.unityweb.003.bin",
+    "tri1519.data.unityweb.004.bin",
+    "tri1519.data.unityweb.005.bin",
+    "tri1519.data.unityweb.006.bin",
+    "tri1519.data.unityweb.007.bin",
+    "tri1519.data.unityweb.008.bin",
+    "tri1519.data.unityweb.009.bin",
+    "tri1519.data.unityweb.010.bin",
+    "tri1519.data.unityweb.011.bin",
+    "tri1519.data.unityweb.012.bin",
+    "tri1519.data.unityweb.013.bin",
+    "tri1519.data.unityweb.014.bin",
+    "tri1519.data.unityweb.015.bin",
+    "tri1519.data.unityweb.016.bin",
+    "tri1519.data.unityweb.017.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    3351923
+  ],
+  "partSha256": [
+    "d348d930648764911c5caad6ffcd782538f5e44531f47613eb1b00f319538d78",
+    "892341b9668f3b0103eb3e0d8ff705881df3a54d24b2f128f3a8b3ee603a22d6",
+    "de0a1a2c2c5c92459b2446bde8c4aecdf115a329a0290297d48d10b3a0389d99",
+    "89fa59c9fb0d49ca9b3dccb65d38a5cbb672ce37b74074766da790ad864acb6f",
+    "a491c971f15b1a36357f143ba2133d6e56cb06b2983b772ca861d49562e02457",
+    "35f8a8b58e3c5d70667a0f4900c9261dc8c613d627a59d4ef5d5c9c3ffb25508",
+    "f14734b880e4349c2a544ca8639137d416fb11c7a15c14134e097ea1ea708149",
+    "6f67b7bdab92ceae3a89d8c163d59f4cda30cd050a72bbb967179b8c12896942",
+    "6d312c00cd9fff8ffb0e1499ba8ff5f699ecd7efc2606a60f2c96976830f6014",
+    "a8e1c941c0210bada05bd6b001286b908e2fe925e91110af11bec1ae9e661ae7",
+    "06426afd0ca10a8b59672d354295389ac7ae85761a662809fe9bade158d49c71",
+    "ff64f2c99a31164abd8ce3d0c086fcc2c61fec745e14205043a3860353c3aab6",
+    "b6b7ed4bf041dab7e49058fd55e1646b02b76118f54d553833b85bc9f0b0c44e",
+    "610722102b93b0f5e559075d3459c1ce5c408624719f1b73105be38b15f623c7",
+    "45949040b7bc3d248120c6287abd78f0bc7ad34945cf3f5b36217c27ea12c097",
+    "89aec9bccd7304de68c1c313fbae9e5b9d15774c74cf6d06b1971356ece2e653",
+    "98925e0e3cb114c91472047ec394adc1f3bf301a2a9c86c52484de8e03b57fd6",
+    "737344610ad23ca716b76870b99f8f070bbbed589e0f55074210176601729e13"
+  ],
+  "id": "d78087a3674dcb1db359",
+  "channel": "dev",
+  "source": "cfe3eac11904dc02ffe63056288d20efea148320",
+  "branch": "chore/trial-1519",
+  "staged": "2027-01-02T06:06:04.334Z",
+  "downloads": [],
+  "whereToLook": "Show your guild card to check discounts. At the desk, use a free night or save the paper pass for another day.",
+  "whatsNew": [
+    "Room passes have a use-by date in your bag. A rare pass never expires. Look on the guild card for meal credits.",
+    "Disengage costs 2 SP. Shadow Step can hide you behind cover. Vault goes farther. Driving Step pushes a foe back.",
+    "Blink Step spends Concentration to move. When a hit starts, choose Dodge, Block then Dodge or Block. See where you’ll land.",
+    "Reactions start on Ask. In Game settings, set each one to Ask, Automatic or Off.",
+    "Foes draw cards and pay for what they play. When a caster runs out of mana, watch for a different move."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "d78087a3674dcb1db359",
+    "rawSha256": "670fe0e5452badf8f00506249e228902a13cc22d25ba82bebe88a94e38678c6a",
+    "dataBytes": 431170931,
+    "parts": [
+      {
+        "sha256": "d348d930648764911c5caad6ffcd782538f5e44531f47613eb1b00f319538d78",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "892341b9668f3b0103eb3e0d8ff705881df3a54d24b2f128f3a8b3ee603a22d6",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "de0a1a2c2c5c92459b2446bde8c4aecdf115a329a0290297d48d10b3a0389d99",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "89fa59c9fb0d49ca9b3dccb65d38a5cbb672ce37b74074766da790ad864acb6f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "a491c971f15b1a36357f143ba2133d6e56cb06b2983b772ca861d49562e02457",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "35f8a8b58e3c5d70667a0f4900c9261dc8c613d627a59d4ef5d5c9c3ffb25508",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "f14734b880e4349c2a544ca8639137d416fb11c7a15c14134e097ea1ea708149",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "6f67b7bdab92ceae3a89d8c163d59f4cda30cd050a72bbb967179b8c12896942",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "6d312c00cd9fff8ffb0e1499ba8ff5f699ecd7efc2606a60f2c96976830f6014",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "a8e1c941c0210bada05bd6b001286b908e2fe925e91110af11bec1ae9e661ae7",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "06426afd0ca10a8b59672d354295389ac7ae85761a662809fe9bade158d49c71",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ff64f2c99a31164abd8ce3d0c086fcc2c61fec745e14205043a3860353c3aab6",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b6b7ed4bf041dab7e49058fd55e1646b02b76118f54d553833b85bc9f0b0c44e",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "610722102b93b0f5e559075d3459c1ce5c408624719f1b73105be38b15f623c7",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "45949040b7bc3d248120c6287abd78f0bc7ad34945cf3f5b36217c27ea12c097",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "89aec9bccd7304de68c1c313fbae9e5b9d15774c74cf6d06b1971356ece2e653",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "98925e0e3cb114c91472047ec394adc1f3bf301a2a9c86c52484de8e03b57fd6",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "737344610ad23ca716b76870b99f8f070bbbed589e0f55074210176601729e13",
+        "bytes": 3351923,
+        "shared": false
+      }
+    ]
+  }
+}

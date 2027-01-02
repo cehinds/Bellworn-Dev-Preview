@@ -1,18 +1,18 @@
 {
   "channel": "dev",
-  "source": "254b93bb5a8c9bf55500563531499a44324cfe3e",
-  "branch": "chore/trial-1518",
-  "version": "0.1.12.47",
-  "lifetimeBuild": 1518,
-  "id": "828bea71eb75838434a3",
-  "staged": "2027-01-02T04:47:01.374Z",
+  "source": "cfe3eac11904dc02ffe63056288d20efea148320",
+  "branch": "chore/trial-1519",
+  "version": "0.1.12.48",
+  "lifetimeBuild": 1519,
+  "id": "d78087a3674dcb1db359",
+  "staged": "2027-01-02T06:06:04.334Z",
   "downloads": [],
-  "whereToLook": "Inspect a piercing attack, then check the log after it lands. See what got past Block and what your Ward stopped.",
+  "whereToLook": "Show your guild card to check discounts. At the desk, use a free night or save the paper pass for another day.",
   "whatsNew": [
-    "Your shield shows the Block you spent. The hit shows what Block stopped, what Ward caught and any graze.",
-    "The steward marks a free night when your guild covers the room. You can still ask for a bed as a visitor.",
-    "Builders keep working on homes while the square is paved. New houses keep their roofs when the street is finished.",
-    "Explore upstairs rooms, temples and family shrines. Rival towns can race to finish the same wonder.",
-    "A town can grant you land. Meet envoys, hire companies and face sieges that can last for weeks."
+    "Room passes have a use-by date in your bag. A rare pass never expires. Look on the guild card for meal credits.",
+    "Disengage costs 2 SP. Shadow Step can hide you behind cover. Vault goes farther. Driving Step pushes a foe back.",
+    "Blink Step spends Concentration to move. When a hit starts, choose Dodge, Block then Dodge or Block. See where you’ll land.",
+    "Reactions start on Ask. In Game settings, set each one to Ask, Automatic or Off.",
+    "Foes draw cards and pay for what they play. When a caster runs out of mana, watch for a different move."
   ]
 }

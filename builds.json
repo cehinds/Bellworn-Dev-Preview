@@ -2,6 +2,24 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "cfe3eac11904dc02ffe63056288d20efea148320",
+      "branch": "chore/trial-1519",
+      "version": "0.1.12.48",
+      "lifetimeBuild": 1519,
+      "id": "d78087a3674dcb1db359",
+      "staged": "2027-01-02T06:06:04.334Z",
+      "downloads": [],
+      "whereToLook": "Show your guild card to check discounts. At the desk, use a free night or save the paper pass for another day.",
+      "whatsNew": [
+        "Room passes have a use-by date in your bag. A rare pass never expires. Look on the guild card for meal credits.",
+        "Disengage costs 2 SP. Shadow Step can hide you behind cover. Vault goes farther. Driving Step pushes a foe back.",
+        "Blink Step spends Concentration to move. When a hit starts, choose Dodge, Block then Dodge or Block. See where you’ll land.",
+        "Reactions start on Ask. In Game settings, set each one to Ask, Automatic or Off.",
+        "Foes draw cards and pay for what they play. When a caster runs out of mana, watch for a different move."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "254b93bb5a8c9bf55500563531499a44324cfe3e",
       "branch": "chore/trial-1518",
       "version": "0.1.12.47",
@@ -35,25 +53,6 @@
         "Human warriors can follow an attack with a counter. Rogues can parry with Chill or throw a dagger from afar.",
         "Raise the camera over the hill for a clear view of the battlefield. The movement controls now sit above your cards.",
         "Find saves by journey and picture. Ask travelers who they have seen, or follow a company and join its fight."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "13255822a9e06d2af06871e1798f25a10207164a",
-      "branch": "chore/trial-1516",
-      "version": "0.1.12.45",
-      "lifetimeBuild": 1516,
-      "id": "d8d6523d5bd791b60d1e",
-      "staged": "2027-01-02T02:26:37.635Z",
-      "downloads": [],
-      "whereToLook": "Ask the steward for work, then check the cost of a bed. In a fight, raise the camera and try stepping past a warrior.",
-      "whatsNew": [
-        "Get work recommendations or a bed at any hall. Register there for local quests and a free night each week.",
-        "Rank, season and guild fortunes change your perks and annual dues. Look for special rates on rooms and training.",
-        "You can ask a waiting party to join them again. Register first, then travel together on their current job.",
-        "Headwear, coats and bags each have a separate slot. Change one without replacing the rest of your outfit.",
-        "Move one square per SP. Get close for melee, flank with allies and spend two SP to disengage. Guards can obstruct shots.",
-        "Enemy attacks flag damage caps and show how much gets past Block. The combat log separates Block, Ward and health lost."
       ]
     }
   ]

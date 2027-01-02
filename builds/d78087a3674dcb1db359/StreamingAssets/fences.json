@@ -1,0 +1,87 @@
+{
+  "rules": {
+    "hours": [
+      {
+        "from": 19,
+        "to": 1,
+        "says": "from dusk until the inns are quiet"
+      },
+      {
+        "from": 22,
+        "to": 5,
+        "says": "late at night, when the lamps have burned down"
+      },
+      {
+        "from": 3,
+        "to": 8,
+        "says": "before sunrise, while the bakers light their ovens"
+      },
+      {
+        "from": 17,
+        "to": 22,
+        "says": "in the evening, while everybody is at supper"
+      }
+    ],
+    "trades": [
+      "Merchant",
+      "Artisan",
+      "Apprentice",
+      "Pathfinder"
+    ],
+    "tellsBelow": -8,
+    "friendTells": 3,
+    "trustEvery": 4,
+    "mostTrust": 4,
+    "namedFrom": 1,
+    "noticeEach": 3,
+    "noticeMost": 30,
+    "coolDays": 2,
+    "watchesDays": 3,
+    "hidesDays": 5,
+    "shutDays": 9,
+    "keepsQuiet": 2,
+    "fine": 60,
+    "reward": 25,
+    "remembered": 12
+  },
+  "words": {
+    "door": "Cellar door",
+    "doorOf": "{n}’s cellar door",
+    "unknown": "There’s light under the hatch. You knock. “Who sent you?” says somebody below. You have no name to give, and the bolt stays where it is.",
+    "shut": "No light under the hatch. Somebody opens here {when}.",
+    "hiding": "The hatch is shut, and nobody answers. {n} is lying low and will be back.",
+    "raided": "The hatch hangs crooked, and the cellar under it is empty. The watch has been here.",
+    "open": "You knock the way you were told. The hatch opens a hand’s breadth. “Quick. What have you got?”",
+    "openNamed": "{n} has the hatch open before you have finished knocking. “You again. Come down, mind your head.”",
+    "watched": "A guard stands beside the barrel, doing nothing in particular and looking at the hatch.",
+    "warn": "“The watch is looking at your door.”",
+    "warned": "You told me the watch was coming.",
+    "told": "It’s quiet below for a moment. Then things are being moved, fast. “I won’t forget that. Give me a few days.”",
+    "ask": "“Who buys things and asks no questions?”",
+    "where": "“Look for a cellar door with a light beside it{side}. Somebody’s there {when}. Knock twice, wait, knock once.”",
+    "side": ", on the {side} side of town",
+    "tell": "“I know who buys stolen things here.”",
+    "toldPaid": "The guard listens, and whistles through two fingers. “{n}? We’ll go and have a look at that cellar.” There are some coins in it for you.",
+    "nobody": "“Not me. Ask somebody with less to lose.”",
+    "caught": "The watch took {n} out of a cellar in {H}, with half the town’s missing spoons.",
+    "court": "things out of other people’s houses",
+    "outOfTown": "The watch",
+    "wrong": "You took me for somebody who deals with thieves.",
+    "tells": [
+      "They look over their shoulder first.",
+      "They don’t even ask why you want to know.",
+      "“You didn’t hear it from me.”"
+    ],
+    "hints": [
+      "“I wouldn’t know. {other} might.”",
+      "“I keep out of that. {other} doesn’t, from what I hear.”"
+    ],
+    "refuses": [
+      "“Nobody I’d greet in the street. And I thought better of you.”",
+      "“If it isn’t yours, take it back. That’s all you’ll hear from me.”"
+    ],
+    "self": [
+      "For a while they only look at you. “Cellar door. I’m there {when}. And you never asked me here.”"
+    ]
+  }
+}
