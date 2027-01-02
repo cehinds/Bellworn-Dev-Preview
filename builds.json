@@ -2,6 +2,25 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "18d351489620701023f09ec656ce8eb73fdb82a0",
+      "branch": "chore/trial-1525",
+      "version": "0.1.12.54",
+      "lifetimeBuild": 1525,
+      "id": "582e98fd66dc9c0be0ce",
+      "staged": "2027-01-02T18:51:59.598Z",
+      "downloads": [],
+      "whereToLook": "Cast Flame Bolt at a fiery foe to see it absorb the blast, listen for the Grey Knight's theme, or dye your gear.",
+      "whatsNew": [
+        "Spells that a foe absorbs or shrugs off now launch their bolts, flash on impact, pop a clear message and record what happened in the log.",
+        "The Grey Knight's duel now carries its own battle music to set the opening fight apart from ordinary skirmishes.",
+        "The battle camera sits closer again over tighter battlefield squares so fighters and animations stay clear and upfront.",
+        "Interior doors now stay clear of nearby beds and furniture, and world prompts stay anchored or hide cleanly when you pan while paused.",
+        "Equipment dye rows now keep the Space keycap crisp and readable on every outfit color slot without clipping.",
+        "Keyword lists and spell descriptions now read with cleaner shared phrasing across cards and combat notes."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "9ef42349c28244ff78736391a39ce3d68095ae22",
       "branch": "chore/trial-1524",
       "version": "0.1.12.53",
@@ -36,24 +55,6 @@
         "World objects now carry real material, weight and cover. Smash, burn, tip, throw or roll them anywhere while owners react to the mess.",
         "Cards now list exact tile reach across the wider grid. Blink Step offers reaction cards in hand, and Dodge appears clearly as a spell.",
         "Browse merchants on a folding shelf, rest at camp or bed with clear icons and party bars, and explore Bellhaven's livelier town squares."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "c1e4ec8b4f975cfb8ebe1aeb82db65445e6a1d0c",
-      "branch": "chore/trial-1522",
-      "version": "0.1.12.51",
-      "lifetimeBuild": 1522,
-      "id": "6f21edb9680ac25c22ce",
-      "staged": "2027-01-02T09:53:03.212Z",
-      "downloads": [],
-      "whereToLook": "Practice a skill by hand, invite a parted companion back into your group, or gather your company early at the map table.",
-      "whatsNew": [
-        "Train skills by hand: time strikes for weapons, play notes for spells, order cards to meditate, or match pairs for mental study.",
-        "Sharp practice earns top progress and quick meditation restores concentration. Use Train until tired to let drills run on their own.",
-        "Party members who step away or take a break now stay in town. Talk to them to ask what they are up to, join them, or call them back.",
-        "Use the guild map table ahead of schedule, even the evening before, to start a company meeting early. Leaving keeps the original time.",
-        "Fighters now step visibly across squares at a steadier pace, including when shoved by a heavy blow or making room after standing back up."
       ]
     }
   ]
