@@ -1,18 +1,19 @@
 {
   "channel": "dev",
-  "source": "cfe3eac11904dc02ffe63056288d20efea148320",
-  "branch": "chore/trial-1519",
-  "version": "0.1.12.48",
-  "lifetimeBuild": 1519,
-  "id": "d78087a3674dcb1db359",
-  "staged": "2027-01-02T06:06:04.334Z",
+  "source": "6db37bc2b24e713ffdb9be71b7f50d8a2031161d",
+  "branch": "chore/trial-1520",
+  "version": "0.1.12.49",
+  "lifetimeBuild": 1520,
+  "id": "7f7f7fce49bad3eec1e7",
+  "staged": "2027-01-02T07:25:34.746Z",
   "downloads": [],
-  "whereToLook": "Show your guild card to check discounts. At the desk, use a free night or save the paper pass for another day.",
+  "whereToLook": "Turn the battlefield all the way around. Aim from your character and follow each wolf as it closes in to grab someone.",
   "whatsNew": [
-    "Room passes have a use-by date in your bag. A rare pass never expires. Look on the guild card for meal credits.",
-    "Disengage costs 2 SP. Shadow Step can hide you behind cover. Vault goes farther. Driving Step pushes a foe back.",
-    "Blink Step spends Concentration to move. When a hit starts, choose Dodge, Block then Dodge or Block. See where you’ll land.",
-    "Reactions start on Ask. In Game settings, set each one to Ask, Automatic or Off.",
-    "Foes draw cards and pay for what they play. When a caster runs out of mana, watch for a different move."
+    "Squares are three times wider. Pick targets along the row you see. Step around an adjacent foe safely or risk a strike as you leave.",
+    "Blink now asks in the opening duel. Watch the Mage vanish, the Rogue slip into shadow and the Warrior drive forward.",
+    "Raise your face-down deck to deal your hand. Inspect a card for the meaning of Blink, Dodge, Counter and Concentration.",
+    "Hold A to take all the loot. You can open an empty body again. Choose an injured companion to offer help.",
+    "See who you’re about to speak to at a table. The smaller warmth and thirst signs leave room for the Tired label.",
+    "Check your guild register for member rates and passes while you’re still on trial."
   ]
 }

@@ -1,0 +1,182 @@
+{
+  "loader": "tri1520.loader.js",
+  "framework": "tri1520.framework.js.unityweb",
+  "wasm": "tri1520.wasm.unityweb",
+  "version": "0.1.12.49",
+  "lifetimeBuild": 1520,
+  "data": "tri1520.data.unityweb",
+  "dataBytes": 431189707,
+  "parts": [
+    "tri1520.data.unityweb.000.bin",
+    "tri1520.data.unityweb.001.bin",
+    "tri1520.data.unityweb.002.bin",
+    "tri1520.data.unityweb.003.bin",
+    "tri1520.data.unityweb.004.bin",
+    "tri1520.data.unityweb.005.bin",
+    "tri1520.data.unityweb.006.bin",
+    "tri1520.data.unityweb.007.bin",
+    "tri1520.data.unityweb.008.bin",
+    "tri1520.data.unityweb.009.bin",
+    "tri1520.data.unityweb.010.bin",
+    "tri1520.data.unityweb.011.bin",
+    "tri1520.data.unityweb.012.bin",
+    "tri1520.data.unityweb.013.bin",
+    "tri1520.data.unityweb.014.bin",
+    "tri1520.data.unityweb.015.bin",
+    "tri1520.data.unityweb.016.bin",
+    "tri1520.data.unityweb.017.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    3370699
+  ],
+  "partSha256": [
+    "b4aa676b8fe201f39aaa4fe799373ac87918d8bfb885cb380e0c2754957ed734",
+    "0c30afdcca96d0426ed1063f8fdf9ae2c0a2625438ef10742bef9b82d07214c7",
+    "6a53394bd6f137b8653c001b68c814039b420e3827e0c1d28a6ab21f6681c295",
+    "5099e5d6c27f174b9486e56cd2352ac747df8ee41de8c723e9ab7d37b05012b6",
+    "4fdbe75f4cc3629708d3483f84df03d8191f4740a715125918d598452d706152",
+    "8cc868914bfd36ed4492eb0881d835602388e863714cc98e8697f8e9675e8ce1",
+    "99e00fbb5f0a97b368a245573c0dd1c89167b92acaf7df1e66b34c98e8fc04fc",
+    "06d55e5bdc6f63788758679d45b0f964d81308913ba42dfaf1a7db7a53ed0845",
+    "203ee22fe004205a8076d082142fa9df4331ecf46d1c0a04d8e91a6265a2acf8",
+    "2662126322507651276690133447dd7a57cc5ed61b62d8d2bd0f0080cdb15f36",
+    "fdf01d171a09b39562b2ff42a8b36aa78e1e1ffcb9cdfa1682c902b5bda8c9b4",
+    "ffe089af5d0a8b68a4eeef209d7c43eb1176e9b449c9f18cc46591aeff610c4f",
+    "75a1389c0f7ef0fc3ba70543f4da43d68bbb003326d6f883ec6f4629923e0680",
+    "b6b53c5901670a9dd68d50d4e4761376e170e3f509a7ec17942be64f5afa8d3f",
+    "6a9933ae22b7553cb9cd36a4824d2a45c4010796abaa7965d7a0e2f463d0963c",
+    "d958ec3dc1c5d82e244f0080784c94918e19270957fad24bd004315ff91fcd55",
+    "2b72028625d492e17a90ae0ced683929a2c6af00cdabf28aba02e7077edd6b0f",
+    "ad20ed4f9d63749538387087c99ad966a30058bf8fc5c484bedbb1873854fa81"
+  ],
+  "id": "7f7f7fce49bad3eec1e7",
+  "channel": "dev",
+  "source": "6db37bc2b24e713ffdb9be71b7f50d8a2031161d",
+  "branch": "chore/trial-1520",
+  "staged": "2027-01-02T07:25:34.746Z",
+  "downloads": [],
+  "whereToLook": "Turn the battlefield all the way around. Aim from your character and follow each wolf as it closes in to grab someone.",
+  "whatsNew": [
+    "Squares are three times wider. Pick targets along the row you see. Step around an adjacent foe safely or risk a strike as you leave.",
+    "Blink now asks in the opening duel. Watch the Mage vanish, the Rogue slip into shadow and the Warrior drive forward.",
+    "Raise your face-down deck to deal your hand. Inspect a card for the meaning of Blink, Dodge, Counter and Concentration.",
+    "Hold A to take all the loot. You can open an empty body again. Choose an injured companion to offer help.",
+    "See who you’re about to speak to at a table. The smaller warmth and thirst signs leave room for the Tired label.",
+    "Check your guild register for member rates and passes while you’re still on trial."
+  ],
+  "transport": {
+    "format": "unity-gzip-v1",
+    "id": "7f7f7fce49bad3eec1e7",
+    "rawSha256": "afcc1802d16c1b39b411789810343c83e8dd7df571305ca079fd55d9cc78aa28",
+    "dataBytes": 431189707,
+    "parts": [
+      {
+        "sha256": "b4aa676b8fe201f39aaa4fe799373ac87918d8bfb885cb380e0c2754957ed734",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "0c30afdcca96d0426ed1063f8fdf9ae2c0a2625438ef10742bef9b82d07214c7",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "6a53394bd6f137b8653c001b68c814039b420e3827e0c1d28a6ab21f6681c295",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "5099e5d6c27f174b9486e56cd2352ac747df8ee41de8c723e9ab7d37b05012b6",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "4fdbe75f4cc3629708d3483f84df03d8191f4740a715125918d598452d706152",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "8cc868914bfd36ed4492eb0881d835602388e863714cc98e8697f8e9675e8ce1",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "99e00fbb5f0a97b368a245573c0dd1c89167b92acaf7df1e66b34c98e8fc04fc",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "06d55e5bdc6f63788758679d45b0f964d81308913ba42dfaf1a7db7a53ed0845",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "203ee22fe004205a8076d082142fa9df4331ecf46d1c0a04d8e91a6265a2acf8",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "2662126322507651276690133447dd7a57cc5ed61b62d8d2bd0f0080cdb15f36",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "fdf01d171a09b39562b2ff42a8b36aa78e1e1ffcb9cdfa1682c902b5bda8c9b4",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ffe089af5d0a8b68a4eeef209d7c43eb1176e9b449c9f18cc46591aeff610c4f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "75a1389c0f7ef0fc3ba70543f4da43d68bbb003326d6f883ec6f4629923e0680",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "b6b53c5901670a9dd68d50d4e4761376e170e3f509a7ec17942be64f5afa8d3f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "6a9933ae22b7553cb9cd36a4824d2a45c4010796abaa7965d7a0e2f463d0963c",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "d958ec3dc1c5d82e244f0080784c94918e19270957fad24bd004315ff91fcd55",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "2b72028625d492e17a90ae0ced683929a2c6af00cdabf28aba02e7077edd6b0f",
+        "bytes": 25165824,
+        "shared": false
+      },
+      {
+        "sha256": "ad20ed4f9d63749538387087c99ad966a30058bf8fc5c484bedbb1873854fa81",
+        "bytes": 3370699,
+        "shared": false
+      }
+    ]
+  }
+}

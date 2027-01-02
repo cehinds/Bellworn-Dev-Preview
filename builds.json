@@ -2,6 +2,25 @@
   "builds": [
     {
       "channel": "dev",
+      "source": "6db37bc2b24e713ffdb9be71b7f50d8a2031161d",
+      "branch": "chore/trial-1520",
+      "version": "0.1.12.49",
+      "lifetimeBuild": 1520,
+      "id": "7f7f7fce49bad3eec1e7",
+      "staged": "2027-01-02T07:25:34.746Z",
+      "downloads": [],
+      "whereToLook": "Turn the battlefield all the way around. Aim from your character and follow each wolf as it closes in to grab someone.",
+      "whatsNew": [
+        "Squares are three times wider. Pick targets along the row you see. Step around an adjacent foe safely or risk a strike as you leave.",
+        "Blink now asks in the opening duel. Watch the Mage vanish, the Rogue slip into shadow and the Warrior drive forward.",
+        "Raise your face-down deck to deal your hand. Inspect a card for the meaning of Blink, Dodge, Counter and Concentration.",
+        "Hold A to take all the loot. You can open an empty body again. Choose an injured companion to offer help.",
+        "See who you’re about to speak to at a table. The smaller warmth and thirst signs leave room for the Tired label.",
+        "Check your guild register for member rates and passes while you’re still on trial."
+      ]
+    },
+    {
+      "channel": "dev",
       "source": "cfe3eac11904dc02ffe63056288d20efea148320",
       "branch": "chore/trial-1519",
       "version": "0.1.12.48",
@@ -34,25 +53,6 @@
         "Builders keep working on homes while the square is paved. New houses keep their roofs when the street is finished.",
         "Explore upstairs rooms, temples and family shrines. Rival towns can race to finish the same wonder.",
         "A town can grant you land. Meet envoys, hire companies and face sieges that can last for weeks."
-      ]
-    },
-    {
-      "channel": "dev",
-      "source": "6b4060432f20360fd2bc71abe0f25adbf991b065",
-      "branch": "chore/trial-1517",
-      "version": "0.1.12.46",
-      "lifetimeBuild": 1517,
-      "id": "9d407b662714d098f1f3",
-      "staged": "2027-01-02T03:40:10.541Z",
-      "downloads": [],
-      "whereToLook": "Ask the steward for work on your first visit. In a fight, tilt the camera up and see what gets past your Block.",
-      "whatsNew": [
-        "Hear about work on your first visit to the steward. Ask for a bed before joining, or register and take a job.",
-        "See how much damage slips past Block. The log shows how a greatsword grazed you and how much your Ward stopped.",
-        "Companions defend in their own stance. A Smash that reaches their health leaves them Vulnerable.",
-        "Human warriors can follow an attack with a counter. Rogues can parry with Chill or throw a dagger from afar.",
-        "Raise the camera over the hill for a clear view of the battlefield. The movement controls now sit above your cards.",
-        "Find saves by journey and picture. Ask travelers who they have seen, or follow a company and join its fight."
       ]
     }
   ]
