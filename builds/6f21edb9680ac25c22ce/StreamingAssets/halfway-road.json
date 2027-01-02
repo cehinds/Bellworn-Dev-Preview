@@ -1,0 +1,125 @@
+{
+  "about": "Words for the scene halfway home (design doc: Halfway there). The person's scene; the lines are a draft. {coachman} and {passenger} are drawn like everybody else. Short pages, at most five choices. No numbers, no names of the weaknesses before the hero has seen one work.",
+  "wagon": [
+    "The horses stop before {coachman} tells them to.",
+    "“Why are we standing?” Nobody answers {passenger}. Everybody is looking at the road."
+  ],
+  "guards": [
+    "The two riders who went ahead are lying at the milestone. Their horses are still standing next to them.",
+    "The guard post has its door open and its lamp lit. Four bowls on the table. Four people on the floor."
+  ],
+  "soldier": [
+    "He is as tall as the wagon. The armor has grown into him, and there is a glow behind the ribs, like a stove with the door ajar.",
+    "He is not coming for you. He walks from milestone to milestone, touches each one, and turns round."
+  ],
+  "sky": [
+    "Behind him the blue simply ends. The sky over the hills is black, and underneath it runs a red line, like the edge of burning paper.",
+    "Things move below the line. Wolves, or what used to be. Dogs that are bent the wrong way. Too many to count, and none of them in a hurry."
+  ],
+  "people": [
+    "“Turn round. Turn round! What are you waiting for?”",
+    "“My sister lives over there.” Nobody says anything to that.",
+    "“If we’re quiet he’ll go past. They go past, don’t they? Somebody say they go past.”"
+  ],
+  "choices": {
+    "fight": "Step onto the road",
+    "watch": "Stay low and watch",
+    "people": "Get everybody back to the bend",
+    "run": "Turn the wagon round",
+    "past": "Slip through the trees"
+  },
+  "watch": {
+    "iron": "He puts his hand on the wheel the riders lost, and pulls it back. The iron has left a white line across his palm. It isn’t closing.",
+    "cold": "There is a ditch with old ice in it. You could step over it. He goes the long way round, every time.",
+    "bell": "The wind brings a bell from the village behind you. He stops. For a moment he stands like somebody who has forgotten what he came in for."
+  },
+  "hours": [
+    "The red line is closer. It was behind the second hill before.",
+    "No birds. There were some an hour ago.",
+    "The water in the barrel is warm.",
+    "You can read by it now, and it’s the middle of the night."
+  ],
+  "title": "Halfway home",
+  "won": "He sits down on the milestone, quite slowly, as if his shift were over. The glow goes out. Along the red line, something has noticed.",
+  "lost": "The last thing you see is the milestone. The next thing you see is a ceiling.",
+  "saved": [
+    "“Don’t get up. I dragged you two miles, I’m not doing it again.”",
+    "“One of them. That was one. Do you know how many are standing round your village? You don’t need a sword. You need a king, and I’d bring more than one.”"
+  ],
+  "seenHome": [
+    "You know that roof. You know the crooked tree beside it. You have never seen what stands around them.",
+    "They stand in rows, shoulder to shoulder, facing inward. Nobody has given an order. In the middle, behind the wall, somebody has lit a lamp."
+  ]
+  ,"passengers": ["Edda", "Rollo", "Mercy", "Aldous"],
+  "name": "The Ashborn Soldier",
+  "comes": "He turns his head. The milestone he was touching has gone black.",
+  "driven": "“Then hold on. I’m not stopping until I see a chimney.”",
+  "bend": "{coachman} walks the horse backwards round the bend, whispering to it the whole way. “I won’t forget that you said that.”",
+  "left": "“You’re getting off? Here?” {coachman} doesn’t wait for the answer.",
+  "goal": "One of them walks the road, halfway home. There are more behind him.",
+  "seen": "He has seen you.",
+  "beaten": "{coachman} looks at him for a long time. “Up you get. Quickly.”",
+  "ring": {
+    "radius": 14, "arcs": 12, "perArc": 5, "closed": 3,
+    "front": [40, 65, 85, 100], "back": [0, 30, 65, 100],
+    "slipBase": 30, "slipPer": 8, "slipMost": 75,
+    "battles": ["greyRow", "greyRow", "ashbornSoldier"],
+    "title": "The rows round your home",
+    "meets": "Grey backs, shoulder to shoulder. The row is closed here, and further along you can see between them.",
+    "meetsClosed": "Grey backs, shoulder to shoulder, all the way round. There is no gap left.",
+    "slip": "Wait until two of them sway apart, and go",
+    "slipYes": "You hold your breath and turn sideways. Nobody looks round, and the lamp is in front of you.",
+    "slipNo": "One head turns, then the next. You are gone before the rest of the row looks round.",
+    "tired": "They are still looking this way. Tomorrow they’ll have forgotten.",
+    "fight": "Cut a way through",
+    "warns": "The nearest ones turn round. Behind them others are already closing up.",
+    "more": "The gap is closing. The next ones step over the fallen without looking down.",
+    "last": "One of them is bigger than the rest, and he has turned round. Behind him you can see the lamp.",
+    "on": "Go on",
+    "through": "He falls, and for a moment nobody takes his place. You run.",
+    "leave": "Step back",
+    "lost": "The last thing you see is the lamp. The next thing you see is a ceiling.",
+    "door": {
+      "title": "The lamp at the door",
+      "alone": "You hang the lamp on a bent nail.",
+      "together": "{friend} holds the lamp steady.",
+      "ash": "A strap sticks out of the ash. You know that knot. It’s {weapon}.",
+      "edge": "Grey footprints end at the step. {weapon} lies on it. Somebody put it down with care.",
+      "take": "Lift {weapon} out of the ash",
+      "taken": "You brush the ash off {weapon} and put it in your pack.",
+      "grip": "You have {weapon} in your hands again. It feels lighter than you remember.",
+      "inspect": "Look it over by the lamp",
+      "copy": "Under the lamp is a smith’s rubbing of {weapon}. You know the nick you put in the grip.",
+      "compare": "Smooth out the rubbing",
+      "empty": "The setting {where} is empty. A thief’s work, perhaps.\nThe rim fits the mark in your palm. A hard grip could do that.",
+      "rubbing": "The setting {where} is drawn empty. The smith wrote: stolen.\nIts rim fits your palm’s scar. A tight grip could do that.",
+      "done": "Moths bump against the glass. Somebody has written names on the door.",
+      "names": "Look for {person}’s name on the door",
+      "found": "In chalk, “{person}, {town}.” Somebody else with the same name, perhaps.",
+      "gone": "Beside {person}’s name somebody drew an arrow east. The wood has split where the town should be.",
+      "torn": "You look for {person}. Rain has washed away half the ink. It’s no use.",
+      "leave": "Leave the lamp burning",
+      "night": "A breath by your ear. Wind in your collar, perhaps. In Skills, try {call}.",
+      "settings": [
+        { "weapon": "wLastEmber", "where": "in the pommel" },
+        { "weapon": "wTwinMoons", "where": "where the two hilts lock" },
+        { "weapon": "wCloudPiercer", "where": "in the claw at the tip" }
+      ]
+    },
+    "saved": [
+      "“Lie still. I got you out by the boots, and the carter did the rest.”",
+      "“You got further in than anybody has. Next time bring an army, or go when they aren’t looking.”"
+    ]
+  },
+  "battle": "ashbornSoldier",
+  "molten": 46,
+  "hourMinutes": 60,
+  "mostHours": 3,
+  "mends": 9,
+  "coldEvery": 3,
+  "cards": [
+    { "id": "ashborn.iron", "knows": "iron", "name": "The Riders’ Wheel Iron", "art": "strike", "clip": "smash", "stance": "Smash", "element": "", "sp": 1, "hit": 9, "bleed": 1, "text": "The wound stays open. He stops healing" },
+    { "id": "ashborn.cold", "knows": "cold", "name": "Ice from the Ditch", "art": "frostNova", "clip": "cast", "stance": "Attack", "element": "Frost", "sp": 1, "magic": 7, "chill": 1, "text": "The glow gutters, and he loses his next move" },
+    { "id": "ashborn.bell", "knows": "bell", "name": "Wait for the Bell", "art": "guardCounter", "clip": "block", "stance": "Guard", "element": "", "sp": 1, "vulnerable": 1, "text": "He stands still, trying to remember, and lets his guard down" }
+  ]
+}

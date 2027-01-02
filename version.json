@@ -1,19 +1,18 @@
 {
   "channel": "dev",
-  "source": "0198a6456e8b43ce163498bcb929ae46cdae2ce0",
-  "branch": "chore/trial-1521",
-  "version": "0.1.12.50",
-  "lifetimeBuild": 1521,
-  "id": "5f5c7d8527cf6961100d",
-  "staged": "2027-01-02T08:31:47.877Z",
+  "source": "c1e4ec8b4f975cfb8ebe1aeb82db65445e6a1d0c",
+  "branch": "chore/trial-1522",
+  "version": "0.1.12.51",
+  "lifetimeBuild": 1522,
+  "id": "6f21edb9680ac25c22ce",
+  "staged": "2027-01-02T09:53:03.212Z",
   "downloads": [],
-  "whereToLook": "Take a bounty from the guild board, or find out who put a price on your head.",
+  "whereToLook": "Practice a skill by hand, invite a parted companion back into your group, or gather your company early at the map table.",
   "whatsNew": [
-    "Check the guild board for monster hunts and criminal bounties. Each poster states whether to bring the target back alive, dead or either.",
-    "Bind or kill the fugitive at the last blow. Return with the right proof for payment. Each eligible name pays once per bounty.",
-    "Crimes, grudges and hostile factions can put a price on you, a companion, your party or members of a guild or nation.",
-    "Enemy numbers show the hit before Block. Pierce and extra Block spent against a graze are listed separately.",
-    "Use both triggers and Y to draw or sheathe your weapon. Loot shows the difference between tapping A and holding it.",
-    "Base card values have changed. Loading a save from mid-fight may restart that fight with your inventory intact."
+    "Train skills by hand: time strikes for weapons, play notes for spells, order cards to meditate, or match pairs for mental study.",
+    "Sharp practice earns top progress and quick meditation restores concentration. Use Train until tired to let drills run on their own.",
+    "Party members who step away or take a break now stay in town. Talk to them to ask what they are up to, join them, or call them back.",
+    "Use the guild map table ahead of schedule, even the evening before, to start a company meeting early. Leaving keeps the original time.",
+    "Fighters now step visibly across squares at a steadier pace, including when shoved by a heavy blow or making room after standing back up."
   ]
 }
